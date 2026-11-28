@@ -20,7 +20,7 @@ window.ANTICS_FREE = {
     "{player}, rank the room from most to least likely to get arrested. Number one takes the forfeit.",
     "New rule: {player} is the Snake. When they hiss, freeze. Last to freeze takes the forfeit.",
     "Everyone point at the ceiling NOW. Last person takes the forfeit.",
-    "Point at the group mum or dad. They assign a forfeit, responsibly.",
+    "Point at the group mum or dad. They assign a forfeit.",
     "On three, everyone points at who’d win in a fight. Most votes takes the forfeit, champion’s tax.",
     "Take the forfeit if you’ve ever been kicked out of anywhere."
   ],
