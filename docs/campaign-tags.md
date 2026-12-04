@@ -13,6 +13,61 @@ Rules for a tag:
   spelling forever, so rename nothing, retire instead
 - `?o=` (promoter offer codes) is separate and never edited to add a tag
 
+## What reaches the stores (4 December 2026)
+
+`/get/` turns the tag into Apple's campaign link and Play's install referrer:
+
+- App Store: `https://apps.apple.com/app/id6787743558?ct=<tag>&pt=129126454&mt=8`.
+  `pt=129126454` is Antics' App Analytics provider token (read from App Store
+  Connect's Campaign Link Generator, 27 Aug 2026); it is the `PT` constant in
+  `/get/index.html`, the one place it is set. App Store Connect > Apps >
+  Antics > Analytics > Acquisition > Campaigns lists downloads per `ct`, once
+  a campaign has five or more.
+- Google Play: `...details?id=com.anticsapp.antics&referrer=utm_source%3Dantics_get%26utm_medium%3D<medium>%26utm_campaign%3D<tag>`.
+  `utm_source` stays `antics_get` (every earlier row, in Play and in the app's
+  `install_attributed` event, groups with the new ones). `utm_medium` is set
+  from the tag's prefix (it was `qr` for every link until 4 Dec 2026):
+
+| Prefix | `utm_medium` |
+| --- | --- |
+| `st-` | `qr` |
+| `ig-`, `tt-` | `bio` |
+| `meta-` | `paid` |
+| `reddit-` | `social` |
+| `out-`, `pitch-` | `referral` |
+| `app-`, `referral-` | `app` |
+| `embed-` | `embed` |
+| `site-`, `web-`, `get-` | `web` |
+| anything else | `link` |
+
+- The offer-code redeem link (`apps.apple.com/redeem?...&code=`) that a
+  promoter `?o=` sends an iPhone to is NEVER tagged: Apple's redeem URL cannot
+  carry `ct=`, and its query string is the payload.
+
+### Untagged visits
+
+A visit to `/get/` with no usable `?c=` still reaches the stores tagged, with
+a fallback the beacon does not see (it keeps filing `code: 'none'`, so the
+sink's untagged count is unchanged):
+
+| Store tag | When |
+| --- | --- |
+| `get-site-<segment>` | the tap came from a page on anticsapp.com; `<segment>` is the referring page's first path segment (`get-site-home` for `/`, `get-site-party-games`, `get-site-es`), cut to 32 characters |
+| `get-ref-other` | the tap came from another website |
+| `get-untagged` | no referrer: a typed URL, a bare QR, an app link, a bio link that strips the referrer |
+
+Every link the site itself publishes already carries its own tag, so a
+`get-site-*` row in App Store Connect means a page shipped an untagged
+`/get/` link: find it and give it a `site-` tag.
+
+### Redirect pages
+
+Every page whose script calls `location.replace` (the promoter, bio and
+outreach pages, `/get/`, `/r/`, `/room/`, `/host/blag/`, `/j/blag/`,
+`404.html`) is checked by `node .tools/redirect-check.mjs`, which runs
+`node --check` on every inline script on each one. Run it before committing
+any edit to one of them (the 7 Sep 2026 freshers-eve incident).
+
 ## Prefixes
 
 | Prefix | Meaning |
@@ -23,6 +78,10 @@ Rules for a tag:
 | `out-` | outreach and press placements (`/unifresher`, `/pocketgamer`, `/ph` for Product Hunt) |
 | `ig-`, `tt-` | social bio links |
 | `web-`, `app-` | the browser demo (`/play`) and the in-app wall (`/room`) |
+| `meta-` | Instagram and Facebook ads (the only tags that load the Meta Pixel on `/get/`) |
+| `reddit-` | Reddit posts and comments (`reddit-<sub>`, e.g. `/claude`) |
+| `referral-` | `/r/` share links that fell through to `/get/` (`referral-android`, `referral-desktop`) |
+| `get-` | reserved for `/get/`'s own fallback store tags (see "Untagged visits"); never put one on a link |
 | `pitch-` | emailed pitches to independent "best apps" pages (`ops/ai-search-pitches-2026-10-05.md` in the app repo): `pitch-feelgood`, `pitch-igeeks`, `pitch-techlog`; and the nine data pitches `pitch-data-sts`, `pitch-data-tab`, `pitch-data-unifresher`, `pitch-data-varsity`, `pitch-data-cherwell`, `pitch-data-boar`, `pitch-data-metro`, `pitch-data-timeout`, `pitch-data-olive` (`/party-data/?c=...`, carried onto every `/get/` link by `/party-data/tag.js`; `ops/data-page-pitches-2026-10-05.md`) |
 
 ## Site tags

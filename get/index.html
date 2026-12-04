@@ -88,10 +88,44 @@
         var mo = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
         if (mo) offer = mo[1].toUpperCase();
       } catch (e) {}
-      if (code) {
-        APPLE += '?ct=' + code + (PT ? '&pt=' + PT + '&mt=8' : '');
-        PLAY += '&referrer=' + encodeURIComponent('utm_source=antics_get&utm_medium=qr&utm_campaign=' + code);
+      // STORE TAG (4 Dec 2026, docs/campaign-tags.md "Untagged visits"). A
+      // visit with no ?c= used to reach the stores with no campaign at all,
+      // so Apple and Play could not count it anywhere. It now carries a
+      // fallback tag: get-site-<page> when the tap came from another page on
+      // anticsapp.com (the referrer's first path segment), get-ref-other when
+      // it came from another website, get-untagged otherwise (a typed URL, a
+      // bare QR, an app link). The beacon below still files code 'none' for
+      // these, so the sink's untagged count is unchanged.
+      var storeTag = code;
+      if (!storeTag) {
+        storeTag = 'get-untagged';
+        try {
+          var ref = document.referrer ? new URL(document.referrer) : null;
+          if (ref && /(^|\.)anticsapp\.com$/.test(ref.hostname)) {
+            var seg = (ref.pathname.split('/')[1] || 'home').toLowerCase().replace(/[^a-z0-9-]/g, '');
+            storeTag = ('get-site-' + (seg || 'home')).slice(0, 32).replace(/-+$/, '');
+          } else if (ref) {
+            storeTag = 'get-ref-other';
+          }
+        } catch (e) {}
       }
+      // utm_medium names the lane by the tag's prefix, so Play and the app's
+      // install_attributed rows can tell a flyer QR from a bio link (it said
+      // 'qr' for every link until 4 Dec 2026). utm_source stays antics_get so
+      // every earlier row still groups with the new ones.
+      function mediumFor(t) {
+        if (/^st-/.test(t)) return 'qr';
+        if (/^(ig|tt)-/.test(t)) return 'bio';
+        if (/^meta-/.test(t)) return 'paid';
+        if (/^reddit-/.test(t)) return 'social';
+        if (/^(out|pitch)-/.test(t)) return 'referral';
+        if (/^(app|referral)-/.test(t)) return 'app';
+        if (/^embed-/.test(t)) return 'embed';
+        if (/^(site|web|get)-/.test(t)) return 'web';
+        return 'link';
+      }
+      APPLE += '?ct=' + storeTag + (PT ? '&pt=' + PT + '&mt=8' : '');
+      PLAY += '&referrer=' + encodeURIComponent('utm_source=antics_get&utm_medium=' + mediumFor(storeTag) + '&utm_campaign=' + storeTag);
 
       // Meta Pixel, for Instagram/Facebook ad visits ONLY (Guy ruled it
       // 18 Sep 2026). Meta needs the pixel to fire before we navigate away
