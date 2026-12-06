@@ -198,10 +198,23 @@
       if (offer && EXTENDED.indexOf(offer) !== -1 && new Date() >= new Date('2026-10-31T00:00:00Z')) {
         offer = offer + 'X';
       }
+      // Guy's own codes GUYWEEK and GUYMONTH go inactive on 31 Dec 2026 and
+      // Apple cannot extend a code, so each has a 2027 replacement under the
+      // same offer (expires 31 Dec 2027; the app repo's
+      // ops/guy-codes-2027/README.md). /guy and /claude hand Apple the new
+      // spelling directly; this catches any older link still carrying the
+      // old one (a saved /get link, a /play visit's stored offer). Gated from
+      // 31 Dec, the expiry date itself, because Apple switches a code off ON
+      // that date (31 Oct 2026 lesson above). Before the gate both spellings
+      // redeem, so the old one is left alone.
+      var GUY_SWAP = { GUYWEEK: 'GUYWEEK27', GUYMONTH: 'GUYMONTH27' };
+      if (offer && GUY_SWAP[offer] && new Date() >= new Date('2026-12-31T00:00:00Z')) {
+        offer = GUY_SWAP[offer];
+      }
       // Free-MONTH codes (GUY_MONTH_2026: Guy's own card and the new hires
       // from 31 Oct 2026). Every other offer code is a free week. A new
       // month-code promoter joins this list when their page is made.
-      var MONTH = ['GUYMONTH','PORTS1','PORTS2','KEELE2','KCL2'];
+      var MONTH = ['GUYMONTH','GUYMONTH27','PORTS1','PORTS2','KEELE2','KCL2'];
       var freeLen = offer && MONTH.indexOf(offer) !== -1 ? 'month' : 'week';
       if (offer && ios) {
         APPLE = 'https://apps.apple.com/redeem?ctx=offercodes&id=6787743558&code=' + offer;
