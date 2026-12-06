@@ -215,26 +215,73 @@
       // Scan/visit beacon into our own sink (same privacy contract as the
       // app: no identifiers, random per-visit session id). Fire-and-forget;
       // the 900ms redirect delay below guarantees it gets out.
-      try {
-        fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
-          method: 'POST',
-          keepalive: true,
-          headers: {
-            'Content-Type': 'application/json',
-            'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504',
-          },
-          body: JSON.stringify({
-            events: [{
-              name: 'get_visit',
-              props: { code: code || 'none', offer: offer || 'none', dest: android ? 'android' : ios ? (offer ? 'ios-redeem' : 'ios') : 'desktop' },
-              ts: new Date().toISOString(),
-              sessionId: 'web-' + Math.random().toString(36).slice(2, 10),
-              appVersion: 'site',
-              platform: 'web',
-            }],
-          }),
-        }).catch(function () {}); // beacon must never surface an error
-      } catch (e) {}
+      var dest = android ? 'android' : ios ? (offer ? 'ios-redeem' : 'ios') : 'desktop';
+      function sink(props) {
+        try {
+          fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
+            method: 'POST',
+            keepalive: true,
+            headers: {
+              'Content-Type': 'application/json',
+              'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504',
+            },
+            body: JSON.stringify({
+              events: [{
+                name: 'get_visit',
+                props: props,
+                ts: new Date().toISOString(),
+                sessionId: 'web-' + Math.random().toString(36).slice(2, 10),
+                appVersion: 'site',
+                platform: 'web',
+              }],
+            }),
+          }).catch(function () {}); // beacon must never surface an error
+        } catch (e) {}
+      }
+      sink({ code: code || 'none', offer: offer || 'none', dest: dest });
+
+      // STAY ROW (delta A-116 in the app repo's ops/analytics/CONTRACT.md,
+      // 6 Dec 2026). Phones only, because only a phone is redirected. At most
+      // ONE extra get_visit row per visit, carrying `stay`, so a reader can
+      // tell how a phone visit ended without touching the redirect:
+      //   stay '3s'   the page was still on screen, never hidden, 3 s after
+      //               load: the store hop did not take them (blocked, slow,
+      //               or a person reading the buttons).
+      //   stay 'left' the page was hidden or closed BEFORE the store hop
+      //               fired: they backed out within about a second, the
+      //               accidental Story tap.
+      // No stay row means the store hop fired and took them, the normal case.
+      // stay_ms is the raw time since load beside the bucket. The row has its
+      // own random session id, so one web row is still one web session, and
+      // it is NOT a visit: every visit count reads rows WITHOUT `stay`.
+      // Nothing here delays or gates the redirect; every path is try-wrapped.
+      var t0 = Date.now();
+      var hopped = false, hidden = false, stayFiled = false;
+      function fileStay(kind) {
+        if (stayFiled) return;
+        stayFiled = true;
+        sink({ code: code || 'none', offer: offer || 'none', dest: dest, stay: kind, stay_ms: Math.min(Date.now() - t0, 600000) });
+      }
+      function wentAway() {
+        if (hidden) return;
+        hidden = true;
+        if (!hopped) fileStay('left');
+      }
+      function hop(url) { hopped = true; window.location.replace(url); }
+      function watchStay() {
+        try {
+          document.addEventListener('visibilitychange', function () {
+            if (document.visibilityState === 'hidden') wentAway();
+          });
+          window.addEventListener('pagehide', wentAway);
+          document.getElementById('store').addEventListener('click', function () { hopped = true; });
+          setTimeout(function () {
+            // A timer that fires late means the page was frozen in the
+            // background, so it says nothing about staying: file nothing.
+            if (!hidden && Date.now() - t0 < 4500 && document.visibilityState === 'visible') fileStay('3s');
+          }, 3000);
+        } catch (e) {}
+      }
 
       var status = document.getElementById('status');
       var btn = document.getElementById('store');
@@ -251,11 +298,13 @@
         status.textContent = 'Opening Google Play…';
         btn.textContent = 'Get Antics on Android';
         btn.href = PLAY;
-        setTimeout(function () { afterPixel(function () { window.location.replace(PLAY); }); }, 900);
+        setTimeout(function () { afterPixel(function () { hop(PLAY); }); }, 900);
+        watchStay();
         return;
       }
       if (ios) {
-        setTimeout(function () { afterPixel(function () { window.location.replace(APPLE); }); }, 900);
+        setTimeout(function () { afterPixel(function () { hop(APPLE); }); }, 900);
+        watchStay();
         return;
       }
       // Desktop or unknown device: no redirect (auto-bouncing a desktop

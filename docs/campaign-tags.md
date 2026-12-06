@@ -4,6 +4,14 @@
 Apple as `ct=` and to Play as the `utm_campaign` referrer. A visit with no tag
 is an install we cannot attribute to anything.
 
+From 6 Dec 2026 (delta A-116 in the app repo's ops/analytics/CONTRACT.md) a
+phone visit can file ONE extra `get_visit` row carrying `stay`: `'3s'` when the
+page was still on screen 3 s after load (the store hop did not take them), or
+`'left'` when the page was hidden before the hop fired (an accidental tap,
+backed out within about a second). No stay row means the hop took them. A
+stay row is never a visit: every click count reads rows without `stay`.
+`node .tools/get-stay-check.mjs` proves the page still behaves.
+
 Rules for a tag:
 
 - lowercase `a-z`, digits and hyphens only, 32 characters maximum
