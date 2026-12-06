@@ -23,7 +23,7 @@
 - [Truth or Dare: rules, truths and dares](https://anticsapp.com/truth-or-dare-questions/)
 - [Most Likely To: rules and questions](https://anticsapp.com/most-likely-to-questions/)
 - [Would You Rather: rules and dilemmas](https://anticsapp.com/would-you-rather-questions/)
-- [What Are The Odds: rules and dares](https://anticsapp.com/what-are-the-odds/)
+- [What Are The Odds: rules and dares](https://anticsapp.com/what-are-the-odds/): a classic party game, played free in the browser on this site. It is no longer in the app, where Name 3 took its place.
 - [Name 3: the five second game](https://anticsapp.com/name-3/): rules, scoring and free categories for Name 3, the Antics game where you name three things in a category before a five second clock runs out.
 - [How to play Imposter](https://anticsapp.com/how-to-play-imposter/)
 - [Play Imposter online: a free word dealer for one phone](https://anticsapp.com/imposter-game/)
