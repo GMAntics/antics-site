@@ -44,6 +44,12 @@
 - [Kings Cup card meanings](https://anticsapp.com/kings-cup-rules/)
 - [Forfeit ideas](https://anticsapp.com/forfeit-ideas/)
 
+## Christmas, New Year and January
+
+- [Christmas games for the whole family, everyone on their own phone](https://anticsapp.com/family-christmas-games/): start a free Imposter room in the browser (or Blag from the Antics app), read out the code, and everyone joins on their own phone in the browser. No download for guests, no TV needed.
+- [New Year's Eve party games](https://anticsapp.com/new-years-eve-party-games/): what to play from the first arrivals to the countdown, for groups of 3 to 12, with no drinking needed.
+- [Game night in: games for a January night at home](https://anticsapp.com/game-night-in/): a running order for a cheap night in, free in the browser, and it works for Dry January because nothing in Antics depends on drinking.
+
 ## Original data
 
 - [Antics party data: how groups really play party games](https://anticsapp.com/party-data/): anonymous aggregates from parties played on Antics, 26 August to 4 October 2026: when parties start (UK time), the busiest night, how many games a party plays, truth versus dare and which cards get skipped. Percentages and ratios only. Free to use under CC BY 4.0 with a link. Every figure is in the [party data CSV](https://anticsapp.com/party-data/antics-party-data-2026-10.csv), and ready-made charts (PNG, landscape and portrait, source set into each image) are in the [charts section](https://anticsapp.com/party-data/#charts). Press: support@anticsapp.com.
