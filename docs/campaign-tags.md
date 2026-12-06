@@ -5,10 +5,14 @@ Apple as `ct=` and to Play as the `utm_campaign` referrer. A visit with no tag
 is an install we cannot attribute to anything.
 
 From 6 Dec 2026 (delta A-116 in the app repo's ops/analytics/CONTRACT.md) a
-phone visit can file ONE extra `get_visit` row carrying `stay`: `'3s'` when the
-page was still on screen 3 s after load (the store hop did not take them), or
-`'left'` when the page was hidden before the hop fired (an accidental tap,
-backed out within about a second). No stay row means the hop took them. A
+phone visit can file ONE extra `get_visit` row carrying `stay`: `'left'` when
+the page was hidden before the hop fired (backed out within about a second),
+which is the clean accidental-tap signal, or `'3s'` when the page was still
+visible and loaded 3 s after load. `'3s'` is ambiguous: by then the hop has
+always been attempted (900 ms plus the 600 ms pixel cap), so it covers a failed
+or blocked hop, a store sheet shown over an in-app browser, and the
+apps.apple.com web page still loading, which on Meta Story traffic can be the
+success case. No stay row means the page was hidden after the hop fired. A
 stay row is never a visit: every click count reads rows without `stay`.
 `node .tools/get-stay-check.mjs` proves the page still behaves.
 
