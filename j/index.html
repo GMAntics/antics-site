@@ -538,6 +538,7 @@
         keepItHidden: "Keep your screen to yourself.",
         tapToHide: "Tap the card again to hide it.",
         youAreImposter: "You are the imposter",
+        youAreNotImposter: "You are not the imposter",
         imposterOne: "Everyone else knows the secret. Blend in and work it out.",
         imposterTwo: "There are two of you. Blend in and work out the secret.",
         yourHint: "Your hint: {0}",
@@ -679,6 +680,7 @@
         keepItHidden: "Que nadie vea tu pantalla.",
         tapToHide: "Toca la carta otra vez para ocultarla.",
         youAreImposter: "Eres el impostor",
+        youAreNotImposter: "No eres el impostor",
         imposterOne: "Todos los demás saben el secreto. Disimula y descúbrelo.",
         imposterTwo: "Son dos impostores. Disimulen y descubran el secreto.",
         yourHint: "Tu pista: {0}",
@@ -820,6 +822,7 @@
         keepItHidden: "Que nadie vea tu pantalla.",
         tapToHide: "Toca la carta otra vez para ocultarla.",
         youAreImposter: "Eres el impostor",
+        youAreNotImposter: "No eres el impostor",
         imposterOne: "Todos los demás saben el secreto. Disimula y descúbrelo.",
         imposterTwo: "Sois dos impostores. Disimulad y descubrid el secreto.",
         yourHint: "Tu pista: {0}",
@@ -961,6 +964,7 @@
         keepItHidden: "Não deixe ninguém ver sua tela.",
         tapToHide: "Toque na carta de novo para esconder.",
         youAreImposter: "Você é o impostor",
+        youAreNotImposter: "Você não é o impostor",
         imposterOne: "Todo mundo sabe o segredo, menos você. Disfarce e descubra.",
         imposterTwo: "Vocês são dois. Disfarcem e descubram o segredo.",
         yourHint: "Sua dica: {0}",
@@ -1102,6 +1106,7 @@
         keepItHidden: "Não deixes ninguém ver o teu ecrã.",
         tapToHide: "Toca outra vez na carta para a esconder.",
         youAreImposter: "És o impostor",
+        youAreNotImposter: "Não és o impostor",
         imposterOne: "Toda a gente sabe o segredo, menos tu. Disfarça e descobre.",
         imposterTwo: "São dois impostores. Disfarcem e descubram o segredo.",
         yourHint: "A tua pista: {0}",
@@ -1243,6 +1248,7 @@
         keepItHidden: "Lass niemanden auf deinen Bildschirm schauen.",
         tapToHide: "Tipp nochmal auf die Karte, um sie zu verstecken.",
         youAreImposter: "Du bist der Imposter",
+        youAreNotImposter: "Du bist nicht der Imposter",
         imposterOne: "Alle anderen kennen das Geheimnis. Tarn dich und find es heraus.",
         imposterTwo: "Ihr seid zu zweit. Tarnt euch und findet das Geheimnis heraus.",
         yourHint: "Dein Hinweis: {0}",
@@ -1384,6 +1390,7 @@
         keepItHidden: "Garde ton écran pour toi.",
         tapToHide: "Touche encore la carte pour la cacher.",
         youAreImposter: "Tu es l’imposteur",
+        youAreNotImposter: "Tu n’es pas l’imposteur",
         imposterOne: "Tous les autres connaissent le secret. Fonds-toi dans la masse et devine-le.",
         imposterTwo: "Vous êtes deux. Fondez-vous dans la masse et devinez le secret.",
         yourHint: "Ton indice : {0}",
@@ -1525,6 +1532,7 @@
         keepItHidden: "Non far vedere il tuo schermo a nessuno.",
         tapToHide: "Tocca di nuovo la carta per nasconderla.",
         youAreImposter: "Sei l’impostore",
+        youAreNotImposter: "Non sei l’impostore",
         imposterOne: "Tutti gli altri conoscono il segreto. Mimetizzati e scoprilo.",
         imposterTwo: "Siete in due. Mimetizzatevi e scoprite il segreto.",
         yourHint: "Il tuo indizio: {0}",
@@ -1666,6 +1674,7 @@
         keepItHidden: "Laat niemand op je scherm kijken.",
         tapToHide: "Tik nog een keer op de kaart om hem te verbergen.",
         youAreImposter: "Jij bent de bedrieger",
+        youAreNotImposter: "Jij bent niet de bedrieger",
         imposterOne: "De rest kent het geheim. Val niet op en kom erachter.",
         imposterTwo: "Jullie zijn met z’n tweeën. Val niet op en kom achter het geheim.",
         yourHint: "Jouw hint: {0}",
@@ -1807,6 +1816,7 @@
         keepItHidden: "Nie pokazuj nikomu ekranu.",
         tapToHide: "Dotknij karty jeszcze raz, żeby ją ukryć.",
         youAreImposter: "Jesteś impostorem",
+        youAreNotImposter: "Nie jesteś impostorem",
         imposterOne: "Wszyscy inni znają sekret. Nie daj się złapać i go odgadnij.",
         imposterTwo: "Jest was dwoje. Nie dajcie się złapać i odgadnijcie sekret.",
         yourHint: "Twoja podpowiedź: {0}",
@@ -1948,6 +1958,7 @@
         keepItHidden: "Nikomu neukazuj svou obrazovku.",
         tapToHide: "Klepni na kartu znovu a schovej ji.",
         youAreImposter: "Jsi podvodník",
+        youAreNotImposter: "Nejsi podvodník",
         imposterOne: "Všichni ostatní znají tajemství. Nenápadně splyň a přijď na něj.",
         imposterTwo: "Jste dva. Nenápadně splyňte a přijďte na tajemství.",
         yourHint: "Tvoje nápověda: {0}",
@@ -2507,7 +2518,9 @@
           $('secret-big').className = 'big';
           $('secret-big').textContent = c.word;
           $('secret-sub').textContent = c.categoryKind === 'place' ? tr('crewPlace') : tr('crewWord');
-          $('secret-hint').textContent = '';
+          // The role in words (Guy, 8 Dec 2026): players were not always sure
+          // they were NOT the imposter. Same slot and style as the imposter's hint.
+          $('secret-hint').textContent = tr('youAreNotImposter');
         }
         var dealt = dealtIn(view.players);
         var looked = dealt.filter(function (p) { return p.ready; }).length;
