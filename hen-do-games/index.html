@@ -43,6 +43,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/js/deal.js" defer></script>
@@ -59,6 +60,23 @@
       <h1>Hen do games that need no props, no printing and no laminating</h1>
       <p class="standfirst">Somebody has to organise the hen do and that somebody is, apparently, you. The Airbnb is booked, the sashes are still a maybe, and you have a group chat of eleven people ranging from the bride's school friends to two women from her office to her mum's cousin who nobody has ever met. All of them arrive on a Friday afternoon and all of them are quietly hoping someone else does the talking first.</p>
     </header>
+    <!-- occasion:player -->
+    <div class="tool">
+      <div class="occ-play" id="play">
+        <div class="occ-games" role="group" aria-label="Pick a game">
+          <button class="occ-game is-on" type="button" data-show="play-mlt" aria-pressed="true">Most Likely To</button>
+          <button class="occ-game" type="button" data-show="play-nhie" aria-pressed="false">Never Have I Ever</button>
+          <button class="occ-game" type="button" data-show="play-wyr" aria-pressed="false">Would You Rather</button>
+          <button class="occ-game" type="button" data-show="play-tod" aria-pressed="false">Truth or Dare</button>
+        </div>
+        <div id="play-mlt" class="antics-gen" data-game="mlt" data-cta="site-hen-gen" data-label="hen do Most Likely To">Loading the cards&hellip;</div>
+        <div id="play-nhie" class="antics-gen" data-game="nhie" data-cta="site-hen-gen" data-label="hen do Never Have I Ever" hidden>Loading the cards&hellip;</div>
+        <div id="play-wyr" class="antics-gen" data-game="wyr" data-cta="site-hen-gen" data-label="hen do Would You Rather" hidden>Loading the cards&hellip;</div>
+        <div id="play-tod" class="antics-gen" data-game="tod" data-cta="site-hen-gen" data-label="hen do Truth or Dare" hidden>Loading the cards&hellip;</div>
+      </div>
+      <p class="tool-note">Free to start, no sign-up. Pick a game and tap: real cards from the Antics app, shuffled for a hen do.</p>
+    </div>
+    <!-- /occasion:player -->
   </div>
 
   <div class="guide-body">
@@ -82,7 +100,7 @@
     <div class="prose">
       <p>Games fix that faster than anything else, as long as you pick the right ones. Which means no props, no printing, no laminated quiz sheets you assembled at 1am while questioning your life choices. It means something that runs on one phone in a living room, survives being carried to a restaurant table, and does not collapse the moment three of the group aren't drinking. That last one catches out more hen dos than anything else.</p>
 
-      <p>Every prompt on this page is lifted straight out of Antics, our pass-the-phone party games app, exactly as it appears in the app. Nothing here is made up for the article. Read them off this page if you like, or open Antics and let it deal them with everyone's actual names in.</p>
+      <p>Every prompt on this page is lifted straight out of Antics, our pass-the-phone party games app, exactly as it appears in the app. Nothing here is made up for the article. Deal them with the player at the top of the page, read them off the lists below, or open Antics and let it deal them with everyone's actual names in. The same games work for a bachelorette party, the American name for the same weekend.</p>
 
       <p class="note">This guide explains the traditional games as they are played offline. The Antics app, for iPhone and Android, is a party-only app built on forfeits and contains no drinking instructions.</p>
 
@@ -313,7 +331,7 @@
         <h3>How do you break the ice when half the hens have never met?</h3>
         <p>Start with Never Have I Ever, because it needs no shared history at all. Most Likely To relies on people knowing each other's business, so it works better an hour in, once the school friends and the work friends have compared notes. In Antics you can start on Never Have I Ever and move across without changing anything, and the app remembers which cards it has already dealt, so you get fresh ones before any come round again.</p>
         <h3>Are these games suitable for a mixed-age hen do with mums and older relatives?</h3>
-        <p>Yes, with a bit of steering. Antics is an 18+ app and the decks range from silly to properly spicy, so read the room and skip anything that does not suit the crowd. Skipping costs nothing and takes one tap. The wedding-flavoured Most Likely To cards and the group-focused truths are the safest bets while the mums are still up.</p>
+        <p>Yes, with a bit of steering. The Antics decks range from silly to properly spicy, so read the room and skip anything that does not suit the crowd. Skipping costs nothing and takes one tap. The wedding-flavoured Most Likely To cards and the group-focused truths are the safest bets while the mums are still up.</p>
         <h3>How long should hen do games last?</h3>
         <p>Two or three bursts of about twenty minutes across the day, rather than one marathon. Games are there to get people talking, and once they are talking, the best thing you can do is stop dealing cards for a bit. Antics is quick to pick up and put down again, which is exactly how it should be used on a hen do.</p>
       </section>
@@ -372,12 +390,79 @@
     { "@type": "Question", "name": "How do you break the ice when half the hens have never met?",
       "acceptedAnswer": { "@type": "Answer", "text": "Start with Never Have I Ever, because it needs no shared history at all. Most Likely To relies on people knowing each other's business, so it works better an hour in, once the school friends and the work friends have compared notes. In Antics you can start on Never Have I Ever and move across without changing anything, and the app remembers which cards it has already dealt, so you get fresh ones before any come round again." } },
     { "@type": "Question", "name": "Are these games suitable for a mixed-age hen do with mums and older relatives?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes, with a bit of steering. Antics is an 18+ app and the decks range from silly to properly spicy, so read the room and skip anything that does not suit the crowd. Skipping costs nothing and takes one tap. The wedding-flavoured Most Likely To cards and the group-focused truths are the safest bets while the mums are still up." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, with a bit of steering. The Antics decks range from silly to properly spicy, so read the room and skip anything that does not suit the crowd. Skipping costs nothing and takes one tap. The wedding-flavoured Most Likely To cards and the group-focused truths are the safest bets while the mums are still up." } },
     { "@type": "Question", "name": "How long should hen do games last?",
       "acceptedAnswer": { "@type": "Answer", "text": "Two or three bursts of about twenty minutes across the day, rather than one marathon. Games are there to get people talking, and once they are talking, the best thing you can do is stop dealing cards for a bit. Antics is quick to pick up and put down again, which is exactly how it should be used on a hen do." } }
   ]
 }
 </script>
+<!-- occasion:deck -->
+<script>
+// The player's decks: 48 cards, built by .tools/occasion-pages/build.mjs from
+// .tools/occasion-pages/pages.mjs. Every card is already public on the site,
+// word for word; generator.js shuffles each game. Edit pages.mjs and rebuild.
+window.ANTICS_QUESTIONS = {
+  "mlt": [
+    "Turn up late to their own wedding.",
+    "Cry at a stranger’s wedding.",
+    "Grab the mic at a wedding, uninvited.",
+    "End up in the family photos at a stranger’s wedding.",
+    "Get married in Vegas.",
+    "Get married first.",
+    "Have a breakdown over the group holiday spreadsheet.",
+    "Lose their phone tonight.",
+    "Be the last one dancing when the lights come on.",
+    "Show up to brunch in last night’s outfit and own it.",
+    "Say goodbye, then stay another hour.",
+    "Still be getting ready when the taxi’s outside."
+  ],
+  "nhie": [
+    "Sent a message to the group chat that was meant for one person.",
+    "Said “I’m five minutes away” before leaving the house.",
+    "Rehearsed a “casual” text for twenty minutes.",
+    "Left someone on read for a week, then opened with “omg just seen this”.",
+    "Pretended to like a friend’s partner I couldn’t stand.",
+    "Hidden the good snacks before guests arrived.",
+    "Lost an item of clothing on a night out, never to be seen again.",
+    "Returned clothes after wearing them on a night out.",
+    "Practised faces in my front camera.",
+    "Posted a story for exactly one person to see.",
+    "Been caught singing my heart out in the car at a red light.",
+    "Worn an outfit purely because one specific person would be there."
+  ],
+  "wyr": [
+    "Your ex plans your wedding, or your boss plans your last night of freedom?",
+    "Your mum joins the group chat, or the group chat gets dinner with your mum monthly?",
+    "Marry for mad love, always broke, or marry for money, always bored?",
+    "Plan the entire group holiday alone, or control nothing on it, including your own suitcase?",
+    "Every group photo, you blink, or every solo photo, someone photobombs?",
+    "Your best friend knows every secret, or a stranger online knows every secret?",
+    "Unsend one message from your past, but everyone’s notified you did, or leave it out there forever?",
+    "Have to sing everything you say, or have to dance everywhere you walk?",
+    "Five-star holidays with your family only, or camping with your mates?",
+    "Always get the aux and the pressure, or never touch the aux again?"
+  ],
+  "tod": [
+    "Which two people in this room would make the best couple?",
+    "What’s the worst date you’ve ever been on?",
+    "Who was your first crush, and how bad was it?",
+    "What’s your guilty-pleasure song? Bonus points: sing a line.",
+    "What’s the most embarrassing thing a family member has done in front of your friends?",
+    "What’s your honest review of the last party this group threw?",
+    "What was your honest first impression of the player on your left?",
+    "Tell the group your honest first impression of everyone here, one by one.",
+    "Do your best impression of the player on your left.",
+    "Invent a dance move, teach it, everyone performs it.",
+    "Do your best catwalk across the room and back. Commit to it.",
+    "Give a heartfelt acceptance speech for an award you invent on the spot.",
+    "Hold eye contact with the player across from you for 60 seconds without laughing.",
+    "Let the group pose you for a photo on YOUR phone. It becomes your lock screen for the night."
+  ]
+};
+</script>
+<script src="/js/generator.js"></script>
+<script src="/js/occasion.js"></script>
+<!-- /occasion:deck -->
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

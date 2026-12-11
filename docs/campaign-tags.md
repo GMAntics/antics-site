@@ -185,6 +185,7 @@ left on a content page.
 | `site-name3-tool` | `/name-3/` | the line under the clock |
 | `site-name3-bar` | `/name-3/` | the install bar |
 | `site-hen` | `/hen-do-games/` | end CTA |
+| `site-hen-gen` | `/hen-do-games/` | the card player's "Get Antics free" (from `js/generator.js`, via `data-cta`; its "Play a free round" carries `site-hen-gen-play`) (11 Dec 2026) |
 | `site-girls` | `/girls-night-games/` | end CTA |
 | `site-girls-inline` | `/girls-night-games/` | mid-page CTA |
 | `site-girls-bar` | `/girls-night-games/` | install bar |
@@ -194,6 +195,7 @@ left on a content page.
 | `site-picker` | `/which-party-game/` | end CTA |
 | `site-picker-bar` | `/which-party-game/` | install bar |
 | `site-stag` | `/stag-do-games/` | end CTA |
+| `site-stag-gen` | `/stag-do-games/` | the card player's "Get Antics free" (from `js/generator.js`, via `data-cta`; its "Play a free round" carries `site-stag-gen-play`) (11 Dec 2026) |
 | `site-forfeits` | `/forfeit-ideas/` | end CTA |
 | `site-nhie-questions` | `/never-have-i-ever-questions/` | end CTA |
 | `site-mlt-questions` | `/most-likely-to-questions/` | end CTA |

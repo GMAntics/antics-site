@@ -2436,3 +2436,42 @@ body.embed .tool-wrap { position: static; margin: 0; }
 }
 .press-assets .chart-dl-img img { width: auto; max-width: 100%; max-height: 100%; }
 .press-assets .is-icon img { width: 40%; max-width: 160px; border-radius: 22%; }
+
+/* --------------------------------------------------------------------------
+   33. Occasion players (11 Dec 2026): /hen-do-games/, /stag-do-games/ and
+   the other occasion pages deal one deck per game through the shared
+   /js/generator.js, one .antics-gen mount per game. The row of game
+   buttons above them (js/occasion.js) shows one mount at a time; it is the
+   deck switch's segmented look (section 11), two by two so the four game
+   names never wrap. Without JavaScript the first mount stays in view.
+   -------------------------------------------------------------------------- */
+.occ-play [hidden] { display: none !important; }
+.occ-games {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  margin: 0 0 var(--space-s);
+  padding: 4px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+}
+.occ-game {
+  min-height: var(--tap-min);
+  padding: 0 var(--space-xs);
+  background: none;
+  border: 0;
+  border-radius: var(--r-chip);
+  color: var(--text-2);
+  font: inherit;
+  font-size: var(--step--1);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+.occ-game:hover { color: var(--text-0); }
+.occ-game.is-on { background: var(--text-1); color: var(--on-tone); }
+.occ-game:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+@media (min-width: 1024px) {
+  .hero > .tool > .occ-play { grid-column: 2; grid-row: 1 / span 3; }
+}

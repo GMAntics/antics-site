@@ -43,6 +43,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/js/deal.js" defer></script>
@@ -59,6 +60,23 @@
       <h1>Stag do games that actually work (no props, no printing, no admin)</h1>
       <p class="standfirst">Somebody has made you best man, which means somebody has quietly made you responsible for eleven grown men in a foreign city. You have booked the flights. You have chased the deposits. You have built a spreadsheet that three people still have not read. The last thing you need is a games plan that requires laminating.</p>
     </header>
+    <!-- occasion:player -->
+    <div class="tool">
+      <div class="occ-play" id="play">
+        <div class="occ-games" role="group" aria-label="Pick a game">
+          <button class="occ-game is-on" type="button" data-show="play-mlt" aria-pressed="true">Most Likely To</button>
+          <button class="occ-game" type="button" data-show="play-nhie" aria-pressed="false">Never Have I Ever</button>
+          <button class="occ-game" type="button" data-show="play-wyr" aria-pressed="false">Would You Rather</button>
+          <button class="occ-game" type="button" data-show="play-tod" aria-pressed="false">Truth or Dare</button>
+        </div>
+        <div id="play-mlt" class="antics-gen" data-game="mlt" data-cta="site-stag-gen" data-label="stag do Most Likely To">Loading the cards&hellip;</div>
+        <div id="play-nhie" class="antics-gen" data-game="nhie" data-cta="site-stag-gen" data-label="stag do Never Have I Ever" hidden>Loading the cards&hellip;</div>
+        <div id="play-wyr" class="antics-gen" data-game="wyr" data-cta="site-stag-gen" data-label="stag do Would You Rather" hidden>Loading the cards&hellip;</div>
+        <div id="play-tod" class="antics-gen" data-game="tod" data-cta="site-stag-gen" data-label="stag do Truth or Dare" hidden>Loading the cards&hellip;</div>
+      </div>
+      <p class="tool-note">Free to start, no sign-up. Pick a game and tap: real cards from the Antics app, shuffled for a stag do.</p>
+    </div>
+    <!-- /occasion:player -->
   </div>
 
   <div class="guide-body">
@@ -82,7 +100,7 @@
     <div class="prose">
       <p>Here is the honest truth about stag do games. The ones that get played are the ones that need nothing. No cards to pack, no props to lose, no rules to explain twice over a speaker playing house music. Whoever is holding the phone reads the card out, the table reacts, the phone moves on. That is the entire operating manual, and it still works when half the group is four pints deep and the other half is arguing about the taxi.</p>
 
-      <p>Everything below is lifted straight from Antics, the pass-the-phone party games app. Every prompt is a real card from the app, quoted exactly as it appears. The app is a party-only edition built on forfeits, so every penalty is something daft done at the table, which matters more on a stag do than most best men expect.</p>
+      <p>Everything below is lifted straight from Antics, the pass-the-phone party games app. Every prompt is a real card from the app, quoted exactly as it appears, and the player at the top of the page deals them for you. The same goes for a bachelor party, which is a stag do with an American accent. The app is a party-only edition built on forfeits, so every penalty is something daft done at the table, which matters more on a stag do than most best men expect.</p>
 
       <p class="note">This guide explains the traditional game as it is played offline. The Antics app, for iPhone and Android, is a party-only app built on forfeits and contains no drinking instructions.</p>
 
@@ -387,6 +405,73 @@
   ]
 }
 </script>
+<!-- occasion:deck -->
+<script>
+// The player's decks: 48 cards, built by .tools/occasion-pages/build.mjs from
+// .tools/occasion-pages/pages.mjs. Every card is already public on the site,
+// word for word; generator.js shuffles each game. Edit pages.mjs and rebuild.
+window.ANTICS_QUESTIONS = {
+  "mlt": [
+    "Get kicked off a plane.",
+    "Accidentally smuggle fruit through customs and worry about it for years.",
+    "Lose a fight with a seagull over chips.",
+    "Get a standing ovation at karaoke from strangers.",
+    "Ask the DJ for a song, get rejected, and ask again.",
+    "Get banned from a quiz night for being too competitive.",
+    "Stay emotional about a football result for a week.",
+    "Turn a ten-minute story into forty.",
+    "Have their card declined buying a Freddo.",
+    "Start a small fire making instant noodles.",
+    "Handle an emergency brilliantly, then faint afterwards.",
+    "Get a tattoo on holiday. Of the holiday."
+  ],
+  "nhie": [
+    "Told a taxi driver my entire life story.",
+    "Invented a whole backstory for myself on a night out.",
+    "Missed a flight, bus or train because I was asleep.",
+    "Slept on an airport floor and called it travelling.",
+    "Claimed I’d “done” a country I only changed flights in.",
+    "Greeted hotel staff in the wrong language, confidently.",
+    "Got on public transport going the wrong way and committed to it.",
+    "Said “I know a shortcut” and made everything worse.",
+    "Refused to ask for directions out of pride.",
+    "Chased a mate for £3 by bank transfer.",
+    "Won a family game night and been unbearable about it.",
+    "Injured myself trying to impress someone."
+  ],
+  "wyr": [
+    "Your ex plans your wedding, or your boss plans your last night of freedom?",
+    "Free festival tickets for life, but always alone, or pay double, bring everyone?",
+    "Never be able to whisper again, or never be able to shout, including at football?",
+    "Ten grand right now, or a hundred a week for life?",
+    "One free flight anywhere every year, middle seat, or first class, but only to places you’ve been?",
+    "Speak only in your hometown’s strongest accent, or speak only in the poshest accent going, permanently?",
+    "Deep life-chat with every taxi driver, or total silence, every ride, forever?",
+    "Your funeral is a roast, or a musical?",
+    "Get a tattoo chosen by this group right now, or delete one app chosen by this group forever?",
+    "Free taxis for life, or free takeaways for life?",
+    "Swap voices with the person opposite for a week, or swap camera rolls?"
+  ],
+  "tod": [
+    "What’s the most embarrassed you’ve ever been, on a scale of one to A&E?",
+    "What’s your worst holiday meltdown story?",
+    "What’s the most trouble you ever got in at school?",
+    "What’s your biggest overreaction to losing a game?",
+    "What did you want to be at age ten, and what went wrong?",
+    "Which of your stories has this room definitely heard twice?",
+    "Do your best impression of the group chat as a single person.",
+    "Make up a 30-second rap about the person on your left.",
+    "Speak in an accent chosen by the group until your next turn.",
+    "Let the group rename you for the rest of the game. Respond only to that name.",
+    "Say the months of the year in alphabetical order, under thirty seconds.",
+    "Do 10 push-ups. Knees allowed, dignity optional.",
+    "Become a waiter and take everyone’s order, fully in character."
+  ]
+};
+</script>
+<script src="/js/generator.js"></script>
+<script src="/js/occasion.js"></script>
+<!-- /occasion:deck -->
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
