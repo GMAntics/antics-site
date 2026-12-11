@@ -3,7 +3,8 @@
 // publishes (an English page or js/questions*.js on origin/main); the build
 // refuses any that is not. Never type a new card here and never reword one.
 // House rules for every string: no em or en dashes, no drink words, no
-// "drinking game", no age rating, never a total card count for the app
+// "drinking game" (except page prose marked drinks: true or drinkNote; see
+// DRINK PROSE in build.mjs; never on a card), no age rating, never a total card count for the app
 // (say "thousands"), "Free to start" for the app, UK spelling on the UK
 // pages and US wording on the US ones.
 
@@ -224,6 +225,9 @@ export const PAGES = [
         <p>Would You Rather is the one for the dinner table, because everyone answers at once and nobody has to stand up. Save Truth or Dare for later in the evening, when the group is comfortable enough for the dares to land.</p>` },
       { id: 'bride', toc: 'The bride rule', h2: 'Keep the bride playing, not hosting', html: `
         <p>Whoever organized the party should run the phone, not the bride. Her job is to answer, point and laugh. If a card would put her on the spot in front of her new in-laws, tap past it: skipping costs nothing and nobody notices.</p>` },
+      { id: 'drinking-games', toc: 'Drinking games', h2: 'Bachelorette drinking games', drinks: true, html: `
+        <p>Plenty of bachelorette groups play these four with a drink in hand, and they work just as well that way. The cards never tell anyone to drink: the room sets the house rule before the first card. A common one for Never Have I Ever is a sip for every finger that goes down. In Most Likely To, whoever the room points at takes a sip, and in Truth or Dare a skipped dare costs a sip or whatever forfeit the group agrees on instead.</p>
+        <p>If the weekend calls for the classics, our <a href="/drinking-games/">drinking games guide</a> has the rules for the big ones, and <a href="/kings-cup-rules/">Kings Cup rules</a> covers the card game every rental seems to end up playing. Pace it so the bride remembers her own party: keep water on the table, and a glass of water counts in any round. Not everyone drinking? The same games run on forfeits, and <a href="/party-games-without-drinking/">party games without drinking</a> has ideas for a group that is skipping it.</p>` },
       { id: 'how-to-play', toc: 'How to play', h2: 'How the player works', html: `
         <p>Pick a game from the row of buttons, then tap Next card. Each game is shuffled separately, so you can switch between them without losing your place. Read the card out loud and pass the phone to the left. When a game runs out it reshuffles, and the Antics app has thousands more cards, plus games like Imposter and Name 3, free to start.</p>` },
     ],
@@ -289,6 +293,7 @@ export const PAGES = [
       { q: 'What are good bachelorette party games that need no supplies?', a: 'Pass-the-phone games: Most Likely To, Never Have I Ever, Would You Rather and Truth or Dare all run from one phone with nothing to print or buy. The player on this page deals all four for free.' },
       { q: 'How do you get a bachelorette group who barely know each other talking?', a: "Open with Never Have I Ever. It needs no history, and the first time two strangers put a finger down for the same thing, the ice is gone. Move to Most Likely To once people know each other's names." },
       { q: 'Are these cards clean enough for a mixed group?', a: 'They are picked for a mixed room: nothing explicit, a couple about dating, and plenty about group chats, weddings and travel. If one does not suit your crowd, tap for the next card.' },
+      { q: 'Can you play these as bachelorette drinking games?', drinks: true, a: 'Yes, if your group wants to. The cards never mention drinking, so the room sets the rule, such as a sip for every Never Have I Ever finger that goes down. They play just as well with forfeits, or with nobody drinking at all.' },
     ],
     ctaH: 'Play the full deck in the app',
     ctaP: 'Antics is a stack of party games in one app, with thousands of original cards and no ads. Free to start on iPhone and Android.',
@@ -322,6 +327,9 @@ export const PAGES = [
         <p>Would You Rather is built for a long dinner, since the whole table can answer at once. Truth or Dare works best late, back at the rental, with a group that has had a day to get comfortable.</p>` },
       { id: 'groom', toc: 'The groom', h2: 'Roast the groom, gently', html: `
         <p>The groom should get more cards than anyone, but the point is a story he will retell, not one he will spend the wedding apologizing for. If a card would land badly with his future in-laws listening, skip it with a tap.</p>` },
+      { id: 'drinking-games', toc: 'Drinking games', h2: 'Bachelor party drinking games', drinks: true, html: `
+        <p>Let's be honest about the weekend: a lot of bachelor parties play these with a beer on the table, and nothing about the games changes when you do. The cards are the same either way. What changes is the house rule, and the group sets it before the first card. Would You Rather is the easiest to adapt: the side that loses the vote takes a sip. In Truth or Dare, anyone who passes on a dare owes the group a forfeit, and the group decides whether that is a sip, ten push-ups or buying the next round of snacks.</p>
+        <p>For the full rules of the classics, see our <a href="/drinking-games/">drinking games guide</a>, or <a href="/kings-cup-rules/">Kings Cup rules</a> if somebody packed a deck of cards. The best man's real job is getting everyone home: pace the night, keep water going around, and let anyone switch to water without comment. For guys who are not drinking, <a href="/party-games-without-drinking/">party games without drinking</a> shows how the same games run on forfeits alone.</p>` },
       { id: 'how-to-play', toc: 'How to play', h2: 'How the player works', html: `
         <p>Choose a game from the four buttons and tap Next card. Each game keeps its own shuffled deck, so switching does not reset anything. Whoever holds the phone reads the card out, then passes it on. The Antics app has thousands more cards and more games, including Imposter, free to start.</p>` },
     ],
@@ -388,6 +396,7 @@ export const PAGES = [
       { q: 'What are the best bachelor party games with no setup?', a: 'Most Likely To, Never Have I Ever, Would You Rather and Truth or Dare. All four run from a single phone, so there is nothing to pack, print or lose. The player on this page deals all of them free.' },
       { q: 'What games work for a big bachelor party group?', a: 'Most Likely To and Would You Rather, because everyone answers at the same moment by pointing or voting, so a group of twelve moves as fast as a group of four. With more than eight people, split into two circles with a phone each.' },
       { q: 'Do you need the app to play?', a: 'No. The cards on this page play in any phone browser with no download and no sign-up. The app adds thousands more cards and more games, free to start.' },
+      { q: 'Can these be bachelor party drinking games?', drinks: true, a: 'They can. The cards do not tell anyone to drink, so the group picks its own rule, like the losing side of a Would You Rather vote taking a sip. Every game also works with forfeits only.' },
     ],
     ctaH: 'More cards, more games',
     ctaP: 'Antics puts a stack of party games on one phone, with thousands of original cards and no ads. Free to start on iPhone and Android.',
@@ -421,6 +430,9 @@ export const PAGES = [
         <p>Most Likely To is the one to play when the birthday person is in the middle of the room, because they will get pointed at a lot. Truth or Dare comes last, once the music is up and the group is ready to perform.</p>` },
       { id: 'birthday-rule', toc: 'The birthday rule', h2: 'One rule for the birthday', html: `
         <p>The birthday person reads the first card of every game and gets one veto for the night: a single card they can bin, no questions asked. It keeps them at the centre of things without putting them on the spot.</p>` },
+      { id: 'drinking-games', toc: 'Drinking games', h2: '21st birthday drinking games', drinks: true, html: `
+        <p>A 21st often has a drink in most hands, and these games sit happily alongside that. Nothing on the cards tells anyone to drink; the room agrees its own house rule before the first card. In Never Have I Ever, plenty of flats play that anyone who has done it takes a sip. In Most Likely To, the person with the most fingers pointed at them does. Forfeits work just as well, and the birthday veto still stands either way.</p>
+        <p>For the classics, our <a href="/drinking-games/">drinking games guide</a> has the rules, and <a href="/ring-of-fire-rules/">Ring of Fire rules</a> settles the arguments about what each card means. Look after each other: it is a party, not a race, so keep water on the side and never push anyone to keep up. Mates who are not drinking can play every card here as it is, and <a href="/party-games-without-drinking/">party games without drinking</a> has more for a sober crowd.</p>` },
       { id: 'how-to-play', toc: 'How to play', h2: 'How the player works', html: `
         <p>Choose a game, tap Next card, read it out and pass the phone on. Each of the four games has its own shuffled deck, so you can hop between them. When you run out, the deck reshuffles, and the Antics app has thousands more cards, free to start.</p>` },
     ],
@@ -486,6 +498,7 @@ export const PAGES = [
       { q: 'What games are good for a 21st birthday party?', a: 'Games that work for a mixed crowd who do not all know each other: Never Have I Ever, Most Likely To, Would You Rather and Truth or Dare. They run from one phone and need no setup, and the player on this page deals all four free.' },
       { q: 'How do you stop a 21st turning into everyone on their phones?', a: 'Put one phone in the middle and make it the game. Pass-the-phone games give everyone a turn, and a card read out loud pulls the room back together faster than a playlist does.' },
       { q: 'Can you play these without the app?', a: 'Yes. The player on this page works in any phone browser, with no download and no sign-up. The app adds more games and thousands more cards.' },
+      { q: 'Can you use these as 21st birthday drinking games?', drinks: true, a: 'Yes. The cards say nothing about drinking, so the room sets a house rule, such as a sip for whoever gets the most votes in Most Likely To, or a forfeit instead. Keep water going round, and nobody has to drink to play.' },
     ],
     ctaH: 'Keep the party going in the app',
     ctaP: 'Antics is a stack of party games in one app, with thousands of original cards and no ads. Free to start on iPhone and Android.',
@@ -516,7 +529,8 @@ export const PAGES = [
     sections: [
       { id: 'when', toc: 'When to play', h2: 'When to bring a game out', html: `
         <p>The best moment is the lull: after everyone has arrived and said hello, before food, when conversation has split into the same small groups it always does. One round of Would You Rather pulls the room back into one conversation in about a minute.</p>
-        <p>After the cake, Most Likely To works well, because by then people know enough about each other to point with confidence.</p>` },
+        <p>After the cake, Most Likely To works well, because by then people know enough about each other to point with confidence.</p>`, drinkNote: `
+        <p>If the wine is open, some groups add a house rule of their own, such as a sip for whoever the room points at. The cards play exactly the same with or without it, and our <a href="/drinking-games/">drinking games guide</a> has the classic rules if the party wants them.</p>` },
       { id: 'guest', toc: 'The guest of honour', h2: 'Make it about the birthday', html: `
         <p>Let the birthday person deal the first card and pick the first game. For Most Likely To, add one house rule: if the room points at the birthday person, they get to tell the story behind it or pass the phone, their choice.</p>` },
       { id: 'how-to-play', toc: 'How to play', h2: 'How the player works', html: `

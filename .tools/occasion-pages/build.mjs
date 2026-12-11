@@ -24,6 +24,17 @@
 // anywhere in what the build writes; a drink word anywhere on a new page; a
 // link to a page that does not exist; a /get tag outside /get's rule.
 //
+// DRINK PROSE (11 Dec 2026, Guy: "its fine to talk about drinking on the web
+// just the app itself cant tell people to drink"). Page prose, never a card,
+// may talk about drinking, but only inside content marked in pages.mjs: a
+// section or FAQ item with drinks: true, or a section's drinkNote (html
+// appended to that section). The page-wide drink-word and "drinking game"
+// checks run on the page built WITHOUT that marked content, so nothing
+// unmarked can slip through; the marked content gets its own check (no
+// chugging, downing, shots or binge words, no dash, no age rating), and a
+// drinks section must link /party-games-without-drinking/. CARD_BAN and the
+// card checks are unchanged.
+//
 //   node .tools/occasion-pages/build.mjs           build and write
 //   node .tools/occasion-pages/build.mjs --check   write nothing; exit 1 if
 //                                                  any file would change
@@ -70,6 +81,7 @@ const GAMES = [
   ['mlt', 'Most Likely To'], ['nhie', 'Never Have I Ever'], ['wyr', 'Would You Rather'], ['tod', 'Truth or Dare'],
 ];
 const CARD_BAN = /\b(drink\w*|drunk|sips?|sipping|shots?|down it|chug\w*|pre-?game\w*|pre-?drinks|booze\w*|beers?|wine|pints?|vodka|tequila|cocktails?|hangovers?|hungover|sex\w*|naked|nude|kiss\w*|snog\w*|horny|one-night|body count|onlyfans|strip\w*|twerk\w*)\b/i;
+const DRINK_PROSE_BAN = /\b(chug\w*|down it|downing|downed|shots?|binge\w*|wasted|hammered|blackout|pre-?game\w*|fastest|race to)\b/i;
 const PAGE_BAN = /\b(drink\w*|drunk|sips?|sipping|shots?|down it|chug\w*|pre-?game\w*|pre-?drinks|booze\w*|hangovers?|hungover)\b/i;
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const attr = (s) => esc(s).replace(/"/g, '&quot;');
@@ -136,6 +148,28 @@ ${p.decks[g].map((c) => `          <li>${cardHtml(g, c)}</li>`).join('\n')}
 const ld = (o) => JSON.stringify(o, null, 2).split('\n').map((l) => '  ' + l).join('\n');
 
 // ---- 4. A new page, whole -----------------------------------------------------
+// The page without its marked drink prose: what the page-wide checks read.
+const dry = (p) => ({ ...p,
+  sections: p.sections.filter((s) => !s.drinks).map((s) => ({ ...s, drinkNote: undefined })),
+  faq: p.faq.filter((f) => !f.drinks) });
+function checkDrinkProse(p) {
+  const sections = p.sections || [], faq = p.faq || [];
+  const bits = [
+    ...sections.filter((s) => s.drinks).map((s) => [s.id, s.h2 + ' ' + s.toc + ' ' + s.html]),
+    ...sections.filter((s) => s.drinkNote).map((s) => [s.id + ' note', s.drinkNote]),
+    ...faq.filter((f) => f.drinks).map((f) => ['faq', f.q + ' ' + f.a]),
+  ];
+  if (bits.length && p.kind !== 'new') fail(p.slug, 'drink prose is for new pages only');
+  for (const [where, t] of bits) {
+    if (DRINK_PROSE_BAN.test(t)) fail(p.slug, `${where}: not on drink prose: ${t.match(DRINK_PROSE_BAN)[0]}`);
+    if (/[\u2013\u2014]/.test(t)) fail(p.slug, `${where}: dash in drink prose`);
+    if (/\b1[78]\+/.test(t)) fail(p.slug, `${where}: age rating in drink prose`);
+  }
+  for (const s of sections.filter((x) => x.drinks)) {
+    if (!s.html.includes('href="/party-games-without-drinking/"')) fail(p.slug, `${s.id}: a drinks section must link /party-games-without-drinking/`);
+  }
+}
+
 function page(p) {
   const url = `https://anticsapp.com/${p.slug}/`;
   const toc = [...p.sections.map((s) => [s.id, s.toc]), ['cards-mlt', 'Every card'], ['faq', 'FAQ']];
@@ -208,7 +242,7 @@ ${p.intro.map((x) => `      <p>${x}</p>`).join('\n')}
 
 ${p.sections.map((s, i) => `      <section class="section ${toneAt(i)}" id="${s.id}">
         <h2>${esc(s.h2)}</h2>
-${s.html.trim().split('\n').map((l) => '        ' + l.trim()).join('\n')}
+${(s.html.trim() + (s.drinkNote ? '\n' + s.drinkNote.trim() : '')).split('\n').map((l) => '        ' + l.trim()).join('\n')}
       </section>`).join('\n\n')}
 
       <p class="midcta tone-pink">${p.midcta} <a href="/get/?c=${p.tag}">Get Antics free</a> on iPhone or Android.</p>
@@ -262,21 +296,25 @@ for (const p of PAGES) {
   if (!/^[a-z0-9-]+$/.test(p.slug)) fail(p.slug, 'bad slug');
   if (!/^[a-z0-9-]{1,27}$/.test(p.tag)) fail(p.slug, `tag "${p.tag}" breaks /get's rule once generator.js adds -play`);
   checkCards(p);
+  checkDrinkProse(p);
   if (fails.length) continue;
   const file = path.join(ROOT, p.slug, 'index.html');
-  let html, written;
+  let html, written, checked;
   if (p.kind === 'existing') {
     html = fs.readFileSync(file, 'utf8');
     const a = /<!-- occasion:player -->[\s\S]*?<!-- \/occasion:player -->/, b = /<!-- occasion:deck -->[\s\S]*?<!-- \/occasion:deck -->/;
     if (!a.test(html) || !b.test(html)) { fail(p.slug, 'markers missing'); continue; }
     html = html.replace(a, () => player(p)).replace(b, () => deckScript(p));
-    written = player(p) + deckScript(p);
+    written = checked = player(p) + deckScript(p);
   } else {
     html = written = page(p);
-    if (PAGE_BAN.test(html.replace(/<script>[\s\S]*?<\/script>/, ''))) fail(p.slug, `drink word on the page: ${html.match(PAGE_BAN)[0]}`);
+    checked = page(dry(p));
+    const prose = checked.replace(/<script>[\s\S]*?<\/script>/, '');
+    if (PAGE_BAN.test(prose)) fail(p.slug, `unmarked drink word on the page: ${prose.match(PAGE_BAN)[0]}`);
   }
-  const bad = [[/[\u2013\u2014]/, 'an em or en dash'], [/drinking game/i, '"drinking game"'], [/\b1[78]\+/, 'an age rating']];
+  const bad = [[/[\u2013\u2014]/, 'an em or en dash'], [/\b1[78]\+/, 'an age rating']];
   for (const [re, what] of bad) if (re.test(written)) fail(p.slug, `writes ${what}`);
+  if (/drinking game/i.test(checked)) fail(p.slug, 'writes "drinking game" outside marked drink prose');
   for (const m of written.matchAll(/href="\/get\/\?c=([^"]*)"/g)) if (m[1] !== p.tag) fail(p.slug, `stray /get tag ${m[1]}`);
   for (const m of written.matchAll(/href="(\/[^"#?]*)/g)) {
     const t = m[1];
