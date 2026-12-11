@@ -197,6 +197,12 @@ left on a content page.
 | `site-picker-bar` | `/which-party-game/` | install bar |
 | `site-stag` | `/stag-do-games/` | end CTA |
 | `site-stag-gen` | `/stag-do-games/` | the card player's "Get Antics free" (from `js/generator.js`, via `data-cta`; its "Play a free round" carries `site-stag-gen-play`) (11 Dec 2026) |
+| `seo-bachelorette` | `/bachelorette-party-games/` | every install link on the page: the card player (its "Play a free round" carries `seo-bachelorette-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
+| `seo-bachelor` | `/bachelor-party-games/` | every install link on the page: the card player (its "Play a free round" carries `seo-bachelor-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
+| `seo-21st-birthday` | `/21st-birthday-party-games/` | every install link on the page: the card player (its "Play a free round" carries `seo-21st-birthday-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
+| `seo-adult-birthday` | `/birthday-party-games-for-adults/` | every install link on the page: the card player (its "Play a free round" carries `seo-adult-birthday-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
+| `seo-dinner-party` | `/dinner-party-games/` | every install link on the page: the card player (its "Play a free round" carries `seo-dinner-party-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
+| `seo-bridal-shower` | `/bridal-shower-games/` | every install link on the page: the card player (its "Play a free round" carries `seo-bridal-shower-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
 | `site-forfeits` | `/forfeit-ideas/` | end CTA |
 | `site-nhie-questions` | `/never-have-i-ever-questions/` | end CTA |
 | `site-mlt-questions` | `/most-likely-to-questions/` | end CTA |
