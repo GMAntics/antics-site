@@ -189,6 +189,7 @@ left on a content page.
 | `site-girls` | `/girls-night-games/` | end CTA |
 | `site-girls-inline` | `/girls-night-games/` | mid-page CTA |
 | `site-girls-bar` | `/girls-night-games/` | install bar |
+| `site-girls-gen` | `/girls-night-games/` | the card player's "Get Antics free" (from `js/generator.js`, via `data-cta`; "Play a free round" carries `site-girls-gen-play`) (11 Dec 2026) |
 | `site-icebreakers` | `/icebreaker-questions/` | end CTA |
 | `site-icebreakers-bar` | `/icebreaker-questions/` | install bar |
 | `site-icebreakers-gen` | `/icebreaker-questions/` | clean generator CTA |

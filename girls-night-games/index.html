@@ -43,6 +43,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/js/deal.js" defer></script>
@@ -59,6 +60,23 @@
       <h1>Girls' night games for a night in: 15 that actually work</h1>
       <p class="standfirst">The takeaway is ordered, someone has brought the good face masks, and the group chat that took three weeks to organise all this has finally gone quiet because everyone is in the same room. This is the point where a girls' night either turns into the best catch-up you have had in months or into five people scrolling their own phones on one sofa. A game tips it the right way.</p>
     </header>
+    <!-- occasion:player -->
+    <div class="tool">
+      <div class="occ-play" id="play">
+        <div class="occ-games" role="group" aria-label="Pick a game">
+          <button class="occ-game is-on" type="button" data-show="play-mlt" aria-pressed="true">Most Likely To</button>
+          <button class="occ-game" type="button" data-show="play-nhie" aria-pressed="false">Never Have I Ever</button>
+          <button class="occ-game" type="button" data-show="play-wyr" aria-pressed="false">Would You Rather</button>
+          <button class="occ-game" type="button" data-show="play-tod" aria-pressed="false">Truth or Dare</button>
+        </div>
+        <div id="play-mlt" class="antics-gen" data-game="mlt" data-cta="site-girls-gen" data-label="girls' night Most Likely To">Loading the cards&hellip;</div>
+        <div id="play-nhie" class="antics-gen" data-game="nhie" data-cta="site-girls-gen" data-label="girls' night Never Have I Ever" hidden>Loading the cards&hellip;</div>
+        <div id="play-wyr" class="antics-gen" data-game="wyr" data-cta="site-girls-gen" data-label="girls' night Would You Rather" hidden>Loading the cards&hellip;</div>
+        <div id="play-tod" class="antics-gen" data-game="tod" data-cta="site-girls-gen" data-label="girls' night Truth or Dare" hidden>Loading the cards&hellip;</div>
+      </div>
+      <p class="tool-note">Free to start, no sign-up. Pick a game and tap: real cards from the Antics app, shuffled for a girls' night in.</p>
+    </div>
+    <!-- /occasion:player -->
   </div>
 
   <div class="guide-body">
@@ -74,7 +92,7 @@
     </nav>
 
     <div class="prose">
-      <p>Here are fifteen games for a grown-up girls' night in. Eight run on your phone: seven in Antics, our party games app, most of which also run free in your browser, plus What Are The Odds, which now plays free in your browser only. The other seven are classics that need little more than a pen, a coin or a timer. Each one comes with how it works, what you need and the group size it suits, and six of the phone games come with a few cards to try, copied straight from our decks.</p>
+      <p>Here are fifteen games for a grown-up girls' night in. Eight run on your phone: seven in Antics, our party games app, most of which also run free in your browser, plus What Are The Odds, which now plays free in your browser only. The other seven are classics that need little more than a pen, a coin or a timer. Each one comes with how it works, what you need and the group size it suits, and six of the phone games come with a few cards to try, copied straight from our decks. Four of them you can play right now: the player at the top of the page deals real cards from the app, shuffled.</p>
 
       <p class="note">A few cards below name a player. In the app that is whoever you put in the game; on this page we have made up the names.</p>
 
@@ -408,6 +426,71 @@
   ]
 }
 </script>
+<!-- occasion:deck -->
+<script>
+// The player's decks: 46 cards, built by .tools/occasion-pages/build.mjs from
+// .tools/occasion-pages/pages.mjs. Every card is already public on the site,
+// word for word; generator.js shuffles each game. Edit pages.mjs and rebuild.
+window.ANTICS_QUESTIONS = {
+  "mlt": [
+    "Leave someone on read but watch all their social media stories.",
+    "Have a screenshot ready for every argument.",
+    "Know the name of every ex their mates have ever had.",
+    "Become the group’s unpaid therapist.",
+    "Accidentally give away a surprise party.",
+    "Reply to every social media story with just “haha”.",
+    "Text the group chat “big news” then go offline for six hours.",
+    "Keep a dead group chat alive single-handedly for years.",
+    "Dye their hair at 2am and call it a rebrand.",
+    "Get a fringe after a breakup.",
+    "Send a 20-minute voice note.",
+    "Forget their best mate’s birthday."
+  ],
+  "nhie": [
+    "Accidentally liked a crush’s photo from three years ago.",
+    "Made a playlist about someone who never knew about it.",
+    "Written a long text, deleted it, and sent “lol” instead.",
+    "Sent a voice note and listened back to it five times.",
+    "Watched someone’s story while sitting opposite them.",
+    "Had a group chat that existed purely to discuss another group chat.",
+    "Pretended to have plans to avoid plans.",
+    "Been in a group chat named after someone who doesn’t know it exists.",
+    "Checked who viewed my story, found the right name, closed the app.",
+    "Sniffed clothes to decide if they were clean.",
+    "Re-read my own messages to laugh at my own jokes.",
+    "Deleted an app “to focus” and reinstalled it the same day."
+  ],
+  "wyr": [
+    "Get a handwritten apology from everyone who’s ever ghosted you, or have to write one to everyone you’ve ghosted?",
+    "Know exactly what your ex tells people about you, or guarantee they say nothing at all, ever?",
+    "Your group chat leaks, or your camera roll leaks?",
+    "Everyone sees your screen time, or everyone sees your bank balance?",
+    "Your saved memes are the first thing every date sees, or your Amazon order history is?",
+    "Every typo you send gets screenshotted to the group chat, or every voice note gets transcribed and pinned?",
+    "Only wear clothes your nan picks, or only wear clothes you wore at 14?",
+    "Only communicate in voice notes, or have voice notes banned forever?",
+    "Know everyone’s true opinion of you, or never find out what anyone thinks, ever?",
+    "Every film you start, you fall asleep halfway through, or every box set you start, someone spoils it before you finish?"
+  ],
+  "tod": [
+    "What ick have YOU definitely given someone?",
+    "What’s a text you’ve drafted and never sent?",
+    "What’s the biggest ick someone’s ever given you?",
+    "What’s the most embarrassing photo in your camera roll right now?",
+    "What did you last watch that you’d deny watching?",
+    "What’s the most embarrassing real reason you’ve cancelled plans?",
+    "Who in this room do you think is the worst texter?",
+    "Read out the last thing you typed in your notes app.",
+    "Show the group your screen-time report. No explanations allowed.",
+    "Narrate everyone’s movements like a nature documentary for the next two rounds.",
+    "Compliment every player while maintaining intense, unbroken eye contact.",
+    "Sit like a Victorian portrait until your next turn."
+  ]
+};
+</script>
+<script src="/js/generator.js"></script>
+<script src="/js/occasion.js"></script>
+<!-- /occasion:deck -->
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
