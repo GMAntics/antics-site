@@ -79,17 +79,21 @@
     .gone-get { margin-top: 28px; text-align: center; }
     .gone-get a { color: var(--white); font-weight: 900; display: inline-block; }
     .wall a.cta { display: block; background: var(--white); color: #17112f; font-weight: 900; border-radius: 16px; padding: 15px; text-decoration: none; margin-top: 12px; }
-    /* The front door: two buttons of the SAME weight, side by side. */
-    .door { margin: 0 0 6px; }
-    .door-body { color: var(--body); font-size: 15px; }
-    .door-row { display: flex; gap: 10px; margin-top: 14px; }
-    .door-btn {
-      flex: 1 1 0; display: flex; align-items: center; justify-content: center; text-align: center;
-      margin: 0; width: auto; padding: 15px 10px; border-radius: 16px; font-size: 16px; font-weight: 900; line-height: 1.2;
-      background: var(--white); color: #17112f; text-decoration: none;
+    /* The front door: the code shown as the form's code box shows it, then
+       the pink primary (an <a>, so it takes the button metrics here) and the
+       same-size ghost button under it. Stacked, full width. */
+    .door-title { font-size: 20px; font-weight: 900; line-height: 1.2; margin: 0 0 4px; }
+    .door-code {
+      background: var(--surface); border: 2px solid transparent; border-radius: 14px; color: var(--white);
+      font-weight: 700; padding: 14px 16px; text-transform: uppercase; letter-spacing: 8px; text-align: center; font-size: 28px;
     }
-    .door-after { margin-top: 12px; }
-    #screen-join.door-open #join-form { display: none; }
+    .door-after { margin-top: 8px; }
+    a.door-btn {
+      display: block; border-radius: 16px; font-weight: 800; padding: 16px 20px; width: 100%;
+      margin-top: 18px; font-size: 17px; text-decoration: none; -webkit-tap-highlight-color: transparent;
+    }
+    .door-perk { margin-top: 8px; }
+    #screen-join.door-open #join-form, #screen-join.door-open .door-hide { display: none; }
     .tvbar { margin-top: 10px; }
     .tvon { color: var(--good); font-weight: 800; font-size: 14px; }
     .tvmirror { color: var(--dim); font-size: 13px; margin-top: 2px; }
@@ -181,8 +185,7 @@
       body.bl-join:not(.tv):not(.bl-on):has(#screen-join:not([hidden]), #screen-gone:not([hidden])) input[type=text]:focus { border-color: #C8005A; }
       body.bl-join:not(.tv):not(.bl-on):has(#screen-join:not([hidden]), #screen-gone:not([hidden])) .ghost, body.bl-join:not(.tv):not(.bl-on):has(#screen-join:not([hidden]), #screen-gone:not([hidden])) .panel { background: #ECE8F8; color: #17112F; }
       body.bl-join:not(.tv):not(.bl-on):has(#screen-join:not([hidden]), #screen-gone:not([hidden])) .error { color: #A35400; }
-      body.bl-join:not(.tv):not(.bl-on):has(#screen-join:not([hidden])) .door-btn { background: #17112F; color: #FFFFFF; }
-      body.bl-join:not(.tv):not(.bl-on):has(#screen-join:not([hidden])) .door-body { color: #342C5A; }
+      body.bl-join:not(.tv):not(.bl-on):has(#screen-join:not([hidden])) .door-code { background: #FFFFFF; color: #17112F; border-color: rgba(23,17,47,.14); }
     }
     [hidden] { display: none !important; }
   </style>
@@ -196,18 +199,20 @@
       <p class="lead" data-t="joinLeadAny">Everyone plays on their own phone.</p>
       <!-- THE FRONT DOOR (Guy, 16 Dec 2026: "offer get the app at the front
            door"). A phone guest who arrived with a room code chooses here,
-           before the name form: get the app, or play in the browser. Both
-           buttons carry the same weight; the browser is one tap. Never for a
-           host, the TV view, a web=1 arrival (that phone has the app), a
-           desktop, or a guest picking a kept seat back up. See doorWanted(). -->
-      <div class="panel door" id="door" hidden>
-        <h2 data-t="doorTitle">TWO WAYS TO JOIN</h2>
-        <p class="door-body" data-t="doorBody">Play right here in the browser, or get the Antics app and join from there.</p>
-        <div class="door-row">
-          <a class="door-btn" id="door-app" href="/get/?c=web-door" data-t="doorApp">Get the app</a>
-          <button class="door-btn" id="door-web" data-t="doorWeb">Play in the browser</button>
-        </div>
-        <p class="small door-after" id="door-after"></p>
+           before the name form: get the app, or play in the browser. The app
+           is the page's pink primary, the browser the same-size ghost button
+           under it (one tap, never hidden), stacked so no language wraps.
+           Never for a host, the TV view, a web=1 arrival (that phone has the
+           app), a desktop, or a guest picking a kept seat back up; and only
+           for the DOOR_SHARE half of eligible tabs. See doorArm(). -->
+      <div class="door" id="door" hidden>
+        <h2 class="door-title" data-t="doorTitle">How do you want to play?</h2>
+        <label data-t="codeLabel">ROOM CODE</label>
+        <div class="door-code" id="door-code"></div>
+        <p class="small door-after" data-t="doorAfter">In the app, join with this code.</p>
+        <a class="primary door-btn" id="door-app" href="/get/?c=web-door" data-t="doorApp">Get the app</a>
+        <p class="small door-perk" data-t="doorPerk">The app has every Antics game, not just this one.</p>
+        <button class="ghost" id="door-web" data-t="doorWeb">Play in the browser</button>
       </div>
       <div id="join-form">
       <label for="in-code" data-t="codeLabel">ROOM CODE</label>
@@ -216,9 +221,9 @@
       <input id="in-name" type="text" autocomplete="nickname" maxlength="16" placeholder="Your name" data-t-ph="namePlaceholder">
       <button id="btn-join" class="primary" data-t="joinRoom">Join the room</button>
       <p id="join-error" class="error" role="alert"></p>
-      </div>
       <p class="small" style="font-size:16px"><a class="plain" href="/rooms-rules/" data-t="roomRules">By joining you agree to the room rules</a></p>
-      <p class="small"><span data-t="noSignup">No sign-up, no app needed.</span> <a class="plain" href="/privacy.html#rooms" data-t="privacy">Privacy</a></p>
+      </div>
+      <p class="small"><span class="door-hide" data-t="noSignup">No sign-up, no app needed.</span> <a class="plain" href="/privacy.html#rooms" data-t="privacy">Privacy</a></p>
     </section>
 
     <section id="screen-host" hidden>
@@ -496,6 +501,12 @@
     var QR_JS_SRI = 'sha384-8FWZA6BGMXhsfO+BLtrJK0We6gg5o1JyO8xQm6peWDEUs17ACA5ziE/NIAkl9z2k';
 
     var TV = /[?&]tv=1(&|$)/.test(location.search);
+    // THE FRONT DOOR SPLIT (16 Dec 2026, release session's recommendation,
+    // NOT YET RULED by Guy). The share of eligible phone tabs shown the front
+    // door ("Get the app" or "Play in the browser" before the name form); the
+    // rest get the plain join form as before. 1 = everyone, 0 = nobody.
+    // Decided once per tab and kept in sessionStorage. See doorArm().
+    var DOOR_SHARE = 0.5;
 
     var POLL_WITH_BELL_MS = 30000;
     var POLL_NO_BELL_MS = 5000;
@@ -645,11 +656,11 @@
         wallSmall: "iPhone and Android.",
         goneGetLead: "That was Imposter, by Antics.",
         goneGetLink: "More party games: get Antics",
-        doorTitle: "TWO WAYS TO JOIN",
-        doorBody: "Play right here in the browser, or get the Antics app and join from there.",
+        doorTitle: "How do you want to play?",
         doorApp: "Get the app",
         doorWeb: "Play in the browser",
-        doorAfter: "Once it is installed, open Antics and join with code {0}.",
+        doorAfter: "In the app, join with this code.",
+        doorPerk: "The app has every Antics game, not just this one.",
         rejoin: "Join another room",
         tvEntryTitle: "Put the room on the TV",
         tvEntryLead: "Type the room code from the host's phone. The TV shows who is in, the round and the reveal. Never anyone's card.",
@@ -792,11 +803,11 @@
         wallSmall: "iPhone y Android.",
         goneGetLead: "Eso fue Impostor, de Antics.",
         goneGetLink: "Más juegos de fiesta: consigue Antics",
-        doorTitle: "DOS FORMAS DE UNIRTE",
-        doorBody: "Juega aquí mismo en el navegador, o descarga la app de Antics y únete desde ahí.",
+        doorTitle: "¿Cómo quieres jugar?",
         doorApp: "Descarga la app",
         doorWeb: "Jugar en el navegador",
-        doorAfter: "Cuando esté instalada, abre Antics y únete con el código {0}.",
+        doorAfter: "En la app, únete con este código.",
+        doorPerk: "La app tiene todos los juegos de Antics, no solo este.",
         rejoin: "Unirse a otra sala",
         tvEntryTitle: "Pon la sala en la tele",
         tvEntryLead: "Escribe el código de la sala que aparece en el celular del anfitrión. La tele muestra quién está en la sala, la ronda y la revelación. Nunca la carta de nadie.",
@@ -939,11 +950,11 @@
         wallSmall: "iPhone y Android.",
         goneGetLead: "Eso ha sido Impostor, de Antics.",
         goneGetLink: "Más juegos de fiesta: descarga Antics",
-        doorTitle: "DOS FORMAS DE UNIRTE",
-        doorBody: "Juega aquí mismo en el navegador, o descarga la app de Antics y únete desde ahí.",
+        doorTitle: "¿Cómo quieres jugar?",
         doorApp: "Descarga la app",
         doorWeb: "Jugar en el navegador",
-        doorAfter: "Cuando esté instalada, abre Antics y únete con el código {0}.",
+        doorAfter: "En la app, únete con este código.",
+        doorPerk: "La app tiene todos los juegos de Antics, no solo este.",
         rejoin: "Unirse a otra sala",
         tvEntryTitle: "Pon la sala en la tele",
         tvEntryLead: "Escribe el código de la sala que aparece en el móvil del anfitrión. La tele muestra quién está, la ronda y la revelación. Nunca la carta de nadie.",
@@ -1086,11 +1097,11 @@
         wallSmall: "iPhone e Android.",
         goneGetLead: "Isso foi Impostor, do Antics.",
         goneGetLink: "Mais jogos de festa: baixe o Antics",
-        doorTitle: "DUAS FORMAS DE ENTRAR",
-        doorBody: "Jogue aqui mesmo no navegador, ou baixe o app Antics e entre por lá.",
+        doorTitle: "Como você quer jogar?",
         doorApp: "Baixe o app",
         doorWeb: "Jogar no navegador",
-        doorAfter: "Depois de instalar, abra o Antics e entre com o código {0}.",
+        doorAfter: "No app, entre com este código.",
+        doorPerk: "O app tem todos os jogos do Antics, não só este.",
         rejoin: "Entrar em outra sala",
         tvEntryTitle: "Coloque a sala na TV",
         tvEntryLead: "Digite o código da sala que aparece no celular do anfitrião. A TV mostra quem está na sala, a rodada e a revelação. Nunca a carta de ninguém.",
@@ -1233,11 +1244,11 @@
         wallSmall: "iPhone e Android.",
         goneGetLead: "Isto foi o Impostor, do Antics.",
         goneGetLink: "Mais jogos de festa: descarrega o Antics",
-        doorTitle: "DUAS FORMAS DE ENTRAR",
-        doorBody: "Joga aqui mesmo no navegador, ou descarrega a app Antics e entra a partir daí.",
+        doorTitle: "Como queres jogar?",
         doorApp: "Descarrega a app",
         doorWeb: "Jogar no navegador",
-        doorAfter: "Depois de instalada, abre a app Antics e entra com o código {0}.",
+        doorAfter: "Na app, entra com este código.",
+        doorPerk: "A app tem todos os jogos do Antics, não só este.",
         rejoin: "Entrar noutra sala",
         tvEntryTitle: "Põe a sala na TV",
         tvEntryLead: "Escreve o código da sala que está no telemóvel do anfitrião. A TV mostra quem está na sala, a ronda e a revelação. Nunca a carta de ninguém.",
@@ -1380,11 +1391,11 @@
         wallSmall: "iPhone und Android.",
         goneGetLead: "Das war Imposter, von Antics.",
         goneGetLink: "Mehr Partyspiele: hol dir Antics",
-        doorTitle: "ZWEI WEGE ZUM MITSPIELEN",
-        doorBody: "Spiel direkt hier im Browser oder hol dir die Antics-App und tritt dort bei.",
+        doorTitle: "Wie willst du spielen?",
         doorApp: "Hol dir die App",
         doorWeb: "Im Browser spielen",
-        doorAfter: "Sobald sie installiert ist, öffne Antics und tritt mit dem Code {0} bei.",
+        doorAfter: "Tritt in der App mit diesem Code bei.",
+        doorPerk: "Die App hat alle Antics-Spiele, nicht nur dieses.",
         rejoin: "Einem anderen Raum beitreten",
         tvEntryTitle: "Den Raum auf den Fernseher bringen",
         tvEntryLead: "Gib den Raumcode vom Handy des Gastgebers ein. Der Fernseher zeigt, wer dabei ist, die Runde und die Auflösung. Nie die Karte von jemandem.",
@@ -1527,11 +1538,11 @@
         wallSmall: "iPhone et Android.",
         goneGetLead: "C’était Imposteur, par Antics.",
         goneGetLink: "Plus de jeux de soirée : télécharge Antics",
-        doorTitle: "DEUX FAÇONS DE REJOINDRE",
-        doorBody: "Joue ici, dans le navigateur, ou télécharge l’appli Antics et rejoins depuis l’appli.",
+        doorTitle: "Comment veux-tu jouer ?",
         doorApp: "Télécharger l’appli",
         doorWeb: "Jouer dans le navigateur",
-        doorAfter: "Une fois installée, ouvre Antics et rejoins avec le code {0}.",
+        doorAfter: "Dans l’appli, rejoins avec ce code.",
+        doorPerk: "L’appli a tous les jeux Antics, pas seulement celui-ci.",
         rejoin: "Rejoindre un autre salon",
         tvEntryTitle: "Mets le salon sur la télé",
         tvEntryLead: "Tape le code du salon affiché sur le téléphone de l’hôte. La télé montre qui est là, la manche et la révélation. Jamais la carte d’un joueur.",
@@ -1674,11 +1685,11 @@
         wallSmall: "iPhone e Android.",
         goneGetLead: "Questo era Impostore, di Antics.",
         goneGetLink: "Altri giochi da festa: scarica Antics",
-        doorTitle: "DUE MODI PER ENTRARE",
-        doorBody: "Gioca qui nel browser, oppure scarica l’app Antics ed entra da lì.",
+        doorTitle: "Come vuoi giocare?",
         doorApp: "Scarica l’app",
         doorWeb: "Gioca nel browser",
-        doorAfter: "Quando è installata, apri Antics ed entra con il codice {0}.",
+        doorAfter: "Nell’app, entra con questo codice.",
+        doorPerk: "L’app ha tutti i giochi di Antics, non solo questo.",
         rejoin: "Entra in un’altra stanza",
         tvEntryTitle: "Metti la stanza sulla TV",
         tvEntryLead: "Scrivi il codice della stanza che vedi sul telefono dell’host. La TV mostra chi c’è, il round e la rivelazione. Mai la carta di nessuno.",
@@ -1821,11 +1832,11 @@
         wallSmall: "iPhone en Android.",
         goneGetLead: "Dat was Bedrieger, van Antics.",
         goneGetLink: "Meer partyspellen: download Antics",
-        doorTitle: "TWEE MANIEREN OM MEE TE DOEN",
-        doorBody: "Speel hier in de browser, of download de Antics-app en doe daar mee.",
+        doorTitle: "Hoe wil je spelen?",
         doorApp: "Download de app",
         doorWeb: "Speel in de browser",
-        doorAfter: "Zodra hij is geïnstalleerd, open je Antics en doe je mee met code {0}.",
+        doorAfter: "Doe in de app mee met deze code.",
+        doorPerk: "De app heeft alle Antics-spellen, niet alleen dit.",
         rejoin: "Doe mee in een andere kamer",
         tvEntryTitle: "Zet de kamer op de tv",
         tvEntryLead: "Typ de kamercode van de telefoon van de host. De tv laat zien wie er meedoet, de ronde en de onthulling. Nooit iemands kaart.",
@@ -1968,11 +1979,11 @@
         wallSmall: "iPhone i Android.",
         goneGetLead: "To był Impostor od Antics.",
         goneGetLink: "Więcej gier imprezowych: pobierz Antics",
-        doorTitle: "DWA SPOSOBY, BY DOŁĄCZYĆ",
-        doorBody: "Graj tutaj w przeglądarce albo pobierz aplikację Antics i dołącz z niej.",
+        doorTitle: "Jak chcesz grać?",
         doorApp: "Pobierz aplikację",
         doorWeb: "Graj w przeglądarce",
-        doorAfter: "Po instalacji otwórz Antics i dołącz kodem {0}.",
+        doorAfter: "W aplikacji dołącz tym kodem.",
+        doorPerk: "Aplikacja ma wszystkie gry Antics, nie tylko tę.",
         rejoin: "Dołącz do innego pokoju",
         tvEntryTitle: "Wyświetl pokój na telewizorze",
         tvEntryLead: "Wpisz kod pokoju z telefonu gospodarza. Telewizor pokazuje, kto jest w pokoju, rundę i wynik. Nigdy niczyjej karty.",
@@ -2115,11 +2126,11 @@
         wallSmall: "iPhone a Android.",
         goneGetLead: "Tohle byl Podvodník od Antics.",
         goneGetLink: "Další párty hry: stáhni si Antics",
-        doorTitle: "DVA ZPŮSOBY, JAK SE PŘIPOJIT",
-        doorBody: "Hraj přímo tady v prohlížeči, nebo si stáhni aplikaci Antics a připoj se v ní.",
+        doorTitle: "Jak chceš hrát?",
         doorApp: "Stáhnout aplikaci",
         doorWeb: "Hrát v prohlížeči",
-        doorAfter: "Až bude nainstalovaná, otevři Antics a připoj se s kódem {0}.",
+        doorAfter: "V aplikaci se připoj s tímto kódem.",
+        doorPerk: "Aplikace má všechny hry Antics, nejen tuhle.",
         rejoin: "Připojit se do jiné místnosti",
         tvEntryTitle: "Dej místnost na televizi",
         tvEntryLead: "Napiš kód místnosti z telefonu hostitele. Televize ukazuje, kdo je v místnosti, kolo a odhalení. Nikdy ničí kartu.",
@@ -2262,11 +2273,11 @@
         wallSmall: "iPhone och Android.",
         goneGetLead: "Det där var Imposter, från Antics.",
         goneGetLink: "Fler partyspel: skaffa Antics",
-        doorTitle: "TVÅ SÄTT ATT GÅ MED",
-        doorBody: "Spela direkt här i webbläsaren, eller skaffa Antics-appen och gå med där.",
+        doorTitle: "Hur vill du spela?",
         doorApp: "Skaffa appen",
         doorWeb: "Spela i webbläsaren",
-        doorAfter: "När den är installerad öppnar du Antics och går med med koden {0}.",
+        doorAfter: "Gå med i appen med den här koden.",
+        doorPerk: "Appen har alla Antics-spel, inte bara det här.",
         rejoin: "Gå med i ett annat rum",
         tvEntryTitle: "Visa rummet på tv:n",
         tvEntryLead: "Skriv rumskoden från värdens mobil. Tv:n visar vilka som är med, rundan och avslöjandet. Aldrig någons kort.",
@@ -3536,27 +3547,51 @@
     // start), not a web=1 arrival (the app bounced this link here, so the
     // phone has Antics already), not a desktop (there /get/ cannot send
     // anyone to a store, so the browser is the only way in), and not a guest
-    // with a kept Blag seat or who already chose the browser in this tab.
-    // Measured with the RULED install events and surface 'door' (no kind: a
-    // room's kind is unknown before joining). A browser join after the door
-    // is the same sessionId as its 'door' impression; no new event or prop.
-    var DOOR_KEY = 'anticsDoor';
+    // with a kept Blag seat. An eligible tab is put in one arm once, by
+    // DOOR_SHARE: 'door' sees the door, 'hold' sees the plain form. Both are
+    // counted with the RULED install events, once per room code per tab:
+    // room_install_shown { surface: 'door' } or { surface: 'door_holdout' }
+    // (the holdout row is NOT an install ask; read it only as the control
+    // count). No kind: a room's kind is unknown before joining. A browser
+    // join is tied to its arm by the same sessionId; no new event or prop.
+    var DOOR_KEY = 'anticsDoor';          // 'web' once this tab chose the browser
+    var DOOR_ARM_KEY = 'anticsDoorArm';   // 'door' or 'hold', fixed per tab
+    var DOOR_SEEN_KEY = 'anticsDoorSeen'; // room code this tab already counted
     var PHONE = /android|iphone|ipad|ipod/i.test(navigator.userAgent || '');
-    var doorShownFor = null;
+    function doorEligible(kept) {
+      return !TV && !!prefilled && !kept && PHONE && ARRIVAL !== 'app_fallback';
+    }
+    function doorArm() {
+      var arm = null;
+      try { arm = sessionStorage.getItem(DOOR_ARM_KEY); } catch (e) {}
+      if (arm !== 'door' && arm !== 'hold') {
+        arm = Math.random() < DOOR_SHARE ? 'door' : 'hold';
+        try { sessionStorage.setItem(DOOR_ARM_KEY, arm); } catch (e) {}
+      }
+      return arm;
+    }
+    var doorCounted = null; // fallback when sessionStorage is unavailable
+    function countDoor(arm) {
+      var seen = doorCounted;
+      try { seen = sessionStorage.getItem(DOOR_SEEN_KEY); } catch (e) {}
+      if (seen === prefilled) return;
+      doorCounted = prefilled;
+      try { sessionStorage.setItem(DOOR_SEEN_KEY, prefilled); } catch (e) {}
+      track('room_install_shown', { round_n: 0, surface: arm === 'door' ? 'door' : 'door_holdout' });
+    }
+    // True when the door is drawn. Files the arm's one count either way.
     function doorWanted(kept) {
-      if (TV || !prefilled || kept || !PHONE || ARRIVAL === 'app_fallback') return false;
+      if (!doorEligible(kept)) return false;
+      var arm = doorArm();
+      countDoor(arm);
+      if (arm !== 'door') return false;
       try { if (sessionStorage.getItem(DOOR_KEY) === 'web') return false; } catch (e) {}
       return true;
     }
     function setDoor(open) {
       $('door').hidden = !open;
       $('screen-join').classList.toggle('door-open', open);
-      if (!open) return;
-      $('door-after').textContent = fmt('doorAfter', prefilled);
-      if (doorShownFor !== prefilled) {
-        doorShownFor = prefilled;
-        track('room_install_shown', { round_n: 0, surface: 'door' });
-      }
+      if (open) $('door-code').textContent = prefilled;
     }
     $('door-app').addEventListener('click', function () { track('room_install_tapped', { round_n: 0, surface: 'door' }); });
     $('door-web').addEventListener('click', function () {
