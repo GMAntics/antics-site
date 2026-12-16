@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Antics</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Ten party games in one app. One phone, the whole room.">
+  <!-- HOSTEL QR PAGE (16 Dec 2026, h/README.md). Reached from a printed
+       poster or desk card in a hostel or on a pub crawl: /h/<slug> is routed
+       here by 404.html as /h/?v=<slug>. Venues live in /h/venues.json.
+       Deliberately different from /get/:
+       - NO auto-redirect. A printed QR must never bounce anyone to the wrong
+         store, so the visitor taps.
+       - NO apple-itunes-app smart banner. On iPhone Safari it shows its own
+         Get button, which carries no ct= tag and skips a venue offer code,
+         so it would compete with the main button.
+       - The static markup below is the generic page and works with no
+         script at all; the script only tailors it. -->
+  <style>
+    :root { --bg: #0E0A1F; --pink: #FF2E7E; --white: #FFFFFF; --dim: #9C92C7; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--white); min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex; flex-direction: column; align-items: center;
+      justify-content: center; text-align: center; padding: 40px 22px;
+    }
+    main { max-width: 440px; width: 100%; }
+    .logo { font-size: 40px; font-weight: 900; letter-spacing: 6px; color: var(--white); }
+    .venue { margin-top: 10px; font-size: 14px; color: var(--dim); }
+    h1 { margin-top: 30px; font-size: 30px; line-height: 1.2; font-weight: 900; }
+    .line { margin-top: 14px; font-size: 17px; line-height: 1.5; color: var(--dim); }
+    .btns { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-block; background: var(--pink); color: var(--white);
+      text-decoration: none; font-weight: 800; padding: 16px 28px;
+      border-radius: 999px; font-size: 17px;
+    }
+    .small { margin-top: 18px; font-size: 13px; line-height: 1.5; color: var(--dim); }
+    .small a { color: var(--dim); }
+  </style>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+</head>
+<body>
+  <main>
+    <div class="logo">ANTICS</div>
+    <p class="venue" id="venue" hidden></p>
+    <h1>Skip the &lsquo;so where are you from?&rsquo;</h1>
+    <p class="line">Ten party games in one app. One phone, the whole room.</p>
+
+    <div class="btns">
+      <a class="btn" id="ios" href="https://apps.apple.com/app/id6787743558?ct=hostel&amp;pt=129126454&amp;mt=8">App Store</a>
+      <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.anticsapp.antics&amp;referrer=utm_source%3Dantics_get%26utm_medium%3Dqr%26utm_campaign%3Dhostel">Google Play</a>
+    </div>
+    <p class="small" id="reassure" hidden>Ends by itself. Nothing renews and nothing to cancel.</p>
+    <p class="small" id="desk">On a laptop? Scan the poster with your phone camera instead.</p>
+    <p class="small" id="other" hidden></p>
+  </main>
+
+  <script>
+    (function () {
+      // Same store links, provider token and tag shape as /get/ (see
+      // docs/campaign-tags.md). The tag is hostel-<slug>, or plain 'hostel'
+      // on the generic page, and is built from the URL alone, so attribution
+      // survives a missing or broken venues.json.
+      var PT = '129126454';
+      var APPLE = 'https://apps.apple.com/app/id6787743558';
+      var PLAY = 'https://play.google.com/store/apps/details?id=com.anticsapp.antics';
+
+      var slug = null;
+      try {
+        var m = /[?&]v=([^&]*)/.exec(location.search);
+        var raw = m ? decodeURIComponent(m[1]) : '';
+        if (/^[a-z0-9-]{1,40}$/.test(raw)) slug = raw;
+      } catch (e) {}
+      var tag = slug ? 'hostel-' + slug : 'hostel';
+
+      var appleUrl = APPLE + '?ct=' + tag + '&pt=' + PT + '&mt=8';
+      var playUrl = PLAY + '&referrer=' + encodeURIComponent('utm_source=antics_get&utm_medium=qr&utm_campaign=' + tag);
+
+      var ua = navigator.userAgent;
+      var android = /android/i.test(ua);
+      var ios = !android && /iphone|ipad|ipod/i.test(ua);
+
+      var iosBtn = document.getElementById('ios');
+      var playBtn = document.getElementById('android');
+      var desk = document.getElementById('desk');
+      var other = document.getElementById('other');
+      iosBtn.href = appleUrl;
+      playBtn.href = playUrl;
+
+      function otherLink(label, href) {
+        other.textContent = 'Other phone? ';
+        var a = document.createElement('a');
+        a.href = href;
+        a.textContent = label;
+        other.appendChild(a);
+        other.hidden = false;
+      }
+
+      if (ios) {
+        iosBtn.textContent = 'Get Antics on iPhone';
+        playBtn.parentNode.removeChild(playBtn);
+        desk.hidden = true;
+        otherLink('Google Play', playUrl);
+      } else if (android) {
+        playBtn.textContent = 'Get Antics on Android';
+        iosBtn.parentNode.removeChild(iosBtn);
+        desk.hidden = true;
+        otherLink('App Store', appleUrl);
+      }
+
+      // Scan beacon: the same sink, event name and payload shape as /get/'s
+      // visit row ({code, offer, dest}), filed ONCE per page load, when the
+      // venue file has settled or on the first tap, whichever comes first.
+      // No identifiers, random per-visit session id, no cookies.
+      var dest = android ? 'android' : ios ? 'ios' : 'desktop';
+      var offer = 'none';
+      var sent = false;
+      function sink() {
+        if (sent) return;
+        sent = true;
+        try {
+          fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
+            method: 'POST',
+            keepalive: true,
+            headers: {
+              'Content-Type': 'application/json',
+              'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504',
+            },
+            body: JSON.stringify({
+              events: [{
+                name: 'get_visit',
+                props: { code: tag, offer: offer, dest: dest },
+                ts: new Date().toISOString(),
+                sessionId: 'web-' + Math.random().toString(36).slice(2, 10),
+                appVersion: 'site',
+                platform: 'web',
+              }],
+            }),
+          }).catch(function () {}); // beacon must never surface an error
+        } catch (e) {}
+      }
+      try {
+        document.addEventListener('click', function () { sink(); }, true);
+        window.addEventListener('pagehide', sink);
+      } catch (e) {}
+
+      // Only a real Apple offer redemption link counts. Anything else in
+      // ios_code_url (null, empty, http, another host) is ignored.
+      function redeemUrl(u) {
+        if (typeof u !== 'string' || !u) return null;
+        try {
+          var p = new URL(u);
+          if (p.protocol === 'https:' && p.hostname === 'apps.apple.com' && p.pathname === '/redeem') return p.href;
+        } catch (e) {}
+        return null;
+      }
+
+      function applyVenue(v) {
+        if (!v || typeof v !== 'object') return;
+        if (typeof v.name === 'string' && v.name.trim()) {
+          var el = document.getElementById('venue');
+          el.textContent = 'For guests at ' + v.name.trim().slice(0, 60);
+          el.hidden = false;
+        }
+        var r = redeemUrl(v.ios_code_url);
+        if (r && ios && !sent) {
+          iosBtn.href = r;
+          iosBtn.textContent = 'Get your free month';
+          document.getElementById('reassure').hidden = false;
+          dest = 'ios-redeem';
+          try {
+            var c = /[?&]code=([A-Za-z0-9]{1,20})(&|$)/.exec(new URL(r).search);
+            offer = c ? c[1].toUpperCase() : 'venue';
+          } catch (e) { offer = 'venue'; }
+        }
+      }
+
+      if (!slug) { sink(); return; }
+      // Venue file: capped at 2.5 s. Missing, slow or malformed leaves the
+      // generic page exactly as it is, buttons already tagged.
+      var settled = false;
+      function done() { if (!settled) { settled = true; sink(); } }
+      setTimeout(done, 2500);
+      try {
+        fetch('/h/venues.json', { cache: 'no-cache' })
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (data) {
+            if (settled) return;
+            if (data && data.v === 1 && data.venues && Object.prototype.hasOwnProperty.call(data.venues, slug)) {
+              applyVenue(data.venues[slug]);
+            }
+            done();
+          })
+          .catch(done);
+      } catch (e) { done(); }
+    })();
+  </script>
+</body>
+</html>
