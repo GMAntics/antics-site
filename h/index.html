@@ -170,11 +170,23 @@
           el.textContent = 'For guests at ' + v.name.trim().slice(0, 60);
           el.hidden = false;
         }
+        var ac = (typeof v.android_code === 'string' && /^[A-Za-z0-9]{4,20}$/.test(v.android_code)) ? v.android_code.toUpperCase() : null;
+        if (ac && android && !sent) {
+          playBtn.href = 'https://play.google.com/redeem?code=' + ac;
+          playBtn.textContent = 'Get your free month';
+          var ra = document.getElementById('reassure');
+          ra.textContent = 'Free for a month, then it renews. Cancel before then and you pay nothing.';
+          ra.hidden = false;
+          dest = 'android-redeem';
+          offer = ac;
+        }
         var r = redeemUrl(v.ios_code_url);
         if (r && ios && !sent) {
           iosBtn.href = r;
           iosBtn.textContent = 'Get your free month';
-          document.getElementById('reassure').hidden = false;
+          var re = document.getElementById('reassure');
+          if (v.code_renews === true) re.textContent = 'Free for a month, then it renews. Cancel before then and you pay nothing.';
+          re.hidden = false;
           dest = 'ios-redeem';
           try {
             var c = /[?&]code=([A-Za-z0-9]{1,20})(&|$)/.exec(new URL(r).search);
