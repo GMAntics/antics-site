@@ -93,6 +93,7 @@ any edit to one of them (the 7 Sep 2026 freshers-eve incident).
 | `meta-` | Instagram and Facebook ads (the only tags that load the Meta Pixel on `/get/`) |
 | `reddit-` | Reddit posts and comments (`reddit-<sub>`, e.g. `/claude`) |
 | `referral-` | `/r/` share links that fell through to `/get/` (`referral-android`, `referral-desktop`) |
+| `hostel`, `hostel-` | hostel and pub crawl posters (`/h/<slug>`, `h/README.md`, 16 Dec 2026): `hostel-<slug>` per venue, plain `hostel` on the generic page. `/h/` builds its own store links with `utm_medium=qr`; it does not go through `/get/` |
 | `get-` | reserved for `/get/`'s own fallback store tags (see "Untagged visits"); never put one on a link |
 | `pitch-` | emailed pitches to independent "best apps" pages (`ops/ai-search-pitches-2026-10-05.md` in the app repo): `pitch-feelgood`, `pitch-igeeks`, `pitch-techlog`; and the nine data pitches `pitch-data-sts`, `pitch-data-tab`, `pitch-data-unifresher`, `pitch-data-varsity`, `pitch-data-cherwell`, `pitch-data-boar`, `pitch-data-metro`, `pitch-data-timeout`, `pitch-data-olive` (`/party-data/?c=...`, carried onto every `/get/` link by `/party-data/tag.js`; `ops/data-page-pitches-2026-10-05.md`) |
 
