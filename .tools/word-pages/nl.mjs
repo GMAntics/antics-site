@@ -52,7 +52,7 @@ export default {
   // Copied exactly from the /nl/ hub's closing box (tags are this page's own)
   cta: `<div class="cta-block">
         <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
-        <h2>Negen spellen. Eén telefoon.</h2>
+        <h2>Tien spellen. Voor negen is één telefoon genoeg.</h2>
         <p>Zonder advertenties, zonder account, en iedereen doet mee.</p>
         <a class="cta" href="/get/?c=site-nl-woorden">Download Antics gratis</a>
         <div class="cta-qr">

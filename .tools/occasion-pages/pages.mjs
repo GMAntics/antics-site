@@ -399,7 +399,7 @@ export const PAGES = [
       { q: 'Can these be bachelor party drinking games?', drinks: true, a: 'They can. The cards do not tell anyone to drink, so the group picks its own rule, like the losing side of a Would You Rather vote taking a sip. Every game also works with forfeits only.' },
     ],
     ctaH: 'More cards, more games',
-    ctaP: 'Antics puts a stack of party games on one phone, with thousands of original cards and no ads. Free to start on iPhone and Android.',
+    ctaP: 'Antics puts a stack of party games in one app, most of them on one phone, with thousands of original cards and no ads. Free to start on iPhone and Android.',
     related: [
       ['/stag-do-games/', 'Stag do games: the UK version, with its own cards'],
       ['/bachelorette-party-games/', 'Bachelorette party games from one phone'],

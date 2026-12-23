@@ -52,7 +52,7 @@ export default {
   // The /cs/ hub's closing box (tags are this page's own)
   cta: `<div class="cta-block">
         <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
-        <h2>Devět her. Jeden telefon.</h2>
+        <h2>Deset her. Na devět z nich stačí jeden telefon.</h2>
         <p>Bez reklam, bez registrace a hrají všichni.</p>
         <a class="cta" href="/get/?c=site-cs-slova">Stáhni si Antics zdarma</a>
         <div class="cta-qr">

@@ -53,7 +53,7 @@ export default {
   // Copied exactly from the /pl/ hub's closing box (tags are this page's own)
   cta: `<div class="cta-block">
         <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
-        <h2>Dziewięć gier. Jeden telefon.</h2>
+        <h2>Dziesięć gier. Do dziewięciu wystarczy jeden telefon.</h2>
         <p>Bez reklam, bez rejestracji i grają wszyscy.</p>
         <a class="cta" href="/get/?c=site-pl-hasla">Pobierz Antics za darmo</a>
         <div class="cta-qr">

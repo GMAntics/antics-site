@@ -2,7 +2,7 @@
 
 This repository is the source of [anticsapp.com](https://anticsapp.com/), the
 website for Antics, a pass-the-phone party game app for iPhone and Android.
-Antics puts ten party games and thousands of cards on one phone, with no ads
+Antics puts ten party games and thousands of cards in one app, with no ads
 and no accounts. Where a game needs a consequence it is a forfeit, so nothing
 depends on drinking. It is made for adult groups (rated 18+ on the App Store)
 by Guy Matthews, a solo founder in London, and published by Antics App Ltd.

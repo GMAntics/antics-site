@@ -51,7 +51,7 @@ export default {
   // Copied exactly from the /es/ hub's closing box (tags are this page's own)
   cta: `<div class="cta-block">
         <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
-        <h2>Nueve juegos. Un celular.</h2>
+        <h2>Diez juegos. Nueve en un solo celular.</h2>
         <p>Sin anuncios, sin registro, y todos juegan.</p>
         <a class="cta" href="/get/?c=site-es-palabras">Descarga Antics gratis</a>
         <div class="cta-qr">
