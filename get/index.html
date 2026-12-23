@@ -41,7 +41,7 @@
 </head>
 <body>
   <div class="logo">ANTICS</div>
-  <p class="tag">Pass the phone. Start scandals.</p>
+  <p class="tag" id="tag">Pass the phone. Start scandals.</p>
 
   <p class="status" id="status">Opening the App Store&hellip;</p>
   <a class="btn" id="store" href="https://apps.apple.com/app/id6787743558">Get Antics on iPhone</a>
@@ -58,7 +58,7 @@
     <p id="qr-text">Point your phone camera here.</p>
   </div>
 
-  <p class="small">Not working? <a href="/">anticsapp.com</a></p>
+  <p class="small"><span id="stuck">Not working?</span> <a href="/">anticsapp.com</a></p>
 
   <script>
     // The QR on the in-app referral card points here rather than straight at
@@ -67,6 +67,216 @@
     // counted by the privacy-first analytics beacon below. The short delay
     // guarantees the beacon fires before the redirect.
     (function () {
+      // LANGUAGE (24 Dec 2026). The page's words follow the browser's FIRST
+      // language, the same rule as /j/ (es with region ES and pt with region
+      // PT have their own wording), and stay English for any other language or
+      // if anything here throws. WORDS ONLY: it changes no link, tag, offer,
+      // beacon row or timer. The taglines are the app's own translations.
+      var WORDS = {
+        'es': {
+          title: 'Descarga Antics',
+          tag: 'Pasa el celular. Arma el escándalo.',
+          openIos: 'Abriendo el App Store…',
+          openAnd: 'Abriendo Google Play…',
+          getIos: 'Descarga Antics en iPhone',
+          getAnd: 'Descarga Antics en Android',
+          free: 'Gratis en iPhone y Android.',
+          weekEnds: 'Tu semana gratis termina sola. No se renueva nada y no hay nada que cancelar.',
+          monthEnds: 'Tu mes gratis termina solo. No se renueva nada y no hay nada que cancelar.',
+          claimWeek: 'Abre este enlace en tu iPhone para activar la semana gratis.',
+          claimMonth: 'Abre este enlace en tu iPhone para activar el mes gratis.',
+          qr: 'Apunta aquí la cámara de tu celular.',
+          qrAlt: 'Código QR: escanéalo con tu celular para descargar Antics',
+          stuck: '¿No funciona?'
+        },
+        'es-ES': {
+          title: 'Descarga Antics',
+          tag: 'Pasa el móvil. Que empiece el escándalo.',
+          openIos: 'Abriendo el App Store…',
+          openAnd: 'Abriendo Google Play…',
+          getIos: 'Descarga Antics en iPhone',
+          getAnd: 'Descarga Antics en Android',
+          free: 'Gratis en iPhone y Android.',
+          weekEnds: 'Tu semana gratis termina sola. No se renueva nada y no hay nada que cancelar.',
+          monthEnds: 'Tu mes gratis termina solo. No se renueva nada y no hay nada que cancelar.',
+          claimWeek: 'Abre este enlace en tu iPhone para activar la semana gratis.',
+          claimMonth: 'Abre este enlace en tu iPhone para activar el mes gratis.',
+          qr: 'Apunta aquí la cámara de tu móvil.',
+          qrAlt: 'Código QR: escanéalo con tu móvil para descargar Antics',
+          stuck: '¿No funciona?'
+        },
+        'pt': {
+          title: 'Baixe o Antics',
+          tag: 'Passa o celular. Arma o escândalo.',
+          openIos: 'Abrindo a App Store…',
+          openAnd: 'Abrindo o Google Play…',
+          getIos: 'Baixe o Antics no iPhone',
+          getAnd: 'Baixe o Antics no Android',
+          free: 'Grátis no iPhone e no Android.',
+          weekEnds: 'Sua semana grátis termina sozinha. Nada é renovado e não há nada para cancelar.',
+          monthEnds: 'Seu mês grátis termina sozinho. Nada é renovado e não há nada para cancelar.',
+          claimWeek: 'Abra este link no seu iPhone para ativar a semana grátis.',
+          claimMonth: 'Abra este link no seu iPhone para ativar o mês grátis.',
+          qr: 'Aponte a câmera do celular para cá.',
+          qrAlt: 'Código QR: escaneie com o celular para baixar o Antics',
+          stuck: 'Não funcionou?'
+        },
+        'pt-PT': {
+          title: 'Descarrega o Antics',
+          tag: 'Passa o telemóvel. Arma o escândalo.',
+          openIos: 'A abrir a App Store…',
+          openAnd: 'A abrir o Google Play…',
+          getIos: 'Descarrega o Antics no iPhone',
+          getAnd: 'Descarrega o Antics no Android',
+          free: 'Grátis no iPhone e no Android.',
+          weekEnds: 'A tua semana grátis termina sozinha. Nada é renovado e não há nada para cancelar.',
+          monthEnds: 'O teu mês grátis termina sozinho. Nada é renovado e não há nada para cancelar.',
+          claimWeek: 'Abre este link no teu iPhone para ativar a semana grátis.',
+          claimMonth: 'Abre este link no teu iPhone para ativar o mês grátis.',
+          qr: 'Aponta a câmara do telemóvel para aqui.',
+          qrAlt: 'Código QR: lê-o com o telemóvel para descarregar o Antics',
+          stuck: 'Não funcionou?'
+        },
+        'de': {
+          title: 'Antics laden',
+          tag: 'Gib das Handy weiter. Sorg für Chaos.',
+          openIos: 'App Store wird geöffnet…',
+          openAnd: 'Google Play wird geöffnet…',
+          getIos: 'Antics fürs iPhone laden',
+          getAnd: 'Antics für Android laden',
+          free: 'Kostenlos für iPhone und Android.',
+          weekEnds: 'Deine Gratiswoche endet von selbst. Nichts verlängert sich, und du musst nichts kündigen.',
+          monthEnds: 'Dein Gratismonat endet von selbst. Nichts verlängert sich, und du musst nichts kündigen.',
+          claimWeek: 'Öffne diesen Link auf deinem iPhone, um die Gratiswoche zu bekommen.',
+          claimMonth: 'Öffne diesen Link auf deinem iPhone, um den Gratismonat zu bekommen.',
+          qr: 'Richte die Kamera deines Handys hierauf.',
+          qrAlt: 'QR-Code: mit dem Handy scannen und Antics laden',
+          stuck: 'Klappt nicht?'
+        },
+        'fr': {
+          title: 'Télécharge Antics',
+          tag: 'Passe le téléphone. Sème le scandale.',
+          openIos: 'Ouverture de l’App Store…',
+          openAnd: 'Ouverture de Google Play…',
+          getIos: 'Télécharge Antics sur iPhone',
+          getAnd: 'Télécharge Antics sur Android',
+          free: 'Gratuit sur iPhone et Android.',
+          weekEnds: 'Ta semaine gratuite se termine toute seule. Rien ne se renouvelle et il n’y a rien à annuler.',
+          monthEnds: 'Ton mois gratuit se termine tout seul. Rien ne se renouvelle et il n’y a rien à annuler.',
+          claimWeek: 'Ouvre ce lien sur ton iPhone pour profiter de la semaine gratuite.',
+          claimMonth: 'Ouvre ce lien sur ton iPhone pour profiter du mois gratuit.',
+          qr: 'Vise ce code avec l’appareil photo de ton téléphone.',
+          qrAlt: 'Code QR\u00a0: scanne-le avec ton téléphone pour télécharger Antics',
+          stuck: 'Ça ne marche pas\u00a0?'
+        },
+        'it': {
+          title: 'Scarica Antics',
+          tag: 'Passa il telefono. Scatena lo scandalo.',
+          openIos: 'Apertura dell’App Store…',
+          openAnd: 'Apertura di Google Play…',
+          getIos: 'Scarica Antics su iPhone',
+          getAnd: 'Scarica Antics su Android',
+          free: 'Gratis su iPhone e Android.',
+          weekEnds: 'La tua settimana gratis finisce da sola. Non si rinnova nulla e non c’è nulla da disdire.',
+          monthEnds: 'Il tuo mese gratis finisce da solo. Non si rinnova nulla e non c’è nulla da disdire.',
+          claimWeek: 'Apri questo link sul tuo iPhone per avere la settimana gratis.',
+          claimMonth: 'Apri questo link sul tuo iPhone per avere il mese gratis.',
+          qr: 'Inquadra il codice con la fotocamera del telefono.',
+          qrAlt: 'Codice QR: inquadralo con il telefono per scaricare Antics',
+          stuck: 'Non funziona?'
+        },
+        'nl': {
+          title: 'Download Antics',
+          tag: 'Geef de telefoon door. Zorg voor schandalen.',
+          openIos: 'De App Store wordt geopend…',
+          openAnd: 'Google Play wordt geopend…',
+          getIos: 'Download Antics op iPhone',
+          getAnd: 'Download Antics op Android',
+          free: 'Gratis op iPhone en Android.',
+          weekEnds: 'Je gratis week stopt vanzelf. Er wordt niets verlengd en je hoeft niets op te zeggen.',
+          monthEnds: 'Je gratis maand stopt vanzelf. Er wordt niets verlengd en je hoeft niets op te zeggen.',
+          claimWeek: 'Open deze link op je iPhone om de gratis week te krijgen.',
+          claimMonth: 'Open deze link op je iPhone om de gratis maand te krijgen.',
+          qr: 'Richt de camera van je telefoon hierop.',
+          qrAlt: 'QR-code: scan met je telefoon om Antics te downloaden',
+          stuck: 'Werkt het niet?'
+        },
+        'pl': {
+          title: 'Pobierz Antics',
+          tag: 'Podaj telefon. Rozkręć aferę.',
+          openIos: 'Otwieramy App Store…',
+          openAnd: 'Otwieramy Google Play…',
+          getIos: 'Pobierz Antics na iPhone’a',
+          getAnd: 'Pobierz Antics na Androida',
+          free: 'Za darmo na iPhone’a i Androida.',
+          weekEnds: 'Twój darmowy tydzień skończy się sam. Nic się nie odnawia i niczego nie trzeba anulować.',
+          monthEnds: 'Twój darmowy miesiąc skończy się sam. Nic się nie odnawia i niczego nie trzeba anulować.',
+          claimWeek: 'Otwórz ten link na iPhonie, aby odebrać darmowy tydzień.',
+          claimMonth: 'Otwórz ten link na iPhonie, aby odebrać darmowy miesiąc.',
+          qr: 'Zeskanuj ten kod aparatem w telefonie.',
+          qrAlt: 'Kod QR: zeskanuj telefonem, aby pobrać Antics',
+          stuck: 'Nie działa?'
+        },
+        'cs': {
+          title: 'Stáhni si Antics',
+          tag: 'Podej telefon dál. Rozjeď skandály.',
+          openIos: 'Otevírá se App Store…',
+          openAnd: 'Otevírá se Google Play…',
+          getIos: 'Stáhni si Antics na iPhone',
+          getAnd: 'Stáhni si Antics na Android',
+          free: 'Zdarma pro iPhone i Android.',
+          weekEnds: 'Tvůj týden zdarma skončí sám. Nic se neobnovuje a nic nemusíš rušit.',
+          monthEnds: 'Tvůj měsíc zdarma skončí sám. Nic se neobnovuje a nic nemusíš rušit.',
+          claimWeek: 'Otevři tenhle odkaz na iPhonu a získej týden zdarma.',
+          claimMonth: 'Otevři tenhle odkaz na iPhonu a získej měsíc zdarma.',
+          qr: 'Namiř sem fotoaparát telefonu.',
+          qrAlt: 'QR kód: naskenuj ho telefonem a stáhni si Antics',
+          stuck: 'Nefunguje to?'
+        },
+        'sv': {
+          title: 'Ladda ner Antics',
+          tag: 'Skicka runt mobilen. Starta skandaler.',
+          openIos: 'Öppnar App Store…',
+          openAnd: 'Öppnar Google Play…',
+          getIos: 'Ladda ner Antics till iPhone',
+          getAnd: 'Ladda ner Antics till Android',
+          free: 'Gratis till iPhone och Android.',
+          weekEnds: 'Din gratisvecka tar slut av sig själv. Inget förnyas och du behöver inte säga upp något.',
+          monthEnds: 'Din gratismånad tar slut av sig själv. Inget förnyas och du behöver inte säga upp något.',
+          claimWeek: 'Öppna länken på din iPhone för att få gratisveckan.',
+          claimMonth: 'Öppna länken på din iPhone för att få gratismånaden.',
+          qr: 'Rikta mobilkameran hit.',
+          qrAlt: 'QR-kod: skanna med mobilen för att ladda ner Antics',
+          stuck: 'Funkar det inte?'
+        }
+      };
+      var LANG = 'en';
+      try {
+        var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+        var bits = String(tags[0] || '').split(/[-_]/);
+        var base = bits[0].toLowerCase();
+        var region = '';
+        for (var bi = 1; bi < bits.length; bi++) if (/^[a-z]{2}$/i.test(bits[bi])) { region = bits[bi].toUpperCase(); break; }
+        if (base === 'es' && region === 'ES') base = 'es-ES';
+        if (base === 'pt' && region === 'PT') base = 'pt-PT';
+        if (Object.prototype.hasOwnProperty.call(WORDS, base)) LANG = base;
+      } catch (e) {}
+      // One line in the visitor's language, or the English passed in.
+      function say(key, english) { return LANG !== 'en' && WORDS[LANG][key] || english; }
+      if (LANG !== 'en') {
+        try {
+          document.documentElement.lang = LANG === 'es' ? 'es-419' : LANG === 'pt' ? 'pt-BR' : LANG;
+          document.title = say('title', 'Get Antics');
+          document.getElementById('tag').textContent = say('tag', '');
+          document.getElementById('stuck').textContent = say('stuck', '');
+          document.getElementById('status').textContent = say('openIos', '');
+          document.getElementById('store').textContent = say('getIos', '');
+          document.getElementById('reassure').textContent = say('weekEnds', '');
+          document.getElementById('qr-text').textContent = say('qr', '');
+          document.getElementById('qr').querySelector('img').alt = say('qrAlt', '');
+        } catch (e) {}
+      }
+
       // Flip to true the day the Play production listing is public.
       var PLAY_LIVE = true;
       // Apple App Analytics provider token for campaign (ct=) attribution
@@ -220,7 +430,7 @@
         APPLE = 'https://apps.apple.com/redeem?ctx=offercodes&id=6787743558&code=' + offer;
         var reassure = document.getElementById('reassure');
         if (reassure) {
-          if (freeLen === 'month') reassure.textContent = 'Your free month ends by itself. Nothing renews and there\u2019s nothing to cancel.';
+          if (freeLen === 'month') reassure.textContent = say('monthEnds', 'Your free month ends by itself. Nothing renews and there\u2019s nothing to cancel.');
           reassure.hidden = false;
         }
       }
@@ -311,8 +521,8 @@
         return;
       }
       if (android) {
-        status.textContent = 'Opening Google Play…';
-        btn.textContent = 'Get Antics on Android';
+        status.textContent = say('openAnd', 'Opening Google Play…');
+        btn.textContent = say('getAnd', 'Get Antics on Android');
         btn.href = PLAY;
         setTimeout(function () { afterPixel(function () { hop(PLAY); }); }, 900);
         watchStay();
@@ -326,7 +536,7 @@
       // Desktop or unknown device: no redirect (auto-bouncing a desktop
       // browser to Apple stranded Android owners reading on laptops).
       // Offer both stores and let them choose.
-      status.textContent = 'Free on iPhone and Android.';
+      status.textContent = say('free', 'Free on iPhone and Android.');
       var qr = document.getElementById('qr');
       if (qr) {
         qr.hidden = false;
@@ -335,7 +545,7 @@
           // through Apple's sheet on the phone, so say that rather than
           // hand over a QR that would drop the offer.
           qr.querySelector('img').hidden = true;
-          document.getElementById('qr-text').textContent = 'Open this link on your iPhone to claim the free ' + freeLen + '.';
+          document.getElementById('qr-text').textContent = say(freeLen === 'month' ? 'claimMonth' : 'claimWeek', 'Open this link on your iPhone to claim the free ' + freeLen + '.');
         }
       }
       btn.textContent = 'App Store';
