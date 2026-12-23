@@ -115,6 +115,8 @@
     .ch-pick label { flex: 1; min-width: 0; text-align: left; font-size: 12px; font-weight: 700; color: var(--text-2); }
     .ch-pick label + label { flex: 0 0 112px; }
     .ch-pick select { display: block; width: 100%; min-height: 48px; margin-top: 4px; padding: 0 36px 0 14px; border-radius: var(--r-control); border: 1px solid var(--line-control); -webkit-appearance: none; appearance: none; background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23D8D3EE' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--text-0); font: 700 16px/1.2 var(--font-body); }
+    @media (max-width: 399px) { .ch-pick label + label { flex-basis: 92px; } .ch-pick select { padding: 0 26px 0 10px; text-overflow: ellipsis; background-position: right 10px center; } }
+    @media (max-width: 359px) { .ch-pick label + label { flex-basis: 84px; } .ch-pick select { padding: 0 20px 0 8px; background-position: right 5px center; } }
     .ch-pick select:focus-visible, .ch-reset:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
     .ch-score { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: var(--space-s) 0 0; }
     .ch-score div { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; border: 1px solid var(--line); border-radius: var(--r-control); color: var(--text-2); font-size: var(--step--1); font-weight: 700; }
@@ -141,7 +143,7 @@
   <main class="tool-layout" id="main" tabindex="-1">
     <header class="page-head site-chrome">
       <h1 class="site-chrome">Générateur de mots à mimer</h1>
-      <p class="lead site-chrome">Tirez un mot au hasard, ou jouez en deux équipes contre le chrono, sur un seul téléphone. Gratuit et sans inscription.</p>
+      <p class="lead site-chrome">Un mot à mimer au hasard, ou deux équipes contre le chrono, sur un seul téléphone. Gratuit et sans inscription.</p>
     </header>
 
     <div class="tool-wrap">
@@ -188,7 +190,7 @@
           <li>Le mot est trouvé&nbsp;? Touchez <strong>Trouvé&nbsp;!</strong> et enchaînez avec le suivant. Vous bloquez&nbsp;? Touchez <strong>Passer</strong>&nbsp;: vous ne perdez que du temps.</li>
           <li>À la fin du chrono, l’écran affiche <strong>Temps écoulé</strong>. Le dernier mot a été trouvé juste à temps&nbsp;? Touchez <strong>Compter ce mot</strong>. Passez ensuite le téléphone à l’autre équipe. Quand tout le monde a mimé une fois, le meilleur score gagne.</li>
         </ol>
-        <p class="copy">Tu préfères l’ancienne méthode, un mot chacun et pas de chrono&nbsp;? Reste sur <strong>Juste les mots</strong>. Touche <strong>Cacher</strong> avant de poser le téléphone pour que personne ne voie la réponse, puis <strong>Autre mot</strong> pour tirer le suivant sans le montrer.</p>
+        <p class="copy">Vous préférez l’ancienne méthode, un mot chacun et pas de chrono&nbsp;? Restez sur <strong>Juste les mots</strong>. Touchez <strong>Cacher</strong> avant de poser le téléphone pour que personne ne voie la réponse, puis <strong>Autre mot</strong> pour tirer le suivant sans le montrer.</p>
       </section>
 
       <section class="section tone-orange" id="mots">
@@ -253,7 +255,7 @@
 
       <section class="section tone-lime" id="gestes">
         <h2>Les gestes à fixer avant de commencer</h2>
-        <p class="copy">Il n’y a pas de code officiel. Mettez-vous d’accord sur ceux-ci et vous gagnerez un temps fou.</p>
+        <p class="copy">Il n’y a pas de code officiel. Mets-toi d’accord avec ton groupe sur ceux-ci et tu gagneras un temps fou.</p>
         <ul class="ex stack">
           <li><strong>Un film&nbsp;:</strong> tourne la manivelle d’une vieille caméra à côté de ton œil.</li>
           <li><strong>Une série ou une émission&nbsp;:</strong> dessine un écran dans l’air.</li>
@@ -263,7 +265,7 @@
           <li><strong>Le nombre de syllabes&nbsp;:</strong> pose autant de doigts sur ton avant-bras.</li>
           <li><strong>Ça ressemble à&nbsp;:</strong> tire-toi l’oreille, puis mime un mot qui rime.</li>
           <li><strong>Un petit mot, comme «&nbsp;le&nbsp;» ou «&nbsp;de&nbsp;»&nbsp;:</strong> rapproche le pouce et l’index.</li>
-          <li><strong>Vous y êtes presque&nbsp;:</strong> fais signe d’approcher avec les deux mains.</li>
+          <li><strong>C’est presque ça&nbsp;:</strong> fais signe d’approcher avec les deux mains.</li>
         </ul>
       </section>
 
@@ -296,7 +298,7 @@
 
       <section class="section tone-purple" id="integrer">
         <h2>Mets ce générateur sur ton site</h2>
-        <p class="copy">Blogs, associations, organisateurs de soirées&nbsp;: servez-vous. Une seule iframe, gratuite, et aucune mention obligatoire&nbsp;:</p>
+        <p class="copy">Tu as un blog, une association ou des soirées à organiser&nbsp;? Sers-toi. Une seule iframe, gratuite, et aucune mention obligatoire&nbsp;:</p>
         <div class="embed-box"><code>&lt;iframe src="https://anticsapp.com/fr/mots-a-mimer/?embed=1" width="100%" height="790" style="border:0;max-width:560px" title="Générateur de mots à mimer Antics" loading="lazy"&gt;&lt;/iframe&gt;</code></div>
         <p class="copy">Pour ouvrir directement un thème, ajoute son code à l’adresse, par exemple <code>?embed=1&amp;deck=noel</code>. Les codes&nbsp;: <code>films</code>, <code>tele</code>, <code>chansons</code>, <code>facile</code>, <code>metiers</code>, <code>drole</code>, <code>expressions</code>, <code>difficile</code>, <code>noel</code>, <code>nouvelan</code>, <code>bebe</code>. Et si tu veux nous citer, colle ceci sous l’iframe&nbsp;:</p>
         <div class="embed-box"><code>&lt;a href="https://anticsapp.com/fr/mots-a-mimer/"&gt;Mots à mimer par Antics&lt;/a&gt;</code></div>
