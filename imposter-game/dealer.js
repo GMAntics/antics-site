@@ -46,7 +46,7 @@
     wordBody: 'Talk around it without ever saying it. The imposter is listening.',   // APP wordBody
     placeBody: 'Describe it without giving it away. The imposter is listening.',     // APP locationBody
     impTitle: 'You’re the IMPOSTER',                                     // APP imposterTitle
-    impBodyWord: 'Everyone else knows it. Blend in and don’t get caught.',      // APP imposterBodyWord
+    impBodyWord: 'Everyone else knows the word. Blend in and don’t get caught.',      // APP imposterBodyWord
     impBodyPlace: 'Everyone else knows where they are. Blend in and don’t get caught.', // APP imposterBody
     hintTitle: 'Your hint',                                                   // APP hintTitle
     next: 'Pass to the next player',                                          // APP nextPlayer
@@ -126,7 +126,7 @@
       wordBody: 'Beschreib es, ohne es je zu sagen. Der Imposter hört mit.',  // APP wordBody
       placeBody: 'Beschreib den Ort, ohne ihn zu verraten. Der Imposter hört mit.',  // APP locationBody
       impTitle: 'Du bist der IMPOSTER',  // APP imposterTitle
-      impBodyWord: 'Alle anderen wissen es. Bleib unauffällig und lass dich nicht erwischen.',  // APP imposterBodyWord
+      impBodyWord: 'Alle anderen kennen das Wort. Bleib unauffällig und lass dich nicht erwischen.',  // APP imposterBodyWord
       impBodyPlace: 'Alle anderen wissen, wo sie sind. Bleib unauffällig und lass dich nicht erwischen.',  // APP imposterBody
       hintTitle: 'Dein Hinweis',  // APP hintTitle
       next: 'Weiter zum nächsten Spieler',  // APP nextPlayer
@@ -195,7 +195,7 @@
       wordBody: 'Praat eromheen zonder het ooit te zeggen. De bedrieger luistert mee.',  // APP wordBody
       placeBody: 'Beschrijf het zonder het te verklappen. De bedrieger luistert mee.',  // APP locationBody
       impTitle: 'Jij bent de BEDRIEGER',  // APP imposterTitle
-      impBodyWord: 'De rest weet het. Doe net alsof en zorg dat je niet gesnapt wordt.',  // APP imposterBodyWord
+      impBodyWord: 'De rest kent het woord. Doe net alsof en zorg dat je niet gesnapt wordt.',  // APP imposterBodyWord
       impBodyPlace: 'De rest weet waar ze zijn. Doe net alsof en zorg dat je niet gesnapt wordt.',  // APP imposterBody
       hintTitle: 'Jouw hint',  // APP hintTitle
       next: 'Geef door aan de volgende speler',  // APP nextPlayer
@@ -218,7 +218,7 @@
       wordBody: 'Krąż wokół niego, nigdy go nie wypowiadając. Impostor słucha.',  // APP wordBody
       placeBody: 'Opisz to, nie zdradzając, o co chodzi. Impostor słucha.',  // APP locationBody
       impTitle: 'Jesteś IMPOSTOREM',  // APP imposterTitle
-      impBodyWord: 'Wszyscy inni je znają. Wtop się w tło i nie daj się złapać.',  // APP imposterBodyWord
+      impBodyWord: 'Wszyscy inni znają słowo. Wtop się w tło i nie daj się złapać.',  // APP imposterBodyWord
       impBodyPlace: 'Wszyscy inni wiedzą, gdzie są. Wtop się w tło i nie daj się złapać.',  // APP imposterBody
       hintTitle: 'Twoja podpowiedź',  // APP hintTitle
       next: 'Podaj telefon następnemu graczowi',  // APP nextPlayer
@@ -241,7 +241,7 @@
       wordBody: 'Popiš ho, ale nikdy ho nevyslov. Podvodník poslouchá.',  // APP wordBody
       placeBody: 'Popiš to, ale neprozraď to. Podvodník poslouchá.',  // APP locationBody
       impTitle: 'Jsi PODVODNÍK',  // APP imposterTitle
-      impBodyWord: 'Všichni ostatní to znají. Splyň s davem a nenech se chytit.',  // APP imposterBodyWord
+      impBodyWord: 'Všichni ostatní to slovo znají. Splyň s davem a nenech se chytit.',  // APP imposterBodyWord
       impBodyPlace: 'Všichni ostatní vědí, kde jsou. Splyň s davem a nenech se chytit.',  // APP imposterBody
       hintTitle: 'Tvoje nápověda',  // APP hintTitle
       next: 'Pošli dalšímu hráči',  // APP nextPlayer
