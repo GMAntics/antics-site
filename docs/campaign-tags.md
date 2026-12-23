@@ -108,7 +108,9 @@ left on a content page.
 | `site-home-hero` | `/` | the two hero store buttons |
 | `site-home-blag` | `/` | the Blag game tile (27 Nov 2026; Blag has no page of its own yet) |
 | `site-about` | `/about/` | the two store buttons |
-| `site-party-games` | `/party-games/` | the two store buttons |
+| `site-party-games` | `/party-games/` | the "Get Antics free" button (two store buttons until 23 Dec 2026) |
+| `site-party-games-blag` | `/party-games/` | "in the Antics app" in the Blag section |
+| `site-nye-blag` | `/new-years-eve-party-games/` | "starts the room in the Antics app" |
 | `site-party-games-footer` | `/party-games/` | footer "Get the app" |
 | `site-friends-games` | `/games-to-play-with-friends/` | the two store buttons |
 | `site-friends-games-footer` | `/games-to-play-with-friends/` | footer "Get the app" |
@@ -156,6 +158,9 @@ left on a content page.
 | `site-imposter-laptop` | `/how-to-play-imposter/` | the "On a laptop?" line |
 | `site-imposter-play` | `/imposter-game/` | the wall's "Get Antics free" button (after every third round); a `?c=` on the page URL replaces it, as on `/play/` |
 | `site-imposter-play-qr` | `/imposter-game/` | the wall's QR, shown on wide screens only (`/qr-imposter-play.png`) |
+| `site-imposter-result` | `/imposter-game/` | the note under "Change settings" on the result screen |
+| `site-imposter-faq` | `/imposter-game/` | the FAQ link |
+| `site-imposter-end` | `/imposter-game/` | the closing block's button |
 | `site-imposter-play-bar` | `/imposter-game/` | the phone install bar |
 | `site-imposter-rooms` | `/imposter-online-with-friends/` | the two store buttons in the closing box (added 7 Nov 2026, SEO batch 4) |
 | `site-imposter-rooms-laptop` | `/imposter-online-with-friends/` | the "On a laptop?" line |
