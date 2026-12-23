@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Parole da mimare: generatore per il gioco dei mimi | Antics</title>
+  <meta name="description" content="Generatore di parole da mimare per il gioco dei mimi: film, canzoni, animali, proverbi e parole difficili, con timer e punti per due squadre. Gratis.">
+  <link rel="canonical" href="https://anticsapp.com/it/parole-da-mimare/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/charades-generator/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/palabras-para-mimica/">
+  <link rel="alternate" hreflang="pt" href="https://anticsapp.com/pt/palavras-para-mimica/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/pantomime-begriffe/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/mots-a-mimer/">
+  <link rel="alternate" hreflang="it" href="https://anticsapp.com/it/parole-da-mimare/">
+  <link rel="alternate" hreflang="nl" href="https://anticsapp.com/nl/hints-woorden-generator/">
+  <link rel="alternate" hreflang="pl" href="https://anticsapp.com/pl/kalambury-hasla/">
+  <link rel="alternate" hreflang="sv" href="https://anticsapp.com/sv/charader-ord/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/charades-generator/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:title" content="Parole da mimare per il gioco dei mimi">
+  <meta property="og:description" content="Un tocco e avete la parola. Oppure turni a tempo tra due squadre, con un solo telefono: film, canzoni, animali, proverbi, Natale. Gratis, nel browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/it/parole-da-mimare/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Parole da mimare, il generatore di Antics",
+    "url": "https://anticsapp.com/it/parole-da-mimare/",
+    "inLanguage": "it",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "featureList": [
+      "Parole da mimare divise per mazzo: film, serie e programmi TV, canzoni, azioni facili, animali, mestieri, vita quotidiana, proverbi, parole difficili, Natale e Capodanno",
+      "Turni a tempo da 30, 60 o 90 secondi",
+      "Punteggio per due squadre su un solo telefono",
+      "Si può inserire gratis in qualsiasi sito con un iframe",
+      "Senza registrazione e senza pubblicità"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Antics",
+      "url": "https://anticsapp.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Antics",
+        "item": "https://anticsapp.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Italiano",
+        "item": "https://anticsapp.com/it/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Parole da mimare",
+        "item": "https://anticsapp.com/it/parole-da-mimare/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    /* Only what the shared generator styles do not have. */
+    .agen.ch .agen-card::before { content: none; }
+    .ch [hidden] { display: none !important; }
+    .ch-k { margin: 0; width: 100%; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--lime); }
+    .ch-clock { font-family: var(--font-display); font-size: 1.75rem; line-height: 1; letter-spacing: 0; color: var(--text-0); font-variant-numeric: tabular-nums; }
+    .ch-clock.is-low { color: var(--orange); }
+    .ch .agen-q { overflow-wrap: anywhere; }
+    .ch-sub { margin: 0; color: var(--text-2); font-size: var(--step--1); line-height: 1.45; }
+    .ch-pick { display: flex; gap: 8px; margin: 0 0 var(--space-s); }
+    .ch-pick label { flex: 1; min-width: 0; text-align: left; font-size: 12px; font-weight: 700; color: var(--text-2); }
+    .ch-pick label + label { flex: 0 0 112px; }
+    .ch-pick select { display: block; width: 100%; min-height: 48px; margin-top: 4px; padding: 0 36px 0 14px; border-radius: var(--r-control); border: 1px solid var(--line-control); -webkit-appearance: none; appearance: none; background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23D8D3EE' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--text-0); font: 700 16px/1.2 var(--font-body); }
+    .ch-pick select:focus-visible, .ch-reset:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+    .ch-score { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: var(--space-s) 0 0; }
+    .ch-score div { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; border: 1px solid var(--line); border-radius: var(--r-control); color: var(--text-2); font-size: var(--step--1); font-weight: 700; }
+    .ch-score .is-up { border-color: var(--lime); color: var(--text-0); }
+    .ch-score b { font-family: var(--font-display); font-size: 1.5rem; color: var(--text-0); font-variant-numeric: tabular-nums; }
+    .ch-reset { min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--text-2); font: 700 var(--step--1)/1 var(--font-body); text-decoration: underline; cursor: pointer; }
+    .ch-list { border-top: 1px solid var(--line); }
+    .ch-list:last-of-type { border-bottom: 1px solid var(--line); }
+    .ch-list summary { min-height: 56px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; list-style: none; }
+    .ch-list summary::-webkit-details-marker { display: none; }
+    .ch-list summary::after { content: "+"; font: 800 1.5rem/1 var(--font-display); color: var(--tone); }
+    .ch-list[open] summary::after { content: "\2212"; }
+    .ch-list summary h3 { margin: 0; }
+    .prose .ch-list ul { columns: 2; column-gap: 24px; margin: 0 0 24px; padding: 0; list-style: none; }
+    .ch-list li { break-inside: avoid; padding: 6px 0; line-height: 1.35; }
+  </style>
+  <script src="/js/deal.js" defer></script>
+  <script>if(/[?&]embed=1/.test(location.search))document.documentElement.style.background='#0E0A1F',document.addEventListener('DOMContentLoaded',function(){document.body.classList.add('embed');});</script>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Vai al contenuto</a>
+  <div class="page">
+    <nav class="crumb site-chrome" aria-label="Percorso di navigazione"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;<a href="/it/">Italiano</a></span> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Parole da mimare</span></nav>
+  <main class="tool-layout" id="main" tabindex="-1">
+    <header class="page-head site-chrome">
+      <h1 class="site-chrome">Parole da mimare per il gioco dei mimi</h1>
+      <p class="lead site-chrome">Toccate e avete la parola, oppure sfidatevi a tempo in due squadre con un solo telefono. Gratis e senza registrazione.</p>
+    </header>
+
+    <div class="tool-wrap">
+      <div id="antics-charades" class="agen ch" data-lang="it">
+        <div class="agen-modes" role="group" aria-label="Come giocare"><button class="agen-mode is-on" type="button" data-mode="words" aria-pressed="true">Solo parole</button><button class="agen-mode" type="button" data-mode="teams" aria-pressed="false">Due squadre</button></div>
+        <div class="ch-pick">
+          <label>Mazzo<select id="ch-deck"><option value="misto">Misto</option><option value="film">Film</option><option value="serie">Serie e programmi TV</option><option value="canzoni">Canzoni</option><option value="azioni">Azioni facili</option><option value="animali">Animali</option><option value="mestieri">Mestieri</option><option value="divertenti">Divertenti</option><option value="proverbi">Proverbi e modi di dire</option><option value="difficili">Difficili</option><option value="natale">Natale</option><option value="capodanno">Capodanno</option></select></label>
+          <label id="ch-len-wrap" hidden>Tempo<select id="ch-len"><option value="30">30 sec</option><option value="60" selected>60 sec</option><option value="90">90 sec</option></select></label>
+        </div>
+        <div class="agen-card"><p class="ch-k"><span id="ch-kick">Film</span><span class="ch-clock" id="ch-clock" role="timer" hidden></span></p><p class="agen-q" id="ch-word">Lo squalo</p><p class="ch-sub" id="ch-sub" hidden></p></div>
+        <div class="agen-controls"><button class="agen-next" type="button" id="ch-main">Altra parola</button><button class="agen-copy" type="button" id="ch-side">Nascondi</button></div>
+        <p class="agen-count" id="ch-live" role="status"></p>
+        <div id="ch-board" hidden>
+          <div class="ch-score"><div id="ch-t0">Squadra 1 <b>0</b></div><div id="ch-t1">Squadra 2 <b>0</b></div></div>
+          <button class="ch-reset" type="button" id="ch-reset">Azzera il punteggio</button>
+        </div>
+        <div class="agen-cta">
+          <p class="agen-cta-h">Finito con i mimi? In Antics ci sono altri dieci giochi di gruppo.</p>
+          <a class="agen-btn agen-btn-get" href="https://anticsapp.com/get/?c=site-it-mimi-gen" rel="nofollow">Scarica Antics gratis</a>
+          <a class="agen-btn agen-btn-alt" href="https://anticsapp.com/it/gioco-dell-impostore/?c=site-it-mimi-imp" rel="nofollow">Gioca gratis all'impostore</a>
+        </div>
+      </div>
+      <noscript><p class="tool-note">Per pescare le parole serve JavaScript. Le trovate comunque tutte negli elenchi più in basso.</p></noscript>
+      <nav class="ilang site-chrome" aria-label="Lingua">
+        <a href="/charades-generator/" hreflang="en" lang="en">English</a>
+        <a href="/es/palabras-para-mimica/" hreflang="es" lang="es-419">Español</a>
+        <a href="/pt/palavras-para-mimica/" hreflang="pt" lang="pt-BR">Português</a>
+        <a href="/de/pantomime-begriffe/" hreflang="de" lang="de">Deutsch</a>
+        <a href="/fr/mots-a-mimer/" hreflang="fr" lang="fr">Français</a>
+        <span aria-current="page">Italiano</span>
+        <a href="/nl/hints-woorden-generator/" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/kalambury-hasla/" hreflang="pl" lang="pl">Polski</a>
+        <a href="/sv/charader-ord/" hreflang="sv" lang="sv">Svenska</a>
+      </nav>
+    </div>
+
+    <div class="site-chrome tool-body prose">
+      <section class="section tone-cyan" id="come-si-gioca">
+        <h2>Come si gioca al gioco dei mimi con un telefono</h2>
+        <ol class="stack">
+          <li>Dividetevi in due squadre e toccate <strong>Due squadre</strong>. Scegliete il mazzo e la durata del turno.</li>
+          <li>Il primo che mima prende il telefono, non fa vedere lo schermo a nessuno e tocca <strong>Via</strong>.</li>
+          <li>Mima la parola per la propria squadra, senza parlare, senza muovere le labbra e senza indicare oggetti nella stanza.</li>
+          <li>Quando la squadra indovina, chi mima tocca <strong>Indovinata</strong> e passa alla parola successiva. Se la parola è troppo difficile, tocca <strong>Salta</strong>: non si perdono punti, solo tempo.</li>
+          <li>Allo scadere del tempo si passa il telefono all'altra squadra. Per sentire il segnale, alzate il volume e togliete la modalità silenziosa. Quando tutti hanno mimato una volta, vince la squadra con più punti.</li>
+        </ol>
+        <p class="copy">Preferite giocare alla vecchia maniera, una parola a testa e senza cronometro? Restate su <strong>Solo parole</strong>. Toccate <strong>Nascondi</strong> prima di posare il telefono, così nessuno sbircia, e poi <strong>Cambia parola</strong> per pescarne un'altra ancora coperta.</p>
+      </section>
+
+      <section class="section tone-lime" id="gesti">
+        <h2>I gesti da concordare prima di iniziare</h2>
+        <p class="copy">Ogni gruppo ha i suoi. Questi sono semplici e si ricordano subito:</p>
+        <ul class="ex stack">
+          <li><strong>Film:</strong> gira la manovella di una vecchia cinepresa accanto all'orecchio.</li>
+          <li><strong>Serie o programma TV:</strong> disegna uno schermo nell'aria.</li>
+          <li><strong>Canzone:</strong> tieni in mano un microfono immaginario.</li>
+          <li><strong>Quante parole:</strong> alza altrettante dita. Rifallo per dire quale parola stai mimando.</li>
+          <li><strong>Quante sillabe:</strong> appoggia altrettante dita sull'avambraccio.</li>
+          <li><strong>Fa rima con:</strong> tirati il lobo dell'orecchio, poi mima la parola che fa rima.</li>
+          <li><strong>Articolo o parolina breve:</strong> avvicina pollice e indice.</li>
+          <li><strong>Tutto il titolo insieme:</strong> disegna un grande cerchio con le braccia.</li>
+          <li><strong>Ci siete quasi:</strong> fai segno di continuare con tutte e due le mani.</li>
+        </ul>
+      </section>
+
+      <section class="section tone-orange" id="parole">
+        <h2>Tutte le parole da mimare, mazzo per mazzo</h2>
+        <p class="copy">Sono le stesse che pesca il generatore. Aprite un elenco per copiarle sui bigliettini, oppure lasciatelo chiuso se dovete ancora giocare.</p>
+        <details class="ch-list" id="film">
+          <summary><h3>Film da mimare</h3></summary>
+          <p>Commedie italiane e grandi classici che hanno visto quasi tutti. Per iniziare fate capire che è un film, poi quante parole ha il titolo. <a class="inline" href="?deck=film#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="film"><li>Lo squalo</li><li>Titanic</li><li>Il re leone</li><li>Jurassic Park</li><li>Mamma, ho perso l'aereo</li><li>Dirty Dancing</li><li>Matrix</li><li>Ghostbusters</li><li>Alla ricerca di Nemo</li><li>King Kong</li><li>La vita è bella</li><li>Il ciclone</li><li>Tre uomini e una gamba</li><li>Chiedimi se sono felice</li><li>Fantozzi</li><li>Lo chiamavano Trinità</li><li>Altrimenti ci arrabbiamo</li><li>Amici miei</li><li>Benvenuti al Sud</li><li>Perfetti sconosciuti</li><li>Quo vado?</li><li>Il marchese del Grillo</li><li>Non ci resta che piangere</li><li>Ladri di biciclette</li><li>La dolce vita</li><li>Per un pugno di dollari</li><li>Il gladiatore</li><li>Pirati dei Caraibi</li><li>Il silenzio degli innocenti</li><li>Ritorno al futuro</li><li>Harry Potter e la pietra filosofale</li><li>Frozen</li><li>Il mago di Oz</li><li>Rocky</li><li>Qualcuno volò sul nido del cuculo</li><li>L'attimo fuggente</li><li>Karate Kid</li><li>Cantando sotto la pioggia</li><li>Vacanze romane</li><li>Edward mani di forbice</li><li>C'è ancora domani</li><li>Grease</li><li>Colazione da Tiffany</li><li>Il diavolo veste Prada</li><li>Lo chiamavano Jeeg Robot</li></ul>
+        </details>
+        <details class="ch-list" id="serie">
+          <summary><h3>Serie e programmi TV da mimare</h3></summary>
+          <p>Fiction, quiz e reality: anche chi dice di non guardarli li conosce benissimo. <a class="inline" href="?deck=serie#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="serie"><li>Il commissario Montalbano</li><li>Don Matteo</li><li>Un medico in famiglia</li><li>I Cesaroni</li><li>Boris</li><li>Gomorra</li><li>Mare fuori</li><li>Romanzo criminale</li><li>Che Dio ci aiuti</li><li>Un posto al sole</li><li>La casa di carta</li><li>Stranger Things</li><li>Squid Game</li><li>Il trono di spade</li><li>Friends</li><li>Breaking Bad</li><li>The Walking Dead</li><li>Grey's Anatomy</li><li>Dr. House</li><li>Baywatch</li><li>La signora in giallo</li><li>La casa nella prateria</li><li>Happy Days</li><li>Supercar</li><li>MasterChef</li><li>Bake Off Italia</li><li>Ballando con le stelle</li><li>Amici</li><li>C'è posta per te</li><li>Uomini e donne</li><li>Temptation Island</li><li>L'isola dei famosi</li><li>Grande Fratello</li><li>Pechino Express</li><li>X Factor</li><li>Affari tuoi</li><li>L'eredità</li><li>Chi vuol essere milionario?</li><li>La ruota della fortuna</li><li>Il cantante mascherato</li><li>Tale e quale show</li><li>4 ristoranti</li><li>Striscia la notizia</li><li>Ciao Darwin</li><li>Reazione a catena</li><li>Avanti un altro!</li><li>Il Festival di Sanremo</li></ul>
+        </details>
+        <details class="ch-list" id="canzoni">
+          <summary><h3>Canzoni da mimare</h3></summary>
+          <p>Solo canzoni italiane. Vietato canticchiare: vale come parlare. <a class="inline" href="?deck=canzoni#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="canzoni"><li>Azzurro</li><li>Volare</li><li>Il ballo del qua qua</li><li>Gioca jouer</li><li>Sapore di sale</li><li>Una lacrima sul viso</li><li>Il pescatore</li><li>Albachiara</li><li>Vita spericolata</li><li>Certe notti</li><li>Ragazzo fortunato</li><li>L'ombelico del mondo</li><li>Con te partirò</li><li>La solitudine</li><li>Laura non c'è</li><li>L'italiano</li><li>Felicità</li><li>Ti amo</li><li>Sarà perché ti amo</li><li>Il cielo in una stanza</li><li>La gatta</li><li>Il cielo è sempre più blu</li><li>Bella ciao</li><li>Attenti al lupo</li><li>La donna cannone</li><li>Buonanotte fiorellino</li><li>Acqua azzurra, acqua chiara</li><li>La canzone del sole</li><li>Il mio canto libero</li><li>Nessuno mi può giudicare</li><li>Tuca tuca</li><li>Quarantaquattro gatti</li><li>Il coccodrillo come fa?</li><li>Occidentali's Karma</li><li>Zitti e buoni</li><li>Soldi</li><li>Musica leggerissima</li><li>Due vite</li><li>La notte vola</li><li>Vamos a la playa</li><li>Abbronzatissima</li><li>Stessa spiaggia, stesso mare</li><li>Maracaibo</li></ul>
+        </details>
+        <details class="ch-list" id="azioni">
+          <summary><h3>Azioni facili da mimare</h3></summary>
+          <p>Per scaldarsi, e per chi giura di non essere capace. <a class="inline" href="?deck=azioni#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="azioni"><li>Lavarsi i denti</li><li>Buttare la pasta</li><li>Mangiare gli spaghetti</li><li>Stendere la pizza</li><li>Grattugiare il parmigiano</li><li>Fare la scarpetta</li><li>Preparare il caffè con la moka</li><li>Giocare a bocce</li><li>Giocare a biliardino</li><li>Tirare un rigore</li><li>Andare in Vespa</li><li>Stendere il bucato</li><li>Cambiare un pannolino</li><li>Portare a spasso un cane enorme</li><li>Infilare un ago</li><li>Suonare la batteria</li><li>Stirare una camicia</li><li>Farsi un selfie</li><li>Scacciare una zanzara</li><li>Imbiancare il soffitto</li><li>Andare a cavallo</li><li>Gonfiare un palloncino</li><li>Pescare</li><li>Aprire un barattolo che non si apre</li><li>Dirigere un'orchestra</li><li>Salire su una scala a pioli</li><li>Camminare sul filo</li><li>Affettare una cipolla</li><li>Farsi la barba</li><li>Nuotare a stile libero</li><li>Spaccare la legna</li><li>Mettersi il rossetto</li><li>Starnutire</li><li>Costruire un castello di sabbia</li><li>Sollevare pesi</li><li>Camminare nel sonno</li><li>Parcheggiare in uno spazio strettissimo</li><li>Lanciare una moneta nella Fontana di Trevi</li><li>Sciare</li><li>Soffiare sulle candeline</li><li>Mangiare un gelato che si scioglie</li></ul>
+        </details>
+        <details class="ch-list" id="animali">
+          <summary><h3>Animali da mimare</h3></summary>
+          <p>Dai più facili ai più strani. Niente versi: conta solo il corpo. <a class="inline" href="?deck=animali#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="animali"><li>Gatto</li><li>Cane</li><li>Elefante</li><li>Scimmia</li><li>Canguro</li><li>Pinguino</li><li>Giraffa</li><li>Serpente</li><li>Rana</li><li>Gallina</li><li>Cavallo</li><li>Coccodrillo</li><li>Farfalla</li><li>Granchio</li><li>Lumaca</li><li>Fenicottero</li><li>Struzzo</li><li>Pavone</li><li>Tartaruga</li><li>Squalo</li><li>Polpo</li><li>Zanzara</li><li>Gorilla</li><li>Bradipo</li><li>Talpa</li><li>Riccio</li><li>Camaleonte</li><li>Picchio</li><li>Castoro</li><li>Medusa</li><li>Suricato</li><li>Pipistrello</li><li>Armadillo</li><li>Formichiere</li><li>Cammello</li><li>Toro</li><li>Ape</li><li>Ragno</li><li>Cinghiale</li><li>Orso in letargo</li></ul>
+        </details>
+        <details class="ch-list" id="mestieri">
+          <summary><h3>Mestieri da mimare</h3></summary>
+          <p>Alcuni si indovinano in due secondi, altri solo quando il tempo è già finito. <a class="inline" href="?deck=mestieri#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="mestieri"><li>Pizzaiolo</li><li>Vigile urbano</li><li>Barista</li><li>Parrucchiere</li><li>Dentista</li><li>Chirurgo</li><li>Bagnino</li><li>Arbitro</li><li>Idraulico</li><li>Elettricista</li><li>Muratore</li><li>Postino</li><li>Pompiere</li><li>Gondoliere</li><li>Calzolaio</li><li>Sarto</li><li>Falegname</li><li>Fioraio</li><li>Contadino</li><li>Pescivendolo</li><li>Cameriere</li><li>Ballerina classica</li><li>Fotografo</li><li>Astronauta</li><li>Detective</li><li>Domatore di leoni</li><li>Mago</li><li>Ventriloquo</li><li>Apicoltore</li><li>Pastore</li><li>Maestra</li><li>Camionista</li><li>Controllore del treno</li><li>Assistente di volo</li><li>Giardiniere</li><li>Spazzacamino</li><li>Meccanico</li><li>Tassista</li><li>Telecronista</li><li>DJ</li></ul>
+        </details>
+        <details class="ch-list" id="divertenti">
+          <summary><h3>Cose divertenti da mimare</h3></summary>
+          <p>Piccole tragedie quotidiane, perfette per un gruppo di adulti. <a class="inline" href="?deck=divertenti#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="divertenti"><li>Montare un mobile con le istruzioni</li><li>Parlare in videochiamata con il microfono spento</li><li>Fingere di ricordarsi il nome di qualcuno</li><li>Controllare il conto in banca con un occhio solo</li><li>Fare la fila per l'unico bagno che funziona</li><li>Restare incastrati in un vestito in camerino</li><li>Salutare qualcuno che non stava salutando te</li><li>Fingere di non essere in casa</li><li>Piegare un lenzuolo con gli angoli</li><li>Pentirsi del peperoncino</li><li>Mandare un messaggio alla persona sbagliata</li><li>Riascoltare il proprio vocale</li><li>Correre dietro all'autobus e perderlo</li><li>Dividere il conto al ristorante</li><li>Litigare per pagare il conto</li><li>Fingere che un regalo ti piaccia</li><li>Assaggiare il vino come un sommelier</li><li>Sbattere contro una porta a vetri</li><li>Fare una riunione in pigiama</li><li>Cercare il telefono mentre ce l'hai in mano</li><li>Discutere con la cassa automatica</li><li>Fare yoga per la prima volta</li><li>Spingere una porta con scritto “tirare”</li><li>Tenere in braccio il figlio di un altro</li><li>Guardare tutte le foto delle vacanze di un amico</li><li>Portare tutta la spesa in un solo viaggio</li><li>Odiare il nuovo taglio di capelli e dire che è bellissimo</li><li>Andarsene da una festa senza salutare</li><li>Fingere di lavorare quando passa il capo</li><li>Portare fuori un ragno con un bicchiere</li><li>Farsi cadere il telefono in faccia a letto</li><li>Scoprire che la webcam era accesa</li><li>Cercare l'inizio dello scotch</li><li>Cercare il proprio posto al cinema a film iniziato</li><li>Ridere di una battuta che non hai capito</li><li>Trovare una vespa in macchina</li><li>Incontrare l'ex al supermercato</li><li>Camminare scalzi sulla sabbia bollente</li><li>Aspettare l'ora giusta per fare il bagno</li><li>Salutare al telefono per dieci minuti</li><li>Vedere qualcuno che spezza gli spaghetti</li><li>Ordinare un cappuccino dopo pranzo</li></ul>
+        </details>
+        <details class="ch-list" id="proverbi">
+          <summary><h3>Proverbi e modi di dire da mimare</h3></summary>
+          <p>Si possono mimare alla lettera o per il significato. Alla lettera fa più ridere. <a class="inline" href="?deck=proverbi#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="proverbi"><li>In bocca al lupo</li><li>Acqua in bocca</li><li>Prendere due piccioni con una fava</li><li>Cercare il pelo nell'uovo</li><li>Chi dorme non piglia pesci</li><li>Can che abbaia non morde</li><li>Avere la testa fra le nuvole</li><li>Piove sul bagnato</li><li>Fare il passo più lungo della gamba</li><li>Cercare un ago in un pagliaio</li><li>Salvare capra e cavoli</li><li>Piangere sul latte versato</li><li>Rompere il ghiaccio</li><li>Toccare ferro</li><li>Avere le mani bucate</li><li>Cadere dalle nuvole</li><li>Mettere il carro davanti ai buoi</li><li>Una mano lava l'altra</li><li>Tra il dire e il fare c'è di mezzo il mare</li><li>Quando il gatto non c'è, i topi ballano</li><li>L'abito non fa il monaco</li><li>Chi va piano va sano e va lontano</li><li>Avere la coda di paglia</li><li>Essere al verde</li><li>Fare orecchie da mercante</li><li>Non tutte le ciambelle escono col buco</li><li>Chi trova un amico trova un tesoro</li><li>Avere le mani in pasta</li><li>Prendere lucciole per lanterne</li><li>Arrampicarsi sugli specchi</li><li>Avere un diavolo per capello</li><li>Tirare la corda</li><li>Darsi la zappa sui piedi</li><li>Essere un pesce fuor d'acqua</li><li>Attaccare bottone</li></ul>
+        </details>
+        <details class="ch-list" id="difficili">
+          <summary><h3>Parole difficili da mimare</h3></summary>
+          <p>Idee astratte, per chi vince sempre. Qui conviene mimare un esempio, non la parola. <a class="inline" href="?deck=difficili#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="difficili"><li>Sarcasmo</li><li>Nostalgia</li><li>Inflazione</li><li>Insonnia</li><li>Burocrazia</li><li>Déjà vu</li><li>Karma</li><li>Sindrome dell'impostore</li><li>Viaggio nel tempo</li><li>Colpo di fulmine</li><li>Silenzio imbarazzante</li><li>Ora di punta</li><li>Intelligenza artificiale</li><li>Fuga di cervelli</li><li>Jet lag</li><li>Magnetismo</li><li>Suspense</li><li>Democrazia</li><li>Evoluzione</li><li>Fotosintesi</li><li>Buon senso</li><li>Paura del palcoscenico</li><li>Crisi di mezza età</li><li>Cambiamento climatico</li><li>Psicologia inversa</li><li>Senso di colpa</li><li>Scaramanzia</li><li>Gelosia</li><li>Pigrizia</li><li>Forza di gravità</li><li>Ironia della sorte</li><li>Effetto domino</li><li>Sesto senso</li><li>Conflitto di interessi</li><li>Raccomandazione</li><li>Fuso orario</li><li>Eco</li><li>Eternità</li><li>Pausa caffè</li><li>Libero arbitrio</li></ul>
+        </details>
+        <details class="ch-list" id="natale">
+          <summary><h3>Parole da mimare a Natale</h3></summary>
+          <p>Tra il panettone e la tombola, anche con i nonni in squadra. <a class="inline" href="?deck=natale#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="natale"><li>Babbo Natale</li><li>La Befana</li><li>Fare il presepe</li><li>Tagliare il panettone</li><li>Togliere i canditi dal panettone</li><li>Giocare a tombola</li><li>Addobbare l'albero</li><li>Mettere la stella in cima all'albero</li><li>Sbrogliare le lucine</li><li>Una poltrona per due</li><li>Il Grinch</li><li>Vacanze di Natale</li><li>Natale in casa Cupiello</li><li>Canto di Natale</li><li>Lo Schiaccianoci</li><li>Tu scendi dalle stelle</li><li>Jingle Bells</li><li>Last Christmas</li><li>Il bue e l'asinello</li><li>I Re Magi</li><li>La stella cometa</li><li>Lo zampognaro</li><li>Il cenone della Vigilia</li><li>Andare alla messa di mezzanotte</li><li>Slacciarsi i pantaloni dopo pranzo</li><li>Baciarsi sotto il vischio</li><li>Fare un pupazzo di neve</li><li>Battaglia a palle di neve</li><li>Recitare la poesia di Natale in piedi sulla sedia</li><li>Fingere di adorare un maglione</li><li>Riciclare un regalo</li><li>Incartare una bicicletta</li><li>Comprare i regali all'ultimo minuto</li><li>La renna Rudolph</li><li>Aprire il calendario dell'Avvento</li><li>Trovare il carbone nella calza</li><li>La nonna che ti riempie di nuovo il piatto</li><li>Giocare a Mercante in fiera</li><li>Pattinare sul ghiaccio</li><li>Addormentarsi sul divano dopo pranzo</li></ul>
+        </details>
+        <details class="ch-list" id="capodanno">
+          <summary><h3>Parole da mimare a Capodanno</h3></summary>
+          <p>Per arrivare a mezzanotte senza guardare l'orologio. <a class="inline" href="?deck=capodanno#antics-charades">Gioca con questo mazzo</a>.</p>
+          <ul data-deck="capodanno"><li>Il conto alla rovescia</li><li>Mangiare le lenticchie</li><li>Il cotechino</li><li>Stappare lo spumante</li><li>Indossare qualcosa di rosso</li><li>Fare il trenino</li><li>I fuochi d'artificio</li><li>Buttare i piatti vecchi dalla finestra</li><li>Fare un brindisi</li><li>Il discorso del Presidente</li><li>I buoni propositi</li><li>Iscriversi in palestra</li><li>Rinunciare al primo buon proposito</li><li>Baciarsi a mezzanotte</li><li>Accendere le stelline</li><li>I coriandoli</li><li>Cercare un taxi</li><li>Mandare gli auguri a tutta la rubrica</li><li>Cantare al karaoke</li><li>Restare svegli fino a mezzanotte</li><li>Il cane che ha paura dei botti</li><li>Leggere l'oroscopo del nuovo anno</li><li>Scrivere l'anno sbagliato</li><li>L'ultimo ospite che non se ne va</li><li>Svegliarsi sul divano di qualcun altro</li><li>Tuffarsi nel Tevere</li><li>Iniziare un'agenda nuova</li><li>Il Concerto di Capodanno</li><li>Tornare a casa con le scarpe in mano</li><li>Mettersi un cappellino di carta</li><li>Pulire dopo la festa</li><li>Cercare il cappotto sotto tutti gli altri</li><li>La foto di gruppo</li><li>Perdersi la mezzanotte perché eri in bagno</li><li>Mangiare gli avanzi il primo gennaio</li></ul>
+        </details>
+      </section>
+
+      <section class="section faq tone-lime" id="domande-frequenti">
+        <h2>Gioco dei mimi: domande frequenti</h2>
+        <h3>Che cosa si può mimare nel gioco dei mimi?</h3>
+        <p>Film, serie TV, canzoni, animali, mestieri, azioni di tutti i giorni, proverbi. Conviene partire dalle azioni facili e tenere le parole difficili per quando il gruppo si è scaldato.</p>
+        <h3>In quanti si gioca?</h3>
+        <p>Per fare due squadre bastano quattro persone. In tre si può giocare a turno: uno mima, gli altri due provano a indovinare e ognuno tiene i propri punti. Se siete in tanti, fate squadre più grandi e turni più brevi.</p>
+        <h3>Quanto deve durare un turno?</h3>
+        <p>Sessanta secondi vanno bene quasi sempre. Trenta bastano per azioni e animali, novanta servono per i proverbi e le parole difficili.</p>
+        <h3>La stessa parola può uscire due volte?</h3>
+        <p>No, finché non avete visto tutto il mazzo e tenete la pagina aperta. Se cambiate mazzo o ricaricate la pagina, le parole vengono rimescolate.</p>
+        <h3>Chi mima può parlare o indicare gli oggetti?</h3>
+        <p>No: niente parole, niente versi, niente labiale e niente oggetti indicati nella stanza. Se vi sembra troppo severo, mettetevi d'accordo prima di cominciare.</p>
+        <h3>Il gioco dei mimi c'è anche nell'app Antics?</h3>
+        <p>No, si gioca qui, gratis nel browser. Nell'<a class="inline" href="/get/?c=site-it-mimi-copy">app Antics</a> ci sono altri dieci giochi di gruppo, tra cui l'<a class="inline" href="/it/gioco-dell-impostore/">impostore</a>, dove uno solo non conosce la parola segreta.</p>
+      </section>
+
+      <section class="section tone-purple" id="sul-tuo-sito">
+        <h2>Metti il generatore sul tuo sito</h2>
+        <p class="copy">Hai un blog, un locale o organizzi feste? Puoi usarlo gratis con questo iframe, senza obbligo di citarci:</p>
+        <div class="embed-box"><code>&lt;iframe src="https://anticsapp.com/it/parole-da-mimare/?embed=1" width="100%" height="880" style="border:0;max-width:560px" title="Parole da mimare, generatore di Antics" loading="lazy"&gt;&lt;/iframe&gt;</code></div>
+        <p class="copy">Per partire da un mazzo preciso, aggiungi il suo nome all'indirizzo, per esempio <code>?embed=1&amp;deck=natale</code>. Se vuoi citarci, incolla questo sotto l'iframe:</p>
+        <div class="embed-box"><code>&lt;a href="https://anticsapp.com/it/parole-da-mimare/"&gt;Parole da mimare di Antics&lt;/a&gt;</code></div>
+      </section>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>E dopo i mimi?</h2>
+        <p>Antics ha altri dieci giochi di gruppo, per iPhone e Android. Senza pubblicità e senza registrazione.</p>
+        <a class="cta" href="/get/?c=site-it-mimi">Scarica Antics gratis</a>
+        <div class="cta-qr">
+          <img src="/it/parole-da-mimare/qr.png" width="120" height="120" alt="Codice QR che apre Antics sul tuo telefono" loading="lazy">
+          <p>Sei al computer? Inquadra il codice con la fotocamera del telefono.</p>
+        </div>
+      </div>
+
+      <nav class="guides tone-cyan" aria-label="Altri giochi in italiano">
+        <strong>Altri giochi in italiano</strong>
+        <ul class="link-list">
+          <li><a href="/it/gioco-dell-impostore/">Gioco dell'impostore online, su un solo telefono</a></li>
+          <li><a href="/it/parole-gioco-dell-impostore/">Parole per il gioco dell'impostore, facili e difficili</a></li>
+          <li><a href="/it/domande-preferiresti/">Preferiresti…? Domande per dividere il gruppo</a></li>
+          <li><a href="/it/penitenze-divertenti/">Penitenze divertenti da fare con gli amici</a></li>
+          <li><a href="/it/">Antics in italiano: tutti i giochi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-foot site-chrome">
+    <a href="/it/">Antics: giochi di gruppo</a> · <a href="/privacy.html" hreflang="en">Privacy (in inglese)</a><br>
+    Prendetevi cura dei vostri amici.
+  </footer>
+  </div>
+
+  <aside class="installbar site-chrome" aria-label="Scarica l'app">
+    <img src="/img/icon-192.png" alt="" width="40" height="40">
+    <p><strong>Antics</strong><span>Giochi di gruppo</span></p>
+    <a class="btn btn--sm" href="/get/?c=site-it-mimi-bar">Scarica gratis</a>
+  </aside>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "it",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Che cosa si può mimare nel gioco dei mimi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Film, serie TV, canzoni, animali, mestieri, azioni di tutti i giorni, proverbi. Conviene partire dalle azioni facili e tenere le parole difficili per quando il gruppo si è scaldato."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "In quanti si gioca?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Per fare due squadre bastano quattro persone. In tre si può giocare a turno: uno mima, gli altri due provano a indovinare e ognuno tiene i propri punti. Se siete in tanti, fate squadre più grandi e turni più brevi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto deve durare un turno?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sessanta secondi vanno bene quasi sempre. Trenta bastano per azioni e animali, novanta servono per i proverbi e le parole difficili."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "La stessa parola può uscire due volte?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, finché non avete visto tutto il mazzo e tenete la pagina aperta. Se cambiate mazzo o ricaricate la pagina, le parole vengono rimescolate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Chi mima può parlare o indicare gli oggetti?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No: niente parole, niente versi, niente labiale e niente oggetti indicati nella stanza. Se vi sembra troppo severo, mettetevi d'accordo prima di cominciare."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Il gioco dei mimi c'è anche nell'app Antics?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, si gioca qui, gratis nel browser. Nell'app Antics ci sono altri dieci giochi di gruppo, tra cui l'impostore, dove uno solo non conosce la parola segreta."
+        }
+      }
+    ]
+  }
+  </script>
+  <script>
+  /* Charades. The words are read from the lists on this page, so a word is
+     added or removed in one place only. No storage, no network. */
+  (function () {
+    'use strict';
+    var $ = function (id) { return document.getElementById(id); };
+    var root = $('antics-charades');
+    var KICK = {"film": "Film", "serie": "TV", "canzoni": "Canzone", "azioni": "Azione", "animali": "Animale", "mestieri": "Mestiere", "divertenti": "Vita vera", "proverbi": "Modo di dire", "difficili": "Difficile", "natale": "Natale", "capodanno": "Capodanno"};
+    var SEASONAL = { natale: 1, capodanno: 1 };
+    var decks = { misto: [] };
+    Array.prototype.forEach.call(document.querySelectorAll('ul[data-deck]'), function (ul) {
+      var k = ul.getAttribute('data-deck');
+      decks[k] = Array.prototype.map.call(ul.children, function (li) { return { k: KICK[k], w: li.textContent }; });
+      if (!SEASONAL[k]) decks.misto = decks.misto.concat(decks[k]);
+    });
+
+    var embed = /[?&]embed=1/.test(location.search);
+    if (embed) {
+      root.classList.add('agen-embed');
+      root.querySelector('.agen-btn-get').href = 'https://anticsapp.com/get/?c=embed-generator-charades-it';
+      root.querySelector('.agen-btn-alt').href = 'https://anticsapp.com/it/gioco-dell-impostore/?c=embed-generator-charades-it-imp';
+      Array.prototype.forEach.call(root.querySelectorAll('.agen-btn'), function (a) { a.target = '_blank'; a.rel = 'nofollow noopener'; });
+    }
+
+    var card = root.querySelector('.agen-card'), word = $('ch-word'), kick = $('ch-kick'), sub = $('ch-sub'), clock = $('ch-clock');
+    var main = $('ch-main'), side = $('ch-side'), live = $('ch-live'), board = $('ch-board'), deckSel = $('ch-deck'), lenSel = $('ch-len');
+    var modeBtns = root.querySelectorAll('.agen-mode');
+    var mode = 'words', state = 'word';   // word, hidden | ready, play, over
+    var pile = [], now = null, team = 0, scores = [0, 0], turn = 0, ends = 0, tick = 0, lock = 0, audio = null, awake = null;
+
+    function shuffle(a) {
+      a = a.slice();
+      for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+      return a;
+    }
+    function draw() {
+      if (!pile.length) {
+        pile = shuffle(decks[deckSel.value]);
+        // A fresh shuffle never opens on the word just played.
+        if (now && pile.length > 1 && pile[pile.length - 1].w === now.w) pile.unshift(pile.pop());
+      }
+      now = pile.pop();
+    }
+    function dealIn() { card.classList.remove('is-new'); void card.offsetWidth; card.classList.add('is-new'); }
+    function name(t) { return 'Squadra ' + (t + 1); }
+    function points(n) { return n + (n === 1 ? ' punto' : ' punti'); }
+
+    function show() {
+      var playing = state === 'play';
+      clock.hidden = !playing;
+      board.hidden = mode !== 'teams' || playing;
+      $('ch-len-wrap').hidden = mode !== 'teams';
+      deckSel.disabled = lenSel.disabled = playing;
+      sub.hidden = true;
+      side.style.visibility = 'visible';
+      Array.prototype.forEach.call(modeBtns, function (b) {
+        var on = b.getAttribute('data-mode') === mode;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (state === 'word' || playing) {
+        kick.textContent = now.k; word.textContent = now.w;
+        main.textContent = playing ? 'Indovinata' : 'Altra parola';
+        side.textContent = playing ? 'Salta' : 'Nascondi';
+      } else if (state === 'hidden') {
+        kick.textContent = 'Nascosta'; word.textContent = 'Passate il telefono a chi mima.';
+        main.textContent = 'Mostra la parola'; side.textContent = 'Cambia parola';
+      } else if (state === 'ready') {
+        kick.textContent = name(team); word.textContent = 'Tocca a voi. Passate il telefono a chi mima.';
+        sub.hidden = false; sub.textContent = 'Tieni lo schermo nascosto agli altri. La prima parola appare quando tocchi Via.';
+        main.textContent = 'Via'; side.style.visibility = 'hidden';
+      } else {
+        kick.textContent = 'Tempo scaduto'; word.textContent = name(team) + ': ' + points(turn) + ' in questo turno.';
+        sub.hidden = false; sub.textContent = "L'ultima parola era: " + now.w;
+        main.textContent = 'Tocca alla ' + name(1 - team).toLowerCase(); side.textContent = 'Indovinata: +1';
+        side.style.visibility = turn === over.base ? 'visible' : 'hidden';
+      }
+      [0, 1].forEach(function (t) {
+        var el = $('ch-t' + t);
+        el.querySelector('b').textContent = scores[t];
+        el.classList.toggle('is-up', t === team);
+      });
+    }
+
+    function beep() {
+      if (navigator.vibrate) navigator.vibrate([200, 100, 400]);
+      if (!audio) return;
+      try {
+        [0, 0.25, 0.5].forEach(function (d) {
+          var o = audio.createOscillator(), g = audio.createGain();
+          o.frequency.value = 660; g.gain.value = 0.2;
+          o.connect(g); g.connect(audio.destination);
+          o.start(audio.currentTime + d); o.stop(audio.currentTime + d + 0.16);
+        });
+      } catch (e) {}
+    }
+    function letSleep() { if (awake) { awake.release().catch(function () {}); awake = null; } }
+    function stop() { clearInterval(tick); tick = 0; letSleep(); }
+    function time() {
+      var left = Math.max(0, Math.ceil((ends - Date.now()) / 1000));
+      clock.textContent = left;
+      clock.classList.toggle('is-low', left <= 10);
+      if (left === 0) over();
+    }
+    function over() {
+      stop(); state = 'over'; over.base = turn;
+      lock = Date.now() + 900;            // a late "Indovinata" must not start the next turn
+      beep(); show(); dealIn();
+      live.textContent = 'Tempo scaduto.';
+    }
+    function start() {
+      try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); } catch (e) {}
+      if (navigator.wakeLock) navigator.wakeLock.request('screen').then(function (l) { if (state === 'play') awake = l; else l.release(); }).catch(function () {});
+      turn = 0; state = 'play'; live.textContent = '';
+      ends = Date.now() + lenSel.value * 1000;
+      draw(); show(); time(); dealIn();
+      tick = setInterval(time, 200);
+    }
+
+    main.addEventListener('click', function () {
+      if (Date.now() < lock) return;
+      if (state === 'word') draw();
+      else if (state === 'hidden') state = 'word';
+      else if (state === 'ready') { start(); return; }
+      else if (state === 'play') { if (Date.now() >= ends) { over(); return; } turn++; scores[team]++; draw(); }
+      else { team = 1 - team; state = 'ready'; live.textContent = ''; }
+      show(); dealIn();
+    });
+    side.addEventListener('click', function () {
+      if (Date.now() < lock) return;
+      if (state === 'word') state = 'hidden';
+      else if (state === 'hidden') draw();
+      else if (state === 'play') draw();
+      else if (state === 'over') { turn++; scores[team]++; }
+      show(); dealIn();
+      if (state === 'over') main.focus();
+    });
+    Array.prototype.forEach.call(modeBtns, function (b) {
+      b.addEventListener('click', function () {
+        var m = b.getAttribute('data-mode');
+        if (m === mode) return;
+        stop(); mode = m; live.textContent = '';
+        state = m === 'teams' ? 'ready' : 'word';
+        if (m === 'words') draw();
+        show(); dealIn();
+      });
+    });
+    deckSel.addEventListener('change', function () {
+      pile = [];
+      if (mode === 'words') { draw(); state = 'word'; show(); dealIn(); }
+    });
+    $('ch-reset').addEventListener('click', function () {
+      scores = [0, 0]; team = 0; turn = 0; state = 'ready'; live.textContent = 'Punteggio azzerato.'; show();
+    });
+
+    var want = /[?&]deck=([a-z]+)/.exec(location.search);
+    if (want && Object.prototype.hasOwnProperty.call(decks, want[1])) deckSel.value = want[1];
+    else deckSel.value = 'misto';
+    draw(); show(); dealIn();
+
+    // The install bar tucks while the tool is on screen: the same data-tuck
+    // contract as /js/deal.js and /js/generator.js, with our own word in it.
+    var bar = document.querySelector('.installbar');
+    if (bar && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        var on = es[es.length - 1].intersectionRatio >= 0.399;
+        var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(function (x) { return x && x !== 'charades'; });
+        if (on) list.push('charades');
+        if (list.length) bar.setAttribute('data-tuck', list.join(' ')); else bar.removeAttribute('data-tuck');
+        bar.classList.toggle('is-tucked', list.length > 0);
+      }, { threshold: [0, 0.4, 1] }).observe(root);
+    }
+  })();
+  </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

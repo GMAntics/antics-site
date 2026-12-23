@@ -67,6 +67,7 @@ export default {
           <li><a href="/pt/perguntas-verdade-ou-desafio/">Verdade ou desafio: perguntas e desafios</a></li>
           <li><a href="/pt/perguntas-o-que-voce-prefere/">O que você prefere? Perguntas para dividir o grupo</a></li>
           <li><a href="/pt/perguntas-quem-e-mais-provavel/">Quem é mais provável? Perguntas para apontar o dedo</a></li>
+          <li><a href="/pt/palavras-para-mimica/">Palavras para mímica: sorteio, cronômetro e placar</a></li>
           <li><a href="/pt/">Antics em português: todos os jogos</a></li>
         </ul>
       </nav>`,

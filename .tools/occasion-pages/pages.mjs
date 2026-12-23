@@ -18,7 +18,7 @@ const listHeads = (occ) => ({
 export const PAGES = [
   // ------------------------------------------------------------ hen do (UK)
   {
-    slug: 'hen-do-games', kind: 'existing', tag: 'site-hen-gen', label: 'hen do', bumpLastmod: '2026-12-11',
+    slug: 'hen-do-games', kind: 'existing', tag: 'site-hen-gen', label: 'hen do', bumpLastmod: '2026-12-23',
     toolNote: 'Free to start, no sign-up. Pick a game and tap: real cards from the Antics app, shuffled for a hen do.',
     decks: {
       mlt: [
@@ -145,7 +145,7 @@ export const PAGES = [
   },
   // ------------------------------------------------------- girls' night (UK)
   {
-    slug: 'girls-night-games', kind: 'existing', tag: 'site-girls-gen', label: "girls' night", bumpLastmod: '2026-12-11',
+    slug: 'girls-night-games', kind: 'existing', tag: 'site-girls-gen', label: "girls' night", bumpLastmod: '2026-12-23',
     toolNote: "Free to start, no sign-up. Pick a game and tap: real cards from the Antics app, shuffled for a girls' night in.",
     decks: {
       mlt: [

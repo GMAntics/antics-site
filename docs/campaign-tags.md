@@ -328,6 +328,13 @@ Set 5 October 2026. Each question page carries five tags; each language home thr
 | `site-es-cuarto-rey-qr` | `/es/cuarto-rey-reglas/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
 | `site-es-amigos` | `/es/juegos-para-jugar-con-amigos/` | the closing box download button (23 Dec 2026) |
 | `site-es-amigos-bar` | `/es/juegos-para-jugar-con-amigos/` | the phone install bar |
+| `site-es-mimica-gen` | `/es/palabras-para-mimica/` | the tool's "Descarga Antics gratis" button (23 Dec 2026) |
+| `site-es-mimica-gen-imp` | `/es/palabras-para-mimica/` | the tool's "Juega al impostor gratis" button: opens `/es/juego-del-impostor/` |
+| `site-es-mimica-copy` | `/es/palabras-para-mimica/` | the "app Antics" link in the questions section |
+| `site-es-mimica-foot` | `/es/palabras-para-mimica/` | the footer line |
+| `site-es-mimica-bar` | `/es/palabras-para-mimica/` | the phone install bar |
+| `embed-es-mimica` | `/es/palabras-para-mimica/` | the download button when the tool is embedded on another site |
+| `embed-es-mimica-imp` | `/es/palabras-para-mimica/` | the impostor button when embedded |
 | `site-pt-best-apps` | `/pt/melhores-apps-de-jogos-para-festa/` | the closing box download button (23 Dec 2026) |
 | `site-pt-best-apps-pick` | `/pt/melhores-apps-de-jogos-para-festa/` | the download button under our pick |
 | `site-pt-best-apps-bar` | `/pt/melhores-apps-de-jogos-para-festa/` | the phone install bar |
@@ -335,6 +342,12 @@ Set 5 October 2026. Each question page carries five tags; each language home thr
 | `site-pt-prendas-gen` | `/pt/prendas-para-brincadeiras/` | the forfeit picker's download button |
 | `site-pt-prendas-bar` | `/pt/prendas-para-brincadeiras/` | the phone install bar |
 | `site-pt-prendas-qr` | `/pt/prendas-para-brincadeiras/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pt-mimica-gen` | `/pt/palavras-para-mimica/` | the word dealer's download button (own script, in the page) |
+| `site-pt-mimica-gen-imp` | `/pt/palavras-para-mimica/` | the word dealer's Imposter button: it opens `/pt/jogo-do-impostor/` with this tag |
+| `site-pt-mimica-copy` | `/pt/palavras-para-mimica/` | "app Antics" in the last FAQ answer |
+| `site-pt-mimica-bar` | `/pt/palavras-para-mimica/` | the phone install bar |
+| `embed-pt-mimica` | `/pt/palavras-para-mimica/` | the download button when the tool is embedded on somebody else's site |
+| `embed-pt-mimica-imp` | `/pt/palavras-para-mimica/` | the Imposter button when embedded |
 | `site-pt-sueca` | `/pt/sueca-jogo-de-beber/` | the closing box download button (23 Dec 2026) |
 | `site-pt-sueca-bar` | `/pt/sueca-jogo-de-beber/` | the phone install bar |
 | `site-pt-sueca-qr` | `/pt/sueca-jogo-de-beber/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
@@ -384,6 +397,12 @@ The pages, and `<w>` for each word page:
 | `site-de-kings-end` | `/de/kings-cup-regeln/` | the download button when the card dealer runs out |
 | `site-de-kings-bar` | `/de/kings-cup-regeln/` | the phone install bar |
 | `site-de-kings-qr` | `/de/kings-cup-regeln/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-de-charades` | `/de/pantomime-begriffe/` | the tool's download button (own script, in the page) |
+| `site-de-charades-imp` | `/de/pantomime-begriffe/` | the tool's "play Imposter free" button: it opens `/de/imposter-spiel/` with this tag |
+| `site-de-charades-copy` | `/de/pantomime-begriffe/` | the app link in the last FAQ answer |
+| `site-de-charades-bar` | `/de/pantomime-begriffe/` | the phone install bar |
+| `embed-de-charades` | `/de/pantomime-begriffe/?embed=1` | the download button when embedded on another site |
+| `embed-de-charades-imp` | `/de/pantomime-begriffe/?embed=1` | the Imposter button when embedded |
 | `site-de-name3` | `/de/nenne-3-spiel/` | the closing box download button (23 Dec 2026) |
 | `site-de-name3-tool` | `/de/nenne-3-spiel/` | the line under the clock |
 | `site-de-name3-mid` | `/de/nenne-3-spiel/` | the line under the categories |
@@ -400,6 +419,14 @@ The pages, and `<w>` for each word page:
 | `site-fr-name3-mid` | `/fr/jeu-cite-3-choses/` | the line under the categories |
 | `site-fr-name3-laptop` | `/fr/jeu-cite-3-choses/` | the "On a laptop?" line |
 | `site-fr-name3-bar` | `/fr/jeu-cite-3-choses/` | the phone install bar |
+| `site-fr-mime` | `/fr/mots-a-mimer/` | the closing box download button |
+| `site-fr-mime-gen` | `/fr/mots-a-mimer/` | the word dealer's download button (own script, in the page) |
+| `site-fr-mime-gen-imp` | `/fr/mots-a-mimer/` | the word dealer's "play Imposter" button: it opens `/fr/jeu-imposteur/` with this tag |
+| `site-fr-mime-copy` | `/fr/mots-a-mimer/` | the link in the last FAQ answer |
+| `site-fr-mime-laptop` | `/fr/mots-a-mimer/` | the "On a laptop?" line |
+| `site-fr-mime-bar` | `/fr/mots-a-mimer/` | the phone install bar |
+| `embed-fr-mime` | `/fr/mots-a-mimer/` | the download button when the tool is embedded on another site |
+| `embed-fr-mime-imp` | `/fr/mots-a-mimer/` | the Imposter button when embedded |
 | `site-it-alcolici` | `/it/giochi-alcolici/` | the closing box download button (23 Dec 2026) |
 | `site-it-alcolici-bar` | `/it/giochi-alcolici/` | the phone install bar |
 | `site-it-alcolici-qr` | `/it/giochi-alcolici/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
@@ -410,6 +437,22 @@ The pages, and `<w>` for each word page:
 | `site-it-penitenze-gen` | `/it/penitenze-divertenti/` | the forfeit picker's download button |
 | `site-it-penitenze-bar` | `/it/penitenze-divertenti/` | the phone install bar |
 | `site-it-penitenze-qr` | `/it/penitenze-divertenti/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-it-mimi` | `/it/parole-da-mimare/` | the closing box download button (23 Dec 2026) |
+| `site-it-mimi-gen` | `/it/parole-da-mimare/` | the tool's download button |
+| `site-it-mimi-imp` | `/it/parole-da-mimare/` | the tool's Imposter button |
+| `site-it-mimi-copy` | `/it/parole-da-mimare/` | the app link in the questions |
+| `site-it-mimi-bar` | `/it/parole-da-mimare/` | the phone install bar |
+| `site-it-mimi-qr` | `/it/parole-da-mimare/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `embed-generator-charades-it` | `/it/parole-da-mimare/` | the download button when embedded on another site |
+| `embed-generator-charades-it-imp` | `/it/parole-da-mimare/` | the Imposter button when embedded on another site |
+| `site-nl-hints` | `/nl/hints-woorden-generator/` | the closing box download button (23 Dec 2026) |
+| `site-nl-hints-gen` | `/nl/hints-woorden-generator/` | the generator's download button |
+| `site-nl-hints-gen-imp` | `/nl/hints-woorden-generator/` | the generator's Imposter button (opens `/nl/imposter-spel/`) |
+| `site-nl-hints-copy` | `/nl/hints-woorden-generator/` | the app link in the questions |
+| `site-nl-hints-laptop` | `/nl/hints-woorden-generator/` | the "On a laptop?" line |
+| `site-nl-hints-bar` | `/nl/hints-woorden-generator/` | the phone install bar |
+| `embed-nl-hints` | `/nl/hints-woorden-generator/` | the download button when embedded on another site |
+| `embed-nl-hints-imp` | `/nl/hints-woorden-generator/` | the Imposter button when embedded |
 | `site-nl-name3` | `/nl/5-seconden-spel-vragen/` | the closing box download button (23 Dec 2026) |
 | `site-nl-name3-tool` | `/nl/5-seconden-spel-vragen/` | the line under the clock |
 | `site-nl-name3-mid` | `/nl/5-seconden-spel-vragen/` | the line under the categories |
@@ -433,6 +476,14 @@ The pages, and `<w>` for each word page:
 | `site-pl-best-apps` | `/pl/najlepsze-gry-imprezowe-na-telefon/` | the closing box download button (23 Dec 2026) |
 | `site-pl-best-apps-pick` | `/pl/najlepsze-gry-imprezowe-na-telefon/` | the download button under our pick |
 | `site-pl-best-apps-bar` | `/pl/najlepsze-gry-imprezowe-na-telefon/` | the phone install bar |
+| `site-pl-kalambury` | `/pl/kalambury-hasla/` | the closing box download button (23 Dec 2026) |
+| `site-pl-kalambury-gen` | `/pl/kalambury-hasla/` | the generator's download button |
+| `site-pl-kalambury-gen-imp` | `/pl/kalambury-hasla/` | the generator's "play Imposter free" button: it opens `/pl/gra-w-impostora/` with this tag |
+| `site-pl-kalambury-faq` | `/pl/kalambury-hasla/` | the link in the last question |
+| `site-pl-kalambury-bar` | `/pl/kalambury-hasla/` | the phone install bar |
+| `site-pl-kalambury-qr` | `/pl/kalambury-hasla/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `embed-pl-kalambury` | `/pl/kalambury-hasla/` | the download button when another site embeds the page |
+| `embed-pl-kalambury-imp` | `/pl/kalambury-hasla/` | the Imposter button when embedded |
 | `site-cs-fanty` | `/cs/fanty/` | the closing box download button (23 Dec 2026) |
 | `site-cs-fanty-bar` | `/cs/fanty/` | the phone install bar |
 | `site-cs-fanty-qr` | `/cs/fanty/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
@@ -454,6 +505,13 @@ The pages, and `<w>` for each word page:
 | `site-sv-best-apps` | `/sv/basta-festspel-appar/` | the closing box download button (23 Dec 2026) |
 | `site-sv-best-apps-pick` | `/sv/basta-festspel-appar/` | the download button under our pick |
 | `site-sv-best-apps-bar` | `/sv/basta-festspel-appar/` | the phone install bar |
+| `site-generator-charades-sv` | `/sv/charader-ord/` | the charades tool's own download button |
+| `site-generator-charades-sv-imp` | `/sv/charader-ord/` | the tool's "play Imposter free" button, to `/sv/imposter-spel/` |
+| `site-generator-charades-sv-copy` | `/sv/charader-ord/` | the app link in the questions |
+| `site-generator-charades-sv-box` | `/sv/charader-ord/` | the closing box download button |
+| `site-generator-charades-sv-bar` | `/sv/charader-ord/` | the phone install bar |
+| `embed-generator-charades-sv` | `/sv/charader-ord/` | the download button when embedded on another site |
+| `embed-generator-charades-sv-imp` | `/sv/charader-ord/` | the Imposter button when embedded |
 
 ## Deliberately left alone
 

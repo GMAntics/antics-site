@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Mots à mimer : générateur, listes et chrono | Antics</title>
+  <meta name="description" content="Des mots à mimer drôles, faciles ou difficiles : films, chansons, métiers, expressions, Noël. Tirage au hasard, chrono et scores par équipes. Gratuit.">
+  <link rel="canonical" href="https://anticsapp.com/fr/mots-a-mimer/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/charades-generator/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/palabras-para-mimica/">
+  <link rel="alternate" hreflang="pt" href="https://anticsapp.com/pt/palavras-para-mimica/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/pantomime-begriffe/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/mots-a-mimer/">
+  <link rel="alternate" hreflang="it" href="https://anticsapp.com/it/parole-da-mimare/">
+  <link rel="alternate" hreflang="nl" href="https://anticsapp.com/nl/hints-woorden-generator/">
+  <link rel="alternate" hreflang="pl" href="https://anticsapp.com/pl/kalambury-hasla/">
+  <link rel="alternate" hreflang="sv" href="https://anticsapp.com/sv/charader-ord/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/charades-generator/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:title" content="Générateur de mots à mimer">
+  <meta property="og:description" content="Un mot à mimer au hasard, ou des tours chronométrés entre deux équipes, sur un seul téléphone. Films, chansons, métiers, expressions et plus.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/fr/mots-a-mimer/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Générateur de mots à mimer Antics",
+    "url": "https://anticsapp.com/fr/mots-a-mimer/",
+    "inLanguage": "fr",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "featureList": [
+      "Mots à mimer par thème : films, séries et télé, chansons, métiers, expressions, facile, drôle, difficile, Noël, Nouvel An et baby shower",
+      "Tours chronométrés de 30, 60 ou 90 secondes",
+      "Scores de deux équipes sur un seul téléphone",
+      "Intégration gratuite sur n’importe quel site",
+      "Sans inscription et sans pub"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Antics",
+      "url": "https://anticsapp.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Antics",
+        "item": "https://anticsapp.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Français",
+        "item": "https://anticsapp.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Mots à mimer",
+        "item": "https://anticsapp.com/fr/mots-a-mimer/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    /* Only what the shared generator styles do not have. */
+    .agen.ch .agen-card::before { content: none; }
+    .ch [hidden] { display: none !important; }
+    .ch-k { margin: 0; width: 100%; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--lime); }
+    .ch-clock { font-family: var(--font-display); font-size: 1.75rem; line-height: 1; letter-spacing: 0; color: var(--text-0); font-variant-numeric: tabular-nums; }
+    .ch-clock.is-low { color: var(--orange); }
+    .ch .agen-q { overflow-wrap: anywhere; }
+    .ch-sub { margin: 0; color: var(--text-2); font-size: var(--step--1); line-height: 1.45; }
+    .ch-pick { display: flex; gap: 8px; margin: 0 0 var(--space-s); }
+    .ch-pick label { flex: 1; min-width: 0; text-align: left; font-size: 12px; font-weight: 700; color: var(--text-2); }
+    .ch-pick label + label { flex: 0 0 112px; }
+    .ch-pick select { display: block; width: 100%; min-height: 48px; margin-top: 4px; padding: 0 36px 0 14px; border-radius: var(--r-control); border: 1px solid var(--line-control); -webkit-appearance: none; appearance: none; background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23D8D3EE' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--text-0); font: 700 16px/1.2 var(--font-body); }
+    .ch-pick select:focus-visible, .ch-reset:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+    .ch-score { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: var(--space-s) 0 0; }
+    .ch-score div { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; border: 1px solid var(--line); border-radius: var(--r-control); color: var(--text-2); font-size: var(--step--1); font-weight: 700; }
+    .ch-score .is-up { border-color: var(--lime); color: var(--text-0); }
+    .ch-score b { font-family: var(--font-display); font-size: 1.5rem; color: var(--text-0); font-variant-numeric: tabular-nums; }
+    .ch-reset { min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--text-2); font: 700 var(--step--1)/1 var(--font-body); text-decoration: underline; cursor: pointer; }
+    .ch-list { border-top: 1px solid var(--line); }
+    .ch-list:last-of-type { border-bottom: 1px solid var(--line); }
+    .ch-list summary { min-height: 56px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; list-style: none; }
+    .ch-list summary::-webkit-details-marker { display: none; }
+    .ch-list summary::after { content: "+"; font: 800 1.5rem/1 var(--font-display); color: var(--tone); }
+    .ch-list[open] summary::after { content: "\2212"; }
+    .ch-list summary h3 { margin: 0; }
+    .prose .ch-list ul { columns: 2; column-gap: 24px; margin: 0 0 24px; padding: 0; list-style: none; }
+    .ch-list li { break-inside: avoid; padding: 6px 0; line-height: 1.35; }
+  </style>
+  <script src="/js/deal.js" defer></script>
+  <script>if(/[?&]embed=1/.test(location.search))document.documentElement.style.background='#0E0A1F',document.addEventListener('DOMContentLoaded',function(){document.body.classList.add('embed');});</script>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Passer au contenu</a>
+  <div class="page">
+    <nav class="crumb site-chrome" aria-label="Fil d’Ariane"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;<a href="/fr/">Français</a></span> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Mots à mimer</span></nav>
+  <main class="tool-layout" id="main" tabindex="-1">
+    <header class="page-head site-chrome">
+      <h1 class="site-chrome">Générateur de mots à mimer</h1>
+      <p class="lead site-chrome">Tirez un mot au hasard, ou jouez en deux équipes contre le chrono, sur un seul téléphone. Gratuit et sans inscription.</p>
+    </header>
+
+    <div class="tool-wrap">
+      <div id="antics-charades" class="agen ch">
+        <div class="agen-modes" role="group" aria-label="Façon de jouer"><button class="agen-mode is-on" type="button" data-mode="words" aria-pressed="true">Juste les mots</button><button class="agen-mode" type="button" data-mode="teams" aria-pressed="false">Par équipes</button></div>
+        <div class="ch-pick">
+          <label>Thème<select id="ch-deck"><option value="mixed">Un peu de tout</option><option value="films">Films</option><option value="tele">Séries et télé</option><option value="chansons">Chansons</option><option value="facile">Facile</option><option value="metiers">Métiers</option><option value="drole">Drôle</option><option value="expressions">Expressions</option><option value="difficile">Difficile</option><option value="noel">Noël</option><option value="nouvelan">Nouvel An</option><option value="bebe">Baby shower</option></select></label>
+          <label id="ch-len-wrap" hidden>Chrono<select id="ch-len"><option value="30">30 s</option><option value="60" selected>60 s</option><option value="90">90 s</option></select></label>
+        </div>
+        <div class="agen-card"><p class="ch-k"><span id="ch-kick">Film</span><span class="ch-clock" id="ch-clock" role="timer" hidden></span></p><p class="agen-q" id="ch-word">Les Dents de la mer</p><p class="ch-sub" id="ch-sub" hidden></p></div>
+        <div class="agen-controls"><button class="agen-next" type="button" id="ch-main">Mot suivant</button><button class="agen-copy" type="button" id="ch-side">Cacher</button></div>
+        <p class="agen-count" id="ch-live" role="status"></p>
+        <div id="ch-board" hidden>
+          <div class="ch-score"><div id="ch-t0">Équipe 1 <b>0</b></div><div id="ch-t1">Équipe 2 <b>0</b></div></div>
+          <button class="ch-reset" type="button" id="ch-reset">Remettre les scores à zéro</button>
+        </div>
+        <div class="agen-cta">
+          <p class="agen-cta-h">Fini de mimer&nbsp;? Antics a dix autres jeux de soirée.</p>
+          <a class="agen-btn agen-btn-get" href="https://anticsapp.com/get/?c=site-fr-mime-gen" rel="nofollow">Télécharge Antics</a>
+          <a class="agen-btn agen-btn-alt" href="https://anticsapp.com/fr/jeu-imposteur/?c=site-fr-mime-gen-imp" rel="nofollow">Joue à l’Imposteur</a>
+        </div>
+      </div>
+      <noscript><p class="tool-note">Le tirage au hasard a besoin de JavaScript. Tous les mots sont dans les listes, plus bas sur cette page.</p></noscript>
+      <nav class="ilang site-chrome" aria-label="Langue">
+        <a href="/charades-generator/" hreflang="en" lang="en">English</a>
+        <a href="/es/palabras-para-mimica/" hreflang="es" lang="es-419">Español</a>
+        <a href="/pt/palavras-para-mimica/" hreflang="pt" lang="pt-BR">Português</a>
+        <a href="/de/pantomime-begriffe/" hreflang="de" lang="de">Deutsch</a>
+        <span aria-current="page">Français</span>
+        <a href="/it/parole-da-mimare/" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/hints-woorden-generator/" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/kalambury-hasla/" hreflang="pl" lang="pl">Polski</a>
+        <a href="/sv/charader-ord/" hreflang="sv" lang="sv">Svenska</a>
+      </nav>
+    </div>
+
+    <div class="site-chrome tool-body prose">
+      <section class="section tone-cyan" id="comment-jouer">
+        <h2>Jeu de mime&nbsp;: les règles, avec un seul téléphone</h2>
+        <ol class="stack">
+          <li>Formez deux équipes et touchez <strong>Par équipes</strong>. Choisissez un thème et la durée d’un tour. Pour entendre le bip de fin, montez le son et désactivez le mode silencieux.</li>
+          <li>La première personne qui mime prend le téléphone, garde l’écran pour elle et touche <strong>Commencer</strong>.</li>
+          <li>Elle mime le mot pour sa propre équipe. Interdit de parler, d’articuler en silence ou de montrer un objet dans la pièce.</li>
+          <li>Le mot est trouvé&nbsp;? Touchez <strong>Trouvé&nbsp;!</strong> et enchaînez avec le suivant. Vous bloquez&nbsp;? Touchez <strong>Passer</strong>&nbsp;: vous ne perdez que du temps.</li>
+          <li>À la fin du chrono, l’écran affiche <strong>Temps écoulé</strong>. Le dernier mot a été trouvé juste à temps&nbsp;? Touchez <strong>Compter ce mot</strong>. Passez ensuite le téléphone à l’autre équipe. Quand tout le monde a mimé une fois, le meilleur score gagne.</li>
+        </ol>
+        <p class="copy">Tu préfères l’ancienne méthode, un mot chacun et pas de chrono&nbsp;? Reste sur <strong>Juste les mots</strong>. Touche <strong>Cacher</strong> avant de poser le téléphone pour que personne ne voie la réponse, puis <strong>Autre mot</strong> pour tirer le suivant sans le montrer.</p>
+      </section>
+
+      <section class="section tone-orange" id="mots">
+        <h2>Listes de mots à mimer, par thème</h2>
+        <p class="copy">Ce sont les mots que tire le générateur. Ouvre une liste pour les recopier sur des petits papiers, ou laisse-la fermée si tu joues ce soir.</p>
+        <details class="ch-list" id="films">
+          <summary><h3>Films à mimer</h3></summary>
+          <p>Des titres que tout le monde a vus, ou prétend avoir vus. <a class="inline" href="?deck=films#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="films"><li>Les Dents de la mer</li><li>Titanic</li><li>Le Roi lion</li><li>Jurassic Park</li><li>Intouchables</li><li>Bienvenue chez les Ch’tis</li><li>La Grande Vadrouille</li><li>Le Dîner de cons</li><li>Les Visiteurs</li><li>Le Grand Bleu</li><li>Les Bronzés font du ski</li><li>Astérix et Obélix&nbsp;: Mission Cléopâtre</li><li>Le Gendarme de Saint-Tropez</li><li>Les Choristes</li><li>Taxi</li><li>Le Cinquième Élément</li><li>Ratatouille</li><li>La Reine des neiges</li><li>Le Monde de Nemo</li><li>Harry Potter à l’école des sorciers</li><li>La Guerre des étoiles</li><li>Retour vers le futur</li><li>King Kong</li><li>Dirty Dancing</li><li>SOS Fantômes</li><li>Matrix</li><li>Spider-Man</li><li>Rocky</li><li>Pirates des Caraïbes</li><li>Mission impossible</li><li>E.T., l’extra-terrestre</li><li>Les Aristochats</li><li>Blanche-Neige et les Sept Nains</li><li>La Belle et la Bête</li><li>Edward aux mains d’argent</li><li>Seul au monde</li><li>Chantons sous la pluie</li><li>Le Grand Blond avec une chaussure noire</li><li>La Soupe aux choux</li><li>Fantômas</li></ul>
+        </details>
+        <details class="ch-list" id="tele">
+          <summary><h3>Séries et émissions de télé à mimer</h3></summary>
+          <p>Des soirées canapé entières, résumées en gestes. <a class="inline" href="?deck=tele#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="tele"><li>Koh-Lanta</li><li>Danse avec les stars</li><li>Le Meilleur Pâtissier</li><li>Top Chef</li><li>Fort Boyard</li><li>L’amour est dans le pré</li><li>Qui veut gagner des millions&nbsp;?</li><li>Des chiffres et des lettres</li><li>Questions pour un champion</li><li>La Roue de la fortune</li><li>Le Juste Prix</li><li>N’oubliez pas les paroles</li><li>Mask Singer</li><li>The Voice</li><li>Star Academy</li><li>Intervilles</li><li>Pékin Express</li><li>Cauchemar en cuisine</li><li>Les Reines du shopping</li><li>Burger Quiz</li><li>Miss France</li><li>Les Traîtres</li><li>Les Douze Coups de midi</li><li>Plus belle la vie</li><li>Kaamelott</li><li>Un gars, une fille</li><li>Caméra Café</li><li>Scènes de ménages</li><li>Lupin</li><li>Dix pour cent</li><li>Le Bureau des légendes</li><li>Friends</li><li>Game of Thrones</li><li>Stranger Things</li><li>La Casa de papel</li><li>Squid Game</li><li>Alerte à Malibu</li><li>Prison Break</li><li>Columbo</li><li>Mr Bean</li></ul>
+        </details>
+        <details class="ch-list" id="chansons">
+          <summary><h3>Chansons à mimer</h3></summary>
+          <p>Interdit de fredonner. Oui, même un tout petit peu. <a class="inline" href="?deck=chansons#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="chansons"><li>Alexandrie Alexandra</li><li>Les Lacs du Connemara</li><li>Macarena</li><li>La Danse des canards</li><li>Allumer le feu</li><li>Pour que tu m’aimes encore</li><li>J’irai où tu iras</li><li>Le Petit Bonhomme en mousse</li><li>Femme libérée</li><li>Les Démons de minuit</li><li>Joe le taxi</li><li>Voyage voyage</li><li>Désenchantée</li><li>Papaoutai</li><li>Alors on danse</li><li>Formidable</li><li>La Bohème</li><li>Emmenez-moi</li><li>Non, je ne regrette rien</li><li>La Vie en rose</li><li>Ne me quitte pas</li><li>Les Champs-Élysées</li><li>Comme d’habitude</li><li>Je marche seul</li><li>Quand la musique est bonne</li><li>Ella, elle l’a</li><li>L’Aventurier</li><li>Marcia Baïla</li><li>Envole-moi</li><li>Dernière danse</li><li>Balance ton quoi</li><li>Foule sentimentale</li><li>Il jouait du piano debout</li><li>Laissez-moi danser</li><li>La Tribu de Dana</li><li>Libérée, délivrée</li><li>Je l’aime à mourir</li><li>Tomber la chemise</li><li>Sous le vent</li><li>YMCA</li></ul>
+        </details>
+        <details class="ch-list" id="facile">
+          <summary><h3>Mots à mimer faciles</h3></summary>
+          <p>Des gestes de tous les jours, pour s’échauffer ou pour qui jure ne pas savoir mimer. <a class="inline" href="?deck=facile#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="facile"><li>Se brosser les dents</li><li>Promener un chien qui tire</li><li>Faire sauter une crêpe</li><li>Beurrer une tartine</li><li>Ramer</li><li>Traire une vache</li><li>Enfiler un jean trop serré</li><li>Passer un fil dans une aiguille</li><li>Jouer de la batterie</li><li>Surfer</li><li>Repasser une chemise</li><li>Prendre un selfie</li><li>Manger des spaghettis</li><li>Jouer au bowling</li><li>Chasser un moustique</li><li>Peindre un plafond</li><li>Monter à cheval</li><li>Gonfler un ballon</li><li>Pêcher à la ligne</li><li>Ouvrir un bocal qui résiste</li><li>Jouer à la pétanque</li><li>Jouer de l’accordéon</li><li>Grimper à une échelle</li><li>Marcher sur un fil</li><li>Étendre le linge</li><li>Éplucher un oignon</li><li>Se raser</li><li>Nager la brasse</li><li>Couper du bois</li><li>Se mettre du rouge à lèvres</li><li>Jongler</li><li>Éternuer</li><li>Faire un château de sable</li><li>Soulever des haltères</li><li>Être somnambule</li><li>Faire du hula hoop</li><li>Faire un créneau</li><li>Tirer un penalty</li><li>Manger une fondue</li><li>Planter une tente</li></ul>
+        </details>
+        <details class="ch-list" id="metiers">
+          <summary><h3>Métiers à mimer</h3></summary>
+          <p>Un geste suffit souvent. Pour les autres, bon courage. <a class="inline" href="?deck=metiers#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="metiers"><li>Pompier</li><li>Boulangère</li><li>Chef d’orchestre</li><li>Coiffeur</li><li>Dentiste</li><li>Facteur</li><li>Fleuriste</li><li>Apiculteur</li><li>Chirurgienne</li><li>Maître-nageur</li><li>Éboueur</li><li>Pilote de ligne</li><li>Hôtesse de l’air</li><li>Plombier</li><li>Magicienne</li><li>Dompteur de lions</li><li>Photographe</li><li>Serveur</li><li>Astronaute</li><li>Vétérinaire</li><li>Peintre en bâtiment</li><li>Juge</li><li>Arbitre de foot</li><li>Livreuse de pizzas</li><li>Chauffeur de bus</li><li>Archéologue</li><li>Tatoueuse</li><li>Garde du corps</li><li>Professeur de yoga</li><li>DJ</li><li>Berger</li><li>Météorologue</li><li>Déménageur</li><li>Couturière</li><li>Laveur de vitres</li><li>Moniteur d’auto-école</li><li>Agent secret</li><li>Cascadeur</li><li>Ramoneur</li><li>Interprète en langue des signes</li></ul>
+        </details>
+        <details class="ch-list" id="drole">
+          <summary><h3>Mots à mimer drôles, pour adultes</h3></summary>
+          <p>Les petites catastrophes que toute la pièce a déjà vécues. <a class="inline" href="?deck=drole#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="drole"><li>Monter un meuble en kit</li><li>Parler en visio avec le micro coupé</li><li>Faire semblant de se souvenir d’un prénom</li><li>Regarder son compte en banque entre ses doigts</li><li>Rester coincé dans une robe en cabine d’essayage</li><li>Répondre à un signe qui ne t’était pas destiné</li><li>Se cacher pour ne pas ouvrir la porte</li><li>Plier un drap-housse</li><li>Regretter d’avoir pris la sauce piquante</li><li>Répondre à tous par erreur</li><li>Réécouter son propre message vocal</li><li>Courir après un bus et le rater</li><li>Calculer qui doit combien au resto</li><li>Faire semblant d’aimer un cadeau</li><li>Se prendre une porte vitrée</li><li>Télétravailler en pyjama</li><li>Chercher son téléphone en l’ayant à la main</li><li>Se disputer avec la caisse automatique</li><li>Le premier cours de yoga</li><li>Pousser une porte où c’est écrit «&nbsp;tirer&nbsp;»</li><li>Hésiter entre une bise et deux</li><li>Déclencher le détecteur de fumée</li><li>Subir les photos de vacances des autres</li><li>Rapporter toutes les courses en un seul voyage</li><li>Détester sa coupe et dire merci au coiffeur</li><li>Dire «&nbsp;bon, on va y aller&nbsp;» pendant une heure</li><li>Faire semblant de travailler quand le chef passe</li><li>Sortir une araignée avec un verre</li><li>Recevoir son téléphone sur le nez au lit</li><li>Comprendre que la caméra était allumée</li><li>Chercher le bout du rouleau de scotch</li><li>Arriver au cinéma quand le film a commencé</li><li>Rire à une blague sans l’avoir comprise</li><li>Une guêpe dans la voiture</li><li>Tomber sur son ex au supermarché</li><li>Marcher sur une pièce de Lego</li><li>Remplir un formulaire administratif</li><li>Attendre un train annoncé en retard</li><li>Être coincé en réunion avec un fou rire</li><li>Manger le bout de la baguette avant d’arriver</li></ul>
+        </details>
+        <details class="ch-list" id="expressions">
+          <summary><h3>Expressions à mimer</h3></summary>
+          <p>À jouer au pied de la lettre. C’est là que ça devient drôle. <a class="inline" href="?deck=expressions#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="expressions"><li>Poser un lapin</li><li>Avoir un chat dans la gorge</li><li>Tomber dans les pommes</li><li>Donner sa langue au chat</li><li>Avoir le cafard</li><li>Couper les cheveux en quatre</li><li>Mettre les pieds dans le plat</li><li>Avoir un poil dans la main</li><li>Se lever du pied gauche</li><li>Tourner autour du pot</li><li>Raconter des salades</li><li>Avoir les yeux plus gros que le ventre</li><li>Prendre ses jambes à son cou</li><li>Avoir la tête dans les nuages</li><li>Casser les oreilles</li><li>Passer du coq à l’âne</li><li>Avoir une araignée au plafond</li><li>Jeter l’éponge</li><li>Noyer le poisson</li><li>Apporter de l’eau au moulin</li><li>Avoir la puce à l’oreille</li><li>Chercher la petite bête</li><li>Pleuvoir des cordes</li><li>Tirer les vers du nez</li><li>Avoir le cœur sur la main</li><li>Se mettre le doigt dans l’œil</li><li>Marcher sur des œufs</li><li>En faire tout un fromage</li><li>Avoir des fourmis dans les jambes</li><li>Ne pas être dans son assiette</li><li>Mettre la charrue avant les bœufs</li><li>Être dans la lune</li><li>Avoir un coup de barre</li><li>Faire la grasse matinée</li><li>Manger sur le pouce</li><li>Avoir d’autres chats à fouetter</li><li>Faire d’une pierre deux coups</li><li>Rouler quelqu’un dans la farine</li><li>Quand les poules auront des dents</li><li>Vendre la peau de l’ours avant de l’avoir tué</li></ul>
+        </details>
+        <details class="ch-list" id="difficile">
+          <summary><h3>Mots à mimer difficiles</h3></summary>
+          <p>Des idées, pas des objets. À réserver à la personne qui gagne toujours. <a class="inline" href="?deck=difficile#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="difficile"><li>Déjà-vu</li><li>Magnétisme</li><li>Ironie</li><li>Décalage horaire</li><li>Karma</li><li>Inflation</li><li>Trac</li><li>Nostalgie</li><li>Réchauffement climatique</li><li>Intelligence artificielle</li><li>Procrastination</li><li>Voyage dans le temps</li><li>Syndrome de l’imposteur</li><li>Évolution</li><li>Démocratie</li><li>Crise de la quarantaine</li><li>Suspense</li><li>Photosynthèse</li><li>Bon sens</li><li>Insomnie</li><li>Silence gênant</li><li>Psychologie inversée</li><li>Heure de pointe</li><li>Mauvaise foi</li><li>Charge mentale</li><li>Coïncidence</li><li>Esprit de contradiction</li><li>Télépathie</li><li>Gravité</li><li>Paradoxe</li><li>Bouche-à-oreille</li><li>Effet papillon</li><li>Mémoire sélective</li><li>Sixième sens</li><li>Liberté</li><li>Flemme</li><li>Négociation</li><li>Second degré</li><li>Coup de théâtre</li><li>Patience</li></ul>
+        </details>
+        <details class="ch-list" id="noel">
+          <summary><h3>Mots à mimer pour Noël</h3></summary>
+          <p>Pour occuper la tablée entre le fromage et la bûche. <a class="inline" href="?deck=noel#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="noel"><li>Démêler la guirlande électrique</li><li>Découper la dinde</li><li>Ouvrir des huîtres</li><li>Faire un bonhomme de neige</li><li>Rouler une bûche de Noël</li><li>Rester coincé dans une cheminée</li><li>S’endormir après le repas</li><li>Emballer un vélo</li><li>Déballer des chaussettes</li><li>Porter le sapin jusqu’au cinquième étage</li><li>Accrocher l’étoile en haut du sapin</li><li>Porter un pull qui gratte</li><li>Faire du patin à glace</li><li>Casse-Noisette</li><li>Ouvrir une case du calendrier de l’avent</li><li>Revendre un cadeau en ligne</li><li>Laisser une carotte pour les rennes</li><li>Se disputer autour d’un jeu de société</li><li>Bataille de boules de neige</li><li>Faire la queue pour les paquets cadeaux</li><li>Cacher les cadeaux</li><li>Le Père Noël est une ordure</li><li>Maman, j’ai raté l’avion&nbsp;!</li><li>Le Grinch</li><li>L’Étrange Noël de monsieur Jack</li><li>Le Pôle express</li><li>Love Actually</li><li>Petit Papa Noël</li><li>Vive le vent</li><li>Mon beau sapin</li><li>Douce nuit</li><li>Le petit renne au nez rouge</li><li>All I Want for Christmas Is You</li><li>Les treize desserts</li><li>Le marché de Noël</li><li>La crèche</li><li>Tomber en panne de scotch</li><li>Croquer dans une papillote et lire le message</li><li>Le chat qui grimpe dans le sapin</li><li>Dresser la table des grands jours</li></ul>
+        </details>
+        <details class="ch-list" id="nouvelan">
+          <summary><h3>Mots à mimer pour le Nouvel An</h3></summary>
+          <p>De quoi patienter jusqu’à minuit. <a class="inline" href="?deck=nouvelan#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="nouvelan"><li>Le compte à rebours</li><li>Le feu d’artifice</li><li>Prendre une bonne résolution</li><li>Oublier sa bonne résolution</li><li>S’inscrire à la salle de sport</li><li>Perdre son manteau en soirée</li><li>Lutter pour rester éveillé jusqu’à minuit</li><li>S’embrasser sous le gui</li><li>Les confettis</li><li>Chercher un taxi</li><li>Souffler dans une langue de belle-mère</li><li>La tour Eiffel qui scintille</li><li>Envoyer «&nbsp;bonne année&nbsp;» à tout son répertoire</li><li>Ranger après la fête</li><li>Se tromper d’année sur un document</li><li>Commencer un journal intime</li><li>Arrêter le chocolat</li><li>La chenille</li><li>Le premier bain de mer de l’année</li><li>Le karaoké</li><li>Les paillettes impossibles à enlever</li><li>Le dernier invité qui ne part pas</li><li>Se réveiller sur le canapé d’un ami</li><li>Les cotillons</li><li>Le cierge magique</li><li>Trouver la fève dans la galette</li><li>La soirée déguisée</li><li>Chercher sa deuxième chaussure</li><li>Les vœux du président</li><li>Le réseau saturé à minuit</li></ul>
+        </details>
+        <details class="ch-list" id="bebe">
+          <summary><h3>Mots à mimer pour une baby shower</h3></summary>
+          <p>La grossesse et les premiers mois, vus par les futurs parents et leurs amis. <a class="inline" href="?deck=bebe#antics-charades">Jouer avec ce thème</a>.</p>
+          <ul data-deck="bebe"><li>Annoncer la nouvelle</li><li>Passer une échographie</li><li>Avoir une envie de fraises à minuit</li><li>Sentir le premier coup de pied</li><li>Lacer ses chaussures avec un ventre rond</li><li>Chercher un prénom</li><li>Monter le lit à barreaux</li><li>Plier une poussette</li><li>Préparer la valise pour la maternité</li><li>Le cours de préparation à l’accouchement</li><li>Le trajet vers la maternité</li><li>Couper le cordon</li><li>Changer une couche</li><li>Changer une couche à trois heures du matin</li><li>Donner le biberon</li><li>Faire faire son rot à bébé</li><li>Bercer un bébé qui ne dort pas</li><li>Quitter la chambre sur la pointe des pieds</li><li>Chercher la tétine sous le lit</li><li>Installer le siège auto</li><li>Stériliser les biberons</li><li>Écouter le babyphone</li><li>Donner la première purée</li><li>Faire l’avion avec la cuillère</li><li>Le premier bain</li><li>Les premiers pas</li><li>La première dent</li><li>Porter bébé en écharpe</li><li>La sage-femme</li><li>La cigogne</li></ul>
+        </details>
+      </section>
+
+      <section class="section tone-lime" id="gestes">
+        <h2>Les gestes à fixer avant de commencer</h2>
+        <p class="copy">Il n’y a pas de code officiel. Mettez-vous d’accord sur ceux-ci et vous gagnerez un temps fou.</p>
+        <ul class="ex stack">
+          <li><strong>Un film&nbsp;:</strong> tourne la manivelle d’une vieille caméra à côté de ton œil.</li>
+          <li><strong>Une série ou une émission&nbsp;:</strong> dessine un écran dans l’air.</li>
+          <li><strong>Une chanson&nbsp;:</strong> tiens un micro imaginaire.</li>
+          <li><strong>Une expression&nbsp;:</strong> fais des guillemets avec les doigts.</li>
+          <li><strong>Le nombre de mots&nbsp;:</strong> lève autant de doigts. Recommence pour montrer quel mot tu mimes.</li>
+          <li><strong>Le nombre de syllabes&nbsp;:</strong> pose autant de doigts sur ton avant-bras.</li>
+          <li><strong>Ça ressemble à&nbsp;:</strong> tire-toi l’oreille, puis mime un mot qui rime.</li>
+          <li><strong>Un petit mot, comme «&nbsp;le&nbsp;» ou «&nbsp;de&nbsp;»&nbsp;:</strong> rapproche le pouce et l’index.</li>
+          <li><strong>Vous y êtes presque&nbsp;:</strong> fais signe d’approcher avec les deux mains.</li>
+        </ul>
+      </section>
+
+      <section class="section tone-purple" id="a-la-chaine">
+        <h2>La variante&nbsp;: le mime à la chaîne</h2>
+        <ol class="stack">
+          <li>Quatre ou cinq personnes se mettent en file, toutes tournées dans le même sens. Le reste du groupe regarde.</li>
+          <li>La dernière de la file regarde un mot, puis touche <strong>Cacher</strong>. Le thème <a class="inline" href="?deck=drole#antics-charades">Drôle</a> et les <a class="inline" href="?deck=expressions#antics-charades">expressions</a> marchent le mieux.</li>
+          <li>Elle tape sur l’épaule de la personne devant elle, qui se retourne, et lui mime le mot une seule fois.</li>
+          <li>Celle-ci refait le mime à la suivante, tel qu’elle l’a compris, et ainsi de suite.</li>
+          <li>La personne en tête de file dit ce qu’elle a vu. En général, il ne reste plus grand-chose du mot de départ.</li>
+        </ol>
+      </section>
+
+      <section class="section faq tone-lime" id="faq">
+        <h2>Mots à mimer&nbsp;: questions fréquentes</h2>
+        <h3>Combien de joueurs faut-il&nbsp;?</h3>
+        <p>Quatre au minimum pour faire deux équipes. À trois, chacun mime à son tour pour les deux autres et compte ses propres points. À plus de douze, fais des équipes plus grandes et raccourcis le chrono, pour que personne n’attende trop longtemps.</p>
+        <h3>Combien de temps dure un tour&nbsp;?</h3>
+        <p>Une minute convient à la plupart des groupes. Prends 30 secondes pour les mots faciles, et 90 pour les expressions et les mots difficiles, dont la première moitié se passe souvent à fixer le plafond.</p>
+        <h3>Quels mots choisir pour des débutants&nbsp;?</h3>
+        <p>Commence par le thème Facile ou par les métiers&nbsp;: le premier geste suffit souvent. Garde les expressions et les idées abstraites pour la deuxième partie de soirée.</p>
+        <h3>Le même mot peut-il revenir&nbsp;?</h3>
+        <p>Pas avant d’avoir vu tout le thème, tant que la page reste ouverte. Si tu changes de thème ou recharges la page, tout est remélangé.</p>
+        <h3>Mimer ou faire une charade, c’est pareil&nbsp;?</h3>
+        <p>Pas en français. Une charade est une devinette, avec «&nbsp;mon premier&nbsp;» et «&nbsp;mon tout&nbsp;». Le jeu où l’on fait deviner un mot sans parler, c’est le mime. Les Anglais l’appellent justement «&nbsp;charades&nbsp;», d’où la confusion.</p>
+        <h3>Le mime est-il dans l’appli Antics&nbsp;?</h3>
+        <p>Non, il est ici, gratuit dans ton navigateur. L’<a class="inline" href="/get/?c=site-fr-mime-copy">appli Antics</a> contient dix autres jeux de soirée, dont l’Imposteur, où une personne ne connaît pas le mot secret, et <a class="inline" href="/fr/jeu-cite-3-choses/">Cite 3</a>, où il faut citer trois choses en quelques secondes. Elle se télécharge gratuitement sur iPhone et Android, sans pub et sans inscription.</p>
+      </section>
+
+      <section class="section tone-purple" id="integrer">
+        <h2>Mets ce générateur sur ton site</h2>
+        <p class="copy">Blogs, associations, organisateurs de soirées&nbsp;: servez-vous. Une seule iframe, gratuite, et aucune mention obligatoire&nbsp;:</p>
+        <div class="embed-box"><code>&lt;iframe src="https://anticsapp.com/fr/mots-a-mimer/?embed=1" width="100%" height="790" style="border:0;max-width:560px" title="Générateur de mots à mimer Antics" loading="lazy"&gt;&lt;/iframe&gt;</code></div>
+        <p class="copy">Pour ouvrir directement un thème, ajoute son code à l’adresse, par exemple <code>?embed=1&amp;deck=noel</code>. Les codes&nbsp;: <code>films</code>, <code>tele</code>, <code>chansons</code>, <code>facile</code>, <code>metiers</code>, <code>drole</code>, <code>expressions</code>, <code>difficile</code>, <code>noel</code>, <code>nouvelan</code>, <code>bebe</code>. Et si tu veux nous citer, colle ceci sous l’iframe&nbsp;:</p>
+        <div class="embed-box"><code>&lt;a href="https://anticsapp.com/fr/mots-a-mimer/"&gt;Mots à mimer par Antics&lt;/a&gt;</code></div>
+      </section>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>Quand tout le monde a mimé</h2>
+        <p>Antics, c’est dix autres jeux de soirée dans une seule appli, sur iPhone et Android. Sans pub et sans inscription.</p>
+        <a class="cta" href="/get/?c=site-fr-mime">Télécharge Antics gratuitement</a>
+        <p class="note" style="margin-top:var(--space-s)">Sur ordinateur&nbsp;? Ouvre <a href="/get/?c=site-fr-mime-laptop">anticsapp.com/get</a> sur ton téléphone pour arriver directement sur le bon store.</p>
+      </div>
+
+      <nav class="guides tone-cyan" aria-label="Plus de jeux en français">
+        <strong>Plus de jeux en français</strong>
+        <ul class="link-list">
+          <li><a href="/fr/jeu-imposteur/">Le jeu de l’imposteur en ligne, sur un seul téléphone</a></li>
+          <li><a href="/fr/jeu-cite-3-choses/">Cite 3 choses en 5 secondes&nbsp;: le jeu et sa liste de thèmes</a></li>
+          <li><a href="/fr/idees-de-gages/">Idées de gages drôles entre amis</a></li>
+          <li><a href="/fr/questions-tu-preferes/">Tu préfères…&nbsp;? Des dilemmes pour diviser le groupe</a></li>
+          <li><a href="/fr/questions-qui-est-le-plus-susceptible-de/">Qui est le plus susceptible de…&nbsp;? Des questions pour montrer du doigt</a></li>
+          <li><a href="/fr/">Antics en français&nbsp;: tous les jeux</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-foot site-chrome">
+    <a href="/fr/">Antics&nbsp;: jeu de soirée</a> · <a href="/privacy.html" hreflang="en">Confidentialité (en anglais)</a><br>
+    Prenez soin de vos potes.
+  </footer>
+  </div>
+
+  <aside class="installbar site-chrome" aria-label="Télécharger l’appli">
+    <img src="/img/icon-192.png" alt="" width="40" height="40">
+    <p><strong>Antics</strong><span>Jeux de soirée</span></p>
+    <a class="btn btn--sm" href="/get/?c=site-fr-mime-bar">Télécharger</a>
+  </aside>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "fr",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Combien de joueurs faut-il ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quatre au minimum pour faire deux équipes. À trois, chacun mime à son tour pour les deux autres et compte ses propres points. À plus de douze, fais des équipes plus grandes et raccourcis le chrono, pour que personne n’attende trop longtemps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de temps dure un tour ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Une minute convient à la plupart des groupes. Prends 30 secondes pour les mots faciles, et 90 pour les expressions et les mots difficiles, dont la première moitié se passe souvent à fixer le plafond."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels mots choisir pour des débutants ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Commence par le thème Facile ou par les métiers : le premier geste suffit souvent. Garde les expressions et les idées abstraites pour la deuxième partie de soirée."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le même mot peut-il revenir ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pas avant d’avoir vu tout le thème, tant que la page reste ouverte. Si tu changes de thème ou recharges la page, tout est remélangé."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mimer ou faire une charade, c’est pareil ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pas en français. Une charade est une devinette, avec « mon premier » et « mon tout ». Le jeu où l’on fait deviner un mot sans parler, c’est le mime. Les Anglais l’appellent justement « charades », d’où la confusion."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le mime est-il dans l’appli Antics ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non, il est ici, gratuit dans ton navigateur. L’appli Antics contient dix autres jeux de soirée, dont l’Imposteur, où une personne ne connaît pas le mot secret, et Cite 3, où il faut citer trois choses en quelques secondes. Elle se télécharge gratuitement sur iPhone et Android, sans pub et sans inscription."
+        }
+      }
+    ]
+  }
+  </script>
+  <script>
+  /* Mots à mimer: the French twin of /charades-generator/, same script. The words are read from the lists on this page, so a word is
+     added or removed in one place only. No storage, no network. */
+  (function () {
+    'use strict';
+    var $ = function (id) { return document.getElementById(id); };
+    var root = $('antics-charades');
+    var KICK = { films: 'Film', tele: 'Série ou émission', chansons: 'Chanson', facile: 'Action', metiers: 'Métier', drole: 'Vie quotidienne', expressions: 'Expression', difficile: 'Difficile', noel: 'Noël', nouvelan: 'Nouvel An', bebe: 'Baby shower' };
+    var SEASONAL = { noel: 1, nouvelan: 1, bebe: 1 };   // never dealt in the mixed deck
+    var decks = { mixed: [] };
+    Array.prototype.forEach.call(document.querySelectorAll('ul[data-deck]'), function (ul) {
+      var k = ul.getAttribute('data-deck');
+      decks[k] = Array.prototype.map.call(ul.children, function (li) { return { k: KICK[k], w: li.textContent }; });
+      if (!SEASONAL[k]) decks.mixed = decks.mixed.concat(decks[k]);
+    });
+
+    var embed = /[?&]embed=1/.test(location.search);
+    if (embed) {
+      root.classList.add('agen-embed');
+      root.querySelector('.agen-btn-get').href = 'https://anticsapp.com/get/?c=embed-fr-mime';
+      root.querySelector('.agen-btn-alt').href = 'https://anticsapp.com/fr/jeu-imposteur/?c=embed-fr-mime-imp';
+      Array.prototype.forEach.call(root.querySelectorAll('.agen-btn'), function (a) { a.target = '_blank'; a.rel = 'nofollow noopener'; });
+    }
+
+    var card = root.querySelector('.agen-card'), word = $('ch-word'), kick = $('ch-kick'), sub = $('ch-sub'), clock = $('ch-clock');
+    var main = $('ch-main'), side = $('ch-side'), live = $('ch-live'), board = $('ch-board'), deckSel = $('ch-deck'), lenSel = $('ch-len');
+    var modeBtns = root.querySelectorAll('.agen-mode');
+    var mode = 'words', state = 'word';   // word, hidden | ready, play, over
+    var pile = [], now = null, team = 0, scores = [0, 0], turn = 0, ends = 0, tick = 0, lock = 0, audio = null, awake = null;
+
+    function shuffle(a) {
+      a = a.slice();
+      for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+      return a;
+    }
+    function draw() {
+      if (!pile.length) {
+        pile = shuffle(decks[deckSel.value]);
+        // A fresh shuffle never opens on the word just played.
+        if (now && pile.length > 1 && pile[pile.length - 1].w === now.w) pile.unshift(pile.pop());
+      }
+      now = pile.pop();
+    }
+    function dealIn() { card.classList.remove('is-new'); void card.offsetWidth; card.classList.add('is-new'); }
+    function name(t) { return 'Équipe ' + (t + 1); }
+    function points(n) { return n + (n < 2 ? ' point' : ' points'); }
+
+    function show() {
+      var playing = state === 'play';
+      clock.hidden = !playing;
+      board.hidden = mode !== 'teams' || playing;
+      $('ch-len-wrap').hidden = mode !== 'teams';
+      deckSel.disabled = lenSel.disabled = playing;
+      sub.hidden = true;
+      side.style.visibility = 'visible';
+      Array.prototype.forEach.call(modeBtns, function (b) {
+        var on = b.getAttribute('data-mode') === mode;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (state === 'word' || playing) {
+        kick.textContent = now.k; word.textContent = now.w;
+        main.textContent = playing ? 'Trouvé !' : 'Mot suivant';
+        side.textContent = playing ? 'Passer' : 'Cacher';
+      } else if (state === 'hidden') {
+        kick.textContent = 'Caché'; word.textContent = 'Passe le téléphone à la personne qui mime.';
+        main.textContent = 'Voir le mot'; side.textContent = 'Autre mot';
+      } else if (state === 'ready') {
+        kick.textContent = name(team); word.textContent = 'À vous de jouer. Passez le téléphone à la personne qui mime.';
+        sub.hidden = false; sub.textContent = 'Garde l’écran pour toi. Le premier mot s’affiche dès que tu touches Commencer.';
+        main.textContent = 'Commencer'; side.style.visibility = 'hidden';
+      } else {
+        kick.textContent = 'Temps écoulé'; word.textContent = name(team) + ' : ' + points(turn) + ' sur ce tour.';
+        sub.hidden = false; sub.textContent = 'Dernier mot : ' + now.w;
+        main.textContent = 'À l’équipe ' + (2 - team); side.textContent = 'Compter ce mot';
+        side.style.visibility = turn === over.base ? 'visible' : 'hidden';
+      }
+      [0, 1].forEach(function (t) {
+        var el = $('ch-t' + t);
+        el.querySelector('b').textContent = scores[t];
+        el.classList.toggle('is-up', t === team);
+      });
+    }
+
+    function beep() {
+      if (navigator.vibrate) navigator.vibrate([200, 100, 400]);
+      if (!audio) return;
+      try {
+        [0, 0.25, 0.5].forEach(function (d) {
+          var o = audio.createOscillator(), g = audio.createGain();
+          o.frequency.value = 660; g.gain.value = 0.2;
+          o.connect(g); g.connect(audio.destination);
+          o.start(audio.currentTime + d); o.stop(audio.currentTime + d + 0.16);
+        });
+      } catch (e) {}
+    }
+    function letSleep() { if (awake) { awake.release().catch(function () {}); awake = null; } }
+    function stop() { clearInterval(tick); tick = 0; letSleep(); }
+    function time() {
+      var left = Math.max(0, Math.ceil((ends - Date.now()) / 1000));
+      clock.textContent = left;
+      clock.classList.toggle('is-low', left <= 10);
+      if (left === 0) over();
+    }
+    function over() {
+      stop(); state = 'over'; over.base = turn;
+      lock = Date.now() + 900;            // a late "Trouvé" must not start the next turn
+      beep(); show(); dealIn();
+      live.textContent = 'Temps écoulé.';
+    }
+    function start() {
+      try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); } catch (e) {}
+      if (navigator.wakeLock) navigator.wakeLock.request('screen').then(function (l) { if (state === 'play') awake = l; else l.release(); }).catch(function () {});
+      turn = 0; state = 'play'; live.textContent = '';
+      ends = Date.now() + lenSel.value * 1000;
+      draw(); show(); time(); dealIn();
+      tick = setInterval(time, 200);
+    }
+
+    main.addEventListener('click', function () {
+      if (Date.now() < lock) return;
+      if (state === 'word') draw();
+      else if (state === 'hidden') state = 'word';
+      else if (state === 'ready') { start(); return; }
+      else if (state === 'play') { if (Date.now() >= ends) { over(); return; } turn++; scores[team]++; draw(); }
+      else { team = 1 - team; state = 'ready'; live.textContent = ''; }
+      show(); dealIn();
+    });
+    side.addEventListener('click', function () {
+      if (Date.now() < lock) return;
+      if (state === 'word') state = 'hidden';
+      else if (state === 'hidden') draw();
+      else if (state === 'play') draw();
+      else if (state === 'over') { turn++; scores[team]++; }
+      show(); dealIn();
+      if (state === 'over') main.focus();
+    });
+    Array.prototype.forEach.call(modeBtns, function (b) {
+      b.addEventListener('click', function () {
+        var m = b.getAttribute('data-mode');
+        if (m === mode) return;
+        stop(); mode = m; live.textContent = '';
+        state = m === 'teams' ? 'ready' : 'word';
+        if (m === 'words') draw();
+        show(); dealIn();
+      });
+    });
+    deckSel.addEventListener('change', function () {
+      pile = [];
+      if (mode === 'words') { draw(); state = 'word'; show(); dealIn(); }
+    });
+    $('ch-reset').addEventListener('click', function () {
+      scores = [0, 0]; team = 0; turn = 0; state = 'ready'; live.textContent = 'Scores remis à zéro.'; show();
+    });
+
+    var want = /[?&]deck=([a-z]+)/.exec(location.search);
+    if (want && Object.prototype.hasOwnProperty.call(decks, want[1])) deckSel.value = want[1];
+    else deckSel.value = 'mixed';
+    draw(); show(); dealIn();
+
+    // The install bar tucks while the tool is on screen: the same data-tuck
+    // contract as /js/deal.js and /js/generator.js, with our own word in it.
+    var bar = document.querySelector('.installbar');
+    if (bar && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        var on = es[es.length - 1].intersectionRatio >= 0.399;
+        var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(function (x) { return x && x !== 'charades'; });
+        if (on) list.push('charades');
+        if (list.length) bar.setAttribute('data-tuck', list.join(' ')); else bar.removeAttribute('data-tuck');
+        bar.classList.toggle('is-tucked', list.length > 0);
+      }, { threshold: [0, 0.4, 1] }).observe(root);
+    }
+  })();
+  </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

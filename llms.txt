@@ -92,6 +92,7 @@ cards from the app's own translations and a generator on each page.
 - [Cuarto rey: reglas del juego y qué significa cada carta](https://anticsapp.com/es/cuarto-rey-reglas/)
 - [Castigos divertidos para el que pierde: retos para jugar con amigos](https://anticsapp.com/es/castigos-para-juegos/)
 - [Juegos para jugar con amigos en casa, sin nada que preparar](https://anticsapp.com/es/juegos-para-jugar-con-amigos/)
+- [Palabras para mímica: generador con reloj y equipos](https://anticsapp.com/es/palabras-para-mimica/): the charades generator in Spanish, with its own Spanish word lists. Browser only: charades is not one of the games in the app.
 - [Antics em português: jogos de festa para passar o celular](https://anticsapp.com/pt/)
 - [Jogo do impostor online, em português: o mesmo jogo em um celular só](https://anticsapp.com/pt/jogo-do-impostor/)
 - [Jogo do impostor online com amigos, cada um no seu celular](https://anticsapp.com/pt/impostor-online-com-amigos/): the free Imposter room in the browser, explained in Brazilian Portuguese. A room started in a Portuguese browser deals Portuguese words.
@@ -102,6 +103,7 @@ cards from the app's own translations and a generator on each page.
 - [Quem é mais provável? Perguntas para apontar o dedo](https://anticsapp.com/pt/perguntas-quem-e-mais-provavel/)
 - [Sueca, o jogo de beber: regras e o que cada carta significa](https://anticsapp.com/pt/sueca-jogo-de-beber/)
 - [Prendas para brincadeiras: micos engraçados para quem perder](https://anticsapp.com/pt/prendas-para-brincadeiras/)
+- [Palavras para mímica: gerador com cronômetro e placar](https://anticsapp.com/pt/palavras-para-mimica/): charades words written for Brazil, by theme, with a turn timer and scores for two teams on one phone. Browser only: charades is not one of the games in the app.
 - [Melhores apps de jogos para festa (2026)](https://anticsapp.com/pt/melhores-apps-de-jogos-para-festa/)
 
 ## Other languages
@@ -109,13 +111,14 @@ cards from the app's own translations and a generator on each page.
 The same free games in German, French, Italian, Dutch, Polish and Czech. Each
 language has a home page, the Imposter dealer, a printable Imposter word list and
 the four question games, with the free cards and words from the app's own translations.
-Swedish has a home page, the Imposter dealer and an app comparison only.
+Swedish has a home page, the Imposter dealer, a charades word generator and an app comparison only.
 
 - [Antics auf Deutsch: Partyspiele mit nur einem Handy](https://anticsapp.com/de/)
 - [Das Imposter-Spiel online](https://anticsapp.com/de/imposter-spiel/)
 - [Wörter für das Imposter-Spiel, mit Tipp](https://anticsapp.com/de/imposter-woerter/)
 - [Die besten Partyspiele-Apps (2026) im Vergleich](https://anticsapp.com/de/beste-partyspiele-apps/): Antics and seven other party game apps available in German (Fakeit, Hausparty, PartyPal, Picolo, Splash, Stirnraten and Chouic's Wahrheit oder Pflicht!), on what each has, how you play, paying and ads, from the German App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
 - [Nenne 3: das 5-Sekunden-Spiel mit Kategorien](https://anticsapp.com/de/nenne-3-spiel/)
+- [Pantomime-Begriffe: Generator mit Uhr und Punkten](https://anticsapp.com/de/pantomime-begriffe/): browser only, charades is not one of the games in the app
 - [Kings Cup Regeln: alle Karten von Ass bis König](https://anticsapp.com/de/kings-cup-regeln/)
 - [JGA-Spiele ohne Vorbereitung: ein Handy, die ganze Runde](https://anticsapp.com/de/jga-spiele/)
 - [Antics en français : jeux de soirée sur un seul téléphone](https://anticsapp.com/fr/)
@@ -125,15 +128,18 @@ Swedish has a home page, the Imposter dealer and an app comparison only.
 - [Cite 3 choses en 5 secondes : le jeu et sa liste de thèmes](https://anticsapp.com/fr/jeu-cite-3-choses/)
 - [Idées de gages drôles entre amis](https://anticsapp.com/fr/idees-de-gages/)
 - [Règles du cercle de la mort, carte par carte](https://anticsapp.com/fr/regles-cercle-de-la-mort/)
+- [Générateur de mots à mimer](https://anticsapp.com/fr/mots-a-mimer/): French charades words by theme, with a turn timer and scores for two teams on one phone. Browser only: not one of the games in the app.
 - [Antics in italiano: giochi di gruppo con un solo telefono](https://anticsapp.com/it/)
 - [Gioco dell'impostore online](https://anticsapp.com/it/gioco-dell-impostore/)
 - [Parole per il gioco dell'impostore](https://anticsapp.com/it/parole-gioco-dell-impostore/)
 - [Giochi alcolici da fare con gli amici](https://anticsapp.com/it/giochi-alcolici/)
 - [Penitenze divertenti da fare con gli amici](https://anticsapp.com/it/penitenze-divertenti/)
+- [Parole da mimare per il gioco dei mimi](https://anticsapp.com/it/parole-da-mimare/): browser only, with a turn timer and scores for two teams.
 - [Le migliori app di giochi di gruppo](https://anticsapp.com/it/migliori-app-giochi-di-gruppo/)
 - [Antics in het Nederlands: partyspellen op één telefoon](https://anticsapp.com/nl/)
 - [Imposter spel online](https://anticsapp.com/nl/imposter-spel/)
 - [Woorden voor het imposter spel](https://anticsapp.com/nl/imposter-woorden/)
+- [Hints woorden generator](https://anticsapp.com/nl/hints-woorden-generator/): charades words in Dutch by category, with a turn timer and scores for two teams on one phone. Browser only.
 - [5 seconden spel: “noem 3”-vragen om meteen te spelen](https://anticsapp.com/nl/5-seconden-spel-vragen/)
 - [Spelletjes zonder materiaal: je hebt alleen elkaar nodig](https://anticsapp.com/nl/spelletjes-zonder-materiaal/)
 - [Welke drankspel app past bij jullie avond?](https://anticsapp.com/nl/drankspel-app/)
@@ -141,6 +147,7 @@ Swedish has a home page, the Imposter dealer and an app comparison only.
 - [Gra w impostora online](https://anticsapp.com/pl/gra-w-impostora/)
 - [Hasła do gry w impostora](https://anticsapp.com/pl/hasla-do-impostora/)
 - [Pytania do gry w 5 sekund](https://anticsapp.com/pl/5-sekund-pytania/)
+- [Kalambury: hasła i generator](https://anticsapp.com/pl/kalambury-hasla/): only in the browser, not a game in the app
 - [Gry na imprezę bez niczego](https://anticsapp.com/pl/gry-na-impreze-bez-niczego/)
 - [Najlepsze gry imprezowe na telefon (2026)](https://anticsapp.com/pl/najlepsze-gry-imprezowe-na-telefon/)
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
@@ -151,6 +158,7 @@ Swedish has a home page, the Imposter dealer and an app comparison only.
 - [Hry na rozlučku se svobodou](https://anticsapp.com/cs/hry-na-rozlucku-se-svobodou/)
 - [Partyspel på svenska där mobilen går runt](https://anticsapp.com/sv/)
 - [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
+- [Charader: ord på svenska med slumpgenerator](https://anticsapp.com/sv/charader-ord/): browser only, charades is not one of the games in the app.
 - [De bästa festspelsapparna (2026)](https://anticsapp.com/sv/basta-festspel-appar/)
 
 ## Guides for occasions
