@@ -908,6 +908,9 @@ ol.stack > li { padding-left: 56px; }
   max-width: var(--measure);
 }
 .midcta a { font-weight: 700; white-space: nowrap; }
+/* On a phone a long link may wrap: "Antics und Picolo im Vergleich (auf Englisch)"
+   on one line made /de/beste-partyspiele-apps/ 7px too wide at 375px (24 Dec 2026). */
+@media (max-width: 480px) { .midcta a { white-space: normal; } }
 .section > .midcta { margin-top: var(--space-m); }
 
 
