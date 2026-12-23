@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Random Team Generator: Fair Teams, Funny Names | Antics</title>
+  <meta name="description" content="Free random team generator for group nights. Type the names, pick how many teams and get a fair split with funny team names. Names stay in your browser.">
+  <link rel="canonical" href="https://anticsapp.com/random-team-generator/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:title" content="Random team generator">
+  <meta property="og:description" content="Type the names, pick how many teams, and nobody has to be chosen last. Free in any browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/random-team-generator/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Antics Random Team Generator",
+    "url": "https://anticsapp.com/random-team-generator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "featureList": [
+      "Split a list of names by number of teams or by people per team",
+      "Team sizes never differ by more than one person",
+      "Keep chosen people apart",
+      "Funny team names, or plain numbers",
+      "Names stay in the browser and are never sent to a server"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "GBP"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Antics",
+      "url": "https://anticsapp.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Antics",
+        "item": "https://anticsapp.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Random team generator",
+        "item": "https://anticsapp.com/random-team-generator/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    /* Only what the shared generator and dealer styles do not have. */
+    .tg [hidden] { display: none !important; }
+    .tg-top { display: flex; justify-content: space-between; align-items: center; min-height: 44px; font-size: var(--step--1); font-weight: 700; color: var(--text-2); }
+    .tg-top label { color: var(--text-0); }
+    .tg-link { min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--text-2); font: 700 var(--step--1)/1.2 var(--font-body); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+    .tg-link:hover { color: var(--text-0); }
+    .tg textarea { display: block; width: 100%; height: 118px; resize: vertical; margin: 0 0 var(--space-s); padding: 12px 14px; border-radius: var(--r-control); border: 1px solid var(--line-control); background: var(--bg); color: var(--text-0); font: 600 17px/1.45 var(--font-body); }
+    @media (max-width: 559px) and (max-height: 700px) { .tg textarea { height: 92px; } }
+    .tg textarea::placeholder { color: var(--text-3); opacity: 1; font-weight: 500; }
+    .tg textarea:focus-visible, .tg-link:focus-visible, .tg-chip:focus-visible, .tg-more summary:focus-visible, .tg .agen-btn:focus-visible, .tg-play:focus-visible, .tg .idl-step:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+    .tg .agen-modes { margin-bottom: var(--space-xs); }
+    .tg .agen-mode { padding: 0 6px; letter-spacing: 0; }
+    .tg-sum { min-height: 1.45em; margin: var(--space-xs) 0 0; color: var(--text-2); font-size: var(--step--1); line-height: 1.45; }
+    .tg-sum.is-err { color: var(--orange); font-weight: 700; }
+    .tg .agen-controls { margin-top: var(--space-xs); }
+    .tg-more { border-top: 1px solid var(--line); margin-top: var(--space-xs); text-align: left; }
+    .tg-more summary { min-height: 48px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; list-style: none; font-size: var(--step--1); font-weight: 700; color: var(--text-1); }
+    .tg-more summary::-webkit-details-marker { display: none; }
+    .tg-more summary::after { content: "+"; font: 800 1.375rem/1 var(--font-display); color: var(--lime); }
+    .tg-more[open] summary::after { content: "\2212"; }
+    .tg-more p { margin: 0 0 var(--space-xs); color: var(--text-2); font-size: var(--step--1); line-height: 1.45; }
+    .tg-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 var(--space-s); }
+    .tg-chip { min-height: 44px; max-width: 100%; padding: 4px 16px; border-radius: var(--r-chip); border: 1px solid var(--line-strong); background: var(--bg); color: var(--text-1); font: 700 var(--step--1)/1.2 var(--font-body); overflow-wrap: anywhere; cursor: pointer; }
+    .tg-chip[aria-pressed="true"] { background: var(--text-1); border-color: transparent; color: var(--on-tone); }
+    .tg-h { margin: 0; font-family: var(--font-display); font-size: var(--step-card); font-weight: 800; line-height: 1.18; color: var(--text-0); text-wrap: balance; }
+    .tg-h:focus { outline: none; }
+    .tg-teams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: var(--space-s) 0; padding: 0; list-style: none; text-align: left; }
+    .tg-team { display: flex; flex-direction: column; padding: 14px 14px 4px; border: 1px solid var(--line); border-radius: var(--r-control); background: var(--bg); }
+    .tg-team h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 1rem; font-weight: 800; line-height: 1.2; color: var(--tone); overflow-wrap: break-word; }
+    .tg-team ul { flex: 1; margin: 0; padding: 0; list-style: none; }
+    .tg-team li { padding: 3px 0; color: var(--text-0); font-size: var(--step-0); font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+    .tg-team .tg-link { align-self: flex-start; padding-left: 0; }
+    @media (max-width: 359px) { .tg-teams { grid-template-columns: minmax(0, 1fr); } }
+    .tg-play { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 var(--space-m); border-radius: var(--r-control); background: var(--action); color: #FFFFFF; font-size: var(--step-0); font-weight: 800; text-decoration: none; }
+    .tg-play:hover { color: #FFFFFF; filter: brightness(0.9); }
+    .tg-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+    .tg > .agen-count { margin-top: var(--space-xs); letter-spacing: 0; }
+    .tg .agen-cta-h { text-wrap: pretty; }
+    .prose .tg-names { columns: 2; column-gap: 24px; margin: 0; padding: 0; list-style: none; }
+    .tg-names li { break-inside: avoid; padding: 6px 0; line-height: 1.35; }
+  </style>
+  <script src="/js/deal.js" defer></script>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <nav class="crumb site-chrome" aria-label="Breadcrumb"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics: the party games app</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Random team generator</span></nav>
+  <main class="tool-layout" id="main" tabindex="-1">
+    <header class="page-head site-chrome">
+      <h1 class="site-chrome">Random team generator</h1>
+      <p class="lead site-chrome">Type the names, pick how many teams, and nobody gets chosen last.</p>
+    </header>
+
+    <div class="tool-wrap">
+      <div id="antics-teams" class="agen tg">
+        <div id="tg-setup">
+          <div class="tg-top"><label for="tg-input">Who is playing?</label><button class="tg-link" type="button" id="tg-clear" hidden>Clear names</button></div>
+          <textarea id="tg-input" placeholder="One name per line, or paste a list with commas" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" aria-describedby="tg-sum"></textarea>
+          <div class="agen-modes" role="group" aria-label="Split by"><button class="agen-mode is-on" type="button" data-by="teams" aria-pressed="true">How many teams</button><button class="agen-mode" type="button" data-by="size" aria-pressed="false">Team size</button></div>
+          <div class="idl-stepper" role="group" aria-label="Number of teams" id="tg-stepper">
+            <button type="button" class="idl-step" id="tg-minus" aria-label="Fewer">&minus;</button>
+            <output class="idl-count" id="tg-count" aria-live="polite">2</output>
+            <button type="button" class="idl-step" id="tg-plus" aria-label="More">+</button>
+          </div>
+          <p class="tg-sum" id="tg-sum" role="status">Add at least two names.</p>
+          <div class="agen-controls"><button class="agen-next" type="button" id="tg-make">Make the teams</button></div>
+          <details class="tg-more" id="tg-more">
+            <summary>Keep people apart, or use plain names</summary>
+            <p id="tg-apart-note">Add some names first, then tap anyone who should be split up.</p>
+            <div class="tg-chips" id="tg-chips" role="group" aria-label="People to keep apart"></div>
+            <label class="idl-switch"><input type="checkbox" id="tg-funny" checked><span class="idl-track" aria-hidden="true"></span><span class="idl-switch-text"><strong>Funny team names</strong><span>Switch off for Team 1, Team 2.</span></span></label>
+          </details>
+        </div>
+        <div id="tg-result" hidden>
+          <h2 class="tg-h" id="tg-h" tabindex="-1"></h2>
+          <p class="tg-sum" id="tg-first"></p>
+          <ul class="tg-teams" id="tg-teams"></ul>
+          <a class="tg-play" id="tg-play" href="/charades-generator/?mode=teams">Play charades</a>
+          <div class="tg-row"><button class="agen-copy" type="button" id="tg-again">Reshuffle</button><button class="agen-copy" type="button" id="tg-copy">Copy teams</button></div>
+          <button class="tg-link" type="button" id="tg-edit">Change the names</button>
+          <p class="agen-count" id="tg-live" role="status"></p>
+        </div>
+        <p class="agen-count">Names stay in this browser. We never see them.</p>
+        <div class="agen-cta">
+          <p class="agen-cta-h">Teams sorted? Antics has ten party games for the rest of the night.</p>
+          <a class="agen-btn agen-btn-get" href="/get/?c=site-generator-teams" rel="nofollow">Get Antics free</a>
+          <a class="agen-btn agen-btn-alt" href="/imposter-game/?c=site-generator-teams-imp" rel="nofollow">Play Imposter free</a>
+        </div>
+      </div>
+      <noscript><p class="tool-note">The team maker needs JavaScript. There is a way to do it with paper further down this page.</p></noscript>
+    </div>
+
+    <div class="site-chrome tool-body prose">
+      <section class="section tone-cyan" id="how-to">
+        <h2>How to split a group into random teams</h2>
+        <ol class="stack">
+          <li>Type everybody's name, one per line. A list with commas works too, and so does a numbered list pasted from the group chat.</li>
+          <li>Choose <strong>How many teams</strong>, or tap <strong>Team size</strong> if you know you want pairs or fours. The line under the number tells you what you will get.</li>
+          <li>Tap <strong>Make the teams</strong>. The line that says <strong>First up</strong> tells you who starts.</li>
+          <li>Somebody complaining? <strong>Reshuffle</strong> deals everyone again. Agree a limit before you start, or you will be there all night.</li>
+          <li>Tap <strong>Copy teams</strong> to paste the result into the chat, so nobody can switch sides later.</li>
+        </ol>
+      </section>
+
+      <section class="section tone-lime" id="fair">
+        <h2>What makes the split fair</h2>
+        <p class="copy">The names are shuffled, then dealt out one at a time like cards. Everybody has the same chance of landing on any team, and no team is ever more than one person bigger than another. If the numbers do not divide evenly, chance decides who gets the extra player.</p>
+        <p class="copy">Random is not always balanced, though. If two people win everything, or a couple always finish each other's sentences, open <strong>Keep people apart</strong> and tap their names. They are dealt first and spread across the teams, and everybody else is shuffled in around them. To keep them all apart, you need at least as many teams as people you tapped.</p>
+        <p class="copy">Playing a relay or taking turns with uneven teams? Let one person on the smaller team go twice.</p>
+      </section>
+
+      <section class="section tone-orange" id="names">
+        <h2>Funny team names</h2>
+        <p class="copy">The generator picks from this list. Tap <strong>New name</strong> under a team if they object to theirs, or steal one for your next quiz.</p>
+        <ul class="tg-names" id="tg-names"><li>Cushion Thieves</li><li>Quiz Pro Quo</li><li>Left on Read</li><li>The Spare Chairs</li><li>Snack to the Future</li><li>Mild Peril</li><li>Legally a Team</li><li>Big Biscuit Energy</li><li>The Wrong Group Chat</li><li>Two Left Feet</li><li>Questionable Tactics</li><li>The Fitted Sheets</li><li>Here for the Snacks</li><li>Low Battery</li><li>Flat-Pack Heroes</li><li>The Backup Dancers</li><li>Nacho Average Team</li><li>Suspiciously Quiet</li><li>Sore Winners</li><li>Team Name Pending</li><li>Fashionably Late</li><li>Lettuce Win</li><li>The Tiny Forks</li><li>Muted by Accident</li><li>Nobody Read the Rules</li><li>Kitchen Dwellers</li><li>Out of Office</li><li>The Sofa Loafers</li><li>Mostly Luck</li><li>Extra Cheese</li><li>Hold My Coat</li><li>The Karaoke Survivors</li><li>Professional Overthinkers</li><li>Plan B</li><li>Victory Nap</li><li>The Late Arrivals</li><li>Still Warming Up</li><li>Group Project</li><li>Main Characters</li><li>Wrong Door</li><li>Slightly Smug</li><li>Seconds, Please</li><li>Chaos Committee</li><li>The Odd Socks</li><li>Typing and Deleting</li><li>Last to Leave</li><li>The Borrowed Chargers</li><li>Absolutely Winging It</li><li>Five More Minutes</li><li>The Lost Remotes</li></ul>
+      </section>
+
+      <section class="section tone-purple" id="games">
+        <h2>Games to play once you have teams</h2>
+        <h3>Charades, for two teams</h3>
+        <p>Our free <a class="inline" href="/charades-generator/?mode=teams">charades generator</a> has a timed mode for two teams. It deals the words, runs the clock and keeps both scores on one phone.</p>
+        <h3>Name 3, for any number of teams</h3>
+        <p>Each team sends up one player at a time, who gets five seconds to name three things in a category. Three answers wins the team a point. The <a class="inline" href="/name-3/">Name 3 page</a> has free categories and a clock, and you keep the score.</p>
+        <h3>Would You Rather, as a debate</h3>
+        <p>Draw a card from the <a class="inline" href="/would-you-rather-generator/">Would You Rather generator</a> and give each team one of the two options to defend, whether they believe it or not. Thirty seconds each. With a third team, let them judge.</p>
+        <h3>Imposter, one game per team</h3>
+        <p>Big group? Split into teams of four to eight and let each one play its own round. <a class="inline" href="/imposter-game/">Imposter</a> is free in the browser, takes one phone per team and needs at least three people. Everyone gets the same secret word except one player, who has to bluff.</p>
+      </section>
+
+      <section class="section tone-cyan" id="privacy">
+        <h2>Where the names go</h2>
+        <p class="copy">Nowhere. The shuffle runs in your browser, so the names you type are never sent to us and never stored on a server. The page keeps your list in this tab only, so a refresh does not wipe it. Tap <strong>Clear names</strong> to remove it. We count visits to the page, without cookies, and names are not part of that.</p>
+      </section>
+
+      <section class="section faq tone-lime" id="faq">
+        <h2>Random team generator: quick answers</h2>
+        <h3>Can I make teams of two?</h3>
+        <p>Yes. Tap <strong>Team size</strong> and set it to 2. With an odd number of people, from five up, one team gets three.</p>
+        <h3>What if two people have the same name?</h3>
+        <p>Both go in, as two different people. Add an initial so you can tell which Sam is which.</p>
+        <h3>Will a reshuffle give us the same teams?</h3>
+        <p>Not twice in a row, unless the group is so small that there is only one way to split it.</p>
+        <h3>How do you pick random teams without a phone?</h3>
+        <p>Write every name on a slip of paper, fold them and put them in a bowl. Draw them one at a time and deal them round the teams in order. It is the same method this page uses, with more washing up.</p>
+        <h3>Is there an app?</h3>
+        <p>The team generator lives here, free in your browser. The <a class="inline" href="/get/?c=site-generator-teams-copy">Antics app</a> is for what comes next: ten party games on iPhone and Android, free to download, with no ads and no account. Imposter and The Four Kings are free to play, and most of the others come with free cards.</p>
+      </section>
+
+      <nav class="section guides tone-pink" id="more" aria-labelledby="more-h">
+        <h2 id="more-h">More for a group night</h2>
+        <ul class="link-list chips">
+          <li><a class="chip" href="/charades-generator/">Charades generator</a></li>
+          <li><a class="chip" href="/most-likely-to-generator/">Most Likely To generator</a></li>
+          <li><a class="chip" href="/truth-or-dare-generator/">Truth or Dare generator</a></li>
+          <li><a class="chip" href="/which-party-game/">Which game should we play?</a></li>
+          <li><a class="chip" href="/blog/party-games-night-running-order/">How to run a games night</a></li>
+          <li><a class="chip" href="/party-games/">All the party games</a></li>
+        </ul>
+      </nav>
+
+      <footer class="site-foot">
+        <p class="foot-line">Teams made, now you need a game. <a class="inline" href="/">Antics</a> has ten of them, for iPhone and Android with no ads. <a class="inline" href="/get/?c=site-generator-teams-foot">Get the app free</a>.</p>
+      </footer>
+    </div>
+  </main>
+  </div>
+
+  <aside class="installbar site-chrome" aria-label="Get the app">
+    <img src="/img/icon-192.png" alt="" width="40" height="40">
+    <p><strong>Antics</strong><span>The party games app</span></p>
+    <a class="btn btn--sm" href="/get/?c=site-generator-teams-bar">Get Antics free</a>
+  </aside>
+  <script src="/random-team-generator/teams.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

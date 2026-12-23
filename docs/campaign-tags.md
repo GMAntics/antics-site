@@ -294,6 +294,10 @@ the static markup matches it.
 Charades also uses `site-generator-charades-imp` (Imposter button), `site-generator-charades-bar` (phone install bar)
 and `embed-generator-charades-imp` (Imposter button when embedded).
 
+The random team generator (own script, `random-team-generator/teams.js`) uses `site-generator-teams` (tool button),
+`site-generator-teams-imp` (Imposter button), `site-generator-teams-copy`, `site-generator-teams-foot` and
+`site-generator-teams-bar` (phone install bar). It has no embed.
+
 ## Spanish and Portuguese pages
 
 Set 5 October 2026. Each question page carries five tags; each language home three.

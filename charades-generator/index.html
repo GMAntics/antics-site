@@ -145,7 +145,7 @@
       <section class="section tone-cyan" id="how-to-play">
         <h2>How to play charades with one phone</h2>
         <ol class="stack">
-          <li>Split into two teams and tap <strong>Timed teams</strong>. Pick a deck and how long each turn lasts.</li>
+          <li>Split into two teams (the <a href="/random-team-generator/">random team generator</a> can do it for you) and tap <strong>Timed teams</strong>. Pick a deck and how long each turn lasts.</li>
           <li>The first actor takes the phone, keeps the screen to themselves and taps <strong>Start</strong>.</li>
           <li>Act out the word for your own team. No talking, no mouthing, no pointing at things in the room.</li>
           <li>When they get it, tap <strong>Got it</strong> and go straight on to the next word. Stuck? Tap <strong>Skip</strong>. It costs you nothing but time.</li>
@@ -240,6 +240,7 @@
         <ul class="link-list chips">
           <li><a class="chip" href="/imposter-game/">Imposter, free on one phone</a></li>
           <li><a class="chip" href="/name-3/">Name 3</a></li>
+          <li><a class="chip" href="/random-team-generator/">Random team generator</a></li>
           <li><a class="chip" href="/most-likely-to-generator/">Most Likely To generator</a></li>
           <li><a class="chip" href="/would-you-rather-generator/">Would You Rather generator</a></li>
           <li><a class="chip" href="/truth-or-dare-generator/">Truth or Dare generator</a></li>
@@ -417,6 +418,8 @@
     var want = /[?&]deck=([a-z]+)/.exec(location.search);
     if (want && Object.prototype.hasOwnProperty.call(decks, want[1])) deckSel.value = want[1];
     else deckSel.value = 'mixed';
+    // ?mode=teams opens on Timed teams (linked from /random-team-generator/).
+    if (/[?&]mode=teams/.test(location.search)) { mode = 'teams'; state = 'ready'; }
     draw(); show(); dealIn();
 
     // The install bar tucks while the tool is on screen: the same data-tuck

@@ -73,6 +73,7 @@ locked clean version.
 - [Christmas Truth or Dare](https://anticsapp.com/christmas-truth-or-dare/): festive truths and dares from the Antics Christmas cards, dealt in the browser.
 - [What Are The Odds generator](https://anticsapp.com/what-are-the-odds-generator/)
 - [Charades generator](https://anticsapp.com/charades-generator/): charades words by deck, with a turn timer and scores for two teams on one phone. Browser only: charades is not one of the games in the app.
+- [Random team generator](https://anticsapp.com/random-team-generator/): type names, choose the number of teams or the team size, and get a random split with funny team names. Can keep chosen people apart. Names stay in the browser and are never sent to a server. Browser only: it is not in the app and cannot be embedded.
 
 ## In Spanish and Portuguese
 
