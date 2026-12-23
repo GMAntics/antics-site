@@ -289,6 +289,10 @@ the static markup matches it.
 | Truth or Dare | `site-generator-tod` | `site-generator-tod-copy` | `site-generator-tod-foot` | `embed-generator-tod` |
 | Would You Rather | `site-generator-wyr` | `site-generator-wyr-copy` | `site-generator-wyr-foot` | `embed-generator-wyr` |
 | What Are The Odds | `site-generator-odds` | `site-generator-odds-copy` | `site-generator-odds-foot` | `embed-generator-odds` |
+| Charades (own script, in the page) | `site-generator-charades` | `site-generator-charades-copy` | `site-generator-charades-foot` | `embed-generator-charades` |
+
+Charades also uses `site-generator-charades-imp` (Imposter button), `site-generator-charades-bar` (phone install bar)
+and `embed-generator-charades-imp` (Imposter button when embedded).
 
 ## Spanish and Portuguese pages
 

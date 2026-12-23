@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Charades Generator: Free Words, Timer and Scores | Antics</title>
+  <meta name="description" content="Free charades generator for adults: films, TV, songs, funny, hard and Christmas words, with a timer and team scores on one phone. No sign-up.">
+  <link rel="canonical" href="https://anticsapp.com/charades-generator/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:title" content="Charades generator">
+  <meta property="og:description" content="Tap for a charades word, or play timed rounds with two teams on one phone. Films, songs, hard words, Christmas and more, free in any browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/charades-generator/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Antics Charades Generator",
+    "url": "https://anticsapp.com/charades-generator/",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "featureList": [
+      "Charades words by deck: films, TV shows, songs, easy actions, grown-up life, hard, Christmas and New Year",
+      "Timed rounds of 30, 60 or 90 seconds",
+      "Scores for two teams on one phone",
+      "Free to embed on any site as an iframe",
+      "No sign-up, no accounts, no ads"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "GBP"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Antics",
+      "url": "https://anticsapp.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Antics",
+        "item": "https://anticsapp.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Charades generator",
+        "item": "https://anticsapp.com/charades-generator/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    /* Only what the shared generator styles do not have. */
+    .agen.ch .agen-card::before { content: none; }
+    .ch [hidden] { display: none !important; }
+    .ch-k { margin: 0; width: 100%; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--lime); }
+    .ch-clock { font-family: var(--font-display); font-size: 1.75rem; line-height: 1; letter-spacing: 0; color: var(--text-0); font-variant-numeric: tabular-nums; }
+    .ch-clock.is-low { color: var(--orange); }
+    .ch .agen-q { overflow-wrap: anywhere; }
+    .ch-sub { margin: 0; color: var(--text-2); font-size: var(--step--1); line-height: 1.45; }
+    .ch-pick { display: flex; gap: 8px; margin: 0 0 var(--space-s); }
+    .ch-pick label { flex: 1; min-width: 0; text-align: left; font-size: 12px; font-weight: 700; color: var(--text-2); }
+    .ch-pick label + label { flex: 0 0 112px; }
+    .ch-pick select { display: block; width: 100%; min-height: 48px; margin-top: 4px; padding: 0 36px 0 14px; border-radius: var(--r-control); border: 1px solid var(--line-control); -webkit-appearance: none; appearance: none; background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23D8D3EE' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; color: var(--text-0); font: 700 16px/1.2 var(--font-body); }
+    .ch-pick select:focus-visible, .ch-reset:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+    .ch-score { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: var(--space-s) 0 0; }
+    .ch-score div { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; border: 1px solid var(--line); border-radius: var(--r-control); color: var(--text-2); font-size: var(--step--1); font-weight: 700; }
+    .ch-score .is-up { border-color: var(--lime); color: var(--text-0); }
+    .ch-score b { font-family: var(--font-display); font-size: 1.5rem; color: var(--text-0); font-variant-numeric: tabular-nums; }
+    .ch-reset { min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--text-2); font: 700 var(--step--1)/1 var(--font-body); text-decoration: underline; cursor: pointer; }
+    .ch-list { border-top: 1px solid var(--line); }
+    .ch-list:last-of-type { border-bottom: 1px solid var(--line); }
+    .ch-list summary { min-height: 56px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; list-style: none; }
+    .ch-list summary::-webkit-details-marker { display: none; }
+    .ch-list summary::after { content: "+"; font: 800 1.5rem/1 var(--font-display); color: var(--tone); }
+    .ch-list[open] summary::after { content: "\2212"; }
+    .ch-list summary h3 { margin: 0; }
+    .prose .ch-list ul { columns: 2; column-gap: 24px; margin: 0 0 24px; padding: 0; list-style: none; }
+    .ch-list li { break-inside: avoid; padding: 6px 0; line-height: 1.35; }
+  </style>
+  <script src="/js/deal.js" defer></script>
+  <script>if(/[?&]embed=1/.test(location.search))document.documentElement.style.background='#0E0A1F',document.addEventListener('DOMContentLoaded',function(){document.body.classList.add('embed');});</script>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <nav class="crumb site-chrome" aria-label="Breadcrumb"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics: the party games app</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Charades generator</span></nav>
+  <main class="tool-layout" id="main" tabindex="-1">
+    <header class="page-head site-chrome">
+      <h1 class="site-chrome">Charades generator</h1>
+      <p class="lead site-chrome">Tap for a word, or run timed rounds with two teams on one phone. Free, with nothing to sign up for.</p>
+    </header>
+
+    <div class="tool-wrap">
+      <div id="antics-charades" class="agen ch">
+        <div class="agen-modes" role="group" aria-label="How to play"><button class="agen-mode is-on" type="button" data-mode="words" aria-pressed="true">Just words</button><button class="agen-mode" type="button" data-mode="teams" aria-pressed="false">Timed teams</button></div>
+        <div class="ch-pick">
+          <label>Words<select id="ch-deck"><option value="mixed">Mixed bag</option><option value="films">Films</option><option value="tv">TV shows</option><option value="songs">Songs</option><option value="easy">Easy actions</option><option value="grown">Grown-up life</option><option value="hard">Hard</option><option value="christmas">Christmas</option><option value="newyear">New Year</option></select></label>
+          <label id="ch-len-wrap" hidden>Clock<select id="ch-len"><option value="30">30 sec</option><option value="60" selected>60 sec</option><option value="90">90 sec</option></select></label>
+        </div>
+        <div class="agen-card"><p class="ch-k"><span id="ch-kick">Film</span><span class="ch-clock" id="ch-clock" role="timer" hidden></span></p><p class="agen-q" id="ch-word">Home Alone</p><p class="ch-sub" id="ch-sub" hidden></p></div>
+        <div class="agen-controls"><button class="agen-next" type="button" id="ch-main">Next word</button><button class="agen-copy" type="button" id="ch-side">Hide</button></div>
+        <p class="agen-count" id="ch-live" role="status"></p>
+        <div id="ch-board" hidden>
+          <div class="ch-score"><div id="ch-t0">Team 1 <b>0</b></div><div id="ch-t1">Team 2 <b>0</b></div></div>
+          <button class="ch-reset" type="button" id="ch-reset">Reset the scores</button>
+        </div>
+        <div class="agen-cta">
+          <p class="agen-cta-h">Charades done? Antics has ten more party games.</p>
+          <a class="agen-btn agen-btn-get" href="https://anticsapp.com/get/?c=site-generator-charades" rel="nofollow">Get Antics free</a>
+          <a class="agen-btn agen-btn-alt" href="https://anticsapp.com/imposter-game/?c=site-generator-charades-imp" rel="nofollow">Play Imposter free</a>
+        </div>
+      </div>
+      <noscript><p class="tool-note">The word dealer needs JavaScript. Every word is in the lists further down this page.</p></noscript>
+    </div>
+
+    <div class="site-chrome tool-body prose">
+      <section class="section tone-cyan" id="how-to-play">
+        <h2>How to play charades with one phone</h2>
+        <ol class="stack">
+          <li>Split into two teams and tap <strong>Timed teams</strong>. Pick a deck and how long each turn lasts.</li>
+          <li>The first actor takes the phone, keeps the screen to themselves and taps <strong>Start</strong>.</li>
+          <li>Act out the word for your own team. No talking, no mouthing, no pointing at things in the room.</li>
+          <li>When they get it, tap <strong>Got it</strong> and go straight on to the next word. Stuck? Tap <strong>Skip</strong>. It costs you nothing but time.</li>
+          <li>When the clock runs out the screen says Time. Turn the sound on and silent mode off if you want to hear the beep. Pass the phone to the other team. Everyone acts once, then the higher score wins.</li>
+        </ol>
+        <p class="copy">Prefer the old way, one word each and no clock? Stay on <strong>Just words</strong>. Tap <strong>Hide</strong> before you put the phone down so nobody sees the answer, or <strong>New word</strong> to deal the next one face down.</p>
+      </section>
+
+      <section class="section tone-lime" id="signals">
+        <h2>Charades signals everyone should know</h2>
+        <ul class="ex stack">
+          <li><strong>Film:</strong> wind an old camera next to your ear.</li>
+          <li><strong>TV show:</strong> draw a box in the air.</li>
+          <li><strong>Song:</strong> pull an imaginary note out of your mouth.</li>
+          <li><strong>How many words:</strong> hold up that many fingers. Do it again to show which word you are on.</li>
+          <li><strong>How many syllables:</strong> tap that many fingers on your forearm.</li>
+          <li><strong>Sounds like:</strong> tug your ear, then act the rhyme.</li>
+          <li><strong>The whole thing at once:</strong> sweep both arms in a big circle.</li>
+          <li><strong>You are nearly there:</strong> beckon them on with both hands.</li>
+        </ul>
+      </section>
+
+      <section class="section tone-orange" id="words">
+        <h2>Every charades word, by deck</h2>
+        <p class="copy">These are the words the generator deals. Open a list to write them on slips of paper, or keep it shut if you are playing tonight.</p>
+        <details class="ch-list" id="films">
+          <summary><h3>Films to act out</h3></summary>
+          <p>Titles with something to point at, wear or run away from. <a class="inline" href="?deck=films#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="films"><li>Jaws</li><li>Titanic</li><li>The Lion King</li><li>Jurassic Park</li><li>Home Alone</li><li>Dirty Dancing</li><li>The Matrix</li><li>Ghostbusters</li><li>Finding Nemo</li><li>King Kong</li><li>Mamma Mia!</li><li>Grease</li><li>The Sixth Sense</li><li>Mission: Impossible</li><li>Sister Act</li><li>Edward Scissorhands</li><li>Cast Away</li><li>Frozen</li><li>Top Gun</li><li>The Wizard of Oz</li><li>Psycho</li><li>Free Willy</li><li>Men in Black</li><li>Back to the Future</li><li>Bend It Like Beckham</li><li>Pirates of the Caribbean</li><li>Gladiator</li><li>Gravity</li><li>Snakes on a Plane</li><li>The Full Monty</li><li>Paddington</li><li>Rocky</li><li>Singin' in the Rain</li><li>Chicken Run</li><li>Speed</li><li>Up</li><li>The Karate Kid</li><li>The Shining</li><li>Magic Mike</li><li>Charlie's Angels</li></ul>
+        </details>
+        <details class="ch-list" id="tv">
+          <summary><h3>TV shows to act out</h3></summary>
+          <p>Things the whole room has watched, or pretended to. <a class="inline" href="?deck=tv#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="tv"><li>Friends</li><li>The Great British Bake Off</li><li>Strictly Come Dancing</li><li>Peaky Blinders</li><li>Game of Thrones</li><li>Line of Duty</li><li>The Crown</li><li>Love Island</li><li>The Traitors</li><li>Stranger Things</li><li>Breaking Bad</li><li>Squid Game</li><li>Gladiators</li><li>Dragons' Den</li><li>Antiques Roadshow</li><li>Doctor Who</li><li>The Office</li><li>Gogglebox</li><li>Grand Designs</li><li>Countdown</li><li>The X Factor</li><li>Deal or No Deal</li><li>Blind Date</li><li>Baywatch</li><li>House of Cards</li><li>Prison Break</li><li>Lost</li><li>The Walking Dead</li><li>Mastermind</li><li>The Chase</li><li>Ready Steady Cook</li><li>Fawlty Towers</li><li>Mr Bean</li><li>The Masked Singer</li><li>Come Dine with Me</li><li>Sherlock</li><li>Bridgerton</li><li>Fleabag</li><li>First Dates</li><li>Ninja Warrior</li></ul>
+        </details>
+        <details class="ch-list" id="songs">
+          <summary><h3>Songs to act out</h3></summary>
+          <p>No humming. Humming is cheating. <a class="inline" href="?deck=songs#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="songs"><li>Dancing Queen</li><li>I Will Survive</li><li>Bohemian Rhapsody</li><li>Wonderwall</li><li>Single Ladies</li><li>Thriller</li><li>Eye of the Tiger</li><li>Umbrella</li><li>Walking on Sunshine</li><li>Rolling in the Deep</li><li>Livin' on a Prayer</li><li>Baby Shark</li><li>Macarena</li><li>Sweet Caroline</li><li>Under Pressure</li><li>Poker Face</li><li>Ice Ice Baby</li><li>Crazy in Love</li><li>Jump Around</li><li>Total Eclipse of the Heart</li><li>Toxic</li><li>Man! I Feel Like a Woman!</li><li>Wake Me Up Before You Go-Go</li><li>Don't Stop Me Now</li><li>YMCA</li><li>Killer Queen</li><li>Hips Don't Lie</li><li>Smooth Criminal</li><li>I'm a Believer</li><li>Firework</li><li>Wrecking Ball</li><li>Shake It Off</li><li>Call Me Maybe</li><li>Hot Stuff</li><li>Another One Bites the Dust</li><li>Mr. Brightside</li><li>Ring of Fire</li><li>Highway to Hell</li><li>Paper Planes</li><li>Heads Will Roll</li></ul>
+        </details>
+        <details class="ch-list" id="easy">
+          <summary><h3>Easy charades actions</h3></summary>
+          <p>Warm-up words. Good for whoever says they are bad at this. <a class="inline" href="?deck=easy#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="easy"><li>Brushing your teeth</li><li>Walking a very strong dog</li><li>Making a cup of tea</li><li>Changing a nappy</li><li>Rowing a boat</li><li>Milking a cow</li><li>Putting on skinny jeans</li><li>Threading a needle</li><li>Playing the drums</li><li>Surfing</li><li>Ironing a shirt</li><li>Taking a selfie</li><li>Eating spaghetti</li><li>Bowling</li><li>Swatting a fly</li><li>Painting a ceiling</li><li>Riding a horse</li><li>Blowing up a balloon</li><li>Fishing</li><li>Opening a stiff jar</li><li>Conducting an orchestra</li><li>Playing darts</li><li>Climbing a ladder</li><li>Flipping a pancake</li><li>Tightrope walking</li><li>Hanging out the washing</li><li>Peeling an onion</li><li>Shaving</li><li>Swimming front crawl</li><li>Chopping wood</li><li>Putting on lipstick</li><li>Juggling</li><li>Sneezing</li><li>Building a sandcastle</li><li>Weightlifting</li><li>Sleepwalking</li><li>Hula hooping</li><li>Parallel parking</li><li>Playing the bagpipes</li><li>Trying to wake up a teenager</li></ul>
+        </details>
+        <details class="ch-list" id="grown">
+          <summary><h3>Funny charades for adults</h3></summary>
+          <p>Small disasters everybody in the room has lived through. <a class="inline" href="?deck=grown#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="grown"><li>Assembling flat-pack furniture</li><li>Being stuck on mute</li><li>Pretending to know someone's name</li><li>Checking your banking app through your fingers</li><li>Queueing for the only working toilet</li><li>Getting trapped in a dress in a changing room</li><li>Waving at someone who was not waving at you</li><li>Hiding from a delivery driver</li><li>Trying to fold a fitted sheet</li><li>Regretting the spicy one</li><li>Replying all by mistake</li><li>Hearing your own voice note</li><li>Running for a bus and missing it</li><li>Being asked to split the bill</li><li>Pretending to like a present</li><li>Tasting wine as if you know about wine</li><li>Walking into a glass door</li><li>Taking a work call in your pyjamas</li><li>Being the last one dancing</li><li>Losing your phone while holding it</li><li>Arguing with the self-checkout</li><li>Doing yoga for the first time</li><li>Reading the group chat you were just mentioned in</li><li>Pushing a door that says pull</li><li>Holding someone else's baby</li><li>Setting off the smoke alarm</li><li>Sitting through someone else's holiday photos</li><li>Carrying all the shopping in one trip</li><li>Getting a haircut you hate and saying you love it</li><li>Trying to leave a party without saying goodbye</li><li>Pretending to work when the boss walks past</li><li>Removing a spider with a glass</li><li>Dropping your phone on your face in bed</li><li>Realising your camera was on</li><li>Trying to find the end of the sticky tape</li><li>Being shown to your seat after the film has started</li><li>Laughing at a joke you did not hear</li><li>Finding a wasp in the car</li><li>Bumping into your ex in the supermarket</li><li>Trying to look casual on a treadmill</li></ul>
+        </details>
+        <details class="ch-list" id="hard">
+          <summary><h3>Hard charades words</h3></summary>
+          <p>Sayings and ideas. For the person who always wins. <a class="inline" href="?deck=hard#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="hard"><li>Déjà vu</li><li>Magnetism</li><li>Sarcasm</li><li>Jet lag</li><li>Beating around the bush</li><li>The elephant in the room</li><li>Karma</li><li>Peer pressure</li><li>A blessing in disguise</li><li>Inflation</li><li>Stage fright</li><li>Biting off more than you can chew</li><li>Nostalgia</li><li>Climate change</li><li>The last straw</li><li>Artificial intelligence</li><li>Procrastination</li><li>Barking up the wrong tree</li><li>Time travel</li><li>Imposter syndrome</li><li>A wild goose chase</li><li>Evolution</li><li>Letting the cat out of the bag</li><li>Democracy</li><li>Midlife crisis</li><li>Small talk</li><li>Killing two birds with one stone</li><li>Suspense</li><li>Photosynthesis</li><li>Common sense</li><li>Cold feet</li><li>A leap of faith</li><li>Once in a blue moon</li><li>Insomnia</li><li>Burning the candle at both ends</li><li>Awkward silence</li><li>Reverse psychology</li><li>The calm before the storm</li><li>Rush hour</li><li>Second-hand embarrassment</li></ul>
+        </details>
+        <details class="ch-list" id="christmas">
+          <summary><h3>Christmas charades</h3></summary>
+          <p>For the sofa, the paper hats and the uncle who takes it seriously. <a class="inline" href="?deck=christmas#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="christmas"><li>Untangling the fairy lights</li><li>Stuffing a turkey</li><li>Pulling a cracker</li><li>Kissing under the mistletoe</li><li>Building a snowman</li><li>The Snowman</li><li>Love Actually</li><li>Elf</li><li>It's a Wonderful Life</li><li>The Muppet Christmas Carol</li><li>Last Christmas</li><li>All I Want for Christmas Is You</li><li>Rockin' Around the Christmas Tree</li><li>Jingle Bells</li><li>Silent Night</li><li>Rudolph the Red-Nosed Reindeer</li><li>The Twelve Days of Christmas</li><li>Scrooge</li><li>The Grinch</li><li>Getting stuck in a chimney</li><li>Falling asleep after dinner</li><li>Wrapping something shaped like a bicycle</li><li>Unwrapping socks</li><li>Eating the last mince pie</li><li>Carrying the tree home</li><li>Putting the star on the tree</li><li>Peeling a mountain of sprouts</li><li>Setting fire to the pudding</li><li>Wearing an itchy jumper</li><li>Ice skating</li><li>The Nutcracker</li><li>Opening an advent calendar</li><li>The office Christmas party</li><li>Regifting</li><li>Die Hard</li><li>Leaving a carrot out for the reindeer</li><li>Falling out over a board game</li><li>Snowball fight</li><li>Queueing at the post office</li><li>Hiding the presents</li></ul>
+        </details>
+        <details class="ch-list" id="newyear">
+          <summary><h3>New Year charades</h3></summary>
+          <p>Something to do before the countdown. <a class="inline" href="?deck=newyear#antics-charades">Deal this deck</a>.</p>
+          <ul data-deck="newyear"><li>Counting down from ten</li><li>Singing Auld Lang Syne without knowing the words</li><li>Fireworks</li><li>Popping a cork</li><li>Making a resolution</li><li>Breaking a resolution</li><li>Joining a gym</li><li>Losing your coat at a party</li><li>Trying to stay awake until midnight</li><li>Kissing at midnight</li><li>Confetti</li><li>Finding a taxi</li><li>Throwing a party</li><li>Party popper</li><li>Big Ben</li><li>Texting everyone you know</li><li>Tidying up after a party</li><li>Dancing on a table</li><li>Writing the wrong year</li><li>Starting a diary</li><li>Giving up chocolate</li><li>Crossing arms with strangers</li><li>Doing the conga</li><li>Watching fireworks from a window</li><li>A cold swim</li><li>Karaoke</li><li>Glitter that will not come off</li><li>The last guest who will not leave</li><li>Waking up on somebody's sofa</li><li>A fresh start</li><li>Sparklers</li><li>Happy New Year</li><li>Looking for your other shoe</li><li>The morning after</li><li>Fancy dress</li></ul>
+        </details>
+      </section>
+
+      <section class="section faq tone-lime" id="faq">
+        <h2>Charades generator: answered</h2>
+        <h3>How many people do you need?</h3>
+        <p>Four is the fewest for two teams. With three, take turns acting for the other two and count your own points. Past a dozen, make the teams bigger and the clock shorter, so nobody waits long for a go.</p>
+        <h3>How long should a turn be?</h3>
+        <p>Sixty seconds suits most groups. Use 30 for easy actions and 90 for the hard deck, where the first half minute is usually spent looking at the ceiling.</p>
+        <h3>Will the same word come up twice?</h3>
+        <p>Not until you have been through the whole deck, as long as you keep the page open. Changing deck or reloading shuffles again.</p>
+        <h3>Can the actor hold the phone?</h3>
+        <p>Yes, that is the idea. Hold it in one hand, act with the other, or prop it up facing you. Just keep the screen away from your own team.</p>
+        <h3>Is charades in the Antics app?</h3>
+        <p>No, it lives here, free in your browser. The <a class="inline" href="/get/?c=site-generator-charades-copy">Antics app</a> has ten other party games, including Imposter, where one person does not know the secret word, and <a class="inline" href="/name-3/">Name 3</a>, where you have five seconds to name three things. It is free to download on iPhone and Android, with no ads and no account.</p>
+      </section>
+
+      <section class="section tone-purple" id="embed">
+        <h2>Put the charades generator on your site</h2>
+        <p class="copy">Party blogs, event planners and pub sites are welcome to it. One iframe, free, and nobody has to credit anybody:</p>
+        <div class="embed-box"><code>&lt;iframe src="https://anticsapp.com/charades-generator/?embed=1" width="100%" height="790" style="border:0;max-width:560px" title="Antics charades generator" loading="lazy"&gt;&lt;/iframe&gt;</code></div>
+        <p class="copy">To open on one deck, add its name to the address, for example <code>?embed=1&amp;deck=christmas</code>. If you would like to credit us, paste this under the iframe:</p>
+        <div class="embed-box"><code>&lt;a href="https://anticsapp.com/charades-generator/"&gt;Charades words by Antics&lt;/a&gt;</code></div>
+      </section>
+
+      <nav class="section guides tone-pink" id="more" aria-labelledby="more-h">
+        <h2 id="more-h">What to play after charades</h2>
+        <ul class="link-list chips">
+          <li><a class="chip" href="/imposter-game/">Imposter, free on one phone</a></li>
+          <li><a class="chip" href="/name-3/">Name 3</a></li>
+          <li><a class="chip" href="/most-likely-to-generator/">Most Likely To generator</a></li>
+          <li><a class="chip" href="/would-you-rather-generator/">Would You Rather generator</a></li>
+          <li><a class="chip" href="/truth-or-dare-generator/">Truth or Dare generator</a></li>
+          <li><a class="chip" href="/party-games/">All the party games</a></li>
+        </ul>
+      </nav>
+
+      <footer class="site-foot">
+        <p class="foot-line">When everyone has had a turn, <a class="inline" href="/">Antics</a> has ten more party games, for iPhone and Android with no ads. <a class="inline" href="/get/?c=site-generator-charades-foot">Get the app free</a>.</p>
+      </footer>
+    </div>
+  </main>
+  </div>
+
+  <aside class="installbar site-chrome" aria-label="Get the app">
+    <img src="/img/icon-192.png" alt="" width="40" height="40">
+    <p><strong>Antics</strong><span>The party games app</span></p>
+    <a class="btn btn--sm" href="/get/?c=site-generator-charades-bar">Get Antics free</a>
+  </aside>
+  <script>
+  /* Charades. The words are read from the lists on this page, so a word is
+     added or removed in one place only. No storage, no network. */
+  (function () {
+    'use strict';
+    var $ = function (id) { return document.getElementById(id); };
+    var root = $('antics-charades');
+    var KICK = { films: 'Film', tv: 'TV show', songs: 'Song', easy: 'Action', grown: 'Grown-up life', hard: 'Hard', christmas: 'Christmas', newyear: 'New Year' };
+    var SEASONAL = { christmas: 1, newyear: 1 };
+    var decks = { mixed: [] };
+    Array.prototype.forEach.call(document.querySelectorAll('ul[data-deck]'), function (ul) {
+      var k = ul.getAttribute('data-deck');
+      decks[k] = Array.prototype.map.call(ul.children, function (li) { return { k: KICK[k], w: li.textContent }; });
+      if (!SEASONAL[k]) decks.mixed = decks.mixed.concat(decks[k]);
+    });
+
+    var embed = /[?&]embed=1/.test(location.search);
+    if (embed) {
+      root.classList.add('agen-embed');
+      root.querySelector('.agen-btn-get').href = 'https://anticsapp.com/get/?c=embed-generator-charades';
+      root.querySelector('.agen-btn-alt').href = 'https://anticsapp.com/imposter-game/?c=embed-generator-charades-imp';
+      Array.prototype.forEach.call(root.querySelectorAll('.agen-btn'), function (a) { a.target = '_blank'; a.rel = 'nofollow noopener'; });
+    }
+
+    var card = root.querySelector('.agen-card'), word = $('ch-word'), kick = $('ch-kick'), sub = $('ch-sub'), clock = $('ch-clock');
+    var main = $('ch-main'), side = $('ch-side'), live = $('ch-live'), board = $('ch-board'), deckSel = $('ch-deck'), lenSel = $('ch-len');
+    var modeBtns = root.querySelectorAll('.agen-mode');
+    var mode = 'words', state = 'word';   // word, hidden | ready, play, over
+    var pile = [], now = null, team = 0, scores = [0, 0], turn = 0, ends = 0, tick = 0, lock = 0, audio = null, awake = null;
+
+    function shuffle(a) {
+      a = a.slice();
+      for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+      return a;
+    }
+    function draw() {
+      if (!pile.length) {
+        pile = shuffle(decks[deckSel.value]);
+        // A fresh shuffle never opens on the word just played.
+        if (now && pile.length > 1 && pile[pile.length - 1].w === now.w) pile.unshift(pile.pop());
+      }
+      now = pile.pop();
+    }
+    function dealIn() { card.classList.remove('is-new'); void card.offsetWidth; card.classList.add('is-new'); }
+    function name(t) { return 'Team ' + (t + 1); }
+    function points(n) { return n + (n === 1 ? ' point' : ' points'); }
+
+    function show() {
+      var playing = state === 'play';
+      clock.hidden = !playing;
+      board.hidden = mode !== 'teams' || playing;
+      $('ch-len-wrap').hidden = mode !== 'teams';
+      deckSel.disabled = lenSel.disabled = playing;
+      sub.hidden = true;
+      side.style.visibility = 'visible';
+      Array.prototype.forEach.call(modeBtns, function (b) {
+        var on = b.getAttribute('data-mode') === mode;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (state === 'word' || playing) {
+        kick.textContent = now.k; word.textContent = now.w;
+        main.textContent = playing ? 'Got it' : 'Next word';
+        side.textContent = playing ? 'Skip' : 'Hide';
+      } else if (state === 'hidden') {
+        kick.textContent = 'Hidden'; word.textContent = 'Pass the phone to the actor.';
+        main.textContent = 'Show the word'; side.textContent = 'New word';
+      } else if (state === 'ready') {
+        kick.textContent = name(team); word.textContent = 'You are up. Pass the phone to your actor.';
+        sub.hidden = false; sub.textContent = 'Keep the screen to yourself. The first word shows when you tap Start.';
+        main.textContent = 'Start'; side.style.visibility = 'hidden';
+      } else {
+        kick.textContent = 'Time'; word.textContent = name(team) + ': ' + points(turn) + ' that turn.';
+        sub.hidden = false; sub.textContent = 'The last word was ' + now.w + '.';
+        main.textContent = name(1 - team) + ' next'; side.textContent = 'Got the last one';
+        side.style.visibility = turn === over.base ? 'visible' : 'hidden';
+      }
+      [0, 1].forEach(function (t) {
+        var el = $('ch-t' + t);
+        el.querySelector('b').textContent = scores[t];
+        el.classList.toggle('is-up', t === team);
+      });
+    }
+
+    function beep() {
+      if (navigator.vibrate) navigator.vibrate([200, 100, 400]);
+      if (!audio) return;
+      try {
+        [0, 0.25, 0.5].forEach(function (d) {
+          var o = audio.createOscillator(), g = audio.createGain();
+          o.frequency.value = 660; g.gain.value = 0.2;
+          o.connect(g); g.connect(audio.destination);
+          o.start(audio.currentTime + d); o.stop(audio.currentTime + d + 0.16);
+        });
+      } catch (e) {}
+    }
+    function letSleep() { if (awake) { awake.release().catch(function () {}); awake = null; } }
+    function stop() { clearInterval(tick); tick = 0; letSleep(); }
+    function time() {
+      var left = Math.max(0, Math.ceil((ends - Date.now()) / 1000));
+      clock.textContent = left;
+      clock.classList.toggle('is-low', left <= 10);
+      if (left === 0) over();
+    }
+    function over() {
+      stop(); state = 'over'; over.base = turn;
+      lock = Date.now() + 900;            // a late "Got it" must not start the next turn
+      beep(); show(); dealIn();
+      live.textContent = 'Time is up.';
+    }
+    function start() {
+      try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); } catch (e) {}
+      if (navigator.wakeLock) navigator.wakeLock.request('screen').then(function (l) { if (state === 'play') awake = l; else l.release(); }).catch(function () {});
+      turn = 0; state = 'play'; live.textContent = '';
+      ends = Date.now() + lenSel.value * 1000;
+      draw(); show(); time(); dealIn();
+      tick = setInterval(time, 200);
+    }
+
+    main.addEventListener('click', function () {
+      if (Date.now() < lock) return;
+      if (state === 'word') draw();
+      else if (state === 'hidden') state = 'word';
+      else if (state === 'ready') { start(); return; }
+      else if (state === 'play') { if (Date.now() >= ends) { over(); return; } turn++; scores[team]++; draw(); }
+      else { team = 1 - team; state = 'ready'; live.textContent = ''; }
+      show(); dealIn();
+    });
+    side.addEventListener('click', function () {
+      if (Date.now() < lock) return;
+      if (state === 'word') state = 'hidden';
+      else if (state === 'hidden') draw();
+      else if (state === 'play') draw();
+      else if (state === 'over') { turn++; scores[team]++; }
+      show(); dealIn();
+      if (state === 'over') main.focus();
+    });
+    Array.prototype.forEach.call(modeBtns, function (b) {
+      b.addEventListener('click', function () {
+        var m = b.getAttribute('data-mode');
+        if (m === mode) return;
+        stop(); mode = m; live.textContent = '';
+        state = m === 'teams' ? 'ready' : 'word';
+        if (m === 'words') draw();
+        show(); dealIn();
+      });
+    });
+    deckSel.addEventListener('change', function () {
+      pile = [];
+      if (mode === 'words') { draw(); state = 'word'; show(); dealIn(); }
+    });
+    $('ch-reset').addEventListener('click', function () {
+      scores = [0, 0]; team = 0; turn = 0; state = 'ready'; live.textContent = 'Scores reset.'; show();
+    });
+
+    var want = /[?&]deck=([a-z]+)/.exec(location.search);
+    if (want && Object.prototype.hasOwnProperty.call(decks, want[1])) deckSel.value = want[1];
+    else deckSel.value = 'mixed';
+    draw(); show(); dealIn();
+
+    // The install bar tucks while the tool is on screen: the same data-tuck
+    // contract as /js/deal.js and /js/generator.js, with our own word in it.
+    var bar = document.querySelector('.installbar');
+    if (bar && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        var on = es[es.length - 1].intersectionRatio >= 0.399;
+        var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(function (x) { return x && x !== 'charades'; });
+        if (on) list.push('charades');
+        if (list.length) bar.setAttribute('data-tuck', list.join(' ')); else bar.removeAttribute('data-tuck');
+        bar.classList.toggle('is-tucked', list.length > 0);
+      }, { threshold: [0, 0.4, 1] }).observe(root);
+    }
+  })();
+  </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
