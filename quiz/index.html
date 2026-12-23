@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imposter</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#0E0A1F">
+  <noscript><meta http-equiv="refresh" content="0;url=/imposter-game/"></noscript>
+</head>
+<body style="background:#0E0A1F;color:#fff;font-family:sans-serif;text-align:center;padding:60px 20px">
+  <!-- QR on the pub quiz answer slip: /quiz/?h=<host>. Counts the scan as get_visit code quiz-<host>, then opens Imposter. -->
+  <p><a style="color:#fff" href="/imposter-game/">Play Imposter</a></p>
+  <script>
+    (function () {
+      function beacon(code, offer) {
+        var ua = navigator.userAgent;
+        var dest = /android/i.test(ua) ? 'android' : /iphone|ipad|ipod/i.test(ua) ? 'ios' : 'desktop';
+        try {
+          fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
+            method: 'POST', keepalive: true,
+            headers: { 'Content-Type': 'application/json', 'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504' },
+            body: JSON.stringify({ events: [{ name: 'get_visit', props: { code: code, offer: offer, dest: dest },
+              ts: new Date().toISOString(), sessionId: 'web-' + Math.random().toString(36).slice(2, 10),
+              appVersion: 'site', platform: 'web' }] })
+          }).catch(function () {});
+        } catch (e) {}
+      }
+      var m = /[?&]h=([a-z0-9-]{1,30})(&|$)/.exec(location.search);
+      var host = 'quiz-' + (m ? m[1] : 'unknown');
+      beacon(host, 'none');
+      window.location.replace('/imposter-game/?c=' + host.slice(0, 32));
+    })();
+  </script>
+</body>
+</html>

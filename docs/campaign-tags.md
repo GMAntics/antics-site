@@ -476,3 +476,7 @@ The pages, and `<w>` for each word page:
 | `site-best-drinking-footer` | `/best-drinking-game-apps/` | footer "Get the app" |
 | `site-best-drinking-bar` | `/best-drinking-game-apps/` | the phone install bar |
 | `site-best-drinking-pick` | `/best-drinking-game-apps/` | the "Get Antics free" button under "Why Antics is our pick" |
+
+### Pub quiz answer slips (23 Dec 2026)
+
+`/quiz/?h=<host>` files one `get_visit` row with code `quiz-<host>` (offer `none`), then opens `/imposter-game/?c=quiz-<host>`. Host slugs: lowercase letters, digits and hyphens, 27 characters at most.
