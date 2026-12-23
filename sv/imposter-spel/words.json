@@ -1,0 +1,743 @@
+{
+ "about": "Exported from the src/data/sv mirrors in the Antics app repo with the same checks as ops/export-imposter-web-words.mjs (free decks, retired words removed, same indexes as the English file, easy hints). Do not hand-edit; regenerate.",
+ "lang": "sv",
+ "generated": "2026-12-23T13:37:25.234Z",
+ "decks": [
+  {
+   "id": "food",
+   "name": "Mat och dryck",
+   "kind": "word",
+   "words": [
+    [
+     "Pizza",
+     "Ost"
+    ],
+    [
+     "Kaffe",
+     "Besk"
+    ],
+    [
+     "Söndagsstek",
+     "Ugn"
+    ],
+    [
+     "Popcorn",
+     "Krispig"
+    ],
+    [
+     "Guinness",
+     "Pub"
+    ],
+    [
+     "Sushi",
+     "Fisk"
+    ],
+    [
+     "Varm choklad",
+     "Mugg"
+    ],
+    [
+     "Kycklingnuggets",
+     "Friterad"
+    ],
+    [
+     "Kalles kaviar",
+     "Pålägg"
+    ],
+    [
+     "Kebab",
+     "Hämtmat"
+    ],
+    [
+     "Bubble tea",
+     "Sugrör"
+    ],
+    [
+     "Munk",
+     "Bageri"
+    ],
+    [
+     "Curry",
+     "Stark"
+    ],
+    [
+     "Apelsinjuice",
+     "Frukt"
+    ],
+    [
+     "Vitlöksbröd",
+     "Smör"
+    ],
+    [
+     "Glass",
+     "Fryst"
+    ],
+    [
+     "Engelsk frukost",
+     "Bacon"
+    ],
+    [
+     "Coca-Cola",
+     "Kolsyrad"
+    ],
+    [
+     "Lasagne",
+     "Italiensk"
+    ],
+    [
+     "Sockervadd",
+     "Tivoli"
+    ],
+    [
+     "Bakad potatis",
+     "Folie"
+    ],
+    [
+     "Mojito",
+     "Mynta"
+    ],
+    [
+     "Gröt",
+     "Havre"
+    ],
+    [
+     "Nachos",
+     "Salsa"
+    ],
+    [
+     "Red Bull",
+     "Burk"
+    ],
+    [
+     "Pannkakor",
+     "Smet"
+    ],
+    [
+     "Croissant",
+     "Fransk"
+    ],
+    [
+     "Ugnspannkaka",
+     "Fläsk"
+    ],
+    [
+     "Milkshake",
+     "Mixad"
+    ],
+    [
+     "Hummus",
+     "Dipp"
+    ],
+    [
+     "Hamburgare",
+     "Nötkött"
+    ],
+    [
+     "Prosecco",
+     "Vin"
+    ],
+    [
+     "Banan",
+     "Gul"
+    ],
+    [
+     "Grillad ostmacka",
+     "Smält"
+    ],
+    [
+     "Avokado",
+     "Grön"
+    ],
+    [
+     "Snabbnudlar",
+     "Vattenkokare"
+    ],
+    [
+     "Marshmallow",
+     "Lägereld"
+    ],
+    [
+     "Fajitas",
+     "Mexikansk"
+    ],
+    [
+     "Espresso Martini",
+     "Vodka"
+    ],
+    [
+     "Födelsedagstårta",
+     "Ljus"
+    ]
+   ]
+  },
+  {
+   "id": "celebrities",
+   "name": "Kändisar",
+   "kind": "word",
+   "words": [
+    [
+     "Michael Jackson",
+     "Dans"
+    ],
+    [
+     "Elvis Presley",
+     "Rock"
+    ],
+    [
+     "Beyoncé",
+     "Scen"
+    ],
+    [
+     "Taylor Swift",
+     "Låtskrivare"
+    ],
+    [
+     "Ed Sheeran",
+     "Gitarr"
+    ],
+    [
+     "Adele",
+     "Piano"
+    ],
+    [
+     "Freddie Mercury",
+     "Band"
+    ],
+    [
+     "Bob Marley",
+     "Karibien"
+    ],
+    [
+     "Eminem",
+     "Rap"
+    ],
+    [
+     "Rihanna",
+     "Pop"
+    ],
+    [
+     "Marilyn Monroe",
+     "Glamour"
+    ],
+    [
+     "Tom Cruise",
+     "Action"
+    ],
+    [
+     "The Rock",
+     "Muskler"
+    ],
+    [
+     "Keanu Reeves",
+     "Stunts"
+    ],
+    [
+     "Leonardo DiCaprio",
+     "Isberg"
+    ],
+    [
+     "Emma Watson",
+     "Magi"
+    ],
+    [
+     "Will Smith",
+     "Komedi"
+    ],
+    [
+     "Morgan Freeman",
+     "Röst"
+    ],
+    [
+     "Lionel Messi",
+     "Fotboll"
+    ],
+    [
+     "Cristiano Ronaldo",
+     "Mål"
+    ],
+    [
+     "Serena Williams",
+     "Tennis"
+    ],
+    [
+     "Usain Bolt",
+     "Löpning"
+    ],
+    [
+     "Muhammad Ali",
+     "Boxning"
+    ],
+    [
+     "Michael Jordan",
+     "Basket"
+    ],
+    [
+     "Albert Einstein",
+     "Vetenskap"
+    ],
+    [
+     "William Shakespeare",
+     "Skrivande"
+    ],
+    [
+     "Drottning Elizabeth II",
+     "Kungligheter"
+    ],
+    [
+     "Henrik VIII",
+     "Äktenskap"
+    ],
+    [
+     "Napoleon",
+     "Krig"
+    ],
+    [
+     "Kleopatra",
+     "Egypten"
+    ],
+    [
+     "Winston Churchill",
+     "Politik"
+    ],
+    [
+     "Prinsessan Diana",
+     "Välgörenhet"
+    ],
+    [
+     "Julius Caesar",
+     "Rom"
+    ],
+    [
+     "Leonardo da Vinci",
+     "Måleri"
+    ],
+    [
+     "Steve Jobs",
+     "Teknik"
+    ],
+    [
+     "MrBeast",
+     "YouTube"
+    ],
+    [
+     "Kim Kardashian",
+     "Instagram"
+    ],
+    [
+     "Elon Musk",
+     "Raketer"
+    ],
+    [
+     "Gordon Ramsay",
+     "Matlagning"
+    ],
+    [
+     "David Attenborough",
+     "Natur"
+    ]
+   ]
+  },
+  {
+   "id": "places",
+   "name": "Platser",
+   "kind": "place",
+   "words": [
+    [
+     "Rökrutan",
+     "Utomhus"
+    ],
+    [
+     "Biblioteket",
+     "Tyst"
+    ],
+    [
+     "En universitetsföreläsning",
+     "Anteckningar"
+    ],
+    [
+     "En jobbmässa",
+     "Montrar"
+    ],
+    [
+     "En hemmafest",
+     "Trängsel"
+    ],
+    [
+     "En festivalcamping",
+     "Lerigt"
+    ],
+    [
+     "Ett kebabhak",
+     "Chili"
+    ],
+    [
+     "Gymmet",
+     "Svettigt"
+    ],
+    [
+     "En simhall",
+     "Blött"
+    ],
+    [
+     "Akutens väntrum",
+     "Tidningar"
+    ],
+    [
+     "Ett flygplan",
+     "Trångt"
+    ],
+    [
+     "Säkerhetskontrollen",
+     "Köer"
+    ],
+    [
+     "En skidbacke",
+     "Kallt"
+    ],
+    [
+     "Ett kasino",
+     "Tur"
+    ],
+    [
+     "En bröllopsfest",
+     "Tal"
+    ],
+    [
+     "En möhippa",
+     "Drinkar"
+    ],
+    [
+     "En dejt",
+     "Romantiskt"
+    ],
+    [
+     "Djurparken",
+     "Familjer"
+    ],
+    [
+     "Ett akvarium",
+     "Glas"
+    ],
+    [
+     "Bion",
+     "Mörkt"
+    ],
+    [
+     "Ett escape room",
+     "Gåtor"
+    ],
+    [
+     "En bowlinghall",
+     "Poäng"
+    ],
+    [
+     "IKEA",
+     "Möbler"
+    ],
+    [
+     "En tvättstuga",
+     "Maskiner"
+    ],
+    [
+     "En frisörsalong",
+     "Speglar"
+    ],
+    [
+     "Barberaren",
+     "Sax"
+    ],
+    [
+     "En tatueringsstudio",
+     "Nålar"
+    ],
+    [
+     "Ett karaokebås",
+     "Sjunga"
+    ],
+    [
+     "Ett spa",
+     "Morgonrockar"
+    ],
+    [
+     "Tandläkaren",
+     "Borr"
+    ],
+    [
+     "Bussen",
+     "Passagerare"
+    ],
+    [
+     "En tågstation",
+     "Utrop"
+    ],
+    [
+     "En taxi",
+     "Chaufför"
+    ],
+    [
+     "En McDonald's",
+     "Flottigt"
+    ],
+    [
+     "En drive-in",
+     "Bil"
+    ],
+    [
+     "Ett nöjesfält",
+     "Åkattraktioner"
+    ],
+    [
+     "Ett spökhus",
+     "Skrik"
+    ],
+    [
+     "Ett museum",
+     "Historia"
+    ],
+    [
+     "En anställningsintervju",
+     "Frågor"
+    ],
+    [
+     "En uppkörning",
+     "Protokoll"
+    ],
+    [
+     "Examensdagen",
+     "Foton"
+    ],
+    [
+     "En klassåterträff",
+     "Buffé"
+    ],
+    [
+     "Julfesten på jobbet",
+     "Kollegor"
+    ],
+    [
+     "En speeddejtingkväll",
+     "Klocka"
+    ],
+    [
+     "Ett korridorkök",
+     "Vattenkokare"
+    ],
+    [
+     "En takbar",
+     "Utsikt"
+    ],
+    [
+     "Ett silent disco",
+     "Hörlurar"
+    ],
+    [
+     "Ett pubquiz",
+     "Lag"
+    ],
+    [
+     "En golfbana",
+     "Gräs"
+    ],
+    [
+     "Travet",
+     "Vadslagning"
+    ],
+    [
+     "Korpenfotboll",
+     "Gapande"
+    ],
+    [
+     "En campingresa",
+     "Eld"
+    ],
+    [
+     "En loppis",
+     "Fynd"
+    ],
+    [
+     "En open mic-kväll",
+     "Scen"
+    ],
+    [
+     "Ett yogapass",
+     "Stretching"
+    ],
+    [
+     "Ett kryssningsfartyg",
+     "Hav"
+    ],
+    [
+     "En sovsal på vandrarhem",
+     "Snarkning"
+    ],
+    [
+     "En hotellpool",
+     "Uppblåsbart"
+    ]
+   ]
+  },
+  {
+   "id": "everyday-objects",
+   "name": "Vardagssaker",
+   "kind": "word",
+   "words": [
+    [
+     "Tandborste",
+     "Badrum"
+    ],
+    [
+     "Dammsugare",
+     "Högljudd"
+    ],
+    [
+     "Soptunna",
+     "Utomhus"
+    ],
+    [
+     "Paraply",
+     "Blöt"
+    ],
+    [
+     "Täcke",
+     "Säng"
+    ],
+    [
+     "Hårfön",
+     "Varm"
+    ],
+    [
+     "Fjärrkontroll",
+     "Knappar"
+    ],
+    [
+     "Gräsklippare",
+     "Trädgård"
+    ],
+    [
+     "Ringklocka",
+     "Gäster"
+    ],
+    [
+     "Kylskåpsmagnet",
+     "Souvenir"
+    ],
+    [
+     "Strykjärn",
+     "Ånga"
+    ],
+    [
+     "Dörrmatta",
+     "Lera"
+    ],
+    [
+     "Strykbräda",
+     "Skjorta"
+    ],
+    [
+     "Värmeflaska",
+     "Gummi"
+    ],
+    [
+     "Badanka",
+     "Flytande"
+    ],
+    [
+     "Häftapparat",
+     "Kontor"
+    ],
+    [
+     "Solstol",
+     "Strand"
+    ],
+    [
+     "Plastfolie",
+     "Genomskinlig"
+    ],
+    [
+     "Tvättkorg",
+     "Kläder"
+    ],
+    [
+     "Ljus",
+     "Låga"
+    ],
+    [
+     "Ficklampa",
+     "Batterier"
+    ],
+    [
+     "Förlängningssladd",
+     "Kontakt"
+    ],
+    [
+     "Mobilladdare",
+     "Sladd"
+    ],
+    [
+     "Hörlurar",
+     "Musik"
+    ],
+    [
+     "Spegel",
+     "Glas"
+    ],
+    [
+     "Sax",
+     "Vass"
+    ],
+    [
+     "Tejp",
+     "Klibbig"
+    ],
+    [
+     "Bubbelplast",
+     "Paket"
+    ],
+    [
+     "Väckarklocka",
+     "Tidigt"
+    ],
+    [
+     "Element",
+     "Metall"
+    ],
+    [
+     "Tvättmaskin",
+     "Snurrar"
+    ],
+    [
+     "Plånbok",
+     "Läder"
+    ],
+    [
+     "Solglasögon",
+     "Sommar"
+    ],
+    [
+     "Gummistövlar",
+     "Vattentät"
+    ],
+    [
+     "Brandvarnare",
+     "Tak"
+    ],
+    [
+     "Toapapper",
+     "Rulle"
+    ],
+    [
+     "Duschdraperi",
+     "Krokar"
+    ],
+    [
+     "Morgonrock",
+     "Ärmar"
+    ],
+    [
+     "Ljusslinga",
+     "Jul"
+    ]
+   ]
+  }
+ ]
+}

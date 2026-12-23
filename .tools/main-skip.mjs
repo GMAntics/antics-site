@@ -7,7 +7,7 @@
 import { apply } from './lib.mjs';
 // Three-word UI strings, no marketing copy. Keyed by the <html lang> value; fall back on the primary subtag.
 const TEXT = { 'en': 'Skip to content', 'es': 'Saltar al contenido', 'pt-BR': 'Pular para o conteúdo', 'pt-PT': 'Saltar para o conteúdo', 'pt': 'Saltar para o conteúdo',
-  'de': 'Zum Inhalt springen', 'fr': 'Passer au contenu', 'it': 'Vai al contenuto', 'nl': 'Ga naar de inhoud', 'pl': 'Przejdź do treści', 'cs': 'Přeskočit na obsah' };
+  'de': 'Zum Inhalt springen', 'fr': 'Passer au contenu', 'it': 'Vai al contenuto', 'nl': 'Ga naar de inhoud', 'pl': 'Przejdź do treści', 'cs': 'Přeskočit na obsah', 'sv': 'Hoppa till innehållet' };
 const skipText = (lang) => TEXT[lang] || TEXT[lang.split('-')[0]];
 const TAG = /<!--[\s\S]*?-->|<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>|<(\/?)([a-zA-Z][\w:-]*)((?:"[^"]*"|'[^']*'|[^'">])*)>/g;
 function matchingDivClose(s, from) {          // from = index just after the opening tag of the div; returns [start, end] of its </div>

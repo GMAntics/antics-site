@@ -28,7 +28,7 @@ ROOT = subprocess.check_output(['git', 'rev-parse', '--show-toplevel'], text=Tru
 os.chdir(ROOT)
 
 SKIP_TEXTS = {'Skip to content', 'Saltar al contenido', 'Pular para o conteúdo', 'Zum Inhalt springen', 'Passer au contenu', 'Vai al contenuto',
-              'Ga naar de inhoud', 'Przejdź do treści', 'Přeskočit na obsah'}
+              'Ga naar de inhoud', 'Przejdź do treści', 'Přeskočit na obsah', 'Hoppa till innehållet'}
 CAPTION = {'drinking-games/index.html': 'Drinking games at a glance'}
 GOOGLE = {'https://fonts.googleapis.com', 'https://fonts.gstatic.com',
           'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap'}

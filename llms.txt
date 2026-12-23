@@ -11,7 +11,7 @@
 - Age: rated 18+ on the App Store and made for adult groups.
 - Drinking: never required. Nothing in it depends on drinking; where a game needs a consequence it is a forfeit, so drinkers and non-drinkers play the same game.
 - No ads, no accounts, no sign-up.
-- Languages: plays in eleven languages: English, Spanish (Latin America and Spain), Portuguese (Brazil and Portugal), German, French, Italian, Dutch, Polish and Czech.
+- Languages: plays in twelve languages: English, Spanish (Latin America and Spain), Portuguese (Brazil and Portugal), German, French, Italian, Dutch, Polish, Czech and Swedish.
 - Not to be confused with: Antics is a party game app. It is not an AI video, avatar or events app, and not connected to playantics.com or antics.gg.
 - Made by: Guy Matthews, a solo founder in London, published by Antics App Ltd. Contact: support@anticsapp.com.
 
@@ -27,7 +27,7 @@
 - [Name 3: the five second game](https://anticsapp.com/name-3/): rules, scoring and free categories for Name 3, the Antics game where you name three things in a category before a five second clock runs out.
 - [How to play Imposter](https://anticsapp.com/how-to-play-imposter/)
 - [Play Imposter online: a free word dealer for one phone](https://anticsapp.com/imposter-game/)
-- [Play Imposter online with friends, everyone on their own phone](https://anticsapp.com/imposter-online-with-friends/): a free Imposter room in the browser for 3 to 12 players. Start one at anticsapp.com/j/?host=1, then join with the code: no download, no sign-up. Rooms deal the four free decks in the language of the browser that starts the room, or in English if that language is not one of the eleven above.
+- [Play Imposter online with friends, everyone on their own phone](https://anticsapp.com/imposter-online-with-friends/): a free Imposter room in the browser for 3 to 12 players. Start one at anticsapp.com/j/?host=1, then join with the code: no download, no sign-up. Rooms deal the four free decks in the language of the browser that starts the room, or in English if that language is not one of the twelve above.
 - [Ring of Fire online (The Four Kings): the whole 52-card deck, free in your browser](https://anticsapp.com/four-kings-online/)
 - [Imposter game words (hub)](https://anticsapp.com/imposter-game-words/): how to pick a good word for Imposter, with a word list for every deck in the app.
 - [Imposter game locations: every place in the deck, with hints](https://anticsapp.com/imposter-game-words/places/)
@@ -87,6 +87,9 @@ cards from the app's own translations and a generator on each page.
 - [¿Qué prefieres? Preguntas para dividir al grupo](https://anticsapp.com/es/preguntas-que-prefieres/)
 - [¿Quién es más probable que…? Preguntas para señalar](https://anticsapp.com/es/preguntas-quien-es-mas-probable/)
 - [Mejores apps de juegos para fiestas (2026), comparadas](https://anticsapp.com/es/mejores-apps-de-juegos-para-fiestas/): Antics and seven other party game apps available in Spanish (La Guatoca, PartyPal, Picolo, Splash, Tomanji, TOZ and Chouic's ¡Verdad o Reto!), on what each has, how you play, paying, ads and platforms, from the Spanish App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
+- [Cuarto rey: reglas del juego y qué significa cada carta](https://anticsapp.com/es/cuarto-rey-reglas/)
+- [Castigos divertidos para el que pierde: retos para jugar con amigos](https://anticsapp.com/es/castigos-para-juegos/)
+- [Juegos para jugar con amigos en casa, sin nada que preparar](https://anticsapp.com/es/juegos-para-jugar-con-amigos/)
 - [Antics em português: jogos de festa para passar o celular](https://anticsapp.com/pt/)
 - [Jogo do impostor online, em português: o mesmo jogo em um celular só](https://anticsapp.com/pt/jogo-do-impostor/)
 - [Jogo do impostor online com amigos, cada um no seu celular](https://anticsapp.com/pt/impostor-online-com-amigos/): the free Imposter room in the browser, explained in Brazilian Portuguese. A room started in a Portuguese browser deals Portuguese words.
@@ -95,33 +98,58 @@ cards from the app's own translations and a generator on each page.
 - [Verdade ou desafio: perguntas e desafios](https://anticsapp.com/pt/perguntas-verdade-ou-desafio/)
 - [O que você prefere? Perguntas para dividir o grupo](https://anticsapp.com/pt/perguntas-o-que-voce-prefere/)
 - [Quem é mais provável? Perguntas para apontar o dedo](https://anticsapp.com/pt/perguntas-quem-e-mais-provavel/)
+- [Sueca, o jogo de beber: regras e o que cada carta significa](https://anticsapp.com/pt/sueca-jogo-de-beber/)
+- [Prendas para brincadeiras: micos engraçados para quem perder](https://anticsapp.com/pt/prendas-para-brincadeiras/)
+- [Melhores apps de jogos para festa (2026)](https://anticsapp.com/pt/melhores-apps-de-jogos-para-festa/)
 
 ## Other languages
 
 The same free games in German, French, Italian, Dutch, Polish and Czech. Each
 language has a home page, the Imposter dealer, a printable Imposter word list and
 the four question games, with the free cards and words from the app's own translations.
+Swedish has a home page, the Imposter dealer and an app comparison only.
 
 - [Antics auf Deutsch: Partyspiele mit nur einem Handy](https://anticsapp.com/de/)
 - [Das Imposter-Spiel online](https://anticsapp.com/de/imposter-spiel/)
 - [Wörter für das Imposter-Spiel, mit Tipp](https://anticsapp.com/de/imposter-woerter/)
 - [Die besten Partyspiele-Apps (2026) im Vergleich](https://anticsapp.com/de/beste-partyspiele-apps/): Antics and seven other party game apps available in German (Fakeit, Hausparty, PartyPal, Picolo, Splash, Stirnraten and Chouic's Wahrheit oder Pflicht!), on what each has, how you play, paying and ads, from the German App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
+- [Nenne 3: das 5-Sekunden-Spiel mit Kategorien](https://anticsapp.com/de/nenne-3-spiel/)
+- [Kings Cup Regeln: alle Karten von Ass bis König](https://anticsapp.com/de/kings-cup-regeln/)
+- [JGA-Spiele ohne Vorbereitung: ein Handy, die ganze Runde](https://anticsapp.com/de/jga-spiele/)
 - [Antics en français : jeux de soirée sur un seul téléphone](https://anticsapp.com/fr/)
 - [Le jeu de l’imposteur en ligne](https://anticsapp.com/fr/jeu-imposteur/)
 - [Mots pour le jeu de l’imposteur](https://anticsapp.com/fr/mots-jeu-imposteur/)
 - [Meilleures applis de jeux de soirée (2026), comparées](https://anticsapp.com/fr/meilleures-applis-jeux-de-soiree/): Antics and seven other party game apps available in French (Chouic's Action ou Vérité, JUDUKU, Picolo, Sans Tact, Splash, TOZ and Undercover), on what each has, how you play, paying and ads, from the French App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
+- [Cite 3 choses en 5 secondes : le jeu et sa liste de thèmes](https://anticsapp.com/fr/jeu-cite-3-choses/)
+- [Idées de gages drôles entre amis](https://anticsapp.com/fr/idees-de-gages/)
+- [Règles du cercle de la mort, carte par carte](https://anticsapp.com/fr/regles-cercle-de-la-mort/)
 - [Antics in italiano: giochi di gruppo con un solo telefono](https://anticsapp.com/it/)
 - [Gioco dell'impostore online](https://anticsapp.com/it/gioco-dell-impostore/)
 - [Parole per il gioco dell'impostore](https://anticsapp.com/it/parole-gioco-dell-impostore/)
+- [Giochi alcolici da fare con gli amici](https://anticsapp.com/it/giochi-alcolici/)
+- [Penitenze divertenti da fare con gli amici](https://anticsapp.com/it/penitenze-divertenti/)
+- [Le migliori app di giochi di gruppo](https://anticsapp.com/it/migliori-app-giochi-di-gruppo/)
 - [Antics in het Nederlands: partyspellen op één telefoon](https://anticsapp.com/nl/)
 - [Imposter spel online](https://anticsapp.com/nl/imposter-spel/)
 - [Woorden voor het imposter spel](https://anticsapp.com/nl/imposter-woorden/)
+- [5 seconden spel: “noem 3”-vragen om meteen te spelen](https://anticsapp.com/nl/5-seconden-spel-vragen/)
+- [Spelletjes zonder materiaal: je hebt alleen elkaar nodig](https://anticsapp.com/nl/spelletjes-zonder-materiaal/)
+- [Welke drankspel app past bij jullie avond?](https://anticsapp.com/nl/drankspel-app/)
 - [Antics po polsku: gry imprezowe na jeden telefon](https://anticsapp.com/pl/)
 - [Gra w impostora online](https://anticsapp.com/pl/gra-w-impostora/)
 - [Hasła do gry w impostora](https://anticsapp.com/pl/hasla-do-impostora/)
+- [Pytania do gry w 5 sekund](https://anticsapp.com/pl/5-sekund-pytania/)
+- [Gry na imprezę bez niczego](https://anticsapp.com/pl/gry-na-impreze-bez-niczego/)
+- [Najlepsze gry imprezowe na telefon (2026)](https://anticsapp.com/pl/najlepsze-gry-imprezowe-na-telefon/)
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
 - [Impostor hra online](https://anticsapp.com/cs/impostor-hra/)
 - [Slova do hry Impostor](https://anticsapp.com/cs/impostor-hra-slova/)
+- [Hry na párty bez pomůcek pro dospělé](https://anticsapp.com/cs/hry-na-party/)
+- [Fanty na párty](https://anticsapp.com/cs/fanty/)
+- [Hry na rozlučku se svobodou](https://anticsapp.com/cs/hry-na-rozlucku-se-svobodou/)
+- [Partyspel på svenska där mobilen går runt](https://anticsapp.com/sv/)
+- [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
+- [De bästa festspelsapparna (2026)](https://anticsapp.com/sv/basta-festspel-appar/)
 
 ## Guides for occasions
 
@@ -136,6 +164,7 @@ the four question games, with the free cards and words from the app's own transl
 - [Stag do games](https://anticsapp.com/stag-do-games/)
 - [Party games without drinking: one app for drinkers and non-drinkers](https://anticsapp.com/party-games-without-drinking/)
 - [Party games for uni: freshers, flat parties and pre-drinks](https://anticsapp.com/party-games-for-uni/): what to play at uni, plus the best party game apps for uni compared (Antics and nine others), from the UK store listings on 14 December 2026.
+- [Games to play in a hostel when nobody knows anybody](https://anticsapp.com/hostel-games/)
 
 ## Blog
 
@@ -154,6 +183,8 @@ the four question games, with the free cards and words from the app's own transl
 - [Apps like Picolo (2026): Antics compared](https://anticsapp.com/picolo-alternative/): Antics next to Picolo on what is in each app, paying, platforms and updates, from Picolo's UK store listings (checked 29 October and again 14 December 2026), plus a table of eight other apps like Picolo (Boomit, Cheers, Exposed, PartyPal, Splash, The Drinking Game: Party Time!, Tipsy and TOZ) from their UK store listings on 14 December 2026. Written by Antics, and says so.
 - [Best party game apps (2026), compared by the makers of Antics](https://anticsapp.com/best-party-game-apps/): ten party game apps on price, platforms and how you play, from the UK App Store and Google Play listings on 5 October 2026. Written by Antics, and says so.
 - [Best party game apps for adults, compared by the makers of Antics](https://anticsapp.com/best-party-game-apps-for-adults/): Antics and nine other party game apps (Boomit, Cheers, Evil Apples, Exposed, PartyPal, Picolo, Psych!, Tipsy and Wavelength) on which adult group each suits, how you play, paying and platforms, from the UK App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
+- [Games like Jackbox, without the TV](https://anticsapp.com/games-like-jackbox-no-tv/): party games in the Jackbox style that need no TV or shared screen, from the makers' own pages and store listings on 23 December 2026. Written by Antics, and says so.
+- [Games like Psych!](https://anticsapp.com/games-like-psych/): games that play like Psych!, for made-up answers and questions about your friends, from the makers' own pages and store listings on 23 December 2026. Written by Antics, and says so.
 - [Best Imposter game apps, compared by the makers of Antics](https://anticsapp.com/best-imposter-game-apps/): eight Imposter apps on players, price and platforms, from the UK store listings, first read on 29 October 2026 and re-checked on 14 December 2026. Written by Antics, and says so.
 - [Imposter word game apps and Who Is the Spy? apps, compared by the makers of Antics](https://anticsapp.com/imposter-word-game-apps/): Antics and seven apps for Imposter and its spy versions (Find the Imposter, Imposter Elite, Imposter Game - Who's the Spy?, Imposter Who?, Spy: Imposter Game, Spy: Spyfall Imposter Game and Undercover), on style, how you play, paying and ads, from the UK App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
 - [Best Truth or Dare apps, compared by the makers of Antics](https://anticsapp.com/best-truth-or-dare-apps/): six Truth or Dare apps on price, ads, platforms and last update, from the UK App Store and Google Play listings on 6 November 2026, with free truths and dares from the Antics deck. Written by Antics, and says so.

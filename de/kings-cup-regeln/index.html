@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Kings Cup Regeln: alle Karten von Ass bis König | Antics</title>
+  <meta name="description" content="Kings Cup Regeln auf einen Blick: was jede Karte von Ass bis König bedeutet, was beim vierten König passiert und wie ihr ohne Karten spielt.">
+  <link rel="canonical" href="https://anticsapp.com/de/kings-cup-regeln/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/kings-cup-rules/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/cuarto-rey-reglas/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/kings-cup-regeln/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/regles-cercle-de-la-mort/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/kings-cup-rules/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Kings Cup Regeln: alle Karten von Ass bis König">
+  <meta property="og:description" content="Was jede Karte bei Kings Cup bedeutet und wie ihr ohne Kartenspiel mit einem Handy spielt.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anticsapp.com/de/kings-cup-regeln/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Antics", "item": "https://anticsapp.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Deutsch", "item": "https://anticsapp.com/de/" },
+      { "@type": "ListItem", "position": 3, "name": "Kings Cup Regeln", "item": "https://anticsapp.com/de/kings-cup-regeln/" }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/js/deal.js" defer></script>
+  <style>
+    /* The Four Kings table, as on /four-kings-online/. The panel, buttons, titles and QR reuse the
+       Imposter dealer's .idl classes in /css/site.css; only the playing card
+       and the two counters are drawn here, after the app's own card
+       (src/screens/RingOfFireScreen.tsx: white face, pink back, corners). */
+    .fk-hint { color: var(--text-2); font-size: var(--step--1); line-height: 1.4; text-wrap: balance; }
+    .idl .fk-hint { margin-inline: auto; }
+    .fk-card {
+      position: relative;
+      container-type: inline-size;
+      width: min(290px, 100%, 40vh);
+      aspect-ratio: 100 / 145;
+      margin: 0 auto 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      box-shadow: var(--deck-edge), 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .fk-back, .fk-face {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100%;
+      padding: 30px 20px;
+      border-radius: 20px;
+      text-align: center;
+    }
+    /* The back is the site's card back, the home page's face-down game tile
+       (index.html .back): the Four Kings tile's own gradient (.tile-kings in
+       /css/site.css), a white frame inset 8px, the emoji centred. Its words
+       are --on-tone, the token for text on a brand colour (AA at both ends
+       of the gradient, where white is not); pink stays the one thing to do
+       (7 Nov 2026, IT-6). */
+    .fk-back {
+      --a: #FF2E7E;
+      --b: #FFB02E;
+      position: relative;
+      background: linear-gradient(140deg, var(--a), var(--b));
+    }
+    .fk-back::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+    /* The emoji scales with the card, as the home tile's does (32cqi there),
+       so the laptop back is not a small emoji on a big card (7 Nov 2026, R-5) */
+    .fk-back-emoji { font-size: 64px; font-size: clamp(56px, 30cqi, 96px); line-height: 1; }
+    .fk-back-logo { margin-top: 10px; color: var(--on-tone); font-family: var(--font-display); font-size: 24px; font-weight: 800; letter-spacing: 4px; }
+    .fk-back-hint { margin-top: 18px; color: var(--on-tone); font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+    .fk-face { position: relative; background: #FDF9FF; border: 2px solid transparent; }
+    .fk-face.is-finale { border-color: var(--orange); box-shadow: 0 0 0 4px rgba(255, 176, 46, 0.35); }
+    .fk-corner { position: absolute; font-size: 19px; font-weight: 800; line-height: 1; }
+    .fk-tl { top: 12px; left: 14px; }
+    .fk-br { bottom: 12px; right: 14px; transform: rotate(180deg); }
+    .fk-red { color: #E0005F; }
+    .fk-black { color: #14102A; }
+    .fk-title {
+      margin: 0 0 12px;
+      color: #14102A;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 1.35rem + 0.6vw, 1.75rem);
+      font-weight: 800;
+      line-height: 1.1;
+      text-wrap: balance;
+    }
+    .fk-rule { margin: 0; color: #3A3355; font-size: 1rem; line-height: 1.45; text-wrap: pretty; }
+    .fk-forfeit { margin: 14px 0 0; color: #5B35C9; font-size: 0.875rem; font-style: italic; line-height: 1.4; text-wrap: pretty; }
+    .fk-status { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .fk-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .fk-pill.is-full { border-color: var(--orange); color: var(--orange); }
+    .fk-end-emoji { font-size: 48px; line-height: 1; }
+    @media (prefers-reduced-motion: no-preference) {
+      .fk-face.is-new { animation: fk-flip 260ms ease-out; }
+      @keyframes fk-flip { from { transform: perspective(900px) rotateY(80deg); opacity: 0.4; } to { transform: none; opacity: 1; } }
+    }
+    @media (max-width: 559px) {
+      .fk-card { width: min(270px, 100%, 40vh); }
+      .fk-back, .fk-face { padding: 28px 16px; }
+    }
+    /* Short phones (an iPhone SE): a smaller drawn card, so "Next card" stays
+       on the screen after every draw (PLAN A22, 7 Nov 2026) */
+    @media (max-width: 559px) and (max-height: 700px) {
+      .fk-card { width: min(270px, 100%, 34vh); }
+    }
+    /* A phone held sideways: the app locks to portrait, the page cannot. A
+       wide, short card instead of a tall thin strip under the install bar. */
+    @media (orientation: landscape) and (max-height: 500px) {
+      #fk.idl { padding: 12px; }
+      #fk .idl-screen { gap: 8px; }
+      .fk-card { width: min(460px, 100%); aspect-ratio: auto; margin-bottom: 4px; }
+      .fk-back, .fk-face { min-height: 0; padding: 20px 40px; }
+      .fk-back-emoji { font-size: 36px; }
+      .fk-back-hint { margin-top: 8px; }
+      .fk-title { margin-bottom: 6px; font-size: 1.375rem; }
+      .fk-forfeit { margin-top: 8px; }
+    }
+  </style>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="page">
+  <nav class="crumb" aria-label="Navigationspfad"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;<a href="/de/">Deutsch</a></span> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Kings Cup Regeln</span></nav>
+<main id="main" tabindex="-1">
+<article>
+
+  <div class="hero">
+    <header class="page-head">
+      <h1>Kings Cup Regeln: alle Karten von Ass bis König</h1>
+      <p class="standfirst">Bei Kings Cup, auch Königsbecher oder Ring of Fire genannt, zieht ihr reihum Karten aus einem Kreis, und jeder Kartenwert hat seine eigene Regel. Wer den vierten König erwischt, bekommt den Becher in der Mitte.</p>
+    </header>
+  </div>
+
+  <div class="guide-body">
+    <nav class="toc" aria-label="Auf dieser Seite">
+      <span class="label">Auf dieser Seite</span>
+      <ol>
+        <li class="tone-orange"><a href="#karten">Alle Karten</a></li>
+        <li class="tone-cyan"><a href="#ohne-karten">Ohne Karten spielen</a></li>
+        <li class="tone-pink"><a href="#aufbau">Aufbau</a></li>
+        <li class="tone-lime"><a href="#streit">Streitfälle</a></li>
+        <li class="tone-cyan"><a href="#ohne-alkohol">Ohne Alkohol</a></li>
+        <li class="tone-purple"><a href="#fragen">Häufige Fragen</a></li>
+      </ol>
+    </nav>
+
+    <div class="prose">
+      <section class="section tone-orange" id="karten">
+        <h2 id="karten-h">Was bedeutet welche Karte?</h2>
+        <p>Offizielle Regeln gibt es nicht, jede Runde spielt etwas anders. Unter „Klassisch“ steht eine verbreitete Version, daneben The Four Kings aus der App Antics, mit Strafen statt Schlucken.</p>
+        <div class="table-wrap">
+          <table aria-labelledby="karten-h">
+            <thead><tr><th>Karte</th><th>Klassisch</th><th>The Four Kings</th></tr></thead>
+            <tbody>
+              <tr><td>Ass (A)</td><td>Wasserfall: Alle fangen gleichzeitig an zu trinken. Absetzen darfst du erst, wenn die Person vor dir abgesetzt hat.</td><td><strong>Die Welle</strong><br>Alle gehen zusammen in die Hocke und halten sie. Du darfst aufstehen, wann immer du willst. Alle anderen dürfen erst aufstehen, wenn die Person rechts von ihnen aufsteht.</td></tr>
+              <tr><td>2</td><td>Du: Such jemanden aus, der einen Schluck nimmt.</td><td><strong>Du</strong><br>Zeig auf eine Person. Die kassiert eine Strafe.</td></tr>
+              <tr><td>3</td><td>Ich: Du nimmst selbst einen Schluck.</td><td><strong>Ich</strong><br>Pech gehabt, das geht auf dich. Kassier eine Strafe.</td></tr>
+              <tr><td>4</td><td>Boden: Wer als Letztes den Boden berührt, trinkt.</td><td><strong>Mädels</strong><br>Mädels, das seid ihr, jede von euch kassiert eine Strafe.</td></tr>
+              <tr><td>5</td><td>Jungs: Alle Jungs trinken.</td><td><strong>Thumbmaster</strong><br>Du bist Thumbmaster bis zur nächsten 5. Schieb deinen Daumen heimlich auf den Tisch, wann du willst. Wer als Letztes nachzieht, kassiert eine Strafe.</td></tr>
+              <tr><td>6</td><td>Mädels: Alle Mädels trinken.</td><td><strong>Jungs</strong><br>Jungs, das seid ihr, jeder von euch kassiert eine Strafe.</td></tr>
+              <tr><td>7</td><td>Himmel: Wer als Letztes die Hand hebt, trinkt.</td><td><strong>Himmel</strong><br>Hände hoch! Wer als Letztes die Hand oben hat, kassiert eine Strafe.</td></tr>
+              <tr><td>8</td><td>Trinkpartner: Du suchst dir jemanden aus. Trinkt einer von euch, trinkt der andere mit.</td><td><strong>Kumpel</strong><br>Wähl dir einen Kumpel. Bis die nächste 8 kommt, gilt: Kassiert einer von euch eine Strafe, kassiert ihr sie zusammen.</td></tr>
+              <tr><td>9</td><td>Reim: Du sagst ein Wort, reihum wird gereimt. Wer nicht weiterweiß, trinkt.</td><td><strong>Reim</strong><br>Sag ein Wort. Der Reihe nach reimt jeder darauf. Wer zuerst zögert oder sich wiederholt, kassiert eine Strafe.</td></tr>
+              <tr><td>10</td><td>Kategorie: Du gibst ein Thema vor, reihum nennt jeder etwas dazu. Wem nichts einfällt, der trinkt.</td><td><strong>Kategorien</strong><br>Wähl eine Kategorie: Müslisorten, Fußballer, Sachen im Federmäppchen. Der Reihe nach nennt jeder was. Wer zuerst nichts mehr weiß, kassiert eine Strafe.</td></tr>
+              <tr><td>Bube (J)</td><td>Ich hab noch nie: Du sagst, was du noch nie gemacht hast. Wer es schon gemacht hat, trinkt.</td><td><strong>Regelmeister</strong><br>Erfinde eine Regel (keine Vornamen, nicht “ja” sagen…). Sie gilt bis zum nächsten J. Wer sie bricht, kassiert eine Strafe.</td></tr>
+              <tr><td>Dame (Q)</td><td>Fragen: Bis zur nächsten Dame trinkt, wer dir auf eine Frage antwortet.</td><td><strong>Fragenmeister</strong><br>Du bist Fragenmeister bis zum nächsten Q. Wer eine deiner Fragen beantwortet, kassiert eine Strafe.</td></tr>
+              <tr><td>König (K)</td><td>Becher: Du gießt etwas aus deinem Glas in den Becher in der Mitte. Beim vierten König ist Schluss, und der Becher gehört dir.</td><td><strong>Der vierte König</strong><br>Füg der Gruppen-Choreo einen Move hinzu. Wer den VIERTEN König zieht, tanzt die komplette Choreo von Anfang bis Ende.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-cyan" id="ohne-karten">
+        <h2>Keine Karten dabei? Dann zieht hier</h2>
+        <p>Ein gemischtes Deck mit 52 Karten und den Regeln von The Four Kings. Gebt das Handy im Kreis herum und tippt zum Ziehen.</p>
+        <div class="idl" id="fk" role="group" aria-label="The Four Kings spielen">
+
+          <div class="idl-screen" id="fk-play">
+            <p class="fk-hint">Jeder König fügt der Gruppen-Choreo einen Move hinzu.&nbsp;👑</p>
+            <div class="fk-card" id="fk-card">
+              <div class="fk-back" id="fk-back" aria-hidden="true">
+                <span class="fk-back-emoji">🔥</span>
+                <span class="fk-back-logo">ANTICS</span>
+                <span class="fk-back-hint">TIPPEN ZUM ZIEHEN</span>
+              </div>
+              <div class="fk-face" id="fk-face" aria-hidden="true" hidden>
+                <span class="fk-corner fk-tl" id="fk-tl"></span>
+                <span class="fk-corner fk-br" id="fk-br"></span>
+                <p class="fk-title" id="fk-title"></p>
+                <p class="fk-rule" id="fk-rule"></p>
+                <p class="fk-forfeit" id="fk-forfeit" hidden></p>
+              </div>
+            </div>
+            <p class="visually-hidden" id="fk-live" aria-live="polite" aria-atomic="true"></p>
+            <div class="fk-status">
+              <span class="fk-pill"><span aria-hidden="true">🎴</span> noch <span id="fk-left">52</span></span>
+              <span class="fk-pill" id="fk-kings-pill"><span aria-hidden="true">👑</span><span class="visually-hidden">Gezogene Könige:</span> <span id="fk-kings">0</span> / 4</span>
+            </div>
+            <button type="button" class="btn" id="fk-draw">Karte ziehen</button>
+            <button type="button" class="btn btn--ghost" id="fk-restart" hidden>Neu mischen</button>
+            <noscript><p class="note">Zum Ziehen brauchst du JavaScript. Alle Regeln stehen oben in der Tabelle.</p></noscript>
+          </div>
+
+          <div class="idl-screen" id="fk-end" hidden>
+            <p class="fk-end-emoji" aria-hidden="true">🔥🏁</p>
+            <p class="idl-title" id="fk-end-title" tabindex="-1">Deck zerlegt!</p>
+            <p class="idl-body">Alle 52 Karten sind durch. Die letzte Choreo verdient eine Zugabe.</p>
+            <button type="button" class="btn" id="fk-again">Noch mal spielen</button>
+            <p class="idl-body">The Four Kings gibt es auch gratis in der App Antics, zusammen mit neun weiteren Spielen.</p>
+            <a class="btn btn--ghost" id="fk-get" href="/get/?c=site-de-kings-end">Antics gratis laden</a>
+          </div>
+
+        </div>
+        <p class="tool-note">Regeln und Strafen stammen aus der deutschen Version der App Antics.</p>
+      </section>
+
+      <section class="section tone-pink" id="aufbau">
+        <h2>So baut ihr Kings Cup auf</h2>
+        <ol>
+          <li>Stellt einen leeren Becher in die Mitte des Tisches.</li>
+          <li>Mischt 52 Karten ohne Joker und legt sie verdeckt im Kreis um den Becher.</li>
+          <li>Setzt euch drum herum, am besten mindestens zu dritt. Jeder hat ein Getränk seiner Wahl, Wasser zählt auch.</li>
+          <li>Zieht im Uhrzeigersinn je eine Karte, deckt sie auf und macht, was die Karte verlangt.</li>
+          <li>Manche Karten gelten länger: Die Rolle bleibt, bis jemand denselben Kartenwert zieht.</li>
+        </ol>
+      </section>
+
+      <section class="section faq tone-lime" id="streit">
+        <h2>Karten, über die gestritten wird</h2>
+        <p>Klärt diese Punkte vor dem ersten Zug.</p>
+        <h3>Die 4</h3>
+        <p>Oft steht sie für den Boden: Wer ihn als Letztes berührt, ist dran. In Großbritannien steht sie meist für die Mädels, und so ist es auch in The Four Kings.</p>
+        <h3>Die 6</h3>
+        <p>Hier geht es um Jungs oder Mädels, je nachdem, was bei euch die 4 und die 5 bedeuten. In The Four Kings sind bei der 6 die Jungs dran.</p>
+        <h3>Der Bube</h3>
+        <p>Entweder eine Runde „Ich hab noch nie“ oder der Regelmeister, der sich eine Regel für alle ausdenkt. Für die erste Variante haben wir <a class="inline" href="/de/ich-hab-noch-nie-fragen/">Fragen für Ich hab noch nie</a>.</p>
+        <h3>Der König</h3>
+        <p>Macht vorher aus, was beim vierten passiert. Den Becher austrinken muss niemand, ein Schluck oder eine Strafe reicht völlig.</p>
+        <h3>Die Daumenregel</h3>
+        <p>Sie wandert: Mal gehört sie zur 5, mal zur 6, mal zur 7. Wer die Karte zieht, legt irgendwann heimlich den Daumen auf den Tisch, und wer als Letztes nachzieht, ist dran.</p>
+        <h3>Der unterbrochene Kreis</h3>
+        <p>Eine beliebte Zusatzregel: Wer beim Ziehen eine Lücke in den Kartenkreis reißt, nimmt einen Schluck oder kassiert eine Strafe.</p>
+      </section>
+
+      <section class="section tone-cyan" id="ohne-alkohol">
+        <h2>Kings Cup ohne Alkohol</h2>
+        <p>Spielt mit Wasser oder Saft, oder ersetzt jeden Schluck durch eine Strafe. Sechs Strafen aus der App Antics:</p>
+        <ul>
+          <li>Leg einen Catwalk hin.</li>
+          <li>Tanz die Macarena. Ohne Musik.</li>
+          <li>Dein nächster Satz muss in Zeitlupe sein.</li>
+          <li>Lauf im Krebsgang durch den Raum.</li>
+          <li>Trag ein unsichtbares Schwein durch den Raum.</li>
+          <li>Lies die nächste Karte wie eine Bahnhofsdurchsage vor.</li>
+        </ul>
+        <p>Noch mehr Aufgaben findet ihr bei <a class="inline" href="/de/wahrheit-oder-pflicht-fragen/">Wahrheit oder Pflicht</a>.</p>
+      </section>
+
+      <section class="section faq tone-purple" id="fragen">
+        <h2>Kings Cup: häufige Fragen</h2>
+        <h3>Sind Kings Cup, Königsbecher und Ring of Fire dasselbe Spiel?</h3>
+        <p>Im Kern ja: Karten liegen im Kreis, jeder Kartenwert hat eine Regel, und die Könige sind der Höhepunkt. Königsbecher ist der deutsche Name für King’s Cup, und Ring of Fire heißt das Spiel vor allem in Großbritannien. Die Kartenregeln sind von Runde zu Runde etwas anders.</p>
+        <h3>Was passiert beim vierten König?</h3>
+        <p>Klassisch bekommt die Person, die ihn zieht, den Becher in der Mitte. In The Four Kings gibt es keinen Becher: Jeder König bringt einen Move für die Gruppen-Choreo, und wer den vierten zieht, tanzt sie komplett.</p>
+        <h3>Wann ist Kings Cup zu Ende?</h3>
+        <p>Meistens mit dem vierten König. Manche Runden spielen weiter, bis alle Karten weg sind. Auch The Four Kings läuft bis zur letzten Karte.</p>
+        <h3>Kann man Kings Cup ohne Karten spielen?</h3>
+        <p>Ja. Ihr könnt die Karten auf dieser Seite im Browser ziehen oder in der App Antics, mit einem Handy für die ganze Runde.</p>
+        <h3>Ist The Four Kings kostenlos?</h3>
+        <p>Ja. Das ganze Spiel ist gratis, hier auf der Seite und in der App Antics, ohne Werbung und ohne Anmeldung.</p>
+      </section>
+
+      <div class="safety">
+        <strong>Fair spielen:</strong> Kleine Schlucke reichen, und wer nicht trinken will, trinkt nicht. Passt auf eure Freunde auf.
+      </div>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>Das ganze Deck auf dem Handy</h2>
+        <p>The Four Kings ist in der App Antics gratis, für iPhone und Android. Keine Karte fordert zum Trinken auf. Ohne Werbung und ohne Anmeldung.</p>
+        <a class="cta" href="/get/?c=site-de-kings">Antics gratis laden</a>
+        <div class="cta-qr">
+          <img src="/de/kings-cup-regeln/qr.png" width="120" height="120" alt="QR-Code, der Antics auf deinem Handy öffnet" loading="lazy">
+          <p>Am Laptop? Scann den Code mit der Kamera deines Handys.</p>
+        </div>
+      </div>
+
+      <nav class="guides tone-cyan" aria-label="Mehr Spiele auf Deutsch">
+        <strong>Mehr Spiele auf Deutsch</strong>
+        <ul class="link-list">
+          <li><a href="/de/imposter-spiel/">Das Imposter-Spiel online, mit nur einem Handy</a></li>
+          <li><a href="/de/ich-hab-noch-nie-fragen/">Ich hab noch nie: Fragen und Spielregeln</a></li>
+          <li><a href="/de/wahrheit-oder-pflicht-fragen/">Wahrheit oder Pflicht: Fragen und Aufgaben</a></li>
+          <li><a href="/de/wuerdest-du-eher-fragen/">Würdest du eher…? Fragen, die die Runde spalten</a></li>
+          <li><a href="/de/wer-wuerde-eher-fragen/">Wer würde eher…? Fragen, bei denen alle mit dem Finger zeigen</a></li>
+          <li><a href="/de/beste-partyspiele-apps/">Die besten Partyspiele-Apps im Vergleich</a></li>
+          <li><a href="/kings-cup-rules/" hreflang="en" lang="en">Kings Cup rules in English</a></li>
+          <li><a href="/de/">Antics auf Deutsch: alle Spiele</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</article>
+</main>
+
+  <footer class="site-foot">
+    <a href="/de/">Antics: Partyspiele</a> · <a href="/privacy.html" hreflang="en">Datenschutz (auf Englisch)</a><br>
+    Passt auf eure Freunde auf.
+  </footer>
+</div>
+
+<aside class="installbar" aria-label="App herunterladen">
+  <img src="/img/icon-192.png" alt="" width="40" height="40">
+  <p><strong>Antics</strong><span>Partyspiele</span></p>
+  <a class="btn btn--sm" href="/get/?c=site-de-kings-bar">Gratis laden</a>
+</aside>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": [
+    { "@type": "Question", "name": "Sind Kings Cup, Königsbecher und Ring of Fire dasselbe Spiel?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Im Kern ja: Karten liegen im Kreis, jeder Kartenwert hat eine Regel, und die Könige sind der Höhepunkt. Königsbecher ist der deutsche Name für King’s Cup, und Ring of Fire heißt das Spiel vor allem in Großbritannien. Die Kartenregeln sind von Runde zu Runde etwas anders." } },
+    { "@type": "Question", "name": "Was passiert beim vierten König?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Klassisch bekommt die Person, die ihn zieht, den Becher in der Mitte. In The Four Kings gibt es keinen Becher: Jeder König bringt einen Move für die Gruppen-Choreo, und wer den vierten zieht, tanzt sie komplett." } },
+    { "@type": "Question", "name": "Wann ist Kings Cup zu Ende?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Meistens mit dem vierten König. Manche Runden spielen weiter, bis alle Karten weg sind. Auch The Four Kings läuft bis zur letzten Karte." } },
+    { "@type": "Question", "name": "Kann man Kings Cup ohne Karten spielen?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ja. Ihr könnt die Karten auf dieser Seite im Browser ziehen oder in der App Antics, mit einem Handy für die ganze Runde." } },
+    { "@type": "Question", "name": "Ist The Four Kings kostenlos?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ja. Das ganze Spiel ist gratis, hier auf der Seite und in der App Antics, ohne Werbung und ohne Anmeldung." } }
+  ]
+}
+</script>
+  <script src="/de/kings-cup-regeln/cards.js"></script>
+  <script>
+  // The Four Kings auf Deutsch: the dealer from /four-kings-online/ with the
+  // German deck (/de/kings-cup-regeln/cards.js, exported from the app) and the
+  // app's own German labels. Card text is only ever written with textContent.
+  // MEASUREMENT: no new event names. play_started and play_wall_reached with
+  // game 'fourKings', plus lang 'de', as /imposter-game/dealer.js sends it.
+  (function () {
+    'use strict';
+    var DATA = window.ANTICS_FOUR_KINGS;
+    function $(id) { return document.getElementById(id); }
+    if (!DATA || !DATA.ranks || !DATA.suits || !DATA.kingTitles || !$('fk')) return;
+    var FORFEITS = DATA.forfeits || [];
+
+    // --- the app's rules, pure ------------------------------------------------
+    // buildDeck(): every rank once per suit, suit by suit, as the app builds it.
+    function buildDeck(ranks, suits) {
+      var out = [];
+      suits.forEach(function (suit) {
+        ranks.forEach(function (r) { out.push({ rank: r.rank, title: r.title, party: r.party, suit: suit }); });
+      });
+      return out;
+    }
+    function shuffle(arr) {
+      var a = arr.slice();
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+    // displayTitle(): a K shows the King it is (1 to 4), every other rank its title.
+    function displayTitle(card, kingsDrawn) {
+      if (card.rank !== 'K') return card.title;
+      var n = Math.min(4, Math.max(1, Math.round(kingsDrawn)));
+      return DATA.kingTitles[n - 1] || card.title;
+    }
+    // FORFEIT_RANKS: read from the English rules at export, as the app does.
+    var FORFEIT_RANKS = {};
+    (DATA.forfeitRanks || []).forEach(function (r) { FORFEIT_RANKS[r] = true; });
+    var RANK_NAMES = { A: 'Ass', J: 'Bube', Q: 'Dame', K: 'König' };
+    var SUIT_NAMES = { '♠': 'Pik', '♥': 'Herz', '♦': 'Karo', '♣': 'Kreuz' };
+    function cardName(c) { return (SUIT_NAMES[c.suit] || c.suit) + ' ' + (RANK_NAMES[c.rank] || c.rank); }
+    function isRed(c) { return c.suit === '♥' || c.suit === '♦'; }
+    function forfeitIdea(f) { return 'Strafen-Idee: ' + f; }   // APP rof.forfeitIdea
+
+    // --- promoter passthrough, as /play/ and /imposter-game/ do it -----------
+    var promo = { code: null, offer: null };
+    try {
+      var q = location.search.toLowerCase();
+      var mc = /[?&]c=([a-z0-9-]{1,32})(&|$)/.exec(q);
+      var mo = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
+      if (mc) promo.code = mc[1];
+      if (mo) promo.offer = mo[1].toUpperCase();
+      if (promo.code || promo.offer) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
+      else { var saved = sessionStorage.getItem('anticsPlayPromo'); if (saved) promo = JSON.parse(saved) || promo; }
+    } catch (e) {}
+    (function applyPromo() {
+      var code = /^[a-z0-9-]{1,32}$/.test(promo.code || '') ? promo.code : null;
+      var offer = /^[A-Z0-9]{1,20}$/.test(promo.offer || '') ? promo.offer : null;
+      promo.code = code; promo.offer = offer;
+      var a = $('fk-get');
+      a.href = '/get/?c=' + (code || 'site-de-kings-end') + (offer ? '&o=' + offer : '');
+      if (offer && /iphone|ipad|ipod/i.test(navigator.userAgent)) {
+        var line = document.createElement('p');
+        line.className = 'note';
+        line.textContent = 'Deine kostenlose Premium-Woche vom Flyer steckt schon in diesem Button.';
+        a.parentNode.insertBefore(line, a.nextSibling);
+      }
+    })();
+
+    // --- beacon, the /play/ shape: no identifiers, one random id per visit ----
+    var PLAY_SID = 'web-' + Math.random().toString(36).slice(2, 10);
+    function beacon(name, props) {
+      // Only the live site reports: a local or preview copy of the page
+      // sends nothing, so test runs never reach the production sink (W6).
+      if (!/(^|\.)anticsapp\.com$/.test(location.hostname)) return;
+      try {
+        fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
+          method: 'POST',
+          keepalive: true,
+          headers: { 'Content-Type': 'application/json', 'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504' },
+          body: JSON.stringify({ events: [{ name: name, props: props, ts: new Date().toISOString(), sessionId: PLAY_SID, appVersion: 'site', platform: 'web' }] })
+        }).catch(function () {});
+      } catch (e) {}
+    }
+
+    // --- the table -------------------------------------------------------------
+    var state = { deck: [], drawn: 0, kings: 0, started: false, over: false, fOrder: [], fIdx: -1 };
+    var shownAt = 0;
+    var SETTLE_MS = 400;   // a quick double tap never skips a card
+
+    function nextForfeit() {
+      if (!FORFEITS.length) return '';
+      state.fIdx++;
+      if (state.fIdx >= state.fOrder.length) { state.fOrder = shuffle(FORFEITS); state.fIdx = 0; }
+      return state.fOrder[state.fIdx];
+    }
+    function showScreen(name) {
+      $('fk-play').hidden = name !== 'play';
+      $('fk-end').hidden = name !== 'end';
+    }
+    // A tucked bar (below) is off the screen and counts as no bar.
+    function visibleBottom() {
+      var bar = document.querySelector('.installbar');
+      if (bar && !bar.classList.contains('is-tucked') && bar.getBoundingClientRect().height > 0) {
+        return Math.min(bar.getBoundingClientRect().top - 8, window.innerHeight);
+      }
+      return window.innerHeight;
+    }
+    // INSTALL BAR (7 Nov 2026, PLAN A1): while the table is 40 percent or
+    // more in view the floating install bar tucks away (.is-tucked,
+    // /css/site.css section 21), so "Next card" is never under it; scroll
+    // past the table and it comes back. /js/generator.js and
+    // /imposter-game/dealer.js run the same rule.
+    // The bar has other owners (/js/deal.js tucks it at the closing box):
+    // each writes only its own word in the bar's data-tuck list, "four-kings"
+    // here, and .is-tucked is on while the list is not empty (the same
+    // tuck() as /js/deal.js), so no owner can untuck what another needs.
+    (function tuckBar() {
+      var bar = document.querySelector('.installbar');
+      if (!bar || !('IntersectionObserver' in window)) return;
+      function tuck(on, still) {
+        var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(Boolean);
+        var i = list.indexOf('four-kings');
+        if (on && i < 0) list.push('four-kings');
+        if (!on && i > -1) list.splice(i, 1);
+        if (list.length) bar.setAttribute('data-tuck', list.join(' '));
+        else bar.removeAttribute('data-tuck');
+        if (bar.classList.contains('is-tucked') === list.length > 0) return;
+        if (still) bar.style.transition = 'none';
+        bar.classList.toggle('is-tucked', list.length > 0);
+        if (still) { void bar.offsetWidth; bar.style.transition = ''; }
+      }
+      // On arrival the bar starts where it belongs, with no slide.
+      var r = $('fk').getBoundingClientRect();
+      var seen = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+      if (r.height > 0 && seen / r.height >= 0.4) tuck(true, true);
+      new IntersectionObserver(function (entries) {
+        var e = entries[entries.length - 1];
+        tuck(e.isIntersecting && e.intersectionRatio >= 0.399);
+      }, { threshold: [0, 0.4, 1] }).observe($('fk'));
+    })();
+    function keepInView() {
+      var root = $('fk');
+      var r = root.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > visibleBottom()) {
+        // A short screen (a phone held sideways) cannot show the whole table:
+        // line the card itself up at the top so its rule is never under the
+        // install bar.
+        var target = root;
+        var c = $('fk-card').getBoundingClientRect();
+        if (!$('fk-play').hidden && c.bottom - r.top > visibleBottom()) target = $('fk-card');
+        try { target.scrollIntoView({ block: 'start' }); } catch (e) { target.scrollIntoView(true); }
+      }
+    }
+    function renderCounts() {
+      $('fk-left').textContent = String(state.deck.length - state.drawn);
+      $('fk-kings').textContent = String(state.kings);
+      $('fk-kings-pill').classList.toggle('is-full', state.kings >= 4);
+    }
+
+    function newGame() {
+      state.deck = shuffle(buildDeck(DATA.ranks, DATA.suits));
+      state.drawn = 0; state.kings = 0; state.started = false; state.over = false;
+      $('fk-face').hidden = true;
+      $('fk-back').hidden = false;
+      $('fk-live').textContent = '';
+      $('fk-draw').textContent = 'Karte ziehen';
+      $('fk-restart').hidden = true;
+      renderCounts();
+      showScreen('play');
+    }
+
+    function draw() {
+      if (state.over || Date.now() - shownAt < SETTLE_MS) return;
+      if (state.drawn >= state.deck.length) { finish(); return; }
+      var card = state.deck[state.drawn];
+      if (!state.started) {
+        state.started = true;
+        beacon('play_started', { game: 'fourKings', names: 'no', code: promo.code || 'none', lang: 'de' });
+      }
+      state.drawn++;
+      if (card.rank === 'K') state.kings++;
+      shownAt = Date.now();
+
+      var face = $('fk-face');
+      var corner = card.rank + card.suit;
+      var tone = isRed(card) ? 'fk-corner fk-red' : 'fk-corner fk-black';
+      $('fk-tl').className = tone + ' fk-tl'; $('fk-tl').textContent = corner;
+      $('fk-br').className = tone + ' fk-br'; $('fk-br').textContent = corner;
+      var title = displayTitle(card, state.kings);
+      $('fk-title').textContent = title;
+      $('fk-rule').textContent = card.party;
+      var idea = FORFEIT_RANKS[card.rank] ? nextForfeit() : '';
+      $('fk-forfeit').hidden = !idea;
+      $('fk-forfeit').textContent = idea ? forfeitIdea(idea) : '';
+      face.classList.toggle('is-finale', card.rank === 'K' && state.kings >= 4);
+      face.classList.remove('is-new');
+      void face.offsetWidth;   // restart the flip
+      face.classList.add('is-new');
+      $('fk-back').hidden = true;
+      face.hidden = false;
+      $('fk-live').textContent = cardName(card) + '. ' + title + '. ' + card.party + (idea ? ' ' + forfeitIdea(idea) : '');
+      $('fk-draw').textContent = state.drawn >= state.deck.length ? 'Spiel beenden' : 'Nächste Karte';
+      $('fk-restart').hidden = false;
+      renderCounts();
+      if (card.rank === 'K') { try { if (navigator.vibrate) navigator.vibrate(60); } catch (e) {} }
+      keepInView();
+    }
+
+    function finish() {
+      state.over = true;
+      beacon('play_wall_reached', { game: 'fourKings', cards: state.drawn, code: promo.code || 'none', reason: 'complete', lang: 'de' });
+      showScreen('end');
+      keepInView();
+      try { $('fk-end-title').focus({ preventScroll: true }); } catch (e) {}
+    }
+
+    $('fk-card').addEventListener('click', draw);
+    $('fk-draw').addEventListener('click', draw);
+    $('fk-restart').addEventListener('click', function () {
+      if (state.drawn > 0 && !window.confirm('Neu mischen und von vorn anfangen?')) return;
+      newGame();
+      $('fk-draw').focus();
+    });
+    $('fk-again').addEventListener('click', function () {
+      newGame();
+      keepInView();
+      $('fk-draw').focus();
+    });
+
+    newGame();
+  })();
+  </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -228,6 +228,15 @@ left on a content page.
 | `site-christmas-tod-bar` | `/christmas-truth-or-dare/` | the phone install bar |
 | `site-llms` | `llms.txt` | the "Get Antics free" line |
 | `site-referral-fallback` | `/r/` | the no-JS button, used only when a share token does not resolve |
+| `site-jackbox` | `/games-like-jackbox-no-tv/` | the two store buttons in the closing box (23 Dec 2026) |
+| `site-jackbox-pick` | `/games-like-jackbox-no-tv/` | the download button under our pick |
+| `site-jackbox-bar` | `/games-like-jackbox-no-tv/` | the phone install bar |
+| `site-jackbox-footer` | `/games-like-jackbox-no-tv/` | footer "Get the app" |
+| `site-psych` | `/games-like-psych/` | the two store buttons in the closing box (23 Dec 2026) |
+| `site-psych-pick` | `/games-like-psych/` | the download button under our pick |
+| `site-psych-bar` | `/games-like-psych/` | the phone install bar |
+| `site-psych-footer` | `/games-like-psych/` | footer "Get the app" |
+| `site-hostel-games` | `/hostel-games/` | every install link on the page, the card player included (23 Dec 2026) |
 
 ## Imposter word pages
 
@@ -294,6 +303,29 @@ Set 5 October 2026. Each question page carries five tags; each language home thr
 | `site-es-palabras` / `-palabras-qr` / `-palabras-bar` | `/es/palabras-juego-del-impostor/` | the download box's button, QR, install bar (generated page; the tag comes from `.tools/word-pages/es.mjs`) |
 | `site-pt-palavras` / `-palavras-qr` / `-palavras-bar` | `/pt/palavras-jogo-do-impostor/` | the same three, Portuguese (`.tools/word-pages/pt.mjs`) |
 
+### Occasion, rules and comparison pages (added 23 December 2026)
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-es-castigos` | `/es/castigos-para-juegos/` | the closing box download button (23 Dec 2026) |
+| `site-es-castigos-bar` | `/es/castigos-para-juegos/` | the phone install bar |
+| `site-es-castigos-qr` | `/es/castigos-para-juegos/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-es-cuarto-rey` | `/es/cuarto-rey-reglas/` | the closing box download button (23 Dec 2026) |
+| `site-es-cuarto-rey-bar` | `/es/cuarto-rey-reglas/` | the phone install bar |
+| `site-es-cuarto-rey-qr` | `/es/cuarto-rey-reglas/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-es-amigos` | `/es/juegos-para-jugar-con-amigos/` | the closing box download button (23 Dec 2026) |
+| `site-es-amigos-bar` | `/es/juegos-para-jugar-con-amigos/` | the phone install bar |
+| `site-pt-best-apps` | `/pt/melhores-apps-de-jogos-para-festa/` | the closing box download button (23 Dec 2026) |
+| `site-pt-best-apps-pick` | `/pt/melhores-apps-de-jogos-para-festa/` | the download button under our pick |
+| `site-pt-best-apps-bar` | `/pt/melhores-apps-de-jogos-para-festa/` | the phone install bar |
+| `site-pt-prendas` | `/pt/prendas-para-brincadeiras/` | the closing box download button (23 Dec 2026) |
+| `site-pt-prendas-gen` | `/pt/prendas-para-brincadeiras/` | the forfeit picker's download button |
+| `site-pt-prendas-bar` | `/pt/prendas-para-brincadeiras/` | the phone install bar |
+| `site-pt-prendas-qr` | `/pt/prendas-para-brincadeiras/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pt-sueca` | `/pt/sueca-jogo-de-beber/` | the closing box download button (23 Dec 2026) |
+| `site-pt-sueca-bar` | `/pt/sueca-jogo-de-beber/` | the phone install bar |
+| `site-pt-sueca-qr` | `/pt/sueca-jogo-de-beber/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+
 ## German, French, Italian, Dutch, Polish and Czech pages
 
 Set 10 October 2026. Same pattern as Spanish and Portuguese: `<L>` is `de`,
@@ -324,6 +356,91 @@ The pages, and `<w>` for each word page:
 | `nl` | `/nl/` | `/nl/imposter-spel/` | `/nl/imposter-woorden/` (`woorden`) | `/nl/ik-heb-nog-nooit-vragen/` | `/nl/truth-or-dare-vragen/` | `/nl/most-likely-to-vragen/` | `/nl/zou-je-liever-vragen/` |
 | `pl` | `/pl/` | `/pl/gra-w-impostora/` | `/pl/hasla-do-impostora/` (`hasla`) | `/pl/pytania-nigdy-przenigdy/` | `/pl/pytania-prawda-czy-wyzwanie/` | `/pl/pytania-kto-z-nas/` | `/pl/pytania-co-wolisz/` |
 | `cs` | `/cs/` | `/cs/impostor-hra/` | `/cs/impostor-hra-slova/` (`slova`) | `/cs/nikdy-jsem-otazky/` | `/cs/pravda-nebo-ukol-otazky/` | `/cs/kdo-by-spis-otazky/` | `/cs/co-bys-radsi-otazky/` |
+
+### Swedish pages, and occasion, rules and comparison pages (added 23 December 2026)
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-de-jga` | `/de/jga-spiele/` | the closing box download button (23 Dec 2026) |
+| `site-de-jga-inline` | `/de/jga-spiele/` | the mid-page button |
+| `site-de-jga-gen` | `/de/jga-spiele/` | the card player's download button (from `js/generator.js`, via `data-cta`) |
+| `site-de-jga-gen-imp` | `/de/jga-spiele/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-de-jga-bar` | `/de/jga-spiele/` | the phone install bar |
+| `site-de-jga-qr` | `/de/jga-spiele/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-de-kings` | `/de/kings-cup-regeln/` | the closing box download button (23 Dec 2026) |
+| `site-de-kings-end` | `/de/kings-cup-regeln/` | the download button when the card dealer runs out |
+| `site-de-kings-bar` | `/de/kings-cup-regeln/` | the phone install bar |
+| `site-de-kings-qr` | `/de/kings-cup-regeln/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-de-name3` | `/de/nenne-3-spiel/` | the closing box download button (23 Dec 2026) |
+| `site-de-name3-tool` | `/de/nenne-3-spiel/` | the line under the clock |
+| `site-de-name3-mid` | `/de/nenne-3-spiel/` | the line under the categories |
+| `site-de-name3-laptop` | `/de/nenne-3-spiel/` | the "On a laptop?" line |
+| `site-de-name3-bar` | `/de/nenne-3-spiel/` | the phone install bar |
+| `site-fr-gages` | `/fr/idees-de-gages/` | the closing box download button (23 Dec 2026) |
+| `site-fr-gages-bar` | `/fr/idees-de-gages/` | the phone install bar |
+| `site-fr-gages-qr` | `/fr/idees-de-gages/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-fr-cercle` | `/fr/regles-cercle-de-la-mort/` | the closing box download button (23 Dec 2026) |
+| `site-fr-cercle-bar` | `/fr/regles-cercle-de-la-mort/` | the phone install bar |
+| `site-fr-cercle-qr` | `/fr/regles-cercle-de-la-mort/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-fr-name3` | `/fr/jeu-cite-3-choses/` | the closing box download button (23 Dec 2026) |
+| `site-fr-name3-tool` | `/fr/jeu-cite-3-choses/` | the line under the clock |
+| `site-fr-name3-mid` | `/fr/jeu-cite-3-choses/` | the line under the categories |
+| `site-fr-name3-laptop` | `/fr/jeu-cite-3-choses/` | the "On a laptop?" line |
+| `site-fr-name3-bar` | `/fr/jeu-cite-3-choses/` | the phone install bar |
+| `site-it-alcolici` | `/it/giochi-alcolici/` | the closing box download button (23 Dec 2026) |
+| `site-it-alcolici-bar` | `/it/giochi-alcolici/` | the phone install bar |
+| `site-it-alcolici-qr` | `/it/giochi-alcolici/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-it-best-apps` | `/it/migliori-app-giochi-di-gruppo/` | the closing box download button (23 Dec 2026) |
+| `site-it-best-apps-pick` | `/it/migliori-app-giochi-di-gruppo/` | the download button under our pick |
+| `site-it-best-apps-bar` | `/it/migliori-app-giochi-di-gruppo/` | the phone install bar |
+| `site-it-penitenze` | `/it/penitenze-divertenti/` | the closing box download button (23 Dec 2026) |
+| `site-it-penitenze-gen` | `/it/penitenze-divertenti/` | the forfeit picker's download button |
+| `site-it-penitenze-bar` | `/it/penitenze-divertenti/` | the phone install bar |
+| `site-it-penitenze-qr` | `/it/penitenze-divertenti/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-nl-name3` | `/nl/5-seconden-spel-vragen/` | the closing box download button (23 Dec 2026) |
+| `site-nl-name3-tool` | `/nl/5-seconden-spel-vragen/` | the line under the clock |
+| `site-nl-name3-mid` | `/nl/5-seconden-spel-vragen/` | the line under the categories |
+| `site-nl-name3-laptop` | `/nl/5-seconden-spel-vragen/` | the "On a laptop?" line |
+| `site-nl-name3-bar` | `/nl/5-seconden-spel-vragen/` | the phone install bar |
+| `site-nl-drankspel` | `/nl/drankspel-app/` | the closing box download button (23 Dec 2026) |
+| `site-nl-drankspel-pick` | `/nl/drankspel-app/` | the download button under our pick |
+| `site-nl-drankspel-bar` | `/nl/drankspel-app/` | the phone install bar |
+| `site-nl-drankspel-qr` | `/nl/drankspel-app/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-nl-zonder-materiaal` | `/nl/spelletjes-zonder-materiaal/` | the closing box download button (23 Dec 2026) |
+| `site-nl-zonder-materiaal-bar` | `/nl/spelletjes-zonder-materiaal/` | the phone install bar |
+| `site-nl-zonder-materiaal-qr` | `/nl/spelletjes-zonder-materiaal/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pl-name3` | `/pl/5-sekund-pytania/` | the closing box download button (23 Dec 2026) |
+| `site-pl-name3-tool` | `/pl/5-sekund-pytania/` | the line under the clock |
+| `site-pl-name3-mid` | `/pl/5-sekund-pytania/` | the line under the categories |
+| `site-pl-name3-bar` | `/pl/5-sekund-pytania/` | the phone install bar |
+| `site-pl-name3-qr` | `/pl/5-sekund-pytania/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pl-bez-niczego` | `/pl/gry-na-impreze-bez-niczego/` | the closing box download button (23 Dec 2026) |
+| `site-pl-bez-niczego-bar` | `/pl/gry-na-impreze-bez-niczego/` | the phone install bar |
+| `site-pl-bez-niczego-qr` | `/pl/gry-na-impreze-bez-niczego/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pl-best-apps` | `/pl/najlepsze-gry-imprezowe-na-telefon/` | the closing box download button (23 Dec 2026) |
+| `site-pl-best-apps-pick` | `/pl/najlepsze-gry-imprezowe-na-telefon/` | the download button under our pick |
+| `site-pl-best-apps-bar` | `/pl/najlepsze-gry-imprezowe-na-telefon/` | the phone install bar |
+| `site-cs-fanty` | `/cs/fanty/` | the closing box download button (23 Dec 2026) |
+| `site-cs-fanty-bar` | `/cs/fanty/` | the phone install bar |
+| `site-cs-fanty-qr` | `/cs/fanty/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-cs-hry-na-party` | `/cs/hry-na-party/` | the closing box download button (23 Dec 2026) |
+| `site-cs-hry-na-party-bar` | `/cs/hry-na-party/` | the phone install bar |
+| `site-cs-hry-na-party-qr` | `/cs/hry-na-party/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-cs-rozlucka` | `/cs/hry-na-rozlucku-se-svobodou/` | the closing box download button (23 Dec 2026) |
+| `site-cs-rozlucka-gen` | `/cs/hry-na-rozlucku-se-svobodou/` | the card player's download button (from `js/generator.js`, via `data-cta`) |
+| `site-cs-rozlucka-gen-imp` | `/cs/hry-na-rozlucku-se-svobodou/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-cs-rozlucka-bar` | `/cs/hry-na-rozlucku-se-svobodou/` | the phone install bar |
+| `site-cs-rozlucka-qr` | `/cs/hry-na-rozlucku-se-svobodou/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-sv-hub` | `/sv/` | the closing box download button (23 Dec 2026) |
+| `site-sv-hub-bar` | `/sv/` | the phone install bar |
+| `site-sv-hub-qr` | `/sv/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-imposter-sv` | `/sv/imposter-spel/` | the wall's download button (after every third round; also the page's `data-code`) (23 Dec 2026) |
+| `site-imposter-sv-box` | `/sv/imposter-spel/` | the closing box download button |
+| `site-imposter-sv-bar` | `/sv/imposter-spel/` | the phone install bar |
+| `site-imposter-sv-qr` | `/sv/imposter-spel/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-sv-best-apps` | `/sv/basta-festspel-appar/` | the closing box download button (23 Dec 2026) |
+| `site-sv-best-apps-pick` | `/sv/basta-festspel-appar/` | the download button under our pick |
+| `site-sv-best-apps-bar` | `/sv/basta-festspel-appar/` | the phone install bar |
 
 ## Deliberately left alone
 
