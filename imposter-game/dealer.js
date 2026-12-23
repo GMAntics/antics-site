@@ -149,7 +149,7 @@
       wordBody: 'Tourne autour sans jamais le dire. L’imposteur écoute.',  // APP wordBody
       placeBody: 'Décris-le sans le dévoiler. L’imposteur écoute.',  // APP locationBody
       impTitle: 'Tu es l’IMPOSTEUR',  // APP imposterTitle
-      impBodyWord: 'Les autres le savent. Bluffe sans te faire choper.',  // APP imposterBodyWord
+      impBodyWord: 'Les autres connaissent le mot. Bluffe sans te faire choper.',  // APP imposterBodyWord
       impBodyPlace: 'Les autres savent où ils sont. Bluffe sans te faire choper.',  // APP imposterBody
       hintTitle: 'Ton indice',  // APP hintTitle
       next: 'Passe au joueur suivant',  // APP nextPlayer
@@ -159,7 +159,7 @@
       starts: function (p) { return p + ' commence'; },  // APP discussStarter
       wasWord: 'Le mot était',
       wasPlace: 'Le lieu était',
-      hintWas: function (h) { return 'L’imposteur n’avait qu’un indice : « ' + h + ' ».'; },  // APP hintWas
+      hintWas: function (h) { return 'L’imposteur n’avait qu’un indice : « ' + h + ' ».'; },  // APP hintWas
       loadFail: 'Impossible de charger les mots. Vérifie ta connexion et recharge la page.'
     },
     it: {

@@ -420,6 +420,7 @@
       if (navigator.wakeLock) navigator.wakeLock.request('screen').then(function (l) { if (state === 'play') awake = l; else l.release(); }).catch(function () {});
       turn = 0; state = 'play'; live.textContent = '';
       ends = Date.now() + lenSel.value * 1000;
+      lock = Date.now() + 400;            // a double tap on Start must not score a point
       draw(); show(); time(); dealIn();
       tick = setInterval(time, 200);
     }
@@ -430,7 +431,7 @@
       else if (state === 'hidden') state = 'word';
       else if (state === 'ready') { start(); return; }
       else if (state === 'play') { if (Date.now() >= ends) { over(); return; } turn++; scores[team]++; draw(); }
-      else { team = 1 - team; state = 'ready'; live.textContent = ''; }
+      else { team = 1 - team; state = 'ready'; lock = Date.now() + 400; live.textContent = ''; }
       show(); dealIn();
     });
     side.addEventListener('click', function () {
