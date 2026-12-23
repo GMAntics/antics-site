@@ -45,15 +45,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 
-const HERE = path.dirname(new URL(import.meta.url).pathname);
+const HERE = path.dirname(fileURLToPath(import.meta.url));   // a checkout path may hold spaces
 const ROOT = path.resolve(HERE, '..', '..');
 const argv = process.argv.slice(2);
 const CHECK = argv.includes('--check');
 const di = argv.indexOf('--date');
 const TODAY = di > -1 ? argv[di + 1] : new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
-const { PAGES } = await import(path.join(HERE, 'pages.mjs'));
+const { PAGES } = await import(pathToFileURL(path.join(HERE, 'pages.mjs')).href);
 const fails = [];
 const fail = (where, msg) => fails.push(`${where}: ${msg}`);
 

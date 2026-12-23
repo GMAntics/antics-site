@@ -19,7 +19,7 @@ export const PAGES = [
   // ------------------------------------------------------------ hen do (UK)
   {
     slug: 'hen-do-games', kind: 'existing', tag: 'site-hen-gen', label: 'hen do', bumpLastmod: '2026-12-23',
-    toolNote: 'Free to start, no sign-up. Pick a game and tap: real cards from the Antics app, shuffled for a hen do.',
+    toolNote: 'Free, no sign-up. Pick a game and tap: real cards from the Antics app, shuffled for a hen do.',
     decks: {
       mlt: [
         'Turn up late to their own wedding.',
@@ -31,7 +31,7 @@ export const PAGES = [
         'Have a breakdown over the group holiday spreadsheet.',
         'Lose their phone tonight.',
         'Be the last one dancing when the lights come on.',
-        'Show up to brunch in last night’s outfit and own it.',
+        'Show up to brunch in last night’s outfit.',
         'Say goodbye, then stay another hour.',
         'Still be getting ready when the taxi’s outside.',
       ],
