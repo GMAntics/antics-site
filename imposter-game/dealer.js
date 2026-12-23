@@ -289,6 +289,12 @@
     var offer = /^[A-Z0-9]{1,20}$/.test(promo.offer || '') ? promo.offer : null;
     promo.code = code; promo.offer = offer;
     $('idl-get').href = '/get/?c=' + (code || DEFAULT_CODE) + (offer ? '&o=' + offer : '');
+    // The page's other app links (a[data-promo-get]) keep their own tag, and
+    // carry the promoter's code and offer when the visit has them.
+    Array.prototype.forEach.call(document.querySelectorAll('a[data-promo-get]'), function (a) {
+      if (code) a.href = '/get/?c=' + code + (offer ? '&o=' + offer : '');
+      else if (offer) a.href = a.getAttribute('href') + '&o=' + offer;
+    });
     if (offer && /iphone|ipad|ipod/i.test(navigator.userAgent)) $('idl-offer').hidden = false;
   })();
 

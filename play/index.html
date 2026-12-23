@@ -305,6 +305,38 @@
       #screen-round:not([hidden]) { min-height: min(calc(100vh - 150px), 760px); min-height: min(calc(100svh - 150px), 760px); }
       .card-box { max-width: 560px; width: 100%; margin-inline: auto; padding: var(--space-xl) var(--space-l); }
     }
+    .installbar {
+      position: fixed; z-index: 20; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      display: flex; align-items: center; gap: var(--space-xs); padding: 8px 8px 8px 10px;
+      background: rgba(28, 21, 53, 0.94); border: 1px solid var(--line-strong); border-radius: 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+      .installbar { background: rgba(28, 21, 53, 0.82); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+    }
+    .installbar img { width: 40px; height: 40px; border-radius: 10px; flex: none; }
+    .installbar p { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; font-size: var(--step--1); color: var(--text-2); }
+    .installbar p strong { color: var(--text-0); font-family: var(--font-display); font-weight: 800; font-size: 16px; }
+    .installbar p span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .installbar .btn-primary { flex: none; min-height: var(--tap); padding: 0 var(--space-s); font-size: var(--step--1); }
+    @media (max-width: 400px) {
+      .installbar { gap: 10px; }
+      .installbar p span { font-size: 13px; }
+      .installbar .btn-primary { padding-inline: 14px; }
+    }
+    @media (max-width: 374px) { .installbar p span { display: none; } }
+    @media (min-width: 560px) {
+      .installbar { left: 0; right: 0; width: min(480px, calc(100% - 24px)); margin-inline: auto; }
+    }
+    @media (min-width: 1024px) { .installbar { display: none; } }
+    @media (min-width: 1500px) and (min-height: 740px) {
+      .installbar { display: flex; left: auto; right: 24px; bottom: 24px; width: auto; max-width: 340px; margin: 0; }
+      .installbar p span { display: none; }
+    }
+    @media (max-width: 1023px) {
+      body:has(#screen-intro:not([hidden])) { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+      html:has(#screen-intro:not([hidden])) { scroll-padding-bottom: 106px; }
+    }
     @media (prefers-reduced-motion: no-preference) {
       .pick-btn { transition: transform 120ms ease, box-shadow 120ms ease; }
       .pick-btn:hover { transform: translateY(-1px); }
@@ -320,7 +352,7 @@
     <section id="screen-intro">
       <h1>Play party games online, free</h1>
       <p class="lead">One phone, pass it round. Pick a game and get ten free cards, right here, no download and no sign-up. The Four Kings deals its whole deck on its own page.</p>
-      <p class="lead">This is a taste of the Antics app: its own cards, dealt in your browser. The app has thousands more, remembers what your phone has already shown, and adds Imposter, which is free to play, plus Name 3 and Blag. What Are The Odds now plays on this site only.</p>
+      <p class="lead">This is a taste of the Antics app: its own cards, dealt in your browser. The app has thousands more, remembers what your phone has already shown, and adds Imposter, which is free to play, plus Name 3 and Blag. What Are The Odds plays on this site only.</p>
       <!-- The picker is plain links in the HTML so it reads without JavaScript.
            The script below colours each tile and turns a plain click into
            "play this game here"; a modified click (new tab) follows the href
@@ -373,6 +405,12 @@
       <h3 class="step-label">Antics</h3>
       <p>A bit of everything, one card at a time: rules, dares, votes and confessions. The phone runs the game, so nobody has to.</p>
       <p class="forfeit-line">Point at who&rsquo;d win Love Island. Most votes takes the forfeit.</p>
+
+      <aside class="installbar" aria-label="Get the app">
+        <img src="/img/icon-192.png" alt="" width="40" height="40">
+        <p><strong>Antics</strong><span>The party games app</span></p>
+        <a class="btn-primary" id="bar-get" href="/get/?c=web-play">Get Antics free</a>
+      </aside>
     </section>
 
     <!-- Screen 2: optional player names -->
@@ -460,6 +498,7 @@
       var href = '/get/?c=' + (promo.code || 'web-play') + (promo.offer ? '&o=' + promo.offer : '');
       var a = document.getElementById('wall-get'); if (a) a.href = href;
       var f = document.getElementById('foot-get'); if (f) f.href = href;
+      var b = document.getElementById('bar-get'); if (b) b.href = href;
       var ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
       // Built here rather than shipped hidden in the HTML (7 Oct 2026), so the
       // line cannot become a search snippet. Same condition, same place:
