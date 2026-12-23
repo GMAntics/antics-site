@@ -400,6 +400,16 @@
   var shownAt = 0;
   var SETTLE_MS = 450;
   function settled() { return Date.now() - shownAt >= SETTLE_MS; }
+  // The same for the rest of the page (24 Dec 2026). Screens differ in height,
+  // so the second tap of a double tap can land on a link that has just moved
+  // up under the finger (the word lists, the language row) and take the phone
+  // off the page mid-round. Until the new screen settles, the page takes no
+  // taps at all. shownAt is 0 until the first deal, so nothing is held before.
+  document.addEventListener('click', function (e) {
+    if (settled()) return;
+    e.preventDefault();
+    e.stopPropagation();
+  }, true);
   // LAYOUT ONLY (design pass, 5 Oct 2026): where the dealer sits on screen.
   // The visible area ends above the phone install bar when it shows. Once a
   // round is under way the panel is brought to the top of the screen if it
