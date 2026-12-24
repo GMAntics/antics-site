@@ -2478,3 +2478,321 @@ body.embed .tool-wrap { position: static; margin: 0; }
 @media (min-width: 1024px) {
   .hero > .tool > .occ-play { grid-column: 2; grid-row: 1 / span 3; }
 }
+
+
+/* --------------------------------------------------------------------------
+   34. New Year predictions (24 Dec 2026): /new-year-predictions/, driven by
+   /new-year-predictions/predictions.js. The .idl panel (section 25) holds
+   five screens. Below 768px the three in-game ones (.is-play) cover the
+   phone, so ten questions play without a scroll; from 768px they stay in the
+   tool column at one steady height. The winner's name floods the panel with
+   lime (.is-win): the same one loud colour every round.
+   -------------------------------------------------------------------------- */
+.nyp { --nyp-row: 56px; position: relative; -webkit-tap-highlight-color: transparent; }
+.nyp [tabindex="-1"]:focus,
+.nyp-sheet [tabindex="-1"]:focus { outline: none; }
+.nyp-screen { display: flex; flex-direction: column; gap: var(--space-s); }
+/* :where() keeps this reset weaker than every rule below it */
+:where(.nyp, .nyp-sheet) :where(button:not(.btn)) {
+  font: inherit;
+  color: var(--text-0);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.nyp .btn { text-wrap: balance; }
+.nyp .btn:disabled {
+  opacity: 1;
+  background: var(--surface-3);
+  color: var(--text-2);
+  cursor: default;
+  filter: none;
+}
+.nyp .note { margin: 0; max-width: none; text-align: center; }
+.nyp-h,
+.prose .nyp-h {
+  display: block;
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.375rem;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--text-0);
+}
+.nyp-err { color: var(--orange); font-size: 1rem; line-height: 1.4; }
+
+/* Names */
+.nyp-entry { display: flex; gap: var(--space-2xs); margin-top: var(--space-xs); }
+.nyp-field {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  height: 56px;
+  padding: 0 var(--space-s);
+  background: var(--bg);
+  border: 1px solid var(--line-control);
+  border-radius: var(--r-control);
+  color: var(--text-0);
+  font: inherit;
+  font-size: 17px;          /* 16px or more, or an iPhone zooms the page */
+}
+.nyp-field::placeholder { color: var(--text-2); opacity: 1; }
+.nyp-field:focus { outline: 3px solid var(--lime); outline-offset: 1px; border-radius: var(--r-control); }
+.nyp .nyp-add {
+  flex: none;
+  min-width: 72px;
+  min-height: 56px;
+  border: 1px solid var(--line-control);
+  border-radius: var(--r-control);
+  font-weight: 800;
+}
+.nyp-chips { display: flex; flex-wrap: wrap; gap: var(--space-2xs); list-style: none; }
+.nyp .nyp-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  min-height: var(--tap-min);
+  padding: 0 14px 0 16px;
+  background: var(--surface-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-chip);
+  font-weight: 700;
+}
+.nyp-x { color: var(--text-2); font-size: 1.25rem; line-height: 1; }
+.nyp-full { font-family: var(--font-display); font-weight: 800; font-size: 1.375rem; line-height: 1.2; color: var(--lime); }
+
+/* In a game: a fixed-height column. The question takes the space that is left
+   and predictions.js sizes it to fit. */
+.nyp.is-play { display: flex; flex-direction: column; height: clamp(520px, calc(100vh - 64px), 660px); }
+.nyp.is-play .nyp-screen { flex: 1; min-height: 0; }
+@media (max-width: 767px) {
+  .nyp.is-play {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    height: auto;
+    padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px));
+    background: var(--bg);
+    border: 0;
+    border-radius: 0;
+    overflow-y: auto;
+    overscroll-behavior: none;
+  }
+}
+html.nyp-lock, html.nyp-lock body { overflow: hidden; }
+
+.nyp-question { gap: var(--space-xs); }
+.nyp-bar { display: flex; align-items: center; gap: var(--space-2xs); min-height: var(--tap-min); flex: none; }
+.nyp .nyp-stop,
+.nyp-sheet .nyp-stop {
+  flex: none;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  margin-left: -12px;
+  font-size: 1.875rem;
+  line-height: 1;
+}
+.nyp-step { flex: 1; font-weight: 700; color: var(--text-2); }
+.nyp .nyp-late {
+  flex: none;
+  min-height: var(--tap-min);
+  padding: 0 14px;
+  border: 1px solid var(--line-control);
+  border-radius: var(--r-chip);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+.nyp-ask {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+.nyp-stem { font-size: 1.125rem; font-weight: 700; line-height: 1.3; color: var(--text-1); }
+.nyp-q {
+  margin-top: var(--space-2xs);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 44px;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  color: var(--text-0);
+  text-wrap: balance;
+  overflow-wrap: normal;
+}
+.nyp-hint { margin-top: var(--space-xs); font-size: 1.0625rem; line-height: 1.35; color: var(--text-1); }
+.nyp-people { flex: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.nyp-people:not(.is-many) > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+.nyp-people.is-many { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.nyp .nyp-person {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--nyp-row);
+  padding: 0 8px;
+  background: var(--surface-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-control);
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  touch-action: manipulation;
+}
+.nyp-people.is-many .nyp-person { padding: 0 5px; }
+.nyp-person-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.nyp .nyp-person:active { background: var(--lime); color: var(--on-tone); }
+.nyp .nyp-person.is-on { background: var(--lime); border-color: var(--lime); color: var(--on-tone); }
+.nyp-tick { display: none; }
+/* a badge on the corner, clear of a long name */
+.is-on > .nyp-tick {
+  display: block;
+  position: absolute;
+  top: -6px;
+  right: -4px;
+  width: 22px;
+  height: 22px;
+  background: var(--on-tone);
+  border: 2px solid var(--lime);
+  border-radius: 50%;
+}
+.nyp-tick::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 6px;
+  height: 11px;
+  border: solid var(--lime);
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(42deg);
+}
+.nyp-foot { flex: none; display: flex; align-items: center; justify-content: space-between; min-height: 48px; }
+.nyp-foot button:not(.btn),
+.nyp-more button {
+  min-height: var(--tap-min);
+  padding: 0 4px;
+  color: var(--text-1);
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--text-3);
+  text-underline-offset: 0.25em;
+}
+.nyp-foot--one { justify-content: center; }
+.nyp-foot--tie { gap: var(--space-s); }
+.nyp-foot--tie .btn { flex: 1; min-height: 48px; padding-inline: var(--space-xs); }
+
+/* The winner's name */
+.nyp.is-win { background: var(--lime); color: var(--on-tone); cursor: pointer; }
+.nyp-win { text-align: center; color: var(--on-tone); }
+.nyp-win-mid,
+.nyp-drum-mid { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: var(--space-s); }
+.nyp-win-top { font-size: 1.5rem; font-weight: 800; line-height: 1.2; }
+.nyp-win-who { font-family: var(--font-display); font-weight: 800; line-height: 1; letter-spacing: -0.02em; }
+.nyp-win-who span { display: block; white-space: nowrap; overflow-wrap: anywhere; }
+.nyp-win-say { font-size: 1.375rem; font-weight: 800; line-height: 1.25; text-wrap: balance; }
+.nyp .nyp-win-undo {
+  align-self: center;
+  min-height: 48px;
+  padding: 0 var(--space-m);
+  margin-bottom: var(--space-2xs);
+  border: 2px solid var(--on-tone);
+  border-radius: var(--r-chip);
+  color: var(--on-tone);
+  font-weight: 800;
+}
+.nyp.is-win :focus-visible { outline-color: var(--on-tone); }
+
+/* Drumroll and results */
+.nyp-drum { text-align: center; }
+.nyp-big {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 4rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text-0);
+  text-wrap: balance;
+}
+.nyp-drum .nyp-big { font-size: clamp(3rem, 16vw, 4.75rem); }
+.nyp-big--lime { color: var(--lime); }
+.nyp-say { font-size: 1.1875rem; font-weight: 700; line-height: 1.35; color: var(--text-1); }
+.nyp-results { gap: var(--space-xs); }
+.nyp-res-head { display: flex; flex-direction: column; gap: 4px; text-align: center; }
+.nyp-frame { display: flex; justify-content: center; }
+.nyp-pic {
+  width: auto;
+  height: auto;
+  max-height: 46vh;
+  max-height: 46svh;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  -webkit-touch-callout: default;
+}
+.nyp .note.is-main { font-size: 1.125rem; font-weight: 700; line-height: 1.35; color: var(--text-0); }
+.nyp-keep { text-align: center; font-size: 1rem; line-height: 1.4; color: var(--text-1); }
+.nyp-results > .nyp-h { margin-top: var(--space-m); }
+.nyp-table { list-style: none; }
+.nyp-table li { padding: 10px 0; border-top: 1px solid var(--line); line-height: 1.3; color: var(--text-1); }
+.nyp-t-name { font-weight: 700; color: var(--text-0); overflow-wrap: anywhere; }
+.nyp-table strong { color: var(--lime); }
+.nyp-app {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin: var(--space-xs) 0;
+  padding: var(--space-s);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+  text-align: center;
+}
+.nyp-more { display: flex; flex-direction: column; align-items: center; }
+/* A results panel is taller than a laptop window: let it scroll with the page */
+@media (min-width: 1024px) {
+  .tool-layout > .tool-wrap.nyp-loose { position: static; }
+}
+
+/* The sheet: up from the foot of a phone, a small box in the middle of
+   anything wider. --nyp-kb is the height of the phone keyboard. */
+.nyp-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: var(--nyp-kb, 0px);
+  background: rgba(5, 3, 14, 0.72);
+}
+.nyp-sheet[hidden], .nyp-sheet [hidden] { display: none !important; }
+.nyp-sheet-box {
+  width: 100%;
+  max-width: 440px;
+  padding: var(--space-s) var(--space-s) calc(var(--space-s) + env(safe-area-inset-bottom, 0px));
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+  border-bottom: 0;
+  border-radius: 24px 24px 0 0;
+}
+.nyp-sheet-box > div { display: flex; flex-direction: column; gap: var(--space-xs); }
+.nyp-sheet-top { display: flex; align-items: center; justify-content: space-between; min-height: var(--tap-min); }
+.nyp-sheet .nyp-stop { margin: 0 -12px 0 0; }
+.nyp-sheet .btn { width: 100%; }
+.nyp-sheet .nyp-field { flex: none; }
+.nyp-sheet .note { text-align: center; max-width: none; font-size: 1rem; }
+@media (min-width: 768px) {
+  .nyp-sheet { align-items: center; }
+  .nyp-sheet-box { border-bottom: 1px solid var(--line-strong); border-radius: 24px; padding: var(--space-m); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nyp-sheet-box { animation: nyp-up 0.22s var(--ease-deal); }
+  .nyp-win-who { animation: nyp-pop 0.24s var(--ease-deal); }
+}
+@keyframes nyp-up { from { transform: translateY(24px); } }
+@keyframes nyp-pop { from { transform: scale(0.86); } }

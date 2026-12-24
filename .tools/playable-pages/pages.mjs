@@ -6,6 +6,7 @@
 // docs/playable-pages-plan-2026-12-11.md.
 
 const NYE_RELATED = [
+  ['/new-year-predictions/', 'New Year predictions game'],
   ['/new-years-eve-party-games/', "New Year's Eve party games"],
   ['/new-years-eve-never-have-i-ever/', "New Year's Eve Never Have I Ever"],
   ['/new-years-eve-would-you-rather/', "New Year's Eve Would You Rather"],
@@ -127,7 +128,7 @@ export const PAGES = [
     howToAfter: 'Keep a tally if you like: the person with the most fingers by midnight is crowned the year\'s most likely, and has to make a resolution the room chooses.',
     sections: [
       { id: 'predictions', h2: 'The New Year version: predictions', html: `
-        <p>Most Likely To has a natural New Year twist: play every card as a prediction for the year ahead. Instead of who has done it, it becomes who will do it before next New Year's Eve. Write the winners down on your phone and read the list out next December. It is the only game on the night that pays off a year later.</p>` },
+        <p>Most Likely To has a natural New Year twist: play every card as a prediction for the year ahead. Instead of who has done it, it becomes who will do it before next New Year's Eve. Our free <a class="inline" href="/new-year-predictions/">New Year predictions game</a> keeps score and makes a picture for the group chat, so you can tick them off next December. It is the only game on the night that pays off a year later.</p>` },
       { id: 'when', h2: 'When it works best', html: `
         <p>Play it once the room has warmed up, around ten. It needs people who know each other a bit, so it is a bad first game at a party of strangers and a brilliant third one. If half the room only met tonight, start with <a class="inline" href="/imposter-online-with-friends/">Imposter on everyone's own phone</a> instead, then come back to this. The rest of the night is planned in <a class="inline" href="/new-years-eve-party-games/">New Year's Eve party games</a>.</p>` },
     ],
