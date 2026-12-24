@@ -140,7 +140,7 @@
   <main class="tool-layout" id="main" tabindex="-1">
     <header class="page-head">
       <h1>New Year predictions: who will do what in 2027?</h1>
-      <p class="lead">Ten questions about your mates. Everyone points, you tap who got picked. At the end you get a picture to send to the group.</p>
+      <p class="lead">Ten questions about your mates. Everyone points at someone, you tap whoever got the most. At the end you get a picture to send to the group.</p>
     </header>
 
     <div class="tool-wrap">
@@ -156,7 +156,7 @@
               <button type="button" class="nyp-add" id="nyp-add">Add</button>
             </div>
           </div>
-          <p class="nyp-full" id="nyp-full" hidden>That's 12. Full house.</p>
+          <p class="nyp-full" id="nyp-full" tabindex="-1" hidden>That's 12. Full house.</p>
           <p class="nyp-err" id="nyp-name-err" role="alert" hidden></p>
           <ul class="nyp-chips" id="nyp-chips" aria-label="Players" hidden></ul>
           <button type="button" class="btn" id="nyp-start" disabled>Add 3 names to start</button>
@@ -174,7 +174,7 @@
             <p class="nyp-q" id="nyp-q"></p>
             <p class="nyp-hint" id="nyp-hint"></p>
           </div>
-          <div class="nyp-people" id="nyp-people" role="group" aria-label="Who got the most?"></div>
+          <div class="nyp-people" id="nyp-people" role="group" tabindex="-1" aria-label="Who got the most?"></div>
           <div class="nyp-foot" id="nyp-foot">
             <button type="button" id="nyp-tie">It's a tie</button>
             <button type="button" id="nyp-swap">Swap question</button>
@@ -200,7 +200,7 @@
             <p class="nyp-big" id="nyp-drum-h" tabindex="-1">Drumroll!</p>
             <p class="nyp-say">Hands on the table. Everyone.</p>
           </div>
-          <button type="button" class="btn" id="nyp-drum-go">Show the winner</button>
+          <button type="button" class="btn" id="nyp-drum-go">Show the result</button>
           <div class="nyp-foot nyp-foot--one"><button type="button" id="nyp-drum-undo">Undo</button></div>
         </section>
 
@@ -213,20 +213,23 @@
           <div class="nyp-frame"><img class="nyp-pic" id="nyp-pic" alt="Our 2027 predictions: who got picked for each question" hidden></div>
           <button type="button" class="btn" id="nyp-send" disabled>Making your picture&hellip;</button>
           <p class="nyp-err" id="nyp-oops" role="alert" hidden>That didn't work. Save the picture instead.</p>
+          <button type="button" class="nyp-link" id="nyp-link-too" hidden>Send the link too, so they can play</button>
+          <p class="note" id="nyp-link-too-say" role="status" hidden></p>
           <a class="btn btn--ghost" id="nyp-save" hidden>Save the picture</a>
-          <p class="note" id="nyp-save-say" hidden>Then send it to the group chat.</p>
-          <p class="note" id="nyp-hold-say" hidden></p>
+          <p class="note" id="nyp-save-say" hidden>Then send it to the group chat. If nothing saves, take a screenshot.</p>
+          <p class="note" id="nyp-keep-say" hidden></p>
           <p class="nyp-keep">Open it next New Year's Eve and tick what came true.</p>
 
           <h2 class="nyp-h">Who got picked most</h2>
           <ul class="nyp-table" id="nyp-table"></ul>
 
-          <div class="nyp-app">
+          <div class="nyp-app" id="nyp-app-box">
             <p class="nyp-h">Got the rest of the night to fill?</p>
             <p class="note">Antics is a free app full of party games, like Imposter and Never Have I Ever. No ads, no sign-up.</p>
             <a class="btn btn--ghost" id="nyp-app" href="/get/?c=site-ny-predictions">Get Antics free</a>
           </div>
 
+          <button type="button" class="btn btn--ghost" id="nyp-carry" hidden>Carry on</button>
           <button type="button" class="btn btn--ghost" id="nyp-again">Play again, same names</button>
           <div class="nyp-more">
             <button type="button" id="nyp-reset">Start again with new names</button>
@@ -251,7 +254,7 @@
 
       <section class="section tone-cyan" id="late">
         <h2>Someone's late?</h2>
-        <p>Tap <strong>Add someone</strong> on any question. They're in from the next point.</p>
+        <p>Tap <strong>Add someone</strong> on any question. They're in from that question on.</p>
       </section>
 
       <section class="section faq tone-purple" id="faq">

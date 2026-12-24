@@ -25,7 +25,7 @@
   'use strict';
 
   var YEAR = 2027;
-  var MIN = 3, MAX = 12, NAME_MAX = 12, EARLY = 5, WIN_MS = 2000, SETTLE_MS = 450;
+  var MIN = 3, MAX = 12, NAME_MAX = 12, EARLY = 5, WIN_MS = 4000, SETTLE_MS = 450;
   var KEY = 'anticsNyPredictions';
   var SHORT_LINK = 'https://anticsapp.com/' + YEAR + '/';
 
@@ -105,45 +105,80 @@
     if (window.Intl && Intl.Segmenter) return Array.from(new Intl.Segmenter('en', { granularity: 'grapheme' }).segment(s), function (x) { return x.segment; });
     return Array.from(s);
   }
+  // Characters nobody can see go; the joiners inside an emoji or a Persian name
+  // stay, but do not make a name on their own.
   function tidy(s) {
-    s = s.replace(/[\u0000-\u001F\u007F\u200E\u200F\u202A-\u202E\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
+    s = s.replace(/[\u00AD\u115F\u1160\u180E\u200B\u2060-\u2064\u2800\u3164\uFEFF\uFFA0]/g, '').replace(/[\u0000-\u001F\u007F\u200E\u200F\u202A-\u202E\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!/[^\s\u200C\u200D\uFE00-\uFE0F]/.test(s)) return '';
     return chars(s).slice(0, NAME_MAX).join('').trim();
   }
   function same(a, b) { return a.toLocaleLowerCase() === b.toLocaleLowerCase(); }
 
-  // Adds what is in a field. Returns the names added; the first problem goes to errEl.
+  function twinOf(n) { return st.players.filter(function (p) { return same(p, n); })[0]; }
+  // "Sam", "Sam and Jo", "Sam, Jo and Mia", "Sam, Jo, Mia and 4 more"
+  function spoken(list) {
+    if (list.length > 4) list = list.slice(0, 3).concat(list.length - 3 + ' more');
+    return list.length < 2 ? list.join('') : list.slice(0, -1).join(', ') + ' and ' + list[list.length - 1];
+  }
+  // A free name near a taken one that fits the box: Sam B, or Chris B for a Christopher
+  function roomy(n) { return chars(n).length <= NAME_MAX - 2; }
+  function near(twin) {
+    var base = roomy(twin) ? twin : chars(twin).slice(0, 5).join('').replace(/[\s.'’-]+$/, '');
+    var all = 'BCDEFGHIJKLMN'.split('').map(function (x) { return base + ' ' + x; });
+    return all.filter(function (x) { return !twinOf(x); })[0];
+  }
+
+  // Adds what is in a field. Returns the names added; anything left out is said in errEl.
   function take(field, errEl) {
-    var added = [], left = '';
-    show(errEl, false);
+    var added = [], twins = [], over = [];
     field.value.split(',').forEach(function (part) {
       var n = tidy(part);
-      if (!n || st.players.length >= MAX) return;
-      var twin = st.players.filter(function (p) { return same(p, n); })[0];
-      if (twin) {
-        left = n;
-        errEl.textContent = 'There’s already a ' + twin + '. Add a letter, like ' + twin + ' B.';
-        show(errEl, true);
-        return;
-      }
+      if (!n) return;
+      var twin = twinOf(n);
+      if (twin) { if (twins.indexOf(twin) < 0) twins.push(twin); return; }
+      if (st.players.length >= MAX) { over.push(n); return; }
       st.players.push(n);
       added.push(n);
     });
-    field.value = left;
+    var one = twins.length === 1 ? twins[0] : '', say = [];
+    if (one) say.push('There’s already a ' + one + '. ' + (roomy(one) ? 'Add a letter, like ' : 'Try a shorter one, like ') + near(one) + '.');
+    else if (twins.length) say.push(spoken(twins) + ' are already in. Two with the same name? Add a letter, like ' + near(twins[0]) + '.');
+    if (over.length) say.push('12 is the most, so no room for ' + spoken(over) + '.');
+    errEl.textContent = say.join(' ');
+    show(errEl, say.length > 0);
+    // One clash stays in the box to be changed: add to a short one, type over a long one
+    field.value = one;
+    if (one && !roomy(one)) { focusOn(field); field.select(); }
     if (added.length) save();
     return added;
   }
   function watchField(field, onAdd, onType) {
     field.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' || e.isComposing) return;
+      if (e.key !== 'Enter' || e.keyCode === 229) return;   // 229: Enter is picking a word, not finishing
       e.preventDefault();
       onAdd();
     });
-    field.addEventListener('input', function (e) {
-      if (e.isComposing) return;
+    function typed() {
       if (field.value.indexOf(',') > -1) { onAdd(); return; }
       var c = chars(field.value);
       if (c.length > NAME_MAX) field.value = c.slice(0, NAME_MAX).join('');
       if (onType) onType();
+    }
+    // Android keyboards compose every word: what is in the box counts at once,
+    // but the box is only rewritten when the word is finished.
+    field.addEventListener('input', function (e) {
+      if (!e.isComposing) typed();
+      else if (onType) onType();
+    });
+    field.addEventListener('compositionend', typed);
+    // A list from Notes, one name a line, is a list of names
+    field.addEventListener('paste', function (e) {
+      var s = e.clipboardData ? e.clipboardData.getData('text/plain') : '';
+      if (!/\S\s*[\r\n]\s*\S/.test(s)) return;
+      e.preventDefault();
+      s = s.split(/[\r\n]+/).map(function (x) { return x.replace(/^\s*(?:[-*•◦☐☑✓]|\d+[.)])\s+/, ''); }).join(',');
+      field.value = field.value.slice(0, field.selectionStart) + s + field.value.slice(field.selectionEnd);
+      onAdd();
     });
   }
 
@@ -166,13 +201,14 @@
       var x = make('span', 'nyp-x', '×');
       x.setAttribute('aria-hidden', 'true');
       b.appendChild(x);
-      b.addEventListener('click', function () {
+      b.addEventListener('click', function (e) {
+        holdSpot(e);
         st.players.splice(i, 1);
         show(nameErr, false);
         save();
         renderNames();
         var left = list.querySelectorAll('button');
-        if (left.length) focusOn(left[Math.min(i, left.length - 1)]);
+        focusOn(left.length ? left[Math.min(i, left.length - 1)] : $('names'));
       });
       li.appendChild(b);
       list.appendChild(li);
@@ -186,7 +222,7 @@
   function addTyped() {
     var added = take(field, nameErr);
     if (added.length) renderNames(); else startLabel();
-    if (st.players.length < MAX) focusOn(field);
+    focusOn(st.players.length < MAX ? field : $('full'));
   }
   watchField(field, addTyped, function () { show(nameErr, false); startLabel(); });
   // Keep the phone keyboard up when Add is tapped
@@ -229,7 +265,6 @@
     $('step').textContent = i + 1 === LAST ? 'Last one' : (i + 1) + ' of ' + LAST;
     $('q').textContent = line(i);
     $('hint').textContent = news || (i < 2 ? 'Shout three, two, one, POINT! Then tap who got the most.' : '');
-    show($('hint'), !!$('hint').textContent);
     var grid = $('people');
     wipe(grid);
     grid.classList.toggle('is-many', n > 8);
@@ -240,7 +275,7 @@
       tick.setAttribute('aria-hidden', 'true');
       b.appendChild(tick);
       b.appendChild(make('span', 'nyp-person-name', p));
-      b.addEventListener('click', function () { tapPerson(k, b); });
+      b.addEventListener('click', function (e) { if (tying) holdSpot(e); tapPerson(k); });
       grid.appendChild(b);
     });
     renderFoot();
@@ -253,6 +288,7 @@
     show($('tie-foot'), tying);
     show($('swap'), st.used[i].length < POOL[i].length);
     show($('undo'), i > 0);
+    $('people').setAttribute('aria-label', tying ? 'Tap everyone who tied' : 'Who got the most?');
     each($('people').children, function (b, k) {
       if (!tying) { b.removeAttribute('aria-pressed'); b.classList.remove('is-on'); return; }
       var on = picked.indexOf(k) > -1;
@@ -269,10 +305,11 @@
     if (at < 0) picked.push(k); else picked.splice(at, 1);
     renderFoot();
   }
-  $('tie').addEventListener('click', function () { tying = true; picked = []; renderFoot(); fitQuestion(); });
-  $('tie-off').addEventListener('click', function () { tying = false; picked = []; renderFoot(); fitQuestion(); focusOn($('tie')); });
+  $('tie').addEventListener('click', function (e) { holdSpot(e); tying = true; picked = []; renderFoot(); fitQuestion(); focusOn($('people')); });
+  $('tie-off').addEventListener('click', function (e) { holdSpot(e); tying = false; picked = []; renderFoot(); fitQuestion(); focusOn($('tie')); });
   $('tie-go').addEventListener('click', function () { if (picked.length > 1) score(picked.slice().sort(function (a, b) { return a - b; })); });
-  $('swap').addEventListener('click', function () {
+  $('swap').addEventListener('click', function (e) {
+    holdSpot(e);
     var i = st.ans.length;
     st.qs[i] = deal(i);
     save();
@@ -284,17 +321,28 @@
   function undo() { stopWin(); st.ans.pop(); dropPicture(); go('question'); }
 
   // As big as fits: the question gives way first (44 to 22px), then the rows
-  // (56 to 44px), so nobody scrolls to find their name.
+  // (56 to 44px), then the hint, so nobody scrolls to find their name. On a
+  // screen too short even for that (.is-tight) the game scrolls: the question
+  // is never cut.
   function fitQuestion() {
-    var box = $('ask'), q = $('q');
-    if (!box.clientHeight) return;
-    var rows = [56, 52, 48, 44], r, s;
-    outer: for (r = 0; r < rows.length; r++) {
-      root.style.setProperty('--nyp-row', rows[r] + 'px');
-      for (s = 44; s >= 22; s--) {
-        q.style.fontSize = s + 'px';
-        if (box.scrollHeight <= box.clientHeight && q.scrollWidth <= q.clientWidth) break outer;
+    var box = $('ask'), q = $('q'), hint = $('hint');
+    if (!box.offsetParent) return;
+    root.classList.remove('is-tight');
+    function fits() {
+      var rows = [56, 52, 48, 44], r, s;
+      for (r = 0; r < rows.length; r++) {
+        root.style.setProperty('--nyp-row', rows[r] + 'px');
+        for (s = 44; s >= 22; s--) {
+          q.style.fontSize = s + 'px';
+          if (box.scrollHeight <= box.clientHeight && q.scrollWidth <= q.clientWidth && root.scrollHeight <= root.clientHeight + 1) return true;
+        }
       }
+      return false;
+    }
+    show(hint, !!hint.textContent);
+    if (!fits()) {
+      show(hint, false);
+      if (!fits()) root.classList.add('is-tight');
     }
     each(root.querySelectorAll('.nyp-person-name'), function (el) { fitWord(el, 17, 11); });
   }
@@ -317,25 +365,31 @@
     var next = st.ans.length >= LAST ? 'drum' : 'question';
     st.screen = next;         // a refresh now lands after this answer, not before it
     save();
-    var who = $('win-who'), many = list.length > 1, all = list.length === st.players.length, t = tally();
+    var many = list.length > 1, all = list.length === st.players.length, t = tally();
     $('win-top').textContent = many && !all ? 'It’s a tie' : 'It’s';
-    wipe(who);
     var ns = names(list);
     var lines = all ? ['Everyone'] : ns.length > 3 ? [ns[0] + ', ' + ns[1] + ' + ' + (ns.length - 2)] : ns;
-    function put(list) { wipe(who); list.forEach(function (n) { who.appendChild(make('span', '', n)); }); }
-    put(lines);
     $('win-say').textContent = many ? 'A point each. Explain yourselves.' : points(t[list[0]]) + '. Explain yourself.';
     paint('win');
-    if (!fitWinner(who, lines.length) && ns.length > 3) {   // two long names and a count: one name a line
-      put([ns[0] + ',', ns[1] + ' + ' + (ns.length - 2)]);
-      fitWinner(who, 2);
-    }
+    // two long names and a count: one name a line
+    winLines = [lines, ns.length > 3 && !all ? [ns[0] + ',', ns[1] + ' + ' + (ns.length - 2)] : null];
+    drawWinner();
     $('live').textContent = $('win-top').textContent + ' ' + lines.join(' and ') + '. ' + $('win-say').textContent;
     focusOn($('win'));
     armWin();
   }
+  var winLines = [[], null];
+  function drawWinner() {
+    function put(list) {
+      var who = $('win-who');
+      wipe(who);
+      list.forEach(function (n) { who.appendChild(make('span', '', n)); });
+      return fitWinner(who, list.length);
+    }
+    if (!put(winLines[0]) && winLines[1]) put(winLines[1]);
+  }
   function fitWinner(who, count) {
-    var room = who.clientWidth, top = count === 1 ? 128 : count === 2 ? 88 : 68;
+    var room = who.clientWidth, mid = who.parentNode, top = count === 1 ? 128 : count === 2 ? 88 : 68;
     var fits = true;
     each(who.children, function (el) {
       for (var s = top; s >= 30; s -= 2) {
@@ -345,6 +399,10 @@
       el.style.whiteSpace = 'normal';
       fits = false;
     });
+    // On its side a phone is short: smaller again until the words fit too
+    for (var i = 0; i < 40 && mid.lastElementChild.getBoundingClientRect().bottom - mid.firstElementChild.getBoundingClientRect().top > mid.clientHeight; i++) {
+      each(who.children, function (el) { el.style.fontSize = Math.max(24, parseFloat(el.style.fontSize) - 3) + 'px'; });
+    }
     return fits;
   }
   function armWin() { clearTimeout(winTimer); winTimer = setTimeout(function () { if (document.activeElement !== $('win-undo')) endWin(); }, WIN_MS); }
@@ -368,26 +426,40 @@
     t.forEach(function (n, k) { if (n === top) w.push(k); });
     return { top: top, w: w };
   }
-  function renderResults() {
-    var L = leaders(), who = names(L.w), t = tally();
-    var level = L.w.length;
-    $('res-top').textContent = level > 2 ? 'Too close to call' : 'The biggest ' + YEAR + ' goes to';
-    $('res-who').textContent = level > 2 ? 'Nobody is safe in ' + YEAR : who.join(' and ');
-    $('res-say').textContent = points(L.top) + (level > 1 ? ' each.' : '.') + (level > 2 ? '' : ' Good luck with that.');
+  // The top of the results and the lime line on the picture. Everybody who is
+  // level gets named; "nobody is safe" is only said when it is everybody.
+  function verdict() {
+    var L = leaders(), who = names(L.w), level = who.length, each = points(L.top) + ' each.';
+    if (level === st.players.length) return { top: 'Too close to call', who: 'Nobody is safe in ' + YEAR, say: 'Everyone’s on ' + points(L.top) + '.', line: 'Nobody is safe in ' + YEAR };
+    if (level === 1) return { top: 'The biggest ' + YEAR + ' goes to', who: who[0], say: points(L.top) + '. Good luck with that.', line: who[0] + ' is in for a big ' + YEAR };
+    var line = (level > 3 ? who[0] + ', ' + who[1] + ' + ' + (level - 2) + ' more' : who.slice(0, -1).join(', ') + ' and ' + who[level - 1]) + ' are in for a big ' + YEAR;
+    if (level > 3) return { top: 'Too close to call', who: 'It’s a ' + level + '-way tie', say: who.slice(0, -1).join(', ') + ' and ' + who[level - 1] + '. ' + each, line: line };
+    return { top: 'The biggest ' + YEAR + ' goes to', who: who.slice(0, -1).join(', ') + ' and ' + who[level - 1], say: each + ' Good luck with that.', line: line };
+  }
+  // One line down to 40px, then as many as it takes
+  function fitResults() {
     var big = $('res-who');
-    // One line down to 40px, then two
-    for (var s = level > 2 ? 40 : 64; s >= 26; s -= 2) {
+    for (var s = 64; s >= 26; s -= 2) {
       big.style.fontSize = s + 'px';
-      big.style.whiteSpace = level < 3 && s >= 40 ? 'nowrap' : '';
+      big.style.whiteSpace = s >= 40 ? 'nowrap' : '';
       if (big.scrollWidth <= big.clientWidth && big.offsetHeight <= s * 2.2) break;
     }
+  }
+  function renderResults() {
+    var v = verdict(), t = tally();
+    $('res-top').textContent = v.top;
+    $('res-who').textContent = v.who;
+    $('res-say').textContent = v.say;
+    fitResults();
+    show($('carry'), st.early);
+    $('carry').textContent = 'Carry on, ' + (LAST - st.ans.length) + ' to go';
     var list = $('table');
     wipe(list);
     st.players.map(function (p, k) { return [p, t[k]]; })
       .sort(function (a, b) { return b[1] - a[1]; })
       .forEach(function (r) {
         var li = make('li');
-        li.appendChild(make('span', 'nyp-t-name', r[0]));
+        li.appendChild(make('bdi', 'nyp-t-name', r[0]));
         li.appendChild(document.createTextNode(' '));
         li.appendChild(make('strong', '', String(r[1])));
         if (!r[1]) li.appendChild(make('span', 'nyp-t-safe', ', got away with it'));
@@ -395,6 +467,7 @@
       });
     show($('oops'), false);
     show($('link-say'), false);
+    show($('link-too-say'), false);
     renderSend();
     if (!picture) drawSoon();
     if (!st.walled) {
@@ -419,10 +492,10 @@
   }
   function drawSoon() {
     var mine = ++drawNo;
-    var L = leaders(), who = names(L.w), t = tally();
+    var t = tally();
     var d = {
       year: YEAR,
-      hero: who.length > 2 ? 'Nobody is safe in ' + YEAR : who.join(' and ') + (who.length > 1 ? ' are' : ' is') + ' in for a big ' + YEAR,
+      hero: verdict().line,
       safe: st.players.filter(function (_, k) { return !t[k]; }),
       rows: st.ans.map(function (a, i) { return [a.all ? ['Everyone'] : names(a.w), line(i)]; })
     };
@@ -468,6 +541,12 @@
       for (var k = list.length - 1; k > 0 && c.measureText(s).width > max; k--) s = pre + list.slice(0, k).join(', ') + ' + ' + (list.length - k);
       return s;
     }
+    // Names shrink before any are left out: the picture is the only record
+    function N(list, y, size, floor, col, font, w, pre, last, max) {
+      var s;
+      for (; size >= floor; size--) { f(size, font, w); s = cut(list, max, pre, last); if (s === cut(list, 1e9, pre, last)) break; }
+      T(s, M, y, Math.max(size, floor), col, font, w);
+    }
     function rr(x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
     c.fillStyle = '#0E0A1F'; c.fillRect(0, 0, W, H);
     var t = 'Our ' + d.year + ' predictions';
@@ -478,13 +557,12 @@
     d.rows.forEach(function (r, i) {
       var y = Y0 + TOP + i * rh, o = (rh - 93) / 2, q = r[1].replace(/\.$/, '');
       c.fillStyle = 'rgba(255,255,255,.10)'; c.fillRect(M, y, IN, 2);
-      f(43, DISP, 800);
-      T(cut(r[0], TXT, '', true), M, y + o + 43, 43, '#B8FF3D', DISP, 800);
+      N(r[0], y + o + 43, 43, 28, '#B8FF3D', DISP, 800, '', true, TXT);
       T(q, M, y + o + 79, fit(q, TXT, 33, 26, BODY, 600), '#FFFFFF', BODY, 600);
       c.strokeStyle = '#BDB6E0'; c.lineWidth = 4; rr(W - M - BOX, y + (rh - BOX) / 2 + 1, BOX, BOX, 12); c.stroke();
     });
     var fy = H - FOOT;
-    if (d.safe.length) { f(32, BODY, 600); T(cut(d.safe, IN, 'Got away with it: ', false), M, fy + 52, 32, '#D8D3EE', BODY, 600); }
+    if (d.safe.length) N(d.safe, fy + 52, 32, 24, '#D8D3EE', BODY, 600, 'Got away with it: ', false, IN);
     T('Tick them off next New Year’s Eve', M, fy + (d.safe.length ? 100 : 78), 32, '#D8D3EE', BODY, 600);
     T('Do yours: anticsapp.com/' + d.year, M, fy + 162, 46, '#FFFFFF', DISP, 800);
     T('ANTICS', W - M, fy + 162, 46, '#FFFFFF', DISP, 800, 'right');
@@ -493,24 +571,35 @@
   // --- sending and saving -----------------------------------------------------------
   // The picture goes alone, no text or link with it: chat apps treat text sent
   // with a picture differently, and the picture must never be the part dropped.
-  // Its address is drawn on it; the last button on the screen sends the link.
+  // Its address is drawn on it; once it has gone, a button offers the link too.
+  // Nothing says it was SENT: the phone does not tell us which option was picked.
   var IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
   var send = $('send'), saveLink = $('save'), sending = false;
   function pink(el, on) { el.classList.toggle('btn--ghost', !on); }
   function renderSend() {
     var ready = !!picture, can = ready && picture.canSend;
     show(send, !ready || can);
     send.disabled = !ready;
-    send.textContent = !ready ? 'Making your picture…' : st.sent ? 'Send it again' : 'Send it to the group';
-    pink(send, !st.sent);
-    pink($('app'), st.sent);
+    send.textContent = ready ? 'Send it to the group' : 'Making your picture…';
+    // Once they have the picture, the next thing to play comes up under the button
+    var next = st.sent || (st.kept && ready && !can), box = $('app-box');
+    pink(send, !next);
+    pink($('app'), next);
+    show($('link-too'), next);
+    if (next) $('link-too-say').after(box); else box.parentNode.insertBefore(box, $('carry'));
     show(saveLink, ready && !IOS);
-    pink(saveLink, !can && !st.sent);
+    pink(saveLink, !can && !next);
     if (ready) { saveLink.href = picture.url; saveLink.setAttribute('download', 'our-' + YEAR + '-predictions.png'); }
     show($('save-say'), ready && !IOS && !can);
-    show($('hold-say'), ready && IOS);
-    $('hold-say').classList.toggle('is-main', !can);   // the only way to keep it: say it up
-    $('hold-say').textContent = can ? 'Or press and hold the picture to save it.' : 'Press and hold the picture to save it, then send it to the group.';
+    // On an iPhone a press on the picture selects its words instead of offering to
+    // save it. The share sheet has Save Image; an in-app browser has neither, so
+    // there the picture goes as wide as the phone, ready for a screenshot.
+    show($('keep-say'), ready && IOS);
+    $('keep-say').classList.toggle('is-main', !can);
+    $('keep-say').textContent = can ? 'To keep a copy, tap Send it to the group, then Save Image.' : 'Take a screenshot of the picture, then send it to the group.';
+    root.classList.toggle('is-shot', ready && IOS && !can);
+    $('oops').textContent = 'That didn’t work. ' + (IOS ? 'Take a screenshot' : 'Save the picture') + ' instead.';
   }
   send.addEventListener('click', function () {
     if (!picture || sending) return;
@@ -522,7 +611,7 @@
         done();
         st.sent = st.kept = true;
         save();
-        if (shown === 'results') renderSend();
+        if (shown === 'results') { renderSend(); $('app-box').scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'instant' : 'smooth' }); }
       }, function (err) {
         done();
         if (err && (err.name === 'AbortError' || err.name === 'InvalidStateError')) return;
@@ -530,11 +619,11 @@
       });
     } catch (e) { done(); show($('oops'), true); }
   });
-  saveLink.addEventListener('click', function () { st.kept = true; save(); });
+  // After the click has done its work, so the download is not disturbed
+  saveLink.addEventListener('click', function () { st.kept = true; save(); setTimeout(function () { if (shown === 'results') renderSend(); }, 300); });
 
-  $('invite').addEventListener('click', function () {
+  function invite(say) {
     var text = 'Ten questions about who will do what in ' + YEAR + '. Do yours tonight: ' + SHORT_LINK;
-    var say = $('link-say');
     show(say, false);
     function tell(s) { say.textContent = s; show(say, true); }
     function copy() {
@@ -548,12 +637,21 @@
         copy();
       });
     } catch (e) { copy(); }
-  });
+  }
+  $('invite').addEventListener('click', function () { invite($('link-say')); });
+  $('link-too').addEventListener('click', function () { invite($('link-too-say')); });
 
   // --- going again -------------------------------------------------------------------
   function playAgain() { begin(); }
   function newNames() { dropPicture(); st = fresh(); forget(); field.value = ''; go('names'); }
-  function guarded(then) { if (st.kept) then(); else openSheet('clear', then); }
+  function guarded(then) { if (st.kept) then(); else ask('Got your picture? This clears it.', then); }
+  function ask(words, then) { $('sheet-clear-h').textContent = words; openSheet('clear', then); }
+  // "Show the results" tapped too soon: the rest of the questions are still there
+  $('carry').addEventListener('click', function () {
+    dropPicture();
+    st.early = st.sent = st.kept = false;
+    go('question');
+  });
   $('again').addEventListener('click', function () { guarded(playAgain); });
   $('reset').addEventListener('click', function () { guarded(newNames); });
 
@@ -574,7 +672,7 @@
       show($('stop-say'), !enough);
       pink($('stop-keep'), !enough);
     }
-    if (kind === 'late') { lateField.value = ''; show(lateErr, false); }
+    if (kind === 'late') { lateField.value = ''; show(lateErr, false); lateNames = []; }
     show(sheet, true);
     page.inert = true;
     lock();
@@ -602,14 +700,17 @@
   each(sheet.querySelectorAll('[data-close]'), function (b) { b.addEventListener('click', function () { closeSheet(); }); });
 
   $('late').addEventListener('click', function () { openSheet('late'); });
+  var lateNames = [];
   function addLate() {
     var added = take(lateField, lateErr);
-    if (!added.length || !lateErr.hidden) { focusOn(lateField); if (!added.length) return; }
-    if (!lateErr.hidden) return;
+    if (added.length) {      // on the question straight away, even if another name needs changing
+      lateNames = lateNames.concat(added);
+      news = spoken(lateNames) + (lateNames.length === 1 ? '’s' : ' are') + ' in. No points yet.';
+      renderQuestion();
+    }
+    if (!added.length || !lateErr.hidden) { focusOn(lateField); return; }
     lateField.blur();
     closeSheet(true);
-    news = added.length === 1 ? added[0] + '’s in. No points yet.' : added.join(' and ') + ' are in. No points yet.';
-    renderQuestion();
     $('live').textContent = news;
     focusOn($('ask'));
   }
@@ -626,10 +727,14 @@
   // taken off with a tap; the answers go.
   $('stop-new').addEventListener('click', function () {
     closeSheet(true);
-    dropPicture();
-    st.ans = []; st.qs = [];
-    if (!st.everDone) st.used = fresh().used;
-    go('names');
+    focusOn($('stop'));
+    function wipeGame() {
+      dropPicture();
+      st.ans = []; st.qs = [];
+      if (!st.everDone) st.used = fresh().used;
+      go('names');
+    }
+    if (st.ans.length) ask('Start again? This clears your answers.', wipeGame); else wipeGame();
   });
   $('clear-yes').addEventListener('click', function () { var then = clearThen; closeSheet(true); if (then) then(); });
 
@@ -649,13 +754,21 @@
   // up for a moment the page takes no taps, so the second tap of a double tap
   // can never score the next question or open a link that moved under it.
   var shownAt = 0;
+  // The same for a button that changes what is under the finger without a new
+  // screen: for that moment only the spot just tapped is dead, so a quick tap on
+  // a name elsewhere still counts. Keyboard presses (detail 0) are never held.
+  var spot = { t: 0, x: 0, y: 0 };
+  function holdSpot(e) { if (e.detail) spot = { t: Date.now(), x: e.clientX, y: e.clientY }; }
   document.addEventListener('click', function (e) {
-    if (Date.now() - shownAt >= SETTLE_MS) return;
+    var now = Date.now();
+    var again = e.detail && now - spot.t < SETTLE_MS && Math.abs(e.clientX - spot.x) < 30 && Math.abs(e.clientY - spot.y) < 24;
+    if (now - shownAt >= SETTLE_MS && !again) return;
     e.preventDefault();
     e.stopPropagation();
   }, true);
 
-  var phone = window.matchMedia('(max-width: 767px)');
+  // The same words as the rule in site.css: a phone upright, or on its side
+  var phone = window.matchMedia('(max-width: 767px), (max-width: 1023px) and (max-height: 540px)');
   function playing() { return shown === 'question' || shown === 'win' || shown === 'drum'; }
   // On a phone the game covers the page, so the page behind it is switched off
   function lock() {
@@ -756,10 +869,14 @@
     requestAnimationFrame(function () { queued = false; tuckBar(); });
   }
   window.addEventListener('scroll', soon, { passive: true });
+  var wide = window.innerWidth;
   window.addEventListener('resize', function () {
     soon();
     lock();
     if (shown === 'question') fitQuestion();
+    if (shown === 'win') drawWinner();
+    if (shown === 'results') fitResults();
+    if (window.innerWidth !== wide) { wide = window.innerWidth; if (playing()) toPanel(); }
   });
 
   // --- the beacon /imposter-game/ sends: no identifiers, one random id a visit ---------
