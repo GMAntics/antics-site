@@ -882,7 +882,7 @@
   // --- the beacon /imposter-game/ sends: no identifiers, one random id a visit ---------
   // The code is read from the address and never stored, so it cannot change the
   // install tag on another page. ny-picture means they came from the picture.
-  var CODE = /[?&]c=ny-picture(&|$)/.test(location.search.toLowerCase()) ? 'ny-picture' : 'none';
+  var CODE = (/[?&]c=(ny-(?:picture|guy|story|reddit|press))(?:&|$)/.exec(location.search.toLowerCase()) || [])[1] || 'none';   // closed list
   var SID = 'web-' + Math.random().toString(36).slice(2, 10);
   function beacon(name, props) {
     if (!/(^|\.)anticsapp\.com$/.test(location.hostname)) return;   // the live site only
