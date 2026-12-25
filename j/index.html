@@ -4053,8 +4053,9 @@
       bootTv();
       return;
     }
-    try { var kept = JSON.parse(sessionStorage.getItem('anticsRoom') || 'null'); if (kept && kept.token) session = kept; } catch (e) {}
-    if (session.token && (!prefilled || prefilled === session.code)) {
+    try { var kept = JSON.parse(sessionStorage.getItem('anticsRoom') || 'null'); if (kept && kept.token && (!prefilled || prefilled === kept.code)) session = kept; } catch (e) {}
+    // Another room's link leaves the stored seat alone and this tab without one.
+    if (session.token) {
       // A refresh mid-game: pick the seat back up rather than asking again.
       resumeSeat(0);
     } else {
