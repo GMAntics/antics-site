@@ -270,6 +270,12 @@
       </div>
       <button id="btn-create" class="primary" data-t="createRoom">Create the room</button>
       <p id="host-error" class="error" role="alert"></p>
+      <!-- Rooms too busy to open one (Guy, 25 Dec 2026): the app first, then
+           the one-phone game in the browser. A web=1 arrival has the app. -->
+      <div id="host-busy" hidden>
+        <a class="ghost door-btn" id="host-busy-get" href="/get/?c=web-room" data-t="wallCta">Get the Antics app</a>
+        <a class="ghost door-btn" id="host-busy-one" href="/imposter-game/" data-t="onePhone">Pass this phone</a>
+      </div>
       <p class="small"><span data-t="noSignup">No sign-up, no app needed.</span> <a class="plain" href="/privacy.html#rooms" data-t="privacy">Privacy</a></p>
     </section>
 
@@ -688,6 +694,8 @@
         err_invalid_name: "Try a different name.",
         err_rate_limited: "Too many tries. Give it a minute.",
         err_rooms_busy: "Rooms are busy right now. Try again in a minute.",
+        err_rooms_busy_pass: "Too busy right now. Play on one phone instead, or try again in a minute.",
+        onePhone: "Pass this phone",
         err_not_enough_players: "You need at least 3 players.",
         err_round_in_progress: "Wait for the round to end.",
         err_network: "No connection. Try again.",
@@ -848,6 +856,8 @@
         err_invalid_name: "Prueba con otro nombre.",
         err_rate_limited: "Demasiados intentos. Espera un minuto.",
         err_rooms_busy: "Las salas están muy ocupadas ahora. Inténtalo de nuevo en un minuto.",
+        err_rooms_busy_pass: "Está todo saturado ahora. Jueguen en un solo celular o inténtalo de nuevo en un minuto.",
+        onePhone: "Pasar este celular",
         err_not_enough_players: "Se necesitan al menos 3 jugadores.",
         err_round_in_progress: "Espera a que termine la ronda.",
         err_network: "Sin conexión. Inténtalo de nuevo.",
@@ -1008,6 +1018,8 @@
         err_invalid_name: "Prueba con otro nombre.",
         err_rate_limited: "Demasiados intentos. Espera un minuto.",
         err_rooms_busy: "Las salas están muy ocupadas ahora. Inténtalo otra vez en un minuto.",
+        err_rooms_busy_pass: "Está todo saturado ahora. Jugad con un solo móvil o inténtalo otra vez en un minuto.",
+        onePhone: "Pasar este móvil",
         err_not_enough_players: "Hacen falta al menos 3 jugadores.",
         err_round_in_progress: "Espera a que termine la ronda.",
         err_network: "Sin conexión. Inténtalo otra vez.",
@@ -1168,6 +1180,8 @@
         err_invalid_name: "Tente outro nome.",
         err_rate_limited: "Tentativas demais. Espere um minuto.",
         err_rooms_busy: "As salas estão lotadas agora. Tente de novo em um minuto.",
+        err_rooms_busy_pass: "Está tudo lotado agora. Joguem em um celular só ou tente de novo em um minuto.",
+        onePhone: "Passar este celular",
         err_not_enough_players: "É preciso pelo menos 3 jogadores.",
         err_round_in_progress: "Espere a rodada acabar.",
         err_network: "Sem conexão. Tente de novo.",
@@ -1328,6 +1342,8 @@
         err_invalid_name: "Experimenta outro nome.",
         err_rate_limited: "Demasiadas tentativas. Espera um minuto.",
         err_rooms_busy: "As salas estão muito ocupadas agora. Tenta outra vez daqui a um minuto.",
+        err_rooms_busy_pass: "Está tudo cheio agora. Joguem só com um telemóvel ou tenta outra vez daqui a um minuto.",
+        onePhone: "Passar este telemóvel",
         err_not_enough_players: "São precisos pelo menos 3 jogadores.",
         err_round_in_progress: "Espera que a ronda acabe.",
         err_network: "Sem ligação. Tenta outra vez.",
@@ -1488,6 +1504,8 @@
         err_invalid_name: "Versuch einen anderen Namen.",
         err_rate_limited: "Zu viele Versuche. Warte kurz.",
         err_rooms_busy: "Gerade ist in den Räumen viel los. Versuch es in einer Minute nochmal.",
+        err_rooms_busy_pass: "Gerade ist zu viel los. Spielt mit nur einem Handy oder versuch es in einer Minute nochmal.",
+        onePhone: "Dieses Handy weitergeben",
         err_not_enough_players: "Ihr braucht mindestens 3 Leute.",
         err_round_in_progress: "Warte, bis die Runde vorbei ist.",
         err_network: "Keine Verbindung. Versuch es nochmal.",
@@ -1648,6 +1666,8 @@
         err_invalid_name: "Essaie un autre prénom.",
         err_rate_limited: "Trop d’essais. Attends une minute.",
         err_rooms_busy: "Les salons sont très demandés en ce moment. Réessaie dans une minute.",
+        err_rooms_busy_pass: "Trop de monde en ce moment. Jouez plutôt sur un seul téléphone, ou réessaie dans une minute.",
+        onePhone: "Faire passer ce téléphone",
         err_not_enough_players: "Il faut au moins 3 joueurs.",
         err_round_in_progress: "Attends la fin de la manche.",
         err_network: "Pas de connexion. Réessaie.",
@@ -1808,6 +1828,8 @@
         err_invalid_name: "Prova un altro nome.",
         err_rate_limited: "Troppi tentativi. Aspetta un minuto.",
         err_rooms_busy: "Le stanze sono molto affollate ora. Riprova tra un minuto.",
+        err_rooms_busy_pass: "Troppo affollato ora. Giocate su un solo telefono, oppure riprova tra un minuto.",
+        onePhone: "Passa questo telefono",
         err_not_enough_players: "Servono almeno 3 giocatori.",
         err_round_in_progress: "Aspetta che finisca il round.",
         err_network: "Nessuna connessione. Riprova.",
@@ -1968,6 +1990,8 @@
         err_invalid_name: "Probeer een andere naam.",
         err_rate_limited: "Te vaak geprobeerd. Wacht even.",
         err_rooms_busy: "Het is nu erg druk in de kamers. Probeer het over een minuut opnieuw.",
+        err_rooms_busy_pass: "Het is nu te druk. Speel op één telefoon, of probeer het over een minuut opnieuw.",
+        onePhone: "Deze telefoon doorgeven",
         err_not_enough_players: "Je hebt minstens 3 spelers nodig.",
         err_round_in_progress: "Wacht tot de ronde voorbij is.",
         err_network: "Geen verbinding. Probeer het opnieuw.",
@@ -2128,6 +2152,8 @@
         err_invalid_name: "Spróbuj innego imienia.",
         err_rate_limited: "Za dużo prób. Poczekaj chwilę.",
         err_rooms_busy: "Teraz jest duży ruch w pokojach. Spróbuj ponownie za minutę.",
+        err_rooms_busy_pass: "Teraz jest za duży ruch. Zagrajcie na jednym telefonie albo spróbuj ponownie za minutę.",
+        onePhone: "Podawajcie ten telefon",
         err_not_enough_players: "Potrzeba co najmniej 3 graczy.",
         err_round_in_progress: "Poczekaj, aż runda się skończy.",
         err_network: "Brak połączenia. Spróbuj ponownie.",
@@ -2288,6 +2314,8 @@
         err_invalid_name: "Zkus jiné jméno.",
         err_rate_limited: "Moc pokusů. Chvilku počkej.",
         err_rooms_busy: "Místnosti jsou teď vytížené. Zkus to znovu za minutu.",
+        err_rooms_busy_pass: "Teď je tu moc plno. Zahrajte si na jednom telefonu, nebo to zkus znovu za minutu.",
+        onePhone: "Posílat tenhle telefon",
         err_not_enough_players: "Potřebujete aspoň 3 hráče.",
         err_round_in_progress: "Počkej, až kolo skončí.",
         err_network: "Bez připojení. Zkus to znovu.",
@@ -2448,6 +2476,8 @@
         err_invalid_name: "Testa ett annat namn.",
         err_rate_limited: "För många försök. Vänta en minut.",
         err_rooms_busy: "Rummen är överbelastade just nu. Försök igen om en minut.",
+        err_rooms_busy_pass: "Det är för mycket tryck just nu. Spela på en mobil i stället, eller försök igen om en minut.",
+        onePhone: "Skicka runt mobilen",
         err_not_enough_players: "Ni behöver minst 3 spelare.",
         err_round_in_progress: "Vänta tills rundan är slut.",
         err_network: "Ingen anslutning. Försök igen.",
@@ -2572,6 +2602,7 @@
       invalid_name: tr('err_invalid_name'),
       rate_limited: tr('err_rate_limited'),
       rooms_busy: tr('err_rooms_busy'),
+      rooms_busy_pass: tr('err_rooms_busy_pass'),
       web_host_disabled: tr('err_web_host_disabled'),
       not_enough_players: tr('err_not_enough_players'),
       host_only: tr('err_host_only'),
@@ -2610,6 +2641,7 @@
     } catch (e) {}
     $('wall-get').href = '/get/?c=' + (promo.code || 'web-room') + (promo.offer ? '&o=' + promo.offer : '');
     $('gone-get-link').href = $('wall-get').href;
+    $('host-busy-get').href = $('wall-get').href;
     // The front door's store link: same /get/ hop and promoter passthrough as
     // the wall, its own tag (web-door; /get/ files it under utm_medium 'web'
     // and Apple's ct=). /get/ sends an iPhone to the App Store and an Android
@@ -2842,7 +2874,8 @@
         if (res.status === 429) noteLimited(res);
         else if (res.ok) holdMs = 0;
         return res.json().catch(function () { return {}; }).then(function (data) {
-          if (res.status === 429) data.error = 'rate_limited';
+          // The door's own 429 says so in its body; a bare one is the platform's.
+          if (res.status === 429) { data.platform = data.error !== 'rate_limited'; data.error = 'rate_limited'; }
           return { ok: res.ok, status: res.status, data: data };
         });
       }, function () { return { ok: false, status: 0, data: { error: 'network' } }; });
@@ -3483,12 +3516,38 @@
         else { track('room_join_failed', { via: 'web', method: method, reason: r.data.error || 'unknown', arrival: ARRIVAL }); newerGame(r); }
       });
     });
+    // A CREATE THE SERVICE COULD NOT TAKE (Guy, 25 Dec 2026): full, down, over
+    // a plan limit, not there, or no answer in 15 seconds. All of those say
+    // "play on one phone". A browser hides a gateway error that carries no
+    // CORS headers behind the same failure as no signal, so on a failed fetch
+    // this site is asked for one small file: an answer means the phone is
+    // online and the room service is what is down. Joins never come here.
+    var CREATE_WAIT_MS = 15000, PROBE_WAIT_MS = 4000;
+    var ONE_PHONE = {
+      de: '/de/imposter-spiel/', es: '/es/juego-del-impostor/', 'es-ES': '/es/juego-del-impostor/', fr: '/fr/jeu-imposteur/',
+      it: '/it/gioco-dell-impostore/', nl: '/nl/imposter-spel/', pl: '/pl/gra-w-impostora/', pt: '/pt/jogo-do-impostor/',
+      'pt-PT': '/pt/jogo-do-impostor/', cs: '/cs/impostor-hra/', sv: '/sv/imposter-spel/'
+    };
+    $('host-busy-one').href = ONE_PHONE[LANG] || '/imposter-game/';
+    function within(p, ms, late) { return Promise.race([p, new Promise(function (done) { setTimeout(function () { done(late); }, ms); })]); }
+    function createRoom(body) {
+      return within(api('create', body), CREATE_WAIT_MS, { ok: false, status: 0, data: { error: 'network' } }).then(function (r) {
+        var s = r.status;
+        if (s >= 500 || s === 402 || s === 408 || (s === 429 && r.data.platform) || (s === 404 && !r.data.error)) r.data.error = 'rooms_busy_pass';
+        if (s !== 0) return r;
+        var probe = fetch('/j/config.json', { cache: 'no-store' }).then(function (x) { return x.ok; }, function () { return false; });
+        return within(probe, PROBE_WAIT_MS, false).then(function (online) { if (online) r.data.error = 'rooms_busy_pass'; return r; });
+      });
+    }
     $('btn-create').addEventListener('click', function () {
+      $('host-busy').hidden = true;
       var settings = {
         hintOn: $('set-hint').checked, difficulty: HARD_OK && $('set-hard').checked ? 'hard' : 'easy',
         twoImposters: $('set-two').checked, mischief: $('set-mischief').checked, lang: LANG
       };
-      busy(this, api('create', { name: $('host-name').value, settings: settings })).then(function (r) {
+      busy(this, createRoom({ name: $('host-name').value, settings: settings })).then(function (r) {
+        $('host-busy').hidden = r.data.error !== 'rooms_busy_pass';
+        $('host-busy-get').hidden = ARRIVAL === 'app_fallback';
         if (take(r, 'host-error')) {
           track('room_created', { host: 'web', categories_n: view.settings.categories.length, two_imposters: settings.twoImposters ? 'yes' : 'no', mischief: settings.mischief ? 'yes' : 'no', difficulty: view.settings.difficulty, hint: settings.hintOn ? 'on' : 'off', arrival: ARRIVAL });
         }
