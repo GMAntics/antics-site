@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A free month of Antics</title>
+  <title>Get Antics</title>
   <meta name="robots" content="noindex">
   <meta name="description" content="Ten party games in one app. Nine need just one phone for the whole room.">
   <!-- CREATOR FREE MONTH PAGE (25 Dec 2026, with/README.md). Reached from a
@@ -25,6 +25,7 @@
     .venue { margin-top: 10px; font-size: 14px; color: var(--dim); }
     h1 { margin-top: 30px; font-size: 30px; line-height: 1.2; font-weight: 900; }
     .line { margin-top: 14px; font-size: 17px; line-height: 1.5; color: var(--dim); }
+    [hidden] { display: none !important; }
     .btns { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
     .btn {
       display: inline-block; background: var(--pink); color: var(--white);
@@ -32,6 +33,7 @@
       border-radius: 999px; font-size: 17px;
     }
     .small { margin-top: 18px; font-size: 13px; line-height: 1.5; color: var(--dim); }
+    .terms { margin-top: 16px; font-size: 16px; line-height: 1.5; color: var(--white); }
     .small a { color: var(--dim); }
   </style>
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -46,15 +48,14 @@
     <div class="logo">ANTICS</div>
     <p class="venue" id="venue" hidden></p>
     <h1 id="head">Party games for you and your mates</h1>
+    <p class="terms" id="terms" hidden>iPhone only. New subscribers only, first 25 claims. Free for a month, then it renews every month at the price Apple shows you (&pound;7.99 in the UK). Cancel at least 24 hours before the month ends and you pay nothing.</p>
     <p class="line">Ten party games in one app. Nine need just one phone for the whole room.</p>
 
-    <div class="btns">
+    <div class="btns" id="btns">
       <a class="btn" id="ios" href="https://apps.apple.com/app/id6787743558?ct=with&amp;pt=129126454&amp;mt=8">App Store</a>
       <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.anticsapp.antics&amp;referrer=utm_source%3Dantics_get%26utm_medium%3Dcreator%26utm_campaign%3Dwith">Google Play</a>
     </div>
-    <p class="small" id="reassure" hidden>Free for a month, then it renews. Cancel before then and you pay nothing.</p>
     <p class="small" id="desk">On a laptop? Open this link on your phone instead.</p>
-    <p class="small" id="paid" hidden></p>
     <p class="small" id="other" hidden></p>
   </main>
 
@@ -70,6 +71,7 @@
       try {
         var m = /[?&]v=([^&]*)/.exec(location.search);
         var raw = m ? decodeURIComponent(m[1]) : '';
+        raw = raw.toLowerCase(); // links get typed from a video
         if (/^[a-z0-9-]{1,40}$/.test(raw)) slug = raw;
       } catch (e) {}
       var tag = slug ? 'with-' + slug : 'with';
@@ -79,7 +81,8 @@
 
       var ua = navigator.userAgent;
       var android = /android/i.test(ua);
-      var ios = !android && /iphone|ipad|ipod/i.test(ua);
+      // Safari on a current iPad calls itself a Mac; only the touch points tell.
+      var ios = !android && (/iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1));
 
       var iosBtn = document.getElementById('ios');
       var playBtn = document.getElementById('android');
@@ -151,37 +154,39 @@
         if (typeof u !== 'string' || !u) return null;
         try {
           var p = new URL(u);
-          if (p.protocol === 'https:' && p.hostname === 'apps.apple.com' && p.pathname === '/redeem') return p.href;
+          if (p.protocol === 'https:' && p.hostname === 'apps.apple.com' && p.pathname === '/redeem' &&
+              p.searchParams.get('id') === '6787743558' && /^[A-Za-z0-9]{4,20}$/.test(p.searchParams.get('code') || '')) return p.href;
         } catch (e) {}
         return null;
       }
 
+      // All or nothing: once the visit row has gone (a tap, or the 2.5 s cap)
+      // the page stays plain, so the words and the button always agree.
       function applyCreator(v) {
-        if (!v || v.v !== 1 || typeof v.name !== 'string' || !v.name.trim()) return;
+        if (sent || !v || v.v !== 1 || typeof v.name !== 'string' || !v.name.trim()) return;
         var r = redeemUrl(v.ios_code_url);
         if (!r) return; // no live code: the plain page, nothing promised
         var name = v.name.trim().slice(0, 40);
         var el = document.getElementById('venue');
-        el.textContent = 'From ' + name;
+        el.textContent = 'Ad: we pay ' + name + ' for free months claimed here.';
         el.hidden = false;
-        var paid = document.getElementById('paid');
-        paid.textContent = 'Ad: we pay ' + name + ' for free months claimed here.';
-        paid.hidden = false;
         if (android) {
-          var note = document.getElementById('reassure');
-          note.textContent = 'The free month is iPhone only. The app is free to download on Android.';
-          note.hidden = false;
+          other.textContent = 'The free month is iPhone only. The app is free to download on Android.';
+          other.hidden = false;
           return;
         }
-        document.getElementById('head').textContent = 'Get a free month of Antics';
-        document.getElementById('reassure').hidden = false;
-        if (!ios) { desk.textContent = 'Open this link on your iPhone to claim the free month.'; return; }
-        if (sent) return;
+        document.title = 'A free month of Antics Premium';
+        document.getElementById('head').textContent = 'Get a free month of Antics Premium';
+        document.getElementById('terms').hidden = false;
+        if (!ios) {
+          document.getElementById('btns').hidden = true;
+          desk.textContent = 'Open this link on your iPhone to claim it.';
+          return;
+        }
         iosBtn.href = r;
         iosBtn.textContent = 'Get your free month';
         dest = 'ios-redeem';
-        var c = /[?&]code=([A-Za-z0-9]{1,20})(&|$)/.exec(new URL(r).search);
-        offer = c ? c[1].toUpperCase() : 'creator';
+        offer = new URL(r).searchParams.get('code').toUpperCase();
       }
 
       if (!slug) { sink(); return; }
