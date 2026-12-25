@@ -73,6 +73,24 @@
     .secret .big.imposter { color: var(--pink); }
     .secret .sub { color: var(--body); font-size: 16px; }
     .secret .hintline { margin-top: 12px; font-size: 18px; font-weight: 800; }
+    /* The scoreboard after a reveal (25 Dec 2026), as pass-the-phone draws it
+       in the app: equal outcome buttons, a small Undo pill, then the board. */
+    .outcome, .undo { background: var(--surface); color: var(--white); border: 2px solid var(--pink); }
+    .outcome { margin-top: 10px; padding: 13px 18px; }
+    .undo { width: auto; margin-top: 8px; min-height: 44px; padding: 8px 22px; border-radius: 999px; font-size: 15px; }
+    .score-q { font-size: 12px; letter-spacing: 3px; color: var(--dim); font-weight: 900; text-transform: uppercase; margin-top: 20px; }
+    .scored { color: var(--pink); font-size: 16px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; }
+    .scored:not(:empty) { margin-top: 20px; }
+    .score h2 { text-align: center; text-transform: uppercase; }
+    .score ul { list-style: none; }
+    .score li { display: flex; align-items: baseline; font-weight: 700; }
+    .score .name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .score .gain { color: var(--dim); font-size: 14px; font-weight: 800; margin-left: 12px; }
+    .score .pts { color: var(--pink); font-weight: 900; min-width: 40px; text-align: right; font-variant-numeric: tabular-nums; }
+    .score .pts.nought { color: var(--dim); }
+    .score .strip { display: flex; flex-wrap: wrap; justify-content: center; }
+    .score .strip li { margin: 0 7px; max-width: 100%; }
+    .score .strip .pts { min-width: 0; margin-left: 5px; }
     .live { font-size: 12px; color: var(--dim); margin-top: 22px; }
     .wall { margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); }
     a.plain { color: var(--dim); font-weight: 700; }
@@ -154,6 +172,17 @@
     .tv-word { background: linear-gradient(160deg, var(--card1), var(--card2)); border-radius: 3vh; padding: 3vh 3vw; display: inline-block; max-width: 100%; }
     .tv-word .big { font-size: 8.5vh; font-size: clamp(36px, 8.5vh, 130px); font-weight: 900; line-height: 1.1; overflow-wrap: anywhere; }
     .tv-word .sub { font-size: 3vh; font-size: clamp(16px, 3vh, 42px); color: var(--body); font-weight: 700; margin-top: 1vh; }
+    .tv-score { margin-top: 3vh; }
+    .tv-score .tv-chips { margin-top: 1.4vh; }
+    .tv-score .pts { color: var(--pink); font-weight: 900; }
+    /* With a board under it the reveal is drawn smaller, so twelve players
+       still clear the corner lines on a 720 high TV. */
+    .has-score .tv-names { font-size: 8vh; font-size: clamp(30px, min(8vh, 7vw), 120px); margin: .6vh 0 1.8vh; }
+    .has-score .tv-word { padding: 1.8vh 2.4vw; }
+    .has-score .tv-word .big { font-size: 5.4vh; font-size: clamp(28px, 5.4vh, 84px); }
+    .has-score .tv-score { margin-top: 2vh; }
+    .has-score .tv-chips li { font-size: 2.3vh; font-size: clamp(14px, min(2.3vh, 4.6vw), 34px); padding: .35em .9em; margin-bottom: .8vh; }
+    .has-score .tv-small { margin-top: .8vh; }
     .tv-get { position: fixed; left: 5vw; bottom: 4vh; font-size: 2.6vh; font-size: clamp(14px, 2.6vh, 36px); font-weight: 800; color: var(--body); }
     .tv-get a { color: var(--white); text-decoration: none; }
     .tv-corner { position: fixed; right: 5vw; bottom: 4vh; width: 20vh; width: min(22vh, 18vw); }
@@ -296,6 +325,18 @@
         <div class="big" id="reveal-word"></div>
         <div class="sub" id="reveal-hint"></div>
       </div>
+      <!-- THE SCOREBOARD (Guy, 25 Dec 2026): the host's buttons, then one board
+           on every phone. Drawn by drawScore; nothing from an older server. -->
+      <div id="score-ask" hidden>
+        <p class="score-q" data-t="outcomeQuestion">What happened?</p>
+        <div id="score-buttons"></div>
+      </div>
+      <p class="scored" id="score-said" role="status"></p>
+      <button id="btn-undo" class="undo" data-t="outcomeUndo" hidden>Undo</button>
+      <div class="panel score" id="score-board" hidden>
+        <h2 data-t="scoreSoFar">Score so far</h2>
+        <ul id="score-rows"></ul>
+      </div>
       <button id="btn-again" class="primary" hidden data-t="nextRound">Deal the next round</button>
       <p id="reveal-wait" class="small"></p>
       <p id="reveal-error" class="error" role="alert"></p>
@@ -401,6 +442,10 @@
               <div class="tv-kicker" id="tv-reveal-word-kicker"></div>
               <div class="big" id="tv-reveal-word"></div>
               <div class="sub" id="tv-reveal-hint"></div>
+            </div>
+            <div class="tv-score" id="tv-score" hidden>
+              <div class="tv-kicker" data-t="scoreSoFar">Score so far</div>
+              <ul class="tv-chips" id="tv-score-rows"></ul>
             </div>
             <p class="tv-small" id="tv-reveal-wait" data-t="waitingNext">Waiting for the host to deal the next round.</p>
           </div>
@@ -604,6 +649,18 @@
         hintWas: "The hint was: {0}",
         nextRound: "Deal the next round",
         waitingNext: "Waiting for the host to deal the next round.",
+        scoreSoFar: "Score so far",
+        outcomeQuestion: "What happened?",
+        outcomeCaught: "Caught them",
+        outcomeCaughtPlural: "Caught them both",
+        outcomeEscaped: "They got away",
+        outcomeEscapedPlural: "They both got away",
+        outcomeGuessed: "They guessed the location",
+        outcomeGuessedPlural: "They guessed the location",
+        outcomeGuessedWord: "They guessed the word",
+        outcomeGuessedWordPlural: "They guessed the word",
+        outcomeCaughtNamed: "Caught {0}",
+        outcomeUndo: "Undo",
         leaveConfirm: "Leave the room?",
         leaveConfirmHost: "The next person in becomes the host.",
         goneTitle: "That room has ended",
@@ -752,6 +809,18 @@
         hintWas: "La pista era: {0}",
         nextRound: "Repartir la siguiente ronda",
         waitingNext: "Esperando a que el anfitrión reparta la siguiente ronda.",
+        scoreSoFar: "Puntos hasta ahora",
+        outcomeQuestion: "¿Qué pasó?",
+        outcomeCaught: "Atrapamos al impostor",
+        outcomeCaughtPlural: "Atrapamos a los dos",
+        outcomeEscaped: "El impostor se escapó",
+        outcomeEscapedPlural: "Se escaparon los dos",
+        outcomeGuessed: "Adivinó el lugar",
+        outcomeGuessedPlural: "Adivinaron el lugar",
+        outcomeGuessedWord: "Adivinó la palabra",
+        outcomeGuessedWordPlural: "Adivinaron la palabra",
+        outcomeCaughtNamed: "Atrapamos a {0}",
+        outcomeUndo: "Deshacer",
         leaveConfirm: "¿Salir de la sala?",
         leaveConfirmHost: "La siguiente persona pasa a ser el anfitrión.",
         goneTitle: "Esa sala terminó",
@@ -900,6 +969,18 @@
         hintWas: "La pista era: {0}",
         nextRound: "Repartir la siguiente ronda",
         waitingNext: "Esperando a que el anfitrión reparta la siguiente ronda.",
+        scoreSoFar: "Puntos hasta ahora",
+        outcomeQuestion: "¿Qué ha pasado?",
+        outcomeCaught: "Lo hemos pillado",
+        outcomeCaughtPlural: "Hemos pillado a los dos",
+        outcomeEscaped: "Se ha escapado",
+        outcomeEscapedPlural: "Se han escapado los dos",
+        outcomeGuessed: "Ha adivinado el lugar",
+        outcomeGuessedPlural: "Han adivinado el lugar",
+        outcomeGuessedWord: "Ha adivinado la palabra",
+        outcomeGuessedWordPlural: "Han adivinado la palabra",
+        outcomeCaughtNamed: "Hemos pillado a {0}",
+        outcomeUndo: "Deshacer",
         leaveConfirm: "¿Salir de la sala?",
         leaveConfirmHost: "La siguiente persona pasa a ser el anfitrión.",
         goneTitle: "Esa sala ha terminado",
@@ -1048,6 +1129,18 @@
         hintWas: "A dica era: {0}",
         nextRound: "Distribuir a próxima rodada",
         waitingNext: "Esperando o anfitrião distribuir a próxima rodada.",
+        scoreSoFar: "Placar até agora",
+        outcomeQuestion: "O que aconteceu?",
+        outcomeCaught: "Pegamos o impostor",
+        outcomeCaughtPlural: "Pegamos os dois",
+        outcomeEscaped: "Escapou",
+        outcomeEscapedPlural: "Os dois escaparam",
+        outcomeGuessed: "Adivinhou o lugar",
+        outcomeGuessedPlural: "Adivinharam o lugar",
+        outcomeGuessedWord: "Adivinhou a palavra",
+        outcomeGuessedWordPlural: "Adivinharam a palavra",
+        outcomeCaughtNamed: "Pegamos {0}",
+        outcomeUndo: "Desfazer",
         leaveConfirm: "Sair da sala?",
         leaveConfirmHost: "A próxima pessoa vira o anfitrião.",
         goneTitle: "Essa sala acabou",
@@ -1196,6 +1289,18 @@
         hintWas: "A pista era: {0}",
         nextRound: "Distribuir a próxima ronda",
         waitingNext: "À espera que o anfitrião distribua a próxima ronda.",
+        scoreSoFar: "Pontuação até agora",
+        outcomeQuestion: "O que aconteceu?",
+        outcomeCaught: "Apanhámos o impostor",
+        outcomeCaughtPlural: "Apanhámos os dois",
+        outcomeEscaped: "Escapou",
+        outcomeEscapedPlural: "Os dois escaparam",
+        outcomeGuessed: "Adivinhou o lugar",
+        outcomeGuessedPlural: "Adivinharam o lugar",
+        outcomeGuessedWord: "Adivinhou a palavra",
+        outcomeGuessedWordPlural: "Adivinharam a palavra",
+        outcomeCaughtNamed: "Apanhámos {0}",
+        outcomeUndo: "Desfazer",
         leaveConfirm: "Sair da sala?",
         leaveConfirmHost: "A pessoa seguinte passa a ser o anfitrião.",
         goneTitle: "Essa sala terminou",
@@ -1344,6 +1449,18 @@
         hintWas: "Der Hinweis war: {0}",
         nextRound: "Nächste Runde austeilen",
         waitingNext: "Warten, bis der Gastgeber die nächste Runde austeilt.",
+        scoreSoFar: "Punktestand bisher",
+        outcomeQuestion: "Was ist passiert?",
+        outcomeCaught: "Erwischt",
+        outcomeCaughtPlural: "Beide erwischt",
+        outcomeEscaped: "Entkommen",
+        outcomeEscapedPlural: "Beide entkommen",
+        outcomeGuessed: "Ort erraten",
+        outcomeGuessedPlural: "Ort erraten",
+        outcomeGuessedWord: "Wort erraten",
+        outcomeGuessedWordPlural: "Wort erraten",
+        outcomeCaughtNamed: "{0} erwischt",
+        outcomeUndo: "Rückgängig",
         leaveConfirm: "Raum verlassen?",
         leaveConfirmHost: "Die nächste Person wird Gastgeber.",
         goneTitle: "Dieser Raum ist zu Ende",
@@ -1492,6 +1609,18 @@
         hintWas: "L’indice était : {0}",
         nextRound: "Distribuer la manche suivante",
         waitingNext: "On attend que l’hôte distribue la manche suivante.",
+        scoreSoFar: "Score pour l’instant",
+        outcomeQuestion: "Qu’est-ce qui s’est passé ?",
+        outcomeCaught: "Démasqué",
+        outcomeCaughtPlural: "Les deux démasqués",
+        outcomeEscaped: "Passé entre les mailles",
+        outcomeEscapedPlural: "Ils se sont échappés tous les deux",
+        outcomeGuessed: "A deviné le lieu",
+        outcomeGuessedPlural: "Ont deviné le lieu",
+        outcomeGuessedWord: "A deviné le mot",
+        outcomeGuessedWordPlural: "Ont deviné le mot",
+        outcomeCaughtNamed: "On a démasqué {0}",
+        outcomeUndo: "Annuler",
         leaveConfirm: "Quitter le salon ?",
         leaveConfirmHost: "La personne suivante devient l’hôte.",
         goneTitle: "Ce salon est terminé",
@@ -1640,6 +1769,18 @@
         hintWas: "L’indizio era: {0}",
         nextRound: "Distribuisci i nuovi ruoli",
         waitingNext: "In attesa che l’host distribuisca i nuovi ruoli.",
+        scoreSoFar: "Punteggio finora",
+        outcomeQuestion: "Com’è andata?",
+        outcomeCaught: "Impostore beccato",
+        outcomeCaughtPlural: "Beccati tutti e due",
+        outcomeEscaped: "L’ha fatta franca",
+        outcomeEscapedPlural: "L’hanno fatta franca tutti e due",
+        outcomeGuessed: "Ha indovinato il luogo",
+        outcomeGuessedPlural: "Hanno indovinato il luogo",
+        outcomeGuessedWord: "Ha indovinato la parola",
+        outcomeGuessedWordPlural: "Hanno indovinato la parola",
+        outcomeCaughtNamed: "Abbiamo beccato {0}",
+        outcomeUndo: "Annulla",
         leaveConfirm: "Uscire dalla stanza?",
         leaveConfirmHost: "La persona successiva diventa l’host.",
         goneTitle: "Quella stanza è finita",
@@ -1788,6 +1929,18 @@
         hintWas: "De hint was: {0}",
         nextRound: "Deel de volgende ronde",
         waitingNext: "Wachten tot de host de volgende ronde deelt.",
+        scoreSoFar: "Stand tot nu toe",
+        outcomeQuestion: "Wat gebeurde er?",
+        outcomeCaught: "Gesnapt",
+        outcomeCaughtPlural: "Allebei gesnapt",
+        outcomeEscaped: "Ontkomen",
+        outcomeEscapedPlural: "Allebei ontkomen",
+        outcomeGuessed: "Locatie geraden",
+        outcomeGuessedPlural: "Locatie geraden",
+        outcomeGuessedWord: "Woord geraden",
+        outcomeGuessedWordPlural: "Woord geraden",
+        outcomeCaughtNamed: "{0} gesnapt",
+        outcomeUndo: "Ongedaan maken",
         leaveConfirm: "Kamer verlaten?",
         leaveConfirmHost: "De volgende persoon wordt de host.",
         goneTitle: "Die kamer is gestopt",
@@ -1936,6 +2089,18 @@
         hintWas: "Podpowiedź brzmiała: {0}",
         nextRound: "Rozdaj następną rundę",
         waitingNext: "Czekamy, aż gospodarz rozda następną rundę.",
+        scoreSoFar: "Dotychczasowy wynik",
+        outcomeQuestion: "Co się stało?",
+        outcomeCaught: "Złapaliśmy",
+        outcomeCaughtPlural: "Złapaliśmy oboje",
+        outcomeEscaped: "Udało się uciec",
+        outcomeEscapedPlural: "Obojgu udało się uciec",
+        outcomeGuessed: "Odgadnięte miejsce",
+        outcomeGuessedPlural: "Odgadnięte miejsce",
+        outcomeGuessedWord: "Odgadnięte słowo",
+        outcomeGuessedWordPlural: "Odgadnięte słowo",
+        outcomeCaughtNamed: "Złapaliśmy: {0}",
+        outcomeUndo: "Cofnij",
         leaveConfirm: "Wyjść z pokoju?",
         leaveConfirmHost: "Następna osoba zostanie gospodarzem.",
         goneTitle: "Ten pokój się skończył",
@@ -2084,6 +2249,18 @@
         hintWas: "Nápověda byla: {0}",
         nextRound: "Rozdat další kolo",
         waitingNext: "Čeká se, až hostitel rozdá další kolo.",
+        scoreSoFar: "Průběžné skóre",
+        outcomeQuestion: "Jak to dopadlo?",
+        outcomeCaught: "Trefili jsme se",
+        outcomeCaughtPlural: "Odhalili jsme oba",
+        outcomeEscaped: "Utekl nám",
+        outcomeEscapedPlural: "Oba nám utekli",
+        outcomeGuessed: "Místo uhádnuto",
+        outcomeGuessedPlural: "Místo uhádnuto",
+        outcomeGuessedWord: "Slovo uhádnuto",
+        outcomeGuessedWordPlural: "Slovo uhádnuto",
+        outcomeCaughtNamed: "Odhalili jsme: {0}",
+        outcomeUndo: "Zpět",
         leaveConfirm: "Odejít z místnosti?",
         leaveConfirmHost: "Hostitelem se stane další v pořadí.",
         goneTitle: "Ta místnost skončila",
@@ -2232,6 +2409,18 @@
         hintWas: "Ledtråden var: {0}",
         nextRound: "Dela ut nästa runda",
         waitingNext: "Väntar på att värden delar ut nästa runda.",
+        scoreSoFar: "Ställning hittills",
+        outcomeQuestion: "Hur gick det?",
+        outcomeCaught: "Vi tog impostern",
+        outcomeCaughtPlural: "Vi tog båda",
+        outcomeEscaped: "Impostern kom undan",
+        outcomeEscapedPlural: "Båda kom undan",
+        outcomeGuessed: "Impostern gissade platsen",
+        outcomeGuessedPlural: "De gissade platsen",
+        outcomeGuessedWord: "Impostern gissade ordet",
+        outcomeGuessedWordPlural: "De gissade ordet",
+        outcomeCaughtNamed: "Vi tog {0}",
+        outcomeUndo: "Ångra",
         leaveConfirm: "Lämna rummet?",
         leaveConfirmHost: "Nästa person i rummet blir värd.",
         goneTitle: "Det rummet är stängt",
@@ -2822,10 +3011,75 @@
       $('reveal-word-kicker').textContent = (r.categoryKind === 'place' ? tr('thePlaceCaps') : tr('theWordCaps')) + ' · ' + categoryLabel(r.categoryId).toUpperCase();
       $('reveal-word').textContent = r.word;
       $('reveal-hint').textContent = r.hint ? fmt('hintWas', r.hint) : '';
+      drawScore();
       $('reveal-code').textContent = roomLine(view.code);
       $('btn-again').hidden = !view.you.isHost;
       $('btn-again').disabled = !view.canStart;
       $('reveal-wait').textContent = view.you.isHost ? '' : tr('waitingNext');
+    }
+
+    // --- the scoreboard (Guy, 25 Dec 2026: "Yeh built it on multi phone") ------
+    // The server applies the one scoring rule (the app's src/utils/
+    // imposterScore.ts) and sends the points, what this round gave, and which
+    // buttons the host gets (`offer`, empty for everyone else). This page only
+    // draws them, and draws nothing for a server that sends no score.
+    var scoreBusy = false, scoredAt = 0, buttonsFor = null;
+    var SCORE_SETTLE_MS = 600; // the app's: the second half of a double tap
+    /** Pass-the-phone's own words for an outcome (the app's roomOutcomeKey). */
+    function outcomeLabel(outcome, caught) {
+      var r = view.reveal, two = r.imposterNames.length === 2;
+      if (outcome === 'caught_one') return fmt('outcomeCaughtNamed', r.imposterNames[caught] || '');
+      var key = { caught: 'outcomeCaught', escaped: 'outcomeEscaped', guessed: r.categoryKind === 'place' ? 'outcomeGuessed' : 'outcomeGuessedWord' }[outcome];
+      return key ? tr(key + (two ? 'Plural' : '')) : '';
+    }
+    function scoreRound(outcome, caught) {
+      if (scoreBusy || !view || view.status !== 'revealed' || Date.now() - scoredAt < SCORE_SETTLE_MS) return;
+      scoreBusy = true;
+      var body = { round: view.round, outcome: outcome };
+      if (caught !== null) body.caught = caught;
+      api('score', mine(body)).then(function (r) {
+        scoreBusy = false;
+        if (take(r, 'reveal-error')) scoredAt = Date.now();
+      });
+    }
+    function points(n) { var b = document.createElement('span'); b.className = n === 0 ? 'pts nought' : 'pts'; b.textContent = String(n); return b; }
+    function drawScore() {
+      var s = view.score, scored = !!s && !!s.outcome, offer = (s && s.offer) || [];
+      // Made once per round, never on a poll: a redraw under a finger loses the tap.
+      var key = JSON.stringify([view.code, view.round, offer]);
+      if (key !== buttonsFor) {
+        buttonsFor = key;
+        $('score-buttons').textContent = '';
+        offer.forEach(function (o) {
+          var words = outcomeLabel(o.outcome, o.caught);
+          if (!words) return;
+          var b = document.createElement('button');
+          b.className = 'outcome'; b.textContent = words;
+          b.addEventListener('click', function () { scoreRound(o.outcome, o.caught); });
+          $('score-buttons').appendChild(b);
+        });
+      }
+      $('score-ask').hidden = scored || !offer.length;
+      var said = scored ? outcomeLabel(s.outcome, s.caught) : '';
+      if ($('score-said').textContent !== said) $('score-said').textContent = said;
+      $('btn-undo').hidden = !(scored && offer.length);
+      $('score-board').hidden = !s || !s.rounds;
+      var ul = $('score-rows');
+      ul.textContent = ''; ul.className = scored ? '' : 'strip';
+      ((s && s.rounds && s.rows) || []).forEach(function (p) {
+        var li = document.createElement('li');
+        var name = document.createElement('span'); name.className = 'name'; name.textContent = p.name; li.appendChild(name);
+        if (scored && p.gain > 0) { var g = document.createElement('span'); g.className = 'gain'; g.textContent = '+' + p.gain; li.appendChild(g); }
+        li.appendChild(points(p.points));
+        ul.appendChild(li);
+      });
+      // Never held for a score; quieter while a room that keeps one has not
+      // scored this round, so a habit tap does not drop it (as in the app).
+      $('btn-again').className = s && s.rounds && !scored && offer.length ? 'ghost' : 'primary';
+    }
+    /** An answer overtaken by the host's own score tap (the app's isStaleView). */
+    function staleScore(prev, next) {
+      return !!prev && !!prev.score && !!next.score && prev.code === next.code && prev.round === next.round && next.score.rev < prev.score.rev;
     }
 
     /**
@@ -2967,7 +3221,7 @@
     }
     function take(r, errorId) {
       if (r.ok && r.data.room && !knownKind(r.data.room)) { unknownKind(r); return false; }
-      if (r.ok && r.data.room && staleBlag(view, r.data.room)) return true;
+      if (r.ok && r.data.room && (staleBlag(view, r.data.room) || staleScore(view, r.data.room))) return true;
       // A Blag submit answered after Leave: this tab holds no seat any more.
       if (r.ok && r.data.room && r.data.room.kind === 'blag' && !session.token && !r.data.token) return false;
       if (r.ok && r.data.room) {
@@ -3212,6 +3466,7 @@
       });
     }
     $('btn-start').addEventListener('click', function () { deal(this, 'lobby-error'); });
+    $('btn-undo').addEventListener('click', function () { scoreRound(null, null); });
     $('btn-again').addEventListener('click', function () { deal(this, 'reveal-error'); });
     function toggleCard() {
       if (!view || view.status !== 'dealt' || !view.card || view.card.role === 'waiting') return;
@@ -3436,7 +3691,7 @@
       if (status !== 'revealed') {
         // The last reveal was public, but it is not this round's: the TV's
         // page holds only what the room is showing now.
-        ['tv-reveal-kicker', 'tv-reveal-names', 'tv-reveal-word-kicker', 'tv-reveal-word', 'tv-reveal-hint'].forEach(function (id) { $(id).textContent = ''; });
+        ['tv-reveal-kicker', 'tv-reveal-names', 'tv-reveal-word-kicker', 'tv-reveal-word', 'tv-reveal-hint', 'tv-score-rows'].forEach(function (id) { $(id).textContent = ''; });
       }
 
       if (status === 'lobby') {
@@ -3485,6 +3740,16 @@
         $('tv-reveal-word').textContent = r.word;
         $('tv-reveal-hint').textContent = r.hint ? fmt('hintWas', r.hint) : '';
       }
+      var board = v.score && v.score.rounds ? v.score.rows : [];
+      $('tv-score').hidden = !board.length;
+      $('tv-revealed').className = board.length ? 'has-score' : '';
+      $('tv-score-rows').textContent = '';
+      board.forEach(function (p) {
+        var li = document.createElement('li');
+        var name = document.createElement('span'); name.className = 'name'; name.textContent = p.name; li.appendChild(name);
+        li.appendChild(points(p.points));
+        $('tv-score-rows').appendChild(li);
+      });
       drawQr($('tv-qr-corner-box'), $('tv-qr-corner'), v.code);
     }
 
