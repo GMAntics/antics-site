@@ -2764,7 +2764,7 @@
     // the token), so reopening the link fills the name in and Join hands the
     // same seat back (the server's M2 rule: same name AND same key). It never
     // joins on its own, so a second tab in the same browser is still a
-    // second player. Imposter rooms are untouched.
+    // second player. Imposter rooms keep only a join key (keepImpKey).
     function blagSeatKey(code) { return 'anticsBlagSeat:' + code; }
     function keptBlagSeat(code) {
       try {
@@ -2801,6 +2801,18 @@
     window.addEventListener('pagehide', function () { beatBlagSeat(true); });
     window.addEventListener('pageshow', function () { beatBlagSeat(false); });
     function forgetBlagSeat(code) { try { localStorage.removeItem(blagSeatKey(code)); } catch (e) {} }
+    // A reopened Imposter link (26 Dec 2026): this browser keeps the join key of
+    // its last Imposter join for twelve hours, never the name or the code. A
+    // new tab refused with name_taken asks once more with it, and the server
+    // hands the seat back only for the same name AND the same key.
+    var IMP_KEY = 'anticsImpJoinKey';
+    function keepImpKey() { try { if (joinKey) localStorage.setItem(IMP_KEY, JSON.stringify({ joinKey: joinKey, until: Date.now() + 12 * 3600 * 1000 })); } catch (e) {} }
+    function keptImpKey() {
+      try {
+        var k = JSON.parse(localStorage.getItem(IMP_KEY) || 'null');
+        return k && /^[0-9a-f]{36}$/.test(k.joinKey || '') && k.until > Date.now() ? k.joinKey : null;
+      } catch (e) { return null; }
+    }
     function clearSession() { session = { code: null, token: null }; view = null; try { sessionStorage.removeItem('anticsRoom'); } catch (e) {} }
 
     // After a 429 every phone in the party shares the refusal (one house
@@ -3503,7 +3515,16 @@
         joinKey = kept.joinKey;
         try { sessionStorage.setItem('anticsRoomJoinKey', joinKey); } catch (e) {}
       }
-      busy(this, api('join', joinKey ? { code: $('in-code').value, name: $('in-name').value, joinKey: joinKey } : { code: $('in-code').value, name: $('in-name').value })).then(function (r) {
+      var asked = joinKey ? { code: $('in-code').value, name: $('in-name').value, joinKey: joinKey } : { code: $('in-code').value, name: $('in-name').value };
+      busy(this, api('join', asked).then(function (r) {
+        var old = !kept && r.data.error === 'name_taken' ? keptImpKey() : null;
+        if (!old || old === asked.joinKey) return r;
+        return api('join', { code: asked.code, name: asked.name, joinKey: old }).then(function (again) {
+          if (again.ok) { joinKey = old; try { sessionStorage.setItem('anticsRoomJoinKey', joinKey); } catch (e) {} }
+          return again;
+        });
+      })).then(function (r) {
+        if (r.ok && r.data.room && r.data.room.kind !== 'blag') keepImpKey();
         if (r.ok && r.data.room && r.data.room.kind === 'blag') {
           keepBlagSeat(r.data.room.code, r.data.room.you.name);
           // The Blag files may still be on their way: no second tap meanwhile.
