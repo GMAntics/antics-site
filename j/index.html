@@ -2684,6 +2684,16 @@
     }
 
     function categoryLabel(id) { return CATEGORY_NAMES[id] || tr('mystery'); }
+    // THE CATEGORY ON A DEALT CARD (Guy, trial, 25 Dec 2026): none on any card
+    // when a seasonal deck is among the room's PICKED decks, the same list on
+    // every phone. The app's rule is src/utils/imposterCardCategory.ts. Rooms
+    // deal no seasonal deck today, so for now the line always shows.
+    var SEASONAL_CATEGORIES = ['halloween', 'christmas'];
+    function drawCardKicker(c) {
+      var picked = (view.settings && view.settings.categories) || [];
+      var hide = picked.some(function (id) { return SEASONAL_CATEGORIES.indexOf(id) !== -1; });
+      $('secret-kicker').textContent = hide ? '' : categoryLabel(c.categoryId).toUpperCase();
+    }
     function roomLine(code) { return fmt('roomLine', code); }
 
     /** "TV connected" on every player screen while a TV watches the room
@@ -2754,7 +2764,7 @@
           $('secret-sub').textContent = tr('nextOneBody');
           $('secret-hint').textContent = '';
         } else if (c.role === 'imposter') {
-          $('secret-kicker').textContent = categoryLabel(c.categoryId).toUpperCase();
+          drawCardKicker(c);
           $('secret-big').className = 'big imposter';
           $('secret-big').textContent = tr('youAreImposter');
           $('secret-sub').textContent = c.twoImposters
@@ -2762,7 +2772,7 @@
             : tr('imposterOne');
           $('secret-hint').textContent = c.hint ? fmt('yourHint', c.hint) : '';
         } else {
-          $('secret-kicker').textContent = categoryLabel(c.categoryId).toUpperCase();
+          drawCardKicker(c);
           $('secret-big').className = 'big';
           $('secret-big').textContent = c.word;
           $('secret-sub').textContent = c.categoryKind === 'place' ? tr('crewPlace') : tr('crewWord');
