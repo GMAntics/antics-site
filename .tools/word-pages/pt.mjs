@@ -52,7 +52,7 @@ export default {
   cta: `<div class="cta-block">
         <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
         <h2>Dez jogos. Nove deles em um celular só.</h2>
-        <p>Sem anúncios, sem cadastro, e todo mundo joga.</p>
+        <p>Para iPhone e Android. Sem anúncios, sem cadastro, e todo mundo joga.</p>
         <a class="cta" href="/get/?c=site-pt-palavras">Baixe o Antics grátis</a>
         <div class="cta-qr">
           <img src="/pt/palavras-jogo-do-impostor/qr.png" width="120" height="120" alt="Código QR que abre o Antics no seu celular" loading="lazy">
