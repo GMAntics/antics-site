@@ -2903,7 +2903,11 @@
           if (res.status === 429) { data.platform = data.error !== 'rate_limited'; data.error = 'rate_limited'; }
           return { ok: res.ok, status: res.status, data: data };
         });
-      }, function () { return { ok: false, status: 0, data: { error: 'network' } }; });
+      }, function () { return { ok: false, status: 0, data: { error: 'network' } }; }).then(function (r) {
+        // Asked with a seat this tab no longer holds (it left, or is in another
+        // room now): the answer is dropped here, so take() never sees it.
+        return sent.token && sent.token !== session.token ? { ok: false, status: 0, data: {}, stale: true } : r;
+      });
       if (!ms) return call;
       return new Promise(function (done) {
         var timer = setTimeout(function () {
@@ -3311,6 +3315,7 @@
       return false;
     }
     function take(r, errorId) {
+      if (r.stale) return false;
       if (r.ok && r.data.room && !knownKind(r.data.room)) { unknownKind(r); return false; }
       if (r.ok && r.data.room && (staleBlag(view, r.data.room) || (!r.data.token && staleRoom(view, r.data.room)))) return true;
       // Anything answered after Leave: this tab holds no seat any more.
@@ -3356,7 +3361,7 @@
       var ask = TV ? api('screen', { code: tv.code, screenToken: tv.token }) : api('state', mine());
       ask.then(function (r) {
         inflight = false;
-        pullFailures = r.ok || r.status === 404 ? 0 : pullFailures + 1;
+        pullFailures = r.ok || r.stale || r.status === 404 ? 0 : pullFailures + 1;
         // A Blag seat retries at 1, 2 then 4 s from the failure itself (W-M1).
         if (!TV && pullFailures > 0 && view && view.kind === 'blag') schedule();
         if (TV) takeScreen(r); else take(r);
