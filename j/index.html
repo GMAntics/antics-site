@@ -2703,6 +2703,7 @@
     // players. Never a cookie, never the URL.
     var session = { code: null, token: null };
     var view = null;
+    var revealFiled = null, dealFiled = null; // code:round of the last row filed for each
 
     // THE JOIN KEY (review fix M2): minted before this tab's first join and
     // sent with every retry, so a join whose answer was lost (the page never
@@ -2824,15 +2825,20 @@
     // 'blag_best' (19 Nov 2026): this page also plays Blag's Best answer mode,
     // so the server seats it in a room that offers Best answer.
     var CLIENT_KINDS = ['imposter', 'blag', 'blag_best'];
-    function api(route, body) {
+    /** `ms`, when given, is the longest this waits: past it the call is given up
+     *  and answers as no connection. Without it a hung call never answers. */
+    function api(route, body, ms) {
       var sent = {};
+      var ctl = ms && window.AbortController ? new window.AbortController() : null;
       for (var k in body || {}) sent[k] = body[k];
       sent.kinds = CLIENT_KINDS;
-      return fetch(API + route, {
+      var asked = {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-antics-key': SITE_KEY },
         body: JSON.stringify(sent)
-      }).then(function (res) {
+      };
+      if (ctl) asked.signal = ctl.signal;
+      var call = fetch(API + route, asked).then(function (res) {
         if (res.status === 429) noteLimited(res);
         else if (res.ok) holdMs = 0;
         return res.json().catch(function () { return {}; }).then(function (data) {
@@ -2840,6 +2846,14 @@
           return { ok: res.ok, status: res.status, data: data };
         });
       }, function () { return { ok: false, status: 0, data: { error: 'network' } }; });
+      if (!ms) return call;
+      return new Promise(function (done) {
+        var timer = setTimeout(function () {
+          done({ ok: false, status: 0, data: { error: 'network' } });
+          if (ctl) ctl.abort();
+        }, ms);
+        call.then(function (r) { clearTimeout(timer); done(r); });
+      });
     }
     var NAME_FIELDS = { 'join-error': 'in-name', 'host-error': 'host-name' };
     function say(id, r) {
@@ -2924,7 +2938,11 @@
       if (view.status !== lastStatus || view.round !== lastRoundDrawn) {
         // A new deal or a new phase: the card starts closed, every time.
         if (view.status === 'dealt' && view.round !== lastRoundDrawn) cardOpen = false;
-        if (view.status === 'revealed' && lastStatus !== 'revealed') {
+        // A score still in the air belongs to a round that has gone.
+        if (view.round !== lastRoundDrawn) { scoring = null; holdDeal(); }
+        // Once a round, whatever order the answers land in.
+        if (view.status === 'revealed' && revealFiled !== view.code + ':' + view.round) {
+          revealFiled = view.code + ':' + view.round;
           track('room_reveal_viewed', { via: 'web', round_n: view.round, players_n: n, players_bucket: bucketPlayers(n), doorbell: bellUp ? 'live' : 'poll', limited_n: limitedN });
           limitedN = 0;
           // The reveal block's impression (delta A-104): it is drawn on every
@@ -3015,7 +3033,7 @@
       drawScore();
       $('reveal-code').textContent = roomLine(view.code);
       $('btn-again').hidden = !view.you.isHost;
-      $('btn-again').disabled = !view.canStart;
+      holdDeal();
       $('reveal-wait').textContent = view.you.isHost ? '' : tr('waitingNext');
     }
 
@@ -3024,7 +3042,8 @@
     // imposterScore.ts) and sends the points, what this round gave, and which
     // buttons the host gets (`offer`, empty for everyone else). This page only
     // draws them, and draws nothing for a server that sends no score.
-    var scoreBusy = false, scoredAt = 0, buttonsFor = null;
+    var scoring = null, scoredAt = 0, buttonsFor = null; // `scoring`: the score in the air, or null
+    var SCORE_WAIT_MS = 6000; // then it is an error line, and the buttons and Deal come back
     var SCORE_SETTLE_MS = 600; // the app's: the second half of a double tap
     /** Pass-the-phone's own words for an outcome (the app's roomOutcomeKey). */
     function outcomeLabel(outcome, caught) {
@@ -3034,15 +3053,21 @@
       return key ? tr(key + (two ? 'Plural' : '')) : '';
     }
     function scoreRound(outcome, caught) {
-      if (scoreBusy || !view || view.status !== 'revealed' || Date.now() - scoredAt < SCORE_SETTLE_MS) return;
-      scoreBusy = true;
+      if (scoring || !view || view.status !== 'revealed' || Date.now() - scoredAt < SCORE_SETTLE_MS) return;
+      var ours = scoring = {}, seat = session.token;
+      holdDeal();
       var body = { round: view.round, outcome: outcome };
       if (caught !== null) body.caught = caught;
-      api('score', mine(body)).then(function (r) {
-        scoreBusy = false;
+      $('reveal-error').textContent = '';
+      api('score', mine(body), SCORE_WAIT_MS).then(function (r) {
+        if (session.token !== seat || scoring !== ours) return; // left the room, or the round has moved on
+        scoring = null;
         if (take(r, 'reveal-error')) scoredAt = Date.now();
+        holdDeal();
       });
     }
+    /** Deal waits for a score in the air, so the two cannot overtake each other. */
+    function holdDeal() { $('btn-again').disabled = !view || !view.canStart || !!scoring; }
     function points(n) { var b = document.createElement('span'); b.className = n === 0 ? 'pts nought' : 'pts'; b.textContent = String(n); return b; }
     function drawScore() {
       var s = view.score, scored = !!s && !!s.outcome, offer = (s && s.offer) || [];
@@ -3078,9 +3103,14 @@
       // scored this round, so a habit tap does not drop it (as in the app).
       $('btn-again').className = s && s.rounds && !scored && offer.length ? 'ghost' : 'primary';
     }
-    /** An answer overtaken by the host's own score tap (the app's isStaleView). */
-    function staleScore(prev, next) {
-      return !!prev && !!prev.score && !!next.score && prev.code === next.code && prev.round === next.round && next.score.rev < prev.score.rev;
+    var ROOM_ORDER = { lobby: 0, dealt: 1, revealed: 2 };
+    /** An answer overtaken by a newer one (the app's isStaleView): an earlier
+     *  round, the same round at an earlier step, or an older score of it. */
+    function staleRoom(prev, next) {
+      if (!prev || prev.kind === 'blag' || next.kind === 'blag' || prev.code !== next.code) return false;
+      if (next.round !== prev.round) return next.round < prev.round;
+      if (next.status !== prev.status) return ROOM_ORDER[next.status] < ROOM_ORDER[prev.status];
+      return !!prev.score && !!next.score && next.score.rev < prev.score.rev;
     }
 
     /**
@@ -3222,7 +3252,7 @@
     }
     function take(r, errorId) {
       if (r.ok && r.data.room && !knownKind(r.data.room)) { unknownKind(r); return false; }
-      if (r.ok && r.data.room && (staleBlag(view, r.data.room) || staleScore(view, r.data.room))) return true;
+      if (r.ok && r.data.room && (staleBlag(view, r.data.room) || (!r.data.token && staleRoom(view, r.data.room)))) return true;
       // A Blag submit answered after Leave: this tab holds no seat any more.
       if (r.ok && r.data.room && r.data.room.kind === 'blag' && !session.token && !r.data.token) return false;
       if (r.ok && r.data.room) {
@@ -3232,7 +3262,10 @@
         draw();
         return true;
       }
-      if (r.status === 404 && session.token) {
+      // Only the room's own two 404s mean gone. The door's `unknown_route` (a
+      // server from before this page) or a bare 404 is an ordinary error: the
+      // room is alive and this phone keeps its seat.
+      if (r.status === 404 && session.token && (r.data.error === 'room_not_found' || r.data.error === 'removed')) {
         // The 1.1.5 server answers a removed seat 404 'removed' (design
         // question 12, ruled 1 Nov 2026), and the screen says so as the app
         // does. Any other 404 lets the room's own clock decide: past its
@@ -3462,8 +3495,13 @@
       });
     });
     function deal(btn, errorId) {
+      // Held by a score in the air, and for a moment after one: the second half
+      // of a double tap must not deal (the app's deal).
+      if (scoring || Date.now() - scoredAt < SCORE_SETTLE_MS) return;
       busy(btn, api('start', mine())).then(function (r) {
-        if (take(r, errorId)) { var n = view.players.length; track('room_started', { host: 'web', round_n: view.round, players_n: n, players_bucket: bucketPlayers(n), doorbell: bellUp ? 'live' : 'poll' }); }
+        // Only a deal that happened: a score that beat it answers `revealed`.
+        var v = r.data.room;
+        if (take(r, errorId) && v.status === 'dealt' && dealFiled !== v.code + ':' + v.round) { dealFiled = v.code + ':' + v.round; var n = v.players.length; track('room_started', { host: 'web', round_n: v.round, players_n: n, players_bucket: bucketPlayers(n), doorbell: bellUp ? 'live' : 'poll' }); }
       });
     }
     $('btn-start').addEventListener('click', function () { deal(this, 'lobby-error'); });
