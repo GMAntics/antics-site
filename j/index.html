@@ -4012,6 +4012,21 @@
       }
     }
 
+    // Only the server saying the seat or the room is gone gives a seat up, and
+    // take() does that. No signal, no answer or any other error keeps the
+    // seat and asks again: a browser host could never get theirs back.
+    function resumeSeat(tries) {
+      var token = session.token;
+      if (!token) return;
+      api('state', mine(), 10000).then(function (r) {
+        if (session.token !== token) return;
+        if (take(r)) { connect(); return; }
+        if (!session.token) return;
+        $('live').textContent = RETRYING;
+        setTimeout(function () { resumeSeat(tries + 1); }, Math.max([1000, 2000, 4000][Math.min(tries, 2)], holdUntil - Date.now()));
+      });
+    }
+
     if (TV) {
       // A TV never reads, uses or touches a player's seat in this tab.
       bootTv();
@@ -4020,7 +4035,7 @@
     try { var kept = JSON.parse(sessionStorage.getItem('anticsRoom') || 'null'); if (kept && kept.token) session = kept; } catch (e) {}
     if (session.token && (!prefilled || prefilled === session.code)) {
       // A refresh mid-game: pick the seat back up rather than asking again.
-      api('state', mine()).then(function (r) { if (take(r)) connect(); else if (current !== 'gone' && current !== 'update') { clearSession(); start(); } });
+      resumeSeat(0);
     } else {
       start();
     }
