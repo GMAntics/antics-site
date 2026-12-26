@@ -413,6 +413,8 @@
       var body = isName ? { playerId: target.playerId, reason: chosen } : { round: target.round, optionId: target.optionId, reason: chosen };
       ctx.api('report', ctx.mine(stamped('report', body))).then(function (r) {
         if (r.ok) { box.textContent = ''; add(box, el('p', 'bl-sheet-title', b('reportSent'))); setTimeout(closeSheet, 1400); }
+        // Answered after this tab gave that seat up: the report went in, nothing to say.
+        else if (r.stale) { if (send.parentNode === box) closeSheet(); }
         else { send.disabled = false; ctx.take(r); add(box, el('p', 'error', errorLine(r.data && r.data.error || 'generic'))); }
       });
     });
