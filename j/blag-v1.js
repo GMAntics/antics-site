@@ -203,6 +203,17 @@
   var MODE_BOUNDS = { about_us: [3, 10], who_said_that: [4, 8], best_answer: [3, 10] };
   function modeMin(mode) { return (MODE_BOUNDS[mode] || MODE_BOUNDS.about_us)[0]; }
   function modeMax(mode) { return (MODE_BOUNDS[mode] || MODE_BOUNDS.about_us)[1]; }
+  /** THE LAP IS FULL (26 Dec 2026, the app's blagLapFull): a seat not dealt in to
+   *  Who said that? that the next round leaves out too. The server's dealing
+   *  order: present before away, then seats in the round, then list order. */
+  function lapFull(v) {
+    var bl = v.blag;
+    if (ctx.isTv() || bl.mode !== 'who_said_that' || !v.you || (bl.me && bl.me.inRound)) return false;
+    var ranks = seatsOf(v).map(function (p) { return (p.away ? 2 : 0) + (p.inRound ? 0 : 1); });
+    var mine = (v.players || []).map(function (p) { return p.id; }).indexOf(v.you.id);
+    if (mine < 0) return false;
+    return ranks.filter(function (k, i) { return k < ranks[mine] || (k === ranks[mine] && i < mine); }).length >= modeMax(bl.mode);
+  }
   function shortfall(mode, n) { return Math.max(0, modeMin(mode) - (isFinite(n) ? Math.floor(n) : 0)); }
   function moreToStart(n) { return n === 1 ? b('moreToStartOne') : bf('moreToStartMany', n); }
 
@@ -748,7 +759,7 @@
     // 2026, the app's BlagLastRoundBanner); a seat not in the round keeps the line.
     if (bl.double && !me.inRound) st.appendChild(el('p', 'bl-kicker bl-hot', b('lastOne')));
     if (!me.inRound) {
-      add(st, questionNode(v), el('p', 'bl-big', b('nextOnesYours')), seatDots(v));
+      add(st, questionNode(v), el('p', 'bl-big', b(lapFull(v) ? 'lapFull' : 'nextOnesYours')), seatDots(v));
       return;
     }
     st.appendChild(questionNode(v));
@@ -800,7 +811,7 @@
       if (yours) st.appendChild(el('p', 'bl-say', b('yoursTapAny')));
       st.appendChild(el('p', 'bl-small', bf('spotCount', sh.index + 1, sh.count)));
       if (ctx.isTv()) return;
-      if (!me.inRound) { st.appendChild(el('p', 'bl-say', b('nextOnesYours'))); return; }
+      if (!me.inRound) { st.appendChild(el('p', 'bl-say', b(lapFull(v) ? 'lapFull' : 'nextOnesYours'))); return; }
       var seats = seatsOf(v).filter(function (p) { return p.inRound && !p.away; });
       var list = el('div', 'bl-list');
       var mark = S.pendingVote && S.pendingVote.step === bl.step ? S.pendingVote.id : me.tap;
