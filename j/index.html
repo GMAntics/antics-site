@@ -311,7 +311,7 @@
       </div>
       <p class="lead" id="card-starter" style="margin-top:18px"></p>
       <button id="btn-reveal" class="primary" data-t="reveal" hidden>Reveal the imposter</button>
-      <p id="card-wait" class="small"></p>
+      <p id="card-wait" class="small" hidden></p>
       <p id="card-error" class="error" role="alert"></p>
       <p class="roomline" id="card-code"></p>
       <button id="btn-share-card" class="ghost" data-t="share">Share the join link</button>
@@ -3033,6 +3033,7 @@
         var host = view.players.filter(function (p) { return p.isHost; })[0];
         $('btn-reveal').hidden = !may;
         $('card-wait').textContent = !may && view.canReveal === false && host ? fmt('waitingReveal', host.name) : '';
+        $('card-wait').hidden = !$('card-wait').textContent;
         return;
       }
 
