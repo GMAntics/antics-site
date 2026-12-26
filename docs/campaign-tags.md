@@ -180,9 +180,11 @@ left on a content page.
 | `site-imposter-es` | `/es/juego-del-impostor/` | the wall's "Descarga Antics gratis" button (after every third round); a `?c=` on the page URL replaces it, as on `/play/` |
 | `site-imposter-es-qr` | `/es/juego-del-impostor/` | the wall's QR, wide screens only (`/qr-imposter-es.png`) |
 | `site-imposter-es-bar` | `/es/juego-del-impostor/` | the phone install bar |
+| `site-imposter-es-faq` | `/es/juego-del-impostor/` | the app link in the questions section (25 Dec 2026); a `?c=` on the page URL replaces it |
 | `site-imposter-pt` | `/pt/jogo-do-impostor/` | the wall's "Baixe o Antics grátis" button (after every third round); a `?c=` on the page URL replaces it |
 | `site-imposter-pt-qr` | `/pt/jogo-do-impostor/` | the wall's QR, wide screens only (`/qr-imposter-pt.png`) |
 | `site-imposter-pt-bar` | `/pt/jogo-do-impostor/` | the phone install bar |
+| `site-imposter-pt-faq` | `/pt/jogo-do-impostor/` | the app link in the questions section (25 Dec 2026); a `?c=` on the page URL replaces it |
 | `site-odds` | `/what-are-the-odds/` | the two store buttons |
 | `site-odds-laptop` | `/what-are-the-odds/` | the "On a laptop?" line |
 | `site-name3` | `/name-3/` | the two store buttons (27 Nov 2026) |
