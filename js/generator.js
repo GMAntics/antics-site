@@ -22,7 +22,8 @@
 (function () {
   var CFG = {
     nhie: { prefix: 'Never have I ever', label: 'Never Have I Ever', lower: true },
-    wyr:  { prefix: 'Would you rather',  label: 'Would You Rather',  lower: true },
+    // The ellipsis is on purpose: plenty of options are not verbs ("This room picks...").
+    wyr:  { prefix: 'Would you rather\u2026', label: 'Would You Rather', lower: false },
     mlt:  { prefix: 'Most likely to',    label: 'Most Likely To',    lower: true },
     tod:  { prefix: '',                  label: 'Truth or Dare',      lower: false },
     // What Are The Odds left the app's Home on 1.1.6 (Name 3 took its tile),
