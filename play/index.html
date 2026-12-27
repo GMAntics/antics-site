@@ -418,7 +418,7 @@
       <h2>Add players</h2>
       <p class="lead">Playing <span id="chosen-emoji" aria-hidden="true"></span> <strong id="chosen-game-name"></strong>. Optional: names make the cards more personal.</p>
       <p class="step-label">Player names</p>
-      <textarea id="players-input" placeholder="One name per line, or comma separated (2 to 8 players)" aria-label="Player names"></textarea>
+      <textarea id="players-input" placeholder="One name per line, or comma separated (2 to 12 players)" aria-label="Player names"></textarea>
       <p class="hint">Skip this and cards use "your left neighbour" instead, same as the app.</p>
       <div class="btn-row">
         <button type="button" class="btn-primary" id="start-round-btn">Start the round</button>
@@ -666,11 +666,11 @@
     document.getElementById('start-round-btn').addEventListener('click', function () {
       var raw = document.getElementById('players-input').value;
       var names = raw.split(/[\n,]/).map(function (s) { return s.trim(); }).filter(Boolean);
-      // De-dupe, keep order, cap at 8 (the app's own player-name ceiling).
+      // De-dupe, keep order, cap at 12 (the app's own player-name ceiling).
       var seen = {}, clean = [];
       names.forEach(function (n) {
         var key = n.toLowerCase();
-        if (!seen[key] && clean.length < 8) { seen[key] = true; clean.push(n); }
+        if (!seen[key] && clean.length < 12) { seen[key] = true; clean.push(n); }
       });
       state.players = clean;
       startRound();

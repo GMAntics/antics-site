@@ -152,7 +152,7 @@
     if (added.length) save();
     return added;
   }
-  function watchField(field, onAdd, onType) {
+  function watchField(field, onAdd, onType, errEl) {
     field.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' || e.keyCode === 229) return;   // 229: Enter is picking a word, not finishing
       e.preventDefault();
@@ -160,9 +160,10 @@
     });
     function typed() {
       if (field.value.indexOf(',') > -1) { onAdd(); return; }
-      var c = chars(field.value);
-      if (c.length > NAME_MAX) field.value = c.slice(0, NAME_MAX).join('');
-      if (onType) onType();
+      var c = chars(field.value), long = c.length > NAME_MAX;
+      if (long) field.value = c.slice(0, NAME_MAX).join('');
+      if (onType) onType();   // clears the last message, so this one goes after it
+      if (long) { errEl.textContent = 'Names stop at 12 letters. Try a shorter one.'; show(errEl, true); }
     }
     // Android keyboards compose every word: what is in the box counts at once,
     // but the box is only rewritten when the word is finished.
@@ -224,7 +225,7 @@
     if (added.length) renderNames(); else startLabel();
     focusOn(st.players.length < MAX ? field : $('full'));
   }
-  watchField(field, addTyped, function () { show(nameErr, false); startLabel(); });
+  watchField(field, addTyped, function () { show(nameErr, false); startLabel(); }, nameErr);
   // Keep the phone keyboard up when Add is tapped
   each([$('add'), $('late-add')], function (b) { b.addEventListener('pointerdown', function (e) { e.preventDefault(); }); });
   $('add').addEventListener('click', addTyped);
@@ -433,7 +434,7 @@
     if (level === st.players.length) return { top: 'Too close to call', who: 'Nobody is safe in ' + YEAR, say: 'Everyone’s on ' + points(L.top) + '.', line: 'Nobody is safe in ' + YEAR };
     if (level === 1) return { top: 'The biggest ' + YEAR + ' goes to', who: who[0], say: points(L.top) + '. Good luck with that.', line: who[0] + ' is in for a big ' + YEAR };
     var line = (level > 3 ? who[0] + ', ' + who[1] + ' + ' + (level - 2) + ' more' : who.slice(0, -1).join(', ') + ' and ' + who[level - 1]) + ' are in for a big ' + YEAR;
-    if (level > 3) return { top: 'Too close to call', who: 'It’s a ' + level + '-way tie', say: who.slice(0, -1).join(', ') + ' and ' + who[level - 1] + '. ' + each, line: line };
+    if (level > 3) return { top: 'Too close to call', who: 'It’s a ' + level + '-\u2060way tie', say: who.slice(0, -1).join(', ') + ' and ' + who[level - 1] + '. ' + each, line: line };
     return { top: 'The biggest ' + YEAR + ' goes to', who: who.slice(0, -1).join(', ') + ' and ' + who[level - 1], say: each + ' Good luck with that.', line: line };
   }
   // One line down to 40px, then as many as it takes
@@ -557,7 +558,7 @@
     d.rows.forEach(function (r, i) {
       var y = Y0 + TOP + i * rh, o = (rh - 93) / 2, q = r[1].replace(/\.$/, '');
       c.fillStyle = 'rgba(255,255,255,.10)'; c.fillRect(M, y, IN, 2);
-      N(r[0], y + o + 43, 43, 28, '#B8FF3D', DISP, 800, '', true, TXT);
+      N(r[0], y + o + 43, 43, 22, '#B8FF3D', DISP, 800, '', true, TXT);
       T(q, M, y + o + 79, fit(q, TXT, 33, 26, BODY, 600), '#FFFFFF', BODY, 600);
       c.strokeStyle = '#BDB6E0'; c.lineWidth = 4; rr(W - M - BOX, y + (rh - BOX) / 2 + 1, BOX, BOX, 12); c.stroke();
     });
@@ -714,7 +715,7 @@
     $('live').textContent = news;
     focusOn($('ask'));
   }
-  watchField(lateField, addLate, function () { show(lateErr, false); });
+  watchField(lateField, addLate, function () { show(lateErr, false); }, lateErr);
   $('late-add').addEventListener('click', addLate);
 
   $('stop').addEventListener('click', function () { openSheet('stop'); });

@@ -512,6 +512,16 @@
       var status = document.getElementById('status');
       var btn = document.getElementById('store');
       btn.href = APPLE; // carry the campaign tag on the visible button too
+      // Still here after 4 s, never having left the page: the store hop may
+      // have failed (some in-app browsers block it), so say what to do next.
+      // English only. Name the app in full: another app is called Antics.
+      if ((android || ios) && LANG === 'en') setTimeout(function () {
+        if (hidden || document.visibilityState !== 'visible') return;
+        status.textContent = android
+          ? 'Google Play did not open? Tap the button below.'
+          : offer ? 'App Store did not open? Tap the button, or open this page in Safari.'
+          : 'App Store did not open? Tap the button, open this page in Safari, or search the App Store for Antics: Party Games & Dares.';
+      }, 4000);
       if (android && !PLAY_LIVE) {
         // No redirect: the Play listing is not public yet, and sending an
         // Android phone to Apple's store installs nothing.
@@ -553,7 +563,6 @@
       play.id = 'store-play';
       play.href = PLAY;
       play.textContent = 'Google Play';
-      play.style.marginLeft = '10px';
       btn.parentNode.insertBefore(play, btn.nextSibling);
     })();
   </script>

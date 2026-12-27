@@ -219,6 +219,8 @@ function render(p, cards) {
     ` <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;${p.crumb}</span>`;
 
   const deck = cards.map((c) => c.plain);
+  // Share picture: a page may set ogImage (a path under /img/) and ogImageAlt; the rest use the general card.
+  const ogImage = 'https://anticsapp.com' + (p.ogImage || '/img/og-card.png');
   return `<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -234,11 +236,11 @@ function render(p, cards) {
   <meta property="og:description" content="${p.description}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image" content="${ogImage}">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:height" content="630">${p.ogImageAlt ? `\n  <meta property="og:image:alt" content="${p.ogImageAlt}">` : ''}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <meta name="twitter:image" content="${ogImage}">
   <script type="application/ld+json">
   ${json(app)}
   </script>
