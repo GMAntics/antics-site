@@ -55,9 +55,9 @@
     .panel { background: var(--surface); border-radius: 18px; padding: 16px; margin-top: 18px; text-align: left; }
     .panel h2 { font-size: 12px; letter-spacing: 3px; color: var(--dim); font-weight: 900; margin-bottom: 8px; }
     .players { list-style: none; }
-    .players li { display: flex; align-items: center; gap: 8px; padding: 9px 0; font-size: 17px; font-weight: 700; border-top: 1px solid rgba(255,255,255,.06); }
+    .players li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 9px 0; font-size: 17px; font-weight: 700; border-top: 1px solid rgba(255,255,255,.06); }
     .players li:first-child { border-top: 0; }
-    .players .name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .players .name { flex: 1 0 auto; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .tag { font-size: 11px; font-weight: 900; letter-spacing: 1.5px; border-radius: 999px; padding: 3px 9px; background: rgba(255,255,255,.1); color: var(--body); }
     .tag.ready { background: rgba(46,230,168,.18); color: var(--good); }
     .tag.next { background: rgba(255,255,255,.06); color: var(--dim); }
@@ -277,6 +277,7 @@
       <p class="lead" style="margin-bottom:0" data-t="roomCode">Room code</p>
       <div class="code" id="lobby-code"></div>
       <p class="small" style="margin-top:0" id="lobby-link"></p>
+      <div class="tv-qr" id="lobby-qr" style="width:150px;margin:8px auto 12px" hidden><div class="qrbox" id="lobby-qr-box"></div></div>
       <div class="tvslot" id="tvslot-lobby"></div>
       <button id="btn-share" class="ghost" data-t="share">Share the join link</button>
       <div class="panel">
@@ -316,6 +317,7 @@
       <p class="roomline" id="card-code"></p>
       <button id="btn-share-card" class="ghost" data-t="share">Share the join link</button>
       <div class="tvslot" id="tvslot-card"></div>
+      <button id="btn-leave3" class="link" data-t="leave">Leave the room</button>
     </section>
 
     <section id="screen-reveal" hidden>
@@ -340,6 +342,12 @@
       </div>
       <button id="btn-again" class="primary" hidden data-t="nextRound">Deal the next round</button>
       <p id="reveal-wait" class="small"></p>
+      <!-- Host only: take out someone who has gone before the next deal. Below
+           Deal, so removing a row never moves Deal under a finger. -->
+      <div class="panel" id="reveal-room" hidden>
+        <h2 id="reveal-count"></h2>
+        <ul class="players" id="reveal-players"></ul>
+      </div>
       <p id="reveal-error" class="error" role="alert"></p>
       <p class="roomline" id="reveal-code"></p>
       <button id="btn-share-reveal" class="ghost" data-t="share">Share the join link</button>
@@ -2794,6 +2802,37 @@
         return k && /^[0-9a-f]{36}$/.test(k.joinKey || '') && k.until > Date.now() ? k.joinKey : null;
       } catch (e) { return null; }
     }
+    // THE HOST'S WAY BACK (28 Dec 2026). The server keeps no join key for a
+    // host, so a host who closed the tab could never deal again. This browser
+    // keeps the seat of the last room hosted here for twelve hours: the code,
+    // the name and, unlike a guest's, the seat's token, the only thing that
+    // server takes. Forgotten on Leave and when the room is gone. The host page
+    // goes straight back in; the room link needs the same name typed, so a
+    // second tab is still a second player.
+    var HOST_KEY = 'anticsHostSeat';
+    function keepHostSeat(code, name, token) { try { localStorage.setItem(HOST_KEY, JSON.stringify({ code: code, name: name, token: token, until: Date.now() + 12 * 3600 * 1000 })); } catch (e) {} }
+    function keptHostSeat() {
+      try {
+        var k = JSON.parse(localStorage.getItem(HOST_KEY) || 'null');
+        if (k && typeof k.code === 'string' && typeof k.name === 'string' && typeof k.token === 'string' && k.until > Date.now()) return k;
+        if (k) localStorage.removeItem(HOST_KEY);
+      } catch (e) {}
+      return null;
+    }
+    function forgetHostSeat(token) { var k = keptHostSeat(); if (k && k.token === token) { try { localStorage.removeItem(HOST_KEY); } catch (e) {} } }
+    /** Ask for the kept seat. An ok answer carries its token, so take() seats
+     *  the host as a join does; any other leaves this tab without a seat. */
+    function askHostSeat(k) {
+      // Set before the call: api() drops an answer for a seat this tab does not hold.
+      session = { code: k.code, token: k.token };
+      return api('state', mine(), 10000).then(function (r) {
+        if (r.stale) return r;
+        if (r.ok && r.data.room) { r.data.token = k.token; return r; }
+        if (r.status === 404 && (r.data.error === 'room_not_found' || r.data.error === 'removed')) forgetHostSeat(k.token);
+        clearSession();
+        return r;
+      });
+    }
     function clearSession() { session = { code: null, token: null }; view = null; try { sessionStorage.removeItem('anticsRoom'); } catch (e) {} }
 
     // After a 429 every phone in the party shares the refusal (one house
@@ -2979,6 +3018,7 @@
         show('lobby');
         $('lobby-code').textContent = view.code;
         $('lobby-link').textContent = 'anticsapp.com/j/' + view.code;
+        drawLobbyQr();
         $('lobby-count').textContent = fmt('inTheRoom', n, 12);
         playerList($('lobby-players'), false, view.you.isHost);
         $('btn-start').hidden = !view.you.isHost;
@@ -3055,7 +3095,12 @@
       $('reveal-code').textContent = roomLine(view.code);
       $('btn-again').hidden = !view.you.isHost;
       holdDeal();
-      $('reveal-wait').textContent = view.you.isHost ? '' : tr('waitingNext');
+      $('reveal-wait').textContent = view.you.isHost ? (n < 3 ? tr('needThree') : '') : tr('waitingNext');
+      $('reveal-room').hidden = !view.you.isHost;
+      if (view.you.isHost) {
+        $('reveal-count').textContent = fmt('inTheRoom', n, 12);
+        playerList($('reveal-players'), false, true);
+      }
     }
 
     // --- the scoreboard (Guy, 25 Dec 2026: "Yeh built it on multi phone") ------
@@ -3299,6 +3344,7 @@
         // Only a removal forgets it: a bare 404 can be this seat moving to
         // another tab of this browser, whose seat still needs it (W-M3).
         if (removed && view && view.kind === 'blag') forgetBlagSeat(view.code);
+        forgetHostSeat(session.token);
         disconnect(); clearSession(); show('gone'); return false;
       }
       if (errorId) say(errorId, r);
@@ -3493,6 +3539,7 @@
         try { sessionStorage.setItem('anticsRoomJoinKey', joinKey); } catch (e) {}
       }
       var asked = joinKey ? { code: $('in-code').value, name: $('in-name').value, joinKey: joinKey } : { code: $('in-code').value, name: $('in-name').value };
+      var hostBack = false;
       busy(this, api('join', asked).then(function (r) {
         var old = !kept && r.data.error === 'name_taken' ? keptImpKey() : null;
         if (!old || old === asked.joinKey) return r;
@@ -3500,7 +3547,16 @@
           if (again.ok) { joinKey = old; try { sessionStorage.setItem('anticsRoomJoinKey', joinKey); } catch (e) {} }
           return again;
         });
+      }).then(function (r) {
+        var k = r.data.error === 'name_taken' ? keptHostSeat() : null;
+        if (!k || k.code !== asked.code.toUpperCase() || k.name.toLowerCase() !== asked.name.trim().replace(/\s+/g, ' ').toLowerCase()) return r;
+        return askHostSeat(k).then(function (back) {
+          if (back.ok && back.data.room) { hostBack = true; return back; }
+          return r;
+        });
       })).then(function (r) {
+        // The host's own seat again: not a new player, so nothing is filed.
+        if (hostBack) { take(r, 'join-error'); return; }
         if (r.ok && r.data.room && r.data.room.kind !== 'blag') keepImpKey();
         if (r.ok && r.data.room && r.data.room.kind === 'blag') {
           keepBlagSeat(r.data.room.code, r.data.room.you.name);
@@ -3521,6 +3577,7 @@
       };
       busy(this, api('create', { name: $('host-name').value, settings: settings })).then(function (r) {
         if (take(r, 'host-error')) {
+          keepHostSeat(view.code, view.you.name, session.token);
           track('room_created', { host: 'web', categories_n: view.settings.categories.length, two_imposters: settings.twoImposters ? 'yes' : 'no', mischief: settings.mischief ? 'yes' : 'no', difficulty: view.settings.difficulty, hint: settings.hintOn ? 'on' : 'off', arrival: ARRIVAL });
         }
       });
@@ -3558,11 +3615,13 @@
       if (!confirm(view && view.you.isHost && others ? tr('leaveConfirm') + '\n\n' + tr('leaveConfirmHost') : tr('leaveConfirm'))) return;
       if (view) track('room_left', { via: 'web', reason: 'leave', round_n: view.round });
       if (view && view.kind === 'blag') { forgetBlagSeat(view.code); if (blagUi && blagUi.leaving) blagUi.leaving(); }
+      forgetHostSeat(session.token);
       api('leave', mine());
       disconnect(); clearSession(); start();
     }
     $('btn-leave').addEventListener('click', leave);
     $('btn-leave2').addEventListener('click', leave);
+    $('btn-leave3').addEventListener('click', leave);
     $('btn-rejoin').addEventListener('click', function () { start(); });
     function shareFrom(btn) {
       // Decision D4: the shared link is the join page itself, so a pasted link
@@ -3870,6 +3929,17 @@
       });
     }
 
+    /** The host's lobby: the join QR, for people in the same room. The line
+     *  under the code says "scan" only once there is something to scan. */
+    function drawLobbyQr() {
+      var box = $('lobby-qr-box'), wrap = $('lobby-qr');
+      if (!view.you.isHost) { wrap.hidden = true; box.removeAttribute('data-for'); return; }
+      drawQr(box, wrap, view.code);
+      loadQr(function () {
+        if (view && view.you.isHost && !wrap.hidden) $('lobby-link').textContent = fmt('scanToJoin', 'anticsapp.com/j/' + view.code);
+      });
+    }
+
     // Keep a laptop on the telly awake. Feature-detected; browsers drop the
     // lock whenever the tab is hidden, so it is taken again on return.
     var wakeLock = null;
@@ -4011,6 +4081,10 @@
       resumeSeat(0);
     } else {
       start();
+      // The host page reopened: back into the room hosted from this browser, if
+      // it is still open. The form is already up, and stays up if it is not.
+      var hosted = wantsHost && !prefilled ? keptHostSeat() : null;
+      if (hosted) askHostSeat(hosted).then(function (r) { if (r.ok && r.data.room) take(r); });
     }
   })();
   </script>
