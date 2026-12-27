@@ -54,6 +54,7 @@
     whichFunniest: 'Which one’s funniest?',
     bestPoints: '+{0} · {1}',
     nobodyPicked: 'Nobody picked these',
+    nobodyPickedOne: 'Nobody picked this one',
     bestAnswer: 'Best answer',
     jointBest: 'Joint best',
     cleanSweep: 'Clean sweep',
@@ -1041,7 +1042,7 @@
     var flipped = !!step.flipped;
     if (flipped) noteFlip(v, 'best' + bl.step);
     if (step.kind === 'answers') {
-      st.appendChild(el('p', 'bl-big', b('nobodyPicked')));
+      st.appendChild(el('p', 'bl-big', b((step.options || []).length === 1 ? 'nobodyPickedOne' : 'nobodyPicked')));
       var list = el('div', 'bl-list ro');
       (step.options || []).forEach(function (o) {
         var row = el('div', 'bl-row bl-col');
