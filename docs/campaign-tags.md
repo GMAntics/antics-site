@@ -604,6 +604,47 @@ The pages, and `<w>` for each word page:
 | `site-best-drinking-bar` | `/best-drinking-game-apps/` | the phone install bar |
 | `site-best-drinking-pick` | `/best-drinking-game-apps/` | the "Get Antics free" button under "Why Antics is our pick" |
 
+### New Year's Eve games in nine languages (28 Dec 2026)
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-de-silvester` | `/de/silvester-spiele/` | the closing box download button |
+| `site-de-silvester-blag` | `/de/silvester-spiele/` | the link in the Blag section |
+| `site-de-silvester-bar` | `/de/silvester-spiele/` | the phone install bar |
+| `site-de-silvester-laptop` | `/de/silvester-spiele/` | the laptop line in the closing box |
+| `site-de-silvester-gen` | `/de/silvester-spiele/` | the card player's download button |
+| `site-de-silvester-gen-imp` | `/de/silvester-spiele/` | the card player's "play Imposter free" button |
+| `site-es-nochevieja` | `/es/juegos-para-nochevieja/` | the closing box download button |
+| `site-es-nochevieja-blag` | `/es/juegos-para-nochevieja/` | the link in the Blag section |
+| `site-es-nochevieja-bar` | `/es/juegos-para-nochevieja/` | the phone install bar |
+| `site-fr-nye` | `/fr/jeux-nouvel-an/` | the closing box download button |
+| `site-fr-nye-blag` | `/fr/jeux-nouvel-an/` | the link in the Blag section |
+| `site-fr-nye-bar` | `/fr/jeux-nouvel-an/` | the phone install bar |
+| `site-fr-nye-laptop` | `/fr/jeux-nouvel-an/` | the laptop line in the closing box |
+| `site-it-capodanno` | `/it/giochi-capodanno/` | the closing box download button |
+| `site-it-capodanno-blag` | `/it/giochi-capodanno/` | the link in the Blag section |
+| `site-it-capodanno-bar` | `/it/giochi-capodanno/` | the phone install bar |
+| `site-it-capodanno-qr` | `/it/giochi-capodanno/` | the closing box QR (`qr.png` in the page folder) |
+| `site-pt-ano-novo` | `/pt/brincadeiras-para-ano-novo/` | the closing box download button |
+| `site-pt-ano-novo-blag` | `/pt/brincadeiras-para-ano-novo/` | the link in the Blag section |
+| `site-pt-ano-novo-bar` | `/pt/brincadeiras-para-ano-novo/` | the phone install bar |
+| `site-pt-ano-novo-qr` | `/pt/brincadeiras-para-ano-novo/` | the closing box QR (`qr.png` in the page folder) |
+| `site-pl-sylwester` | `/pl/gry-na-sylwestra/` | the closing box download button |
+| `site-pl-sylwester-blag` | `/pl/gry-na-sylwestra/` | the link in the Blag section |
+| `site-pl-sylwester-bar` | `/pl/gry-na-sylwestra/` | the phone install bar |
+| `site-pl-sylwester-kings` | `/pl/gry-na-sylwestra/` | the link in The Four Kings section |
+| `site-pl-sylwester-laptop` | `/pl/gry-na-sylwestra/` | the laptop line in the closing box |
+| `site-nl-oud-en-nieuw` | `/nl/spelletjes-oud-en-nieuw/` | the closing box download button |
+| `site-nl-oud-en-nieuw-blag` | `/nl/spelletjes-oud-en-nieuw/` | the link in the Blag section |
+| `site-nl-oud-en-nieuw-bar` | `/nl/spelletjes-oud-en-nieuw/` | the phone install bar |
+| `site-sv-nye` | `/sv/nyarslekar/` | the closing box download button |
+| `site-sv-nye-blag` | `/sv/nyarslekar/` | the link in the Blag section |
+| `site-sv-nye-bar` | `/sv/nyarslekar/` | the phone install bar |
+| `site-cs-silvestr` | `/cs/hry-na-silvestra/` | the closing box download button |
+| `site-cs-silvestr-blag` | `/cs/hry-na-silvestra/` | the link in the Blag section |
+| `site-cs-silvestr-bar` | `/cs/hry-na-silvestra/` | the phone install bar |
+| `site-cs-silvestr-qr` | `/cs/hry-na-silvestra/` | the closing box QR (`qr.png` in the page folder) |
+
 ### Pub quiz answer slips (23 Dec 2026)
 
 `/quiz/?h=<host>` files one `get_visit` row with code `quiz-<host>` (offer `none`), then opens `/imposter-game/?c=quiz-<host>`. Host slugs: lowercase letters, digits and hyphens, 27 characters at most.

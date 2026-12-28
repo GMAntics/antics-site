@@ -95,6 +95,7 @@ cards from the app's own translations and a generator on each page.
 - [Juegos para jugar con amigos en casa, sin nada que preparar](https://anticsapp.com/es/juegos-para-jugar-con-amigos/)
 - [Juegos para tomar con amigos, con y sin cartas](https://anticsapp.com/es/juegos-para-tomar-con-amigos/)
 - [Palabras para mímica: generador con reloj y equipos](https://anticsapp.com/es/palabras-para-mimica/): the charades generator in Spanish, with its own Spanish word lists. Browser only: charades is not one of the games in the app.
+- [Juegos para Nochevieja y fin de año](https://anticsapp.com/es/juegos-para-nochevieja/): New Year's Eve party games in Spanish, from the first arrivals to after midnight.
 - [Antics em português: jogos de festa para passar o celular](https://anticsapp.com/pt/)
 - [Jogo do impostor online, em português: o mesmo jogo em um celular só](https://anticsapp.com/pt/jogo-do-impostor/)
 - [Jogo do impostor online com amigos, cada um no seu celular](https://anticsapp.com/pt/impostor-online-com-amigos/): the free Imposter room in the browser, explained in Brazilian Portuguese. A room started in a Portuguese browser deals Portuguese words.
@@ -109,6 +110,7 @@ cards from the app's own translations and a generator on each page.
 - [Palavras para mímica: gerador com cronômetro e placar](https://anticsapp.com/pt/palavras-para-mimica/): charades words written for Brazil, by theme, with a turn timer and scores for two teams on one phone. Browser only: charades is not one of the games in the app.
 - [Melhores apps de jogos para festa (2026)](https://anticsapp.com/pt/melhores-apps-de-jogos-para-festa/)
 - [App Verdade ou Desafio em português: qual usar](https://anticsapp.com/pt/app-verdade-ou-desafio/): Antics and four other Truth or Dare apps in Portuguese, from their Brazilian store listings on 28 December 2026. Written by Antics, and says so.
+- [Brincadeiras para Ano Novo](https://anticsapp.com/pt/brincadeiras-para-ano-novo/): New Year's Eve party games in Brazilian Portuguese, from arrival to the countdown.
 
 ## Other languages
 
@@ -131,6 +133,7 @@ question pages, a charades word generator and an app comparison.
 - [Kings Cup Regeln: alle Karten von Ass bis König](https://anticsapp.com/de/kings-cup-regeln/)
 - [Trinkspiele-App: ein Handy, die ganze Runde](https://anticsapp.com/de/trinkspiele-app/): which game suits how many people, and what is free, with four other apps read from their German store listings on 28 December 2026. Written by Antics, and says so.
 - [JGA-Spiele ohne Vorbereitung: ein Handy, die ganze Runde](https://anticsapp.com/de/jga-spiele/)
+- [Silvester-Spiele, von den ersten Gästen bis nach Mitternacht](https://anticsapp.com/de/silvester-spiele/): New Year's Eve party games in German, in the order of the evening, with pen and paper, on one phone or a phone each.
 - [Antics en français : jeux de soirée sur un seul téléphone](https://anticsapp.com/fr/)
 - [Le jeu de l’imposteur en ligne](https://anticsapp.com/fr/jeu-imposteur/)
 - [Mots pour le jeu de l’imposteur](https://anticsapp.com/fr/mots-jeu-imposteur/)
@@ -144,6 +147,7 @@ question pages, a charades word generator and an app comparison.
 - [Idées de gages drôles entre amis](https://anticsapp.com/fr/idees-de-gages/)
 - [Règles du cercle de la mort, carte par carte](https://anticsapp.com/fr/regles-cercle-de-la-mort/)
 - [Générateur de mots à mimer](https://anticsapp.com/fr/mots-a-mimer/): French charades words by theme, with a turn timer and scores for two teams on one phone. Browser only: not one of the games in the app.
+- [Jeux du Nouvel An entre amis](https://anticsapp.com/fr/jeux-nouvel-an/): New Year's Eve party games in French, from the apéro to midnight.
 - [Antics in italiano: giochi di gruppo con un solo telefono](https://anticsapp.com/it/)
 - [Gioco dell'impostore online](https://anticsapp.com/it/gioco-dell-impostore/)
 - [Parole per il gioco dell'impostore](https://anticsapp.com/it/parole-gioco-dell-impostore/)
@@ -156,6 +160,7 @@ question pages, a charades word generator and an app comparison.
 - [Parole da mimare per il gioco dei mimi](https://anticsapp.com/it/parole-da-mimare/): browser only, with a turn timer and scores for two teams.
 - [Le migliori app di giochi di gruppo](https://anticsapp.com/it/migliori-app-giochi-di-gruppo/)
 - [App Obbligo o verità in italiano: quale scegliere](https://anticsapp.com/it/app-obbligo-o-verita/): Antics and three other Truth or Dare apps in Italian, from their Italian store listings on 28 December 2026. Written by Antics, and says so.
+- [Giochi per Capodanno in casa](https://anticsapp.com/it/giochi-capodanno/): New Year's Eve party games in Italian, at the table, before midnight and after the toast.
 - [Antics in het Nederlands: partyspellen op één telefoon](https://anticsapp.com/nl/)
 - [Imposter spel online](https://anticsapp.com/nl/imposter-spel/)
 - [Woorden voor het imposter spel](https://anticsapp.com/nl/imposter-woorden/)
@@ -168,6 +173,7 @@ question pages, a charades word generator and an app comparison.
 - [Spelletjes zonder materiaal: je hebt alleen elkaar nodig](https://anticsapp.com/nl/spelletjes-zonder-materiaal/)
 - [Welke drankspel app past bij jullie avond?](https://anticsapp.com/nl/drankspel-app/)
 - [De beste app met feestspelletjes voor volwassenen](https://anticsapp.com/nl/beste-party-apps/): Antics and seven other party game apps (Guess Up, Half a Minute, PartyPal, Photo Roulette, Social Gamebox, Splash and Undercover), on what each has, how you play, paying and ads, from their Dutch store listings on 28 December 2026. Written by Antics, and says so.
+- [Spelletjes voor oud en nieuw](https://anticsapp.com/nl/spelletjes-oud-en-nieuw/): New Year's Eve party games in Dutch, in the order of the evening.
 - [Antics po polsku: gry imprezowe na jeden telefon](https://anticsapp.com/pl/)
 - [Gra w impostora online](https://anticsapp.com/pl/gra-w-impostora/)
 - [Hasła do gry w impostora](https://anticsapp.com/pl/hasla-do-impostora/)
@@ -180,6 +186,7 @@ question pages, a charades word generator and an app comparison.
 - [Gry na imprezę bez niczego](https://anticsapp.com/pl/gry-na-impreze-bez-niczego/)
 - [Najlepsze gry imprezowe na telefon (2026)](https://anticsapp.com/pl/najlepsze-gry-imprezowe-na-telefon/)
 - [Aplikacja Prawda czy wyzwanie po polsku](https://anticsapp.com/pl/aplikacja-prawda-czy-wyzwanie/): Antics and three other Truth or Dare apps in Polish, from their Polish store listings on 28 December 2026. Written by Antics, and says so.
+- [Gry na sylwestra w domu](https://anticsapp.com/pl/gry-na-sylwestra/): New Year's Eve party games in Polish, for a night at home.
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
 - [Impostor hra online](https://anticsapp.com/cs/impostor-hra/)
 - [Slova do hry Impostor](https://anticsapp.com/cs/impostor-hra-slova/)
@@ -192,12 +199,14 @@ question pages, a charades word generator and an app comparison.
 - [Hry na rozlučku se svobodou](https://anticsapp.com/cs/hry-na-rozlucku-se-svobodou/)
 - [Nejlepší aplikace s hrami na párty (2026)](https://anticsapp.com/cs/nejlepsi-aplikace-na-party/): Antics and six other party game apps (Kdo vlastně jsem?, Najdi Impostera, Nikdy jsem!, PartyPal, Picolo and TOZ), on what each has, how you play, Czech, paying and ads, from their Czech store listings on 28 December 2026. Written by Antics, and says so.
 - [Aplikace Pravda nebo úkol v češtině](https://anticsapp.com/cs/aplikace-pravda-nebo-ukol/): Antics and five other Truth or Dare apps in Czech, from their Czech store listings on 28 December 2026. Written by Antics, and says so.
+- [Hry na Silvestra pro dospělé](https://anticsapp.com/cs/hry-na-silvestra/): New Year's Eve party games in Czech, for before and after midnight.
 - [Partyspel på svenska där mobilen går runt](https://anticsapp.com/sv/)
 - [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
 - [Jag har aldrig: frågor till festen](https://anticsapp.com/sv/jag-har-aldrig-fragor/)
 - [Sanning eller konsekvens: frågor och uppdrag](https://anticsapp.com/sv/sanning-eller-konsekvens-fragor/)
 - [Charader: ord på svenska med slumpgenerator](https://anticsapp.com/sv/charader-ord/): browser only, charades is not one of the games in the app.
 - [De bästa festspelsapparna (2026)](https://anticsapp.com/sv/basta-festspel-appar/)
+- [Nyårslekar för vuxna](https://anticsapp.com/sv/nyarslekar/): New Year's Eve party games in Swedish, from the welcome drink to midnight.
 
 ## Guides for occasions
 
