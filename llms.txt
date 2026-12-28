@@ -84,6 +84,13 @@ cards from the app's own translations and a generator on each page.
 - [Antics en español: juegos de fiesta para pasar el celular](https://anticsapp.com/es/)
 - [Juego del impostor online, en español: el mismo juego en un solo celular](https://anticsapp.com/es/juego-del-impostor/)
 - [Juego del impostor online con amigos, cada quien en su celular](https://anticsapp.com/es/impostor-online-con-amigos/): the free Imposter room in the browser, explained in Spanish. A room started in a Spanish browser deals Spanish words.
+- [Imposter-Spiel online mit Freunden, jeder am eigenen Handy](https://anticsapp.com/de/imposter-online-mit-freunden/): the free Imposter room in the browser, everyone on their own phone, explained in German. A room started in a German browser deals German words.
+- [Jeu de l’imposteur en ligne entre amis, chacun sur son téléphone](https://anticsapp.com/fr/imposteur-en-ligne-entre-amis/): the free Imposter room in the browser, everyone on their own phone, explained in French. A room started in a French browser deals French words.
+- [Gioco dell'impostore online con amici, ognuno sul proprio telefono](https://anticsapp.com/it/impostore-online-con-amici/): the free Imposter room in the browser, everyone on their own phone, explained in Italian. A room started in a Italian browser deals Italian words.
+- [Imposter spel online met vrienden, ieder op de eigen telefoon](https://anticsapp.com/nl/imposter-online-met-vrienden/): the free Imposter room in the browser, everyone on their own phone, explained in Dutch. A room started in a Dutch browser deals Dutch words.
+- [Gra w impostora online ze znajomymi, każdy na swoim telefonie](https://anticsapp.com/pl/impostor-online-ze-znajomymi/): the free Imposter room in the browser, everyone on their own phone, explained in Polish. A room started in a Polish browser deals Polish words.
+- [Impostor online s přáteli, každý na svém mobilu](https://anticsapp.com/cs/impostor-online-s-prateli/): the free Imposter room in the browser, everyone on their own phone, explained in Czech. A room started in a Czech browser deals Czech words.
+- [Spela Imposter online med vänner, på varsin mobil](https://anticsapp.com/sv/imposter-online-med-vanner/): the free Imposter room in the browser, everyone on their own phone, explained in Swedish. A room started in a Swedish browser deals Swedish words.
 - [Palabras para el juego del impostor: lista para imprimir](https://anticsapp.com/es/palabras-juego-del-impostor/)
 - [Yo nunca nunca: preguntas y cómo se juega](https://anticsapp.com/es/preguntas-yo-nunca-nunca/)
 - [Verdad o reto: preguntas y retos](https://anticsapp.com/es/preguntas-verdad-o-reto/)

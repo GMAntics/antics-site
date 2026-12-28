@@ -173,6 +173,27 @@ left on a content page.
 | `site-imposter-rooms-pt` | `/pt/impostor-online-com-amigos/` | the closing box's one button, "Baixe o Antics grátis" (added 7 Nov 2026, SEO batch 4; the pt footer carries no Get link, so there is no `-footer` tag) |
 | `site-imposter-rooms-pt-laptop` | `/pt/impostor-online-com-amigos/` | the "Está no computador?" line |
 | `site-imposter-rooms-pt-bar` | `/pt/impostor-online-com-amigos/` | the phone install bar |
+| `site-de-imposter-online` | `/de/imposter-online-mit-freunden/` | the closing box button (28 Dec 2026) |
+| `site-de-imposter-online-bar` | `/de/imposter-online-mit-freunden/` | the phone install bar (28 Dec 2026) |
+| `site-de-imposter-online-laptop` | `/de/imposter-online-mit-freunden/` | the laptop line (28 Dec 2026) |
+| `site-fr-imposter-online` | `/fr/imposteur-en-ligne-entre-amis/` | the closing box button (28 Dec 2026) |
+| `site-fr-imposter-online-bar` | `/fr/imposteur-en-ligne-entre-amis/` | the phone install bar (28 Dec 2026) |
+| `site-fr-imposter-online-laptop` | `/fr/imposteur-en-ligne-entre-amis/` | the laptop line (28 Dec 2026) |
+| `site-it-impostore-online` | `/it/impostore-online-con-amici/` | the closing box button (28 Dec 2026) |
+| `site-it-impostore-online-bar` | `/it/impostore-online-con-amici/` | the phone install bar (28 Dec 2026) |
+| `site-it-impostore-online-laptop` | `/it/impostore-online-con-amici/` | the laptop line (28 Dec 2026) |
+| `site-nl-imposter-online` | `/nl/imposter-online-met-vrienden/` | the closing box button (28 Dec 2026) |
+| `site-nl-imposter-online-bar` | `/nl/imposter-online-met-vrienden/` | the phone install bar (28 Dec 2026) |
+| `site-nl-imposter-online-laptop` | `/nl/imposter-online-met-vrienden/` | the laptop line (28 Dec 2026) |
+| `site-pl-impostor-online` | `/pl/impostor-online-ze-znajomymi/` | the closing box button (28 Dec 2026) |
+| `site-pl-impostor-online-bar` | `/pl/impostor-online-ze-znajomymi/` | the phone install bar (28 Dec 2026) |
+| `site-pl-impostor-online-laptop` | `/pl/impostor-online-ze-znajomymi/` | the laptop line (28 Dec 2026) |
+| `site-cs-impostor-online` | `/cs/impostor-online-s-prateli/` | the closing box button (28 Dec 2026) |
+| `site-cs-impostor-online-bar` | `/cs/impostor-online-s-prateli/` | the phone install bar (28 Dec 2026) |
+| `site-cs-impostor-online-laptop` | `/cs/impostor-online-s-prateli/` | the laptop line (28 Dec 2026) |
+| `site-sv-imposter-online` | `/sv/imposter-online-med-vanner/` | the closing box button (28 Dec 2026) |
+| `site-sv-imposter-online-bar` | `/sv/imposter-online-med-vanner/` | the phone install bar (28 Dec 2026) |
+| `site-sv-imposter-online-laptop` | `/sv/imposter-online-med-vanner/` | the laptop line (28 Dec 2026) |
 | `site-fourkings` | `/four-kings-online/` | the two store buttons in the closing box |
 | `site-fourkings-qr` | `/four-kings-online/` | the closing box QR, laptops and tablets only (`/four-kings-online/qr.png`) |
 | `site-fourkings-bar` | `/four-kings-online/` | the phone install bar |
