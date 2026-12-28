@@ -3368,7 +3368,9 @@
       clearTimeout(trailing); trailing = null;
       inflight = true;
       pullStartedAt = Date.now();
-      var ask = TV ? api('screen', { code: tv.code, screenToken: tv.token }) : api('state', mine(), 10000);
+      // 10 s, then 20, then 30: a dead request is dropped, a slow line still gets through.
+      var wait = Math.min(pullFailures + 1, 3) * 10000;
+      var ask = TV ? api('screen', { code: tv.code, screenToken: tv.token }, wait) : api('state', mine(), wait);
       ask.then(function (r) {
         inflight = false;
         pullFailures = r.ok || r.stale || r.status === 404 ? 0 : pullFailures + 1;
