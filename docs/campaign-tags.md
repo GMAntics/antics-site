@@ -170,6 +170,7 @@ left on a content page.
 | `site-imposter-rooms-es-laptop` | `/es/impostor-online-con-amigos/` | the "¿Estás en la computadora?" line |
 | `site-imposter-rooms-es-footer` | `/es/impostor-online-con-amigos/` | footer "Descarga la app" |
 | `site-imposter-rooms-es-bar` | `/es/impostor-online-con-amigos/` | the phone install bar |
+| `site-impostor-online-es-host` | `/es/impostor-online-con-amigos/` | the line under "Crea una sala" about hosting the room from the app (28 Dec 2026) |
 | `site-imposter-rooms-pt` | `/pt/impostor-online-com-amigos/` | the closing box's one button, "Baixe o Antics grátis" (added 7 Nov 2026, SEO batch 4; the pt footer carries no Get link, so there is no `-footer` tag) |
 | `site-imposter-rooms-pt-laptop` | `/pt/impostor-online-com-amigos/` | the "Está no computador?" line |
 | `site-imposter-rooms-pt-bar` | `/pt/impostor-online-com-amigos/` | the phone install bar |
@@ -233,6 +234,9 @@ left on a content page.
 | `seo-dinner-party` | `/dinner-party-games/` | every install link on the page: the card player (its "Play a free round" carries `seo-dinner-party-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
 | `seo-bridal-shower` | `/bridal-shower-games/` | every install link on the page: the card player (its "Play a free round" carries `seo-bridal-shower-play`), the mid-page line, the closing box and the install bar (11 Dec 2026) |
 | `site-forfeits` | `/forfeit-ideas/` | end CTA |
+| `site-forfeits-gen` | `/forfeit-ideas/` | the forfeit picker's "Get Antics free" button (28 Dec 2026) |
+| `site-forfeits-laptop` | `/forfeit-ideas/` | the "On a laptop?" line in the closing box (28 Dec 2026) |
+| `site-forfeits-bar` | `/forfeit-ideas/` | the phone install bar (live before 28 Dec 2026, registered then) |
 | `site-nhie-questions` | `/never-have-i-ever-questions/` | end CTA |
 | `site-mlt-questions` | `/most-likely-to-questions/` | end CTA |
 | `site-tod-questions` | `/truth-or-dare-questions/` | end CTA |

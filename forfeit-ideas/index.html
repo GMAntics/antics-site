@@ -84,6 +84,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/js/deal.js" defer></script>
@@ -100,6 +101,20 @@
       <h1>127 forfeit ideas that are actually funny</h1>
       <p class="standfirst">Every party game needs a stake, and a forfeit is the one everybody can pay: the designated drivers, the "I'm pacing myself" crowd, and anyone who'd rather perform than sit out. These are doable in a living room, need zero props, and don't humiliate anyone who didn't sign up for it.</p>
     </header>
+    <div class="tool">
+      <!-- The card player's markup (js/generator.js), dealt by the script at the end of this page from the lists below
+           (28 Dec 2026, as on /it/penitenze-divertenti/).
+           wl-draw carries no style: it is the hook /js/deal.js uses to tuck the install bar. -->
+      <div id="antics-gen" class="agen wl-draw" data-lang="en">
+        <div class="agen-card" role="status" aria-live="polite"><p class="agen-k">Forfeit</p><p class="agen-q">Do your best evil laugh.</p></div>
+        <div class="agen-controls"><button class="agen-next" type="button" hidden>Draw a forfeit</button></div>
+        <div class="agen-cta">
+          <p class="agen-cta-h">In the app, most games put the forfeit under the card.</p>
+          <a class="agen-btn agen-btn-get" href="/get/?c=site-forfeits-gen" rel="nofollow">Get Antics free</a>
+        </div>
+      </div>
+      <p class="tool-note">On New Year's Eve? Here are <a href="/new-years-eve-party-games/">New Year's Eve party games</a> to get you to midnight.</p>
+    </div>
   </div>
 
   <div class="guide-body">
@@ -392,6 +407,7 @@
         <h2>Forfeits like these, dealt automatically</h2>
         <p>Every forfeit on this page is in the Antics app, where six of the ten games put a forfeit under every card. Thousands of cards, no drinking instructions, no ads and no sign-up.</p>
         <a class="cta" href="/get/?c=site-forfeits">Get Antics free</a>
+        <p class="note" style="margin-top:var(--space-s)">On a laptop? <a href="/get/?c=site-forfeits-laptop">anticsapp.com/get</a> shows a QR code to scan with your phone.</p>
       </div>
 
       <nav class="guides tone-cyan" aria-label="More party game guides">
@@ -462,6 +478,38 @@
       "acceptedAnswer": { "@type": "Answer", "text": "Yes: wherever the traditional rules say drink, do a forfeit, and games like Ring of Fire, Never Have I Ever and Truth or Dare run completely sober. The Antics app for iPhone and Android is a party-only edition: ten games, thousands of cards, and no drinking instructions." } }
   ]
 }
+</script>
+<script>
+(function () {
+  var box = document.getElementById('antics-gen');
+  var items = document.querySelectorAll('.tier-card .stack li');
+  if (!box || !items.length) return;
+  var card = box.querySelector('.agen-card');
+  var q = box.querySelector('.agen-q');
+  var btn = box.querySelector('.agen-next');
+  var order = [], shown = q.textContent;
+  // Every forfeit on the page comes up once before any repeats.
+  function shuffle() {
+    order = [];
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].textContent !== shown) order.push(items[i].textContent);
+    }
+    for (var j = order.length - 1; j > 0; j--) {
+      var k = Math.floor(Math.random() * (j + 1));
+      var t = order[j]; order[j] = order[k]; order[k] = t;
+    }
+  }
+  function draw() {
+    if (!order.length) shuffle();
+    shown = order.pop();
+    q.textContent = shown;
+    card.classList.remove('is-new');
+    void card.offsetWidth;
+    card.classList.add('is-new');
+  }
+  btn.addEventListener('click', draw);
+  btn.hidden = false;
+})();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
