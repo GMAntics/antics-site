@@ -550,6 +550,29 @@ The pages, and `<w>` for each word page:
 | `site-pl-tod-app-gen-imp` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
 | `site-pl-tod-app-bar` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the phone install bar |
 | `site-pl-tod-app-qr` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-cs-best-apps` | `/cs/nejlepsi-aplikace-na-party/` | the closing box download button (28 Dec 2026) |
+| `site-cs-best-apps-pick` | `/cs/nejlepsi-aplikace-na-party/` | the download button under our pick |
+| `site-cs-best-apps-bar` | `/cs/nejlepsi-aplikace-na-party/` | the phone install bar |
+| `site-cs-tod-app` | `/cs/aplikace-pravda-nebo-ukol/` | the closing box download button (28 Dec 2026) |
+| `site-cs-tod-app-gen` | `/cs/aplikace-pravda-nebo-ukol/` | the card player's download button |
+| `site-cs-tod-app-gen-imp` | `/cs/aplikace-pravda-nebo-ukol/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-cs-tod-app-bar` | `/cs/aplikace-pravda-nebo-ukol/` | the phone install bar |
+| `site-cs-tod-app-qr` | `/cs/aplikace-pravda-nebo-ukol/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-nl-best-apps` | `/nl/beste-party-apps/` | the closing box download button (28 Dec 2026) |
+| `site-nl-best-apps-pick` | `/nl/beste-party-apps/` | the download button under our pick |
+| `site-nl-best-apps-gen` | `/nl/beste-party-apps/` | the card player's download button |
+| `site-nl-best-apps-gen-imp` | `/nl/beste-party-apps/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-nl-best-apps-bar` | `/nl/beste-party-apps/` | the phone install bar |
+| `site-it-tod-app` | `/it/app-obbligo-o-verita/` | the closing box download button (28 Dec 2026) |
+| `site-it-tod-app-gen` | `/it/app-obbligo-o-verita/` | the card player's download button |
+| `site-it-tod-app-gen-imp` | `/it/app-obbligo-o-verita/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-it-tod-app-bar` | `/it/app-obbligo-o-verita/` | the phone install bar |
+| `site-it-tod-app-qr` | `/it/app-obbligo-o-verita/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pt-tod-app` | `/pt/app-verdade-ou-desafio/` | the closing box download button (28 Dec 2026) |
+| `site-pt-tod-app-gen` | `/pt/app-verdade-ou-desafio/` | the card player's download button |
+| `site-pt-tod-app-gen-imp` | `/pt/app-verdade-ou-desafio/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-pt-tod-app-bar` | `/pt/app-verdade-ou-desafio/` | the phone install bar |
+| `site-pt-tod-app-qr` | `/pt/app-verdade-ou-desafio/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
 
 ## Deliberately left alone
 

@@ -69,6 +69,7 @@ export default {
           <li><a href="/pl/pytania-prawda-czy-wyzwanie/">Prawda czy wyzwanie: pytania i wyzwania</a></li>
           <li><a href="/pl/pytania-co-wolisz/">Co wolisz? Pytania, które podzielą grupę</a></li>
           <li><a href="/pl/pytania-kto-z-nas/">Kto z nas najprawdopodobniej…? Pytania do gry</a></li>
+          <li><a href="/pl/najlepsze-gry-imprezowe-na-telefon/">Najlepsze gry imprezowe na telefon (2026)</a></li>
           <li><a href="/pl/">Antics po polsku: wszystkie gry</a></li>
         </ul>
       </nav>`,
