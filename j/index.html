@@ -277,7 +277,6 @@
       <p class="lead" style="margin-bottom:0" data-t="roomCode">Room code</p>
       <div class="code" id="lobby-code"></div>
       <p class="small" style="margin-top:0" id="lobby-link"></p>
-      <div class="tv-qr" id="lobby-qr" style="width:150px;margin:8px auto 12px" hidden><div class="qrbox" id="lobby-qr-box"></div></div>
       <div class="tvslot" id="tvslot-lobby"></div>
       <button id="btn-share" class="ghost" data-t="share">Share the join link</button>
       <div class="panel">
@@ -287,6 +286,11 @@
       <button id="btn-start" class="primary" hidden data-t="deal">Deal the round</button>
       <p id="lobby-wait" class="small"></p>
       <p id="lobby-error" class="error" role="alert"></p>
+      <!-- Below Deal, so it never pushes Deal off the screen or moves it. -->
+      <div id="lobby-qr" hidden>
+        <div class="tv-qr" style="width:150px;margin:8px auto 0"><div class="qrbox" id="lobby-qr-box"></div></div>
+        <p class="small" id="lobby-qr-caption" style="margin-top:8px"></p>
+      </div>
       <button id="btn-leave" class="link" data-t="leave">Leave the room</button>
     </section>
 
@@ -322,7 +326,7 @@
 
     <section id="screen-reveal" hidden>
       <p class="lead" id="reveal-kicker" style="margin-bottom:0"></p>
-      <h1 id="reveal-names"></h1>
+      <h1 id="reveal-names" style="overflow-wrap:anywhere"></h1>
       <div class="secret" style="min-height:0">
         <div class="kicker" id="reveal-word-kicker"></div>
         <div class="big" id="reveal-word"></div>
@@ -342,13 +346,13 @@
       </div>
       <button id="btn-again" class="primary" hidden data-t="nextRound">Deal the next round</button>
       <p id="reveal-wait" class="small"></p>
+      <p id="reveal-error" class="error" role="alert"></p>
       <!-- Host only: take out someone who has gone before the next deal. Below
            Deal, so removing a row never moves Deal under a finger. -->
       <div class="panel" id="reveal-room" hidden>
         <h2 id="reveal-count"></h2>
         <ul class="players" id="reveal-players"></ul>
       </div>
-      <p id="reveal-error" class="error" role="alert"></p>
       <p class="roomline" id="reveal-code"></p>
       <button id="btn-share-reveal" class="ghost" data-t="share">Share the join link</button>
       <div class="tvslot" id="tvslot-reveal"></div>
@@ -2826,7 +2830,9 @@
       // Set before the call: api() drops an answer for a seat this tab does not hold.
       session = { code: k.code, token: k.token };
       return api('state', mine(), 10000).then(function (r) {
-        if (r.stale) return r;
+        // The timeout answer carries no stale mark, so the seat is checked here
+        // too: a room made or joined meanwhile must never be cleared.
+        if (r.stale || session.token !== k.token) return { ok: false, status: 0, data: {}, stale: true };
         if (r.ok && r.data.room) { r.data.token = k.token; return r; }
         if (r.status === 404 && (r.data.error === 'room_not_found' || r.data.error === 'removed')) forgetHostSeat(k.token);
         clearSession();
@@ -3929,15 +3935,13 @@
       });
     }
 
-    /** The host's lobby: the join QR, for people in the same room. The line
-     *  under the code says "scan" only once there is something to scan. */
+    /** The host's lobby: the join QR, for people in the same room. Its
+     *  caption sits inside the same wrap, so it shows only with a code to scan. */
     function drawLobbyQr() {
       var box = $('lobby-qr-box'), wrap = $('lobby-qr');
       if (!view.you.isHost) { wrap.hidden = true; box.removeAttribute('data-for'); return; }
+      $('lobby-qr-caption').textContent = fmt('scanToJoin', 'anticsapp.com/j/' + view.code);
       drawQr(box, wrap, view.code);
-      loadQr(function () {
-        if (view && view.you.isHost && !wrap.hidden) $('lobby-link').textContent = fmt('scanToJoin', 'anticsapp.com/j/' + view.code);
-      });
     }
 
     // Keep a laptop on the telly awake. Feature-detected; browsers drop the
@@ -4083,8 +4087,10 @@
       start();
       // The host page reopened: back into the room hosted from this browser, if
       // it is still open. The form is already up, and stays up if it is not.
+      // Create is held meanwhile (ten seconds at most), so no second room
+      // starts while the first one is on its way back.
       var hosted = wantsHost && !prefilled ? keptHostSeat() : null;
-      if (hosted) askHostSeat(hosted).then(function (r) { if (r.ok && r.data.room) take(r); });
+      if (hosted) busy($('btn-create'), askHostSeat(hosted)).then(function (r) { if (r.ok && r.data.room) take(r); });
     }
   })();
   </script>
