@@ -2833,8 +2833,8 @@
         // The timeout answer carries no stale mark, so the seat is checked here
         // too: a room made or joined meanwhile must never be cleared.
         if (r.stale || session.token !== k.token) return { ok: false, status: 0, data: {}, stale: true };
-        if (r.ok && r.data.room) { r.data.token = k.token; return r; }
-        if (r.status !== 404 && view && view.code === k.code) return { ok: true, status: 200, data: { room: view, token: k.token } };
+        if (r.ok && r.data.room) { if (staleRoom(view, r.data.room)) r.data.room = view; r.data.token = k.token; return r; }
+        if (view && view.code === k.code) return { ok: true, status: 200, data: { room: view, token: k.token } };
         if (r.status === 404 && (r.data.error === 'room_not_found' || r.data.error === 'removed')) forgetHostSeat(k.token);
         clearSession();
         return r;
@@ -3368,7 +3368,7 @@
       clearTimeout(trailing); trailing = null;
       inflight = true;
       pullStartedAt = Date.now();
-      var ask = TV ? api('screen', { code: tv.code, screenToken: tv.token }) : api('state', mine());
+      var ask = TV ? api('screen', { code: tv.code, screenToken: tv.token }) : api('state', mine(), 10000);
       ask.then(function (r) {
         inflight = false;
         pullFailures = r.ok || r.stale || r.status === 404 ? 0 : pullFailures + 1;
@@ -3559,7 +3559,7 @@
         if (!k || k.code !== asked.code.toUpperCase() || k.name.toLowerCase() !== asked.name.trim().replace(/\s+/g, ' ').toLowerCase()) return r;
         return askHostSeat(k).then(function (back) {
           if (back.ok && back.data.room) { hostBack = true; return back; }
-          return r;
+          return back.stale ? back : r;
         });
       })).then(function (r) {
         // The host's own seat again: not a new player, so nothing is filed.
