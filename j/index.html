@@ -2834,6 +2834,7 @@
         // too: a room made or joined meanwhile must never be cleared.
         if (r.stale || session.token !== k.token) return { ok: false, status: 0, data: {}, stale: true };
         if (r.ok && r.data.room) { r.data.token = k.token; return r; }
+        if (r.status !== 404 && view && view.code === k.code) return { ok: true, status: 200, data: { room: view, token: k.token } };
         if (r.status === 404 && (r.data.error === 'room_not_found' || r.data.error === 'removed')) forgetHostSeat(k.token);
         clearSession();
         return r;
