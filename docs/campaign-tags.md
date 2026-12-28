@@ -514,6 +514,42 @@ The pages, and `<w>` for each word page:
 | `site-generator-charades-sv-bar` | `/sv/charader-ord/` | the phone install bar |
 | `embed-generator-charades-sv` | `/sv/charader-ord/` | the download button when embedded on another site |
 | `embed-generator-charades-sv-imp` | `/sv/charader-ord/` | the Imposter button when embedded |
+| `site-sv-nhie` | `/sv/jag-har-aldrig-fragor/` | the closing box download button (28 Dec 2026) |
+| `site-sv-nhie-gen` | `/sv/jag-har-aldrig-fragor/` | the card player's download button |
+| `site-sv-nhie-gen-imp` | `/sv/jag-har-aldrig-fragor/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-sv-nhie-bar` | `/sv/jag-har-aldrig-fragor/` | the phone install bar |
+| `site-sv-nhie-qr` | `/sv/jag-har-aldrig-fragor/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-sv-tod` | `/sv/sanning-eller-konsekvens-fragor/` | the closing box download button (28 Dec 2026) |
+| `site-sv-tod-gen` | `/sv/sanning-eller-konsekvens-fragor/` | the card player's download button |
+| `site-sv-tod-gen-imp` | `/sv/sanning-eller-konsekvens-fragor/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-sv-tod-bar` | `/sv/sanning-eller-konsekvens-fragor/` | the phone install bar |
+| `site-sv-tod-qr` | `/sv/sanning-eller-konsekvens-fragor/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-de-trinkspiel` | `/de/trinkspiele-app/` | the closing box download button (28 Dec 2026) |
+| `site-de-trinkspiel-pick` | `/de/trinkspiele-app/` | the download button after what is free |
+| `site-de-trinkspiel-gen` | `/de/trinkspiele-app/` | the card player's download button |
+| `site-de-trinkspiel-gen-imp` | `/de/trinkspiele-app/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-de-trinkspiel-bar` | `/de/trinkspiele-app/` | the phone install bar |
+| `site-de-trinkspiel-qr` | `/de/trinkspiele-app/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-fr-tod-app` | `/fr/application-action-ou-verite/` | the closing box download button (28 Dec 2026) |
+| `site-fr-tod-app-gen` | `/fr/application-action-ou-verite/` | the card player's download button |
+| `site-fr-tod-app-gen-imp` | `/fr/application-action-ou-verite/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-fr-tod-app-bar` | `/fr/application-action-ou-verite/` | the phone install bar |
+| `site-fr-tod-app-qr` | `/fr/application-action-ou-verite/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-es-tomar` | `/es/juegos-para-tomar-con-amigos/` | the closing box download button (28 Dec 2026) |
+| `site-es-tomar-gen` | `/es/juegos-para-tomar-con-amigos/` | the card player's download button |
+| `site-es-tomar-gen-imp` | `/es/juegos-para-tomar-con-amigos/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-es-tomar-bar` | `/es/juegos-para-tomar-con-amigos/` | the phone install bar |
+| `site-es-tomar-qr` | `/es/juegos-para-tomar-con-amigos/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pt-beber` | `/pt/jogos-para-beber-com-os-amigos/` | the closing box download button (28 Dec 2026) |
+| `site-pt-beber-gen` | `/pt/jogos-para-beber-com-os-amigos/` | the card player's download button |
+| `site-pt-beber-gen-imp` | `/pt/jogos-para-beber-com-os-amigos/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-pt-beber-bar` | `/pt/jogos-para-beber-com-os-amigos/` | the phone install bar |
+| `site-pt-beber-qr` | `/pt/jogos-para-beber-com-os-amigos/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pl-tod-app` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the closing box download button (28 Dec 2026) |
+| `site-pl-tod-app-gen` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the card player's download button |
+| `site-pl-tod-app-gen-imp` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
+| `site-pl-tod-app-bar` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the phone install bar |
+| `site-pl-tod-app-qr` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
 
 ## Deliberately left alone
 
