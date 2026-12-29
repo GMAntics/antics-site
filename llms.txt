@@ -43,6 +43,8 @@
 - [Ring of Fire rules (the card game)](https://anticsapp.com/ring-of-fire-rules/)
 - [Kings Cup card meanings](https://anticsapp.com/kings-cup-rules/)
 - [Forfeit ideas](https://anticsapp.com/forfeit-ideas/)
+- [Fantasy football forfeits for whoever finishes last](https://anticsapp.com/fantasy-football-forfeits/): written for the page, not cards from the app
+- [Funny forfeits for losing a bet](https://anticsapp.com/forfeits-for-losing-a-bet/): written for the page, not cards from the app
 
 ## Christmas, New Year and January
 
@@ -138,6 +140,7 @@ question pages, a charades word generator and an app comparison.
 - [Nenne 3: das 5-Sekunden-Spiel mit Kategorien](https://anticsapp.com/de/nenne-3-spiel/)
 - [Pantomime-Begriffe: Generator mit Uhr und Punkten](https://anticsapp.com/de/pantomime-begriffe/): browser only, charades is not one of the games in the app
 - [Kings Cup Regeln: alle Karten von Ass bis König](https://anticsapp.com/de/kings-cup-regeln/)
+- [50 lustige Strafen für Verlierer](https://anticsapp.com/de/strafen-fuer-verlierer/): written for the page, not cards from the app
 - [Trinkspiele-App: ein Handy, die ganze Runde](https://anticsapp.com/de/trinkspiele-app/): which game suits how many people, and what is free, with four other apps read from their German store listings on 28 December 2026. Written by Antics, and says so.
 - [JGA-Spiele ohne Vorbereitung: ein Handy, die ganze Runde](https://anticsapp.com/de/jga-spiele/)
 - [Silvester-Spiele, von den ersten Gästen bis nach Mitternacht](https://anticsapp.com/de/silvester-spiele/): New Year's Eve party games in German, in the order of the evening, with pen and paper, on one phone or a phone each.

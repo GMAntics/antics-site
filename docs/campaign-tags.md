@@ -670,6 +670,25 @@ The pages, and `<w>` for each word page:
 | `site-cs-silvestr-bar` | `/cs/hry-na-silvestra/` | the phone install bar |
 | `site-cs-silvestr-qr` | `/cs/hry-na-silvestra/` | the closing box QR (`qr.png` in the page folder) |
 
+### Forfeits for a season or a bet (29 Dec 2026)
+
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code.
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-fantasy-forfeits` | `/fantasy-football-forfeits/` | the closing box download button |
+| `site-fantasy-forfeits-gen` | `/fantasy-football-forfeits/` | the forfeit picker's download button |
+| `site-fantasy-forfeits-laptop` | `/fantasy-football-forfeits/` | the laptop line in the closing box |
+| `site-fantasy-forfeits-bar` | `/fantasy-football-forfeits/` | the phone install bar |
+| `site-losing-a-bet` | `/forfeits-for-losing-a-bet/` | the closing box download button |
+| `site-losing-a-bet-gen` | `/forfeits-for-losing-a-bet/` | the forfeit picker's download button |
+| `site-losing-a-bet-laptop` | `/forfeits-for-losing-a-bet/` | the laptop line in the closing box |
+| `site-losing-a-bet-bar` | `/forfeits-for-losing-a-bet/` | the phone install bar |
+| `site-de-strafen` | `/de/strafen-fuer-verlierer/` | the closing box download button |
+| `site-de-strafen-gen` | `/de/strafen-fuer-verlierer/` | the forfeit picker's download button |
+| `site-de-strafen-laptop` | `/de/strafen-fuer-verlierer/` | the laptop line in the closing box |
+| `site-de-strafen-bar` | `/de/strafen-fuer-verlierer/` | the phone install bar |
+
 ### Pub quiz answer slips (23 Dec 2026)
 
 `/quiz/?h=<host>` files one `get_visit` row with code `quiz-<host>` (offer `none`), then opens `/imposter-game/?c=quiz-<host>`. Host slugs: lowercase letters, digits and hyphens, 27 characters at most.
