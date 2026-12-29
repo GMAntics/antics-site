@@ -707,6 +707,17 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-videocall-pt-laptop` | `/pt/jogos-para-videochamada/` | the "Está no computador?" line |
 | `site-videocall-pt-bar` | `/pt/jogos-para-videochamada/` | the phone install bar |
 
+### Games for a sober night in (29 Dec 2026)
+
+The page has no `qr.png`: the laptop line opens `/get/`, which shows the QR code.
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-dryjan` | `/dry-january-games/` | the closing box button, "Get Antics free" |
+| `site-dryjan-laptop` | `/dry-january-games/` | the "On a laptop?" line |
+| `site-dryjan-footer` | `/dry-january-games/` | footer "Get the app" |
+| `site-dryjan-bar` | `/dry-january-games/` | the phone install bar, "Get Antics free" |
+
 ### Pub quiz answer slips (23 Dec 2026)
 
 `/quiz/?h=<host>` files one `get_visit` row with code `quiz-<host>` (offer `none`), then opens `/imposter-game/?c=quiz-<host>`. Host slugs: lowercase letters, digits and hyphens, 27 characters at most.
