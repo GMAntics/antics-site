@@ -689,6 +689,24 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-de-strafen-laptop` | `/de/strafen-fuer-verlierer/` | the laptop line in the closing box |
 | `site-de-strafen-bar` | `/de/strafen-fuer-verlierer/` | the phone install bar |
 
+### Games to play on a video call (29 Dec 2026)
+
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code.
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-videocall` | `/games-to-play-on-video-call/` | the two store buttons in the closing box |
+| `site-videocall-laptop` | `/games-to-play-on-video-call/` | the "On a laptop?" line |
+| `site-videocall-footer` | `/games-to-play-on-video-call/` | footer "Get the app" |
+| `site-videocall-bar` | `/games-to-play-on-video-call/` | the phone install bar |
+| `site-videocall-es` | `/es/juegos-por-videollamada/` | the closing box button, "Descarga Antics gratis" |
+| `site-videocall-es-laptop` | `/es/juegos-por-videollamada/` | the "¿Estás en la computadora?" line |
+| `site-videocall-es-footer` | `/es/juegos-por-videollamada/` | footer "Descarga la app" |
+| `site-videocall-es-bar` | `/es/juegos-por-videollamada/` | the phone install bar |
+| `site-videocall-pt` | `/pt/jogos-para-videochamada/` | the closing box button, "Baixe o Antics grátis" (no footer Get link, so no `-footer` tag) |
+| `site-videocall-pt-laptop` | `/pt/jogos-para-videochamada/` | the "Está no computador?" line |
+| `site-videocall-pt-bar` | `/pt/jogos-para-videochamada/` | the phone install bar |
+
 ### Pub quiz answer slips (23 Dec 2026)
 
 `/quiz/?h=<host>` files one `get_visit` row with code `quiz-<host>` (offer `none`), then opens `/imposter-game/?c=quiz-<host>`. Host slugs: lowercase letters, digits and hyphens, 27 characters at most.
