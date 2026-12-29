@@ -718,6 +718,25 @@ The page has no `qr.png`: the laptop line opens `/get/`, which shows the QR code
 | `site-dryjan-footer` | `/dry-january-games/` | footer "Get the app" |
 | `site-dryjan-bar` | `/dry-january-games/` | the phone install bar, "Get Antics free" |
 
+### Valentine's and Galentine's games (29 Dec 2026)
+
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are three separate pages, not translations of each other (different games, and the English one is about Galentine's Day), so they carry no hreflang.
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-galentines` | `/galentines-day-games/` | the closing box button, "Get Antics free" |
+| `site-galentines-laptop` | `/galentines-day-games/` | the "On a laptop?" line |
+| `site-galentines-footer` | `/galentines-day-games/` | footer "Get the app" |
+| `site-galentines-bar` | `/galentines-day-games/` | the phone install bar, "Get Antics free" |
+| `site-sanvalentin-es` | `/es/juegos-para-san-valentin/` | the closing box button, "Descarga Antics gratis" |
+| `site-sanvalentin-es-laptop` | `/es/juegos-para-san-valentin/` | the "¿Estás en la computadora?" line |
+| `site-sanvalentin-es-footer` | `/es/juegos-para-san-valentin/` | footer "Descarga la app" |
+| `site-sanvalentin-es-bar` | `/es/juegos-para-san-valentin/` | the phone install bar |
+| `site-saintvalentin-fr` | `/fr/jeux-saint-valentin/` | the closing box button, "Télécharge Antics gratuitement" |
+| `site-saintvalentin-fr-laptop` | `/fr/jeux-saint-valentin/` | the "Sur ordinateur ?" line |
+| `site-saintvalentin-fr-footer` | `/fr/jeux-saint-valentin/` | footer "Télécharger l’appli" |
+| `site-saintvalentin-fr-bar` | `/fr/jeux-saint-valentin/` | the phone install bar |
+
 ### Pub quiz answer slips (23 Dec 2026)
 
 `/quiz/?h=<host>` files one `get_visit` row with code `quiz-<host>` (offer `none`), then opens `/imposter-game/?c=quiz-<host>`. Host slugs: lowercase letters, digits and hyphens, 27 characters at most.

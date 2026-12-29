@@ -47,7 +47,7 @@
 - [Fantasy football forfeits for whoever finishes last](https://anticsapp.com/fantasy-football-forfeits/): written for the page, not cards from the app
 - [Funny forfeits for losing a bet](https://anticsapp.com/forfeits-for-losing-a-bet/): written for the page, not cards from the app
 
-## Christmas, New Year and January
+## Christmas, New Year, January and February
 
 - [Christmas games for the whole family, everyone on their own phone](https://anticsapp.com/family-christmas-games/): start a free Imposter room in the browser, read out the code, and everyone joins on their own phone in the browser. No download for guests, no TV needed. Blag, started from the 18+ Antics app, is flagged for the adults only.
 - [New Year's Eve party games](https://anticsapp.com/new-years-eve-party-games/): what to play from the first arrivals to the countdown, for groups of 3 to 12, with no drinking needed.
@@ -56,6 +56,7 @@
 - [Christmas Eve games for adults](https://anticsapp.com/christmas-eve-games/): what to play once the kids are in bed: Imposter with Christmas words, Blag (in the Antics app, rated 18+), Christmas Most Likely To, film bingo and a one-line ghost story. The Antics app's Christmas cards are free for everyone from 1 December to 1 January.
 - [Game night in: games for a January night at home](https://anticsapp.com/game-night-in/): a running order for a cheap night in, free in the browser, and it works for Dry January because nothing in Antics depends on drinking.
 - [14 games for a sober night in with friends](https://anticsapp.com/dry-january-games/): a list for Dry January or any night without alcohol. Twelve are classic games played with paper, a pack of cards or things around the house, with no app; the other two, Imposter (free browser room, 3 to 12 players) and The Four Kings, are in Antics. Players, what you need, how to play, and a running order for one evening. Antics is not connected with Alcohol Change UK or its Dry January campaign.
+- [13 Galentine's games for a night in with friends](https://anticsapp.com/galentines-day-games/): for 13 or 14 February. Eleven are played with paper, a box of chocolates or a phone you already have; the other two, Imposter (free browser room, 3 to 12 players, no download) and Name 3, are in Antics. Players, what you need, prompts to use, how to mix couples and single friends, and a running order for one evening.
 
 ## Original data
 
@@ -108,6 +109,7 @@ cards from the app's own translations and a generator on each page.
 - [Juegos para tomar con amigos, con y sin cartas](https://anticsapp.com/es/juegos-para-tomar-con-amigos/)
 - [Palabras para mímica: generador con reloj y equipos](https://anticsapp.com/es/palabras-para-mimica/): the charades generator in Spanish, with its own Spanish word lists. Browser only: charades is not one of the games in the app.
 - [Juegos para Nochevieja y fin de año](https://anticsapp.com/es/juegos-para-nochevieja/): New Year's Eve party games in Spanish, from the first arrivals to after midnight.
+- [14 juegos para San Valentín, con amigos o en pareja](https://anticsapp.com/es/juegos-para-san-valentin/): Valentine's games in Spanish, eleven for a group of friends and three to play in pairs, with prompts and a running order. Two of them, Impostor (free browser room, no download) and ¿Quién es más probable?, are also in Antics.
 - [Antics em português: jogos de festa para passar o celular](https://anticsapp.com/pt/)
 - [Jogo do impostor online, em português: o mesmo jogo em um celular só](https://anticsapp.com/pt/jogo-do-impostor/)
 - [Jogo do impostor online com amigos, cada um no seu celular](https://anticsapp.com/pt/impostor-online-com-amigos/): the free Imposter room in the browser, explained in Brazilian Portuguese. A room started in a Portuguese browser deals Portuguese words.
@@ -162,6 +164,7 @@ question pages, a charades word generator and an app comparison.
 - [Règles du cercle de la mort, carte par carte](https://anticsapp.com/fr/regles-cercle-de-la-mort/)
 - [Générateur de mots à mimer](https://anticsapp.com/fr/mots-a-mimer/): French charades words by theme, with a turn timer and scores for two teams on one phone. Browser only: not one of the games in the app.
 - [Jeux du Nouvel An entre amis](https://anticsapp.com/fr/jeux-nouvel-an/): New Year's Eve party games in French, from the apéro to midnight.
+- [13 jeux de Saint-Valentin pour une soirée entre amis à la maison](https://anticsapp.com/fr/jeux-saint-valentin/): Valentine's games in French, ten for a group of friends and three in pairs, with rules, prompts and a running order. Only L'Imposteur (free browser room, no download) is ours.
 - [Antics in italiano: giochi di gruppo con un solo telefono](https://anticsapp.com/it/)
 - [Gioco dell'impostore online](https://anticsapp.com/it/gioco-dell-impostore/)
 - [Parole per il gioco dell'impostore](https://anticsapp.com/it/parole-gioco-dell-impostore/)
