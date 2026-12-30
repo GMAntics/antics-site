@@ -725,7 +725,7 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 
 ### Games for a sober night in (29 Dec 2026)
 
-The page has no `qr.png`: the laptop line opens `/get/`, which shows the QR code.
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code.
 
 | Tag | Page | Which link |
 | --- | --- | --- |
@@ -733,6 +733,22 @@ The page has no `qr.png`: the laptop line opens `/get/`, which shows the QR code
 | `site-dryjan-laptop` | `/dry-january-games/` | the "On a laptop?" line |
 | `site-dryjan-footer` | `/dry-january-games/` | footer "Get the app" |
 | `site-dryjan-bar` | `/dry-january-games/` | the phone install bar, "Get Antics free" |
+| `site-dryjan-es` | `/es/juegos-sin-alcohol/` | the closing box button, "Descarga Antics gratis" (30 Dec 2026) |
+| `site-dryjan-es-laptop` | `/es/juegos-sin-alcohol/` | the "¿Estás en la computadora?" line (30 Dec 2026) |
+| `site-dryjan-es-footer` | `/es/juegos-sin-alcohol/` | footer "Descarga la app" (30 Dec 2026) |
+| `site-dryjan-es-bar` | `/es/juegos-sin-alcohol/` | the phone install bar, "Descargar gratis" (30 Dec 2026) |
+| `site-dryjan-de` | `/de/partyspiele-ohne-alkohol/` | the closing box button, "Antics gratis laden" (30 Dec 2026) |
+| `site-dryjan-de-laptop` | `/de/partyspiele-ohne-alkohol/` | the "Am Laptop?" line (30 Dec 2026) |
+| `site-dryjan-de-footer` | `/de/partyspiele-ohne-alkohol/` | footer "App laden" (30 Dec 2026) |
+| `site-dryjan-de-bar` | `/de/partyspiele-ohne-alkohol/` | the phone install bar, "Gratis laden" (30 Dec 2026) |
+| `site-dryjan-fr` | `/fr/jeux-de-soiree-sans-alcool/` | the closing box button, "Télécharge Antics gratuitement" (30 Dec 2026) |
+| `site-dryjan-fr-laptop` | `/fr/jeux-de-soiree-sans-alcool/` | the "Sur ordinateur ?" line (30 Dec 2026) |
+| `site-dryjan-fr-footer` | `/fr/jeux-de-soiree-sans-alcool/` | footer "Télécharger l’appli" (30 Dec 2026) |
+| `site-dryjan-fr-bar` | `/fr/jeux-de-soiree-sans-alcool/` | the phone install bar, "Télécharger" (30 Dec 2026) |
+| `site-dryjan-nl` | `/nl/spelletjes-zonder-alcohol/` | the closing box button, "Download Antics gratis" (30 Dec 2026) |
+| `site-dryjan-nl-laptop` | `/nl/spelletjes-zonder-alcohol/` | the "Zit je achter een laptop?" line (30 Dec 2026) |
+| `site-dryjan-nl-footer` | `/nl/spelletjes-zonder-alcohol/` | footer "Download de app" (30 Dec 2026) |
+| `site-dryjan-nl-bar` | `/nl/spelletjes-zonder-alcohol/` | the phone install bar, "Gratis downloaden" (30 Dec 2026) |
 
 ### Valentine's and Galentine's games (29 Dec 2026)
 
