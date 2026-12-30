@@ -706,6 +706,22 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-videocall-pt` | `/pt/jogos-para-videochamada/` | the closing box button, "Baixe o Antics grátis" (no footer Get link, so no `-footer` tag) |
 | `site-videocall-pt-laptop` | `/pt/jogos-para-videochamada/` | the "Está no computador?" line |
 | `site-videocall-pt-bar` | `/pt/jogos-para-videochamada/` | the phone install bar |
+| `site-videocall-de` | `/de/spiele-ueber-videocall/` | the closing box button, "Antics gratis laden" (30 Dec 2026) |
+| `site-videocall-de-laptop` | `/de/spiele-ueber-videocall/` | the "Am Laptop?" line (30 Dec 2026) |
+| `site-videocall-de-footer` | `/de/spiele-ueber-videocall/` | footer "App laden" (30 Dec 2026) |
+| `site-videocall-de-bar` | `/de/spiele-ueber-videocall/` | the phone install bar (30 Dec 2026) |
+| `site-videocall-fr` | `/fr/jeux-a-faire-en-appel-video/` | the closing box button, "Télécharge Antics gratuitement" (30 Dec 2026) |
+| `site-videocall-fr-laptop` | `/fr/jeux-a-faire-en-appel-video/` | the "Sur ordinateur ?" line (30 Dec 2026) |
+| `site-videocall-fr-footer` | `/fr/jeux-a-faire-en-appel-video/` | footer "Télécharger l’appli" (30 Dec 2026) |
+| `site-videocall-fr-bar` | `/fr/jeux-a-faire-en-appel-video/` | the phone install bar (30 Dec 2026) |
+| `site-videocall-it` | `/it/giochi-da-fare-in-videochiamata/` | the closing box button, "Scarica Antics gratis" (30 Dec 2026) |
+| `site-videocall-it-laptop` | `/it/giochi-da-fare-in-videochiamata/` | the "Sei al computer?" line (30 Dec 2026) |
+| `site-videocall-it-footer` | `/it/giochi-da-fare-in-videochiamata/` | footer "Scarica l'app" (30 Dec 2026) |
+| `site-videocall-it-bar` | `/it/giochi-da-fare-in-videochiamata/` | the phone install bar (30 Dec 2026) |
+| `site-videocall-nl` | `/nl/spelletjes-tijdens-videobellen/` | the closing box button, "Download Antics gratis" (30 Dec 2026) |
+| `site-videocall-nl-laptop` | `/nl/spelletjes-tijdens-videobellen/` | the "Zit je achter een laptop?" line (30 Dec 2026) |
+| `site-videocall-nl-footer` | `/nl/spelletjes-tijdens-videobellen/` | footer "Download de app" (30 Dec 2026) |
+| `site-videocall-nl-bar` | `/nl/spelletjes-tijdens-videobellen/` | the phone install bar (30 Dec 2026) |
 
 ### Games for a sober night in (29 Dec 2026)
 
