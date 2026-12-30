@@ -111,6 +111,7 @@ cards from the app's own translations and a generator on each page.
 - [Palabras para mímica: generador con reloj y equipos](https://anticsapp.com/es/palabras-para-mimica/): the charades generator in Spanish, with its own Spanish word lists. Browser only: charades is not one of the games in the app.
 - [Juegos para Nochevieja y fin de año](https://anticsapp.com/es/juegos-para-nochevieja/): New Year's Eve party games in Spanish, from the first arrivals to after midnight.
 - [14 juegos para San Valentín, con amigos o en pareja](https://anticsapp.com/es/juegos-para-san-valentin/): Valentine's games in Spanish, eleven for a group of friends and three to play in pairs, with prompts and a running order. Two of them, Impostor (free browser room, no download) and ¿Quién es más probable?, are also in Antics.
+- [12 juegos para despedida de soltera](https://anticsapp.com/es/juegos-despedida-de-soltera/): hen party games in Spanish, nothing to buy, with questions for the bride, dares and what suits small and big groups. Impostor (free browser room, 3 to 12 players, no download) and four others are also in Antics.
 - [Antics em português: jogos de festa para passar o celular](https://anticsapp.com/pt/)
 - [Jogo do impostor online, em português: o mesmo jogo em um celular só](https://anticsapp.com/pt/jogo-do-impostor/)
 - [Jogo do impostor online com amigos, cada um no seu celular](https://anticsapp.com/pt/impostor-online-com-amigos/): the free Imposter room in the browser, explained in Brazilian Portuguese. A room started in a Portuguese browser deals Portuguese words.
@@ -133,8 +134,8 @@ cards from the app's own translations and a generator on each page.
 The same free games in German, French, Italian, Dutch, Polish and Czech. Each
 language has a home page, the Imposter dealer, a printable Imposter word list and
 the four question games, with the free cards and words from the app's own translations.
-Swedish has a home page, the Imposter dealer, the Never Have I Ever and Truth or Dare
-question pages, a charades word generator and an app comparison.
+Swedish has a home page, the Imposter dealer, a printable Imposter word list, the four
+question games, a charades word generator and an app comparison.
 
 - [Antics auf Deutsch: Partyspiele mit nur einem Handy](https://anticsapp.com/de/)
 - [Das Imposter-Spiel online](https://anticsapp.com/de/imposter-spiel/)
@@ -170,6 +171,7 @@ question pages, a charades word generator and an app comparison.
 - [13 jeux de Saint-Valentin pour une soirée entre amis à la maison](https://anticsapp.com/fr/jeux-saint-valentin/): Valentine's games in French, ten for a group of friends and three in pairs, with rules, prompts and a running order. Only L'Imposteur (free browser room, no download) is ours.
 - [13 jeux à faire en appel vidéo, entre amis ou en famille](https://anticsapp.com/fr/jeux-a-faire-en-appel-video/): games for a video call, in French, starting with the free browser Imposter room (3 to 12 players), no download.
 - [15 jeux de soirée sans alcool, à faire à la maison entre amis](https://anticsapp.com/fr/jeux-de-soiree-sans-alcool/): games for a night in without alcohol, in French, with players, what you need, rules and a running order. Thirteen need no app; the other two, L’Imposteur (free browser room, 3 to 12 players) and The Four Kings, are ours.
+- [10 jeux EVJF à faire à la maison, au gîte ou à table](https://anticsapp.com/fr/jeux-evjf/): hen party games in French, with questions about the bride and forfeits written for the page. Only L’Imposteur (free browser room, 3 to 12 players, no download) is ours.
 - [Antics in italiano: giochi di gruppo con un solo telefono](https://anticsapp.com/it/)
 - [Gioco dell'impostore online](https://anticsapp.com/it/gioco-dell-impostore/)
 - [Parole per il gioco dell'impostore](https://anticsapp.com/it/parole-gioco-dell-impostore/)
@@ -184,6 +186,7 @@ question pages, a charades word generator and an app comparison.
 - [App Obbligo o verità in italiano: quale scegliere](https://anticsapp.com/it/app-obbligo-o-verita/): Antics and three other Truth or Dare apps in Italian, from their Italian store listings on 28 December 2026. Written by Antics, and says so.
 - [Giochi per Capodanno in casa](https://anticsapp.com/it/giochi-capodanno/): New Year's Eve party games in Italian, at the table, before midnight and after the toast.
 - [12 giochi da fare in videochiamata con amici e famiglia](https://anticsapp.com/it/giochi-da-fare-in-videochiamata/): games for a video call, in Italian, starting with the free browser Imposter room (3 to 12 players), no download.
+- [Giochi per l'addio al nubilato, con le domande già scritte](https://anticsapp.com/it/giochi-addio-al-nubilato/): six hen party games in Italian, with a quiz on the groom, questions for the bride and forfeits, all written for the page.
 - [Antics in het Nederlands: partyspellen op één telefoon](https://anticsapp.com/nl/)
 - [Imposter spel online](https://anticsapp.com/nl/imposter-spel/)
 - [Woorden voor het imposter spel](https://anticsapp.com/nl/imposter-woorden/)
@@ -214,6 +217,7 @@ question pages, a charades word generator and an app comparison.
 - [Gry na sylwestra w domu](https://anticsapp.com/pl/gry-na-sylwestra/): New Year's Eve party games in Polish, for a night at home.
 - [14 gier na imprezę bez alkoholu](https://anticsapp.com/pl/gry-na-impreze-bez-alkoholu/): games for a night in without alcohol, in Polish, with players, what you need, rules and a running order. Twelve need no app; the other two, Impostor (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [48 śmiesznych kar dla przegranego](https://anticsapp.com/pl/smieszne-kary-dla-przegranego/): party forfeits in Polish, with a button that draws one and how to play the classic game of fanty. Written for the page, not cards from the app.
+- [Zabawy na wieczór panieński: 12 gier z gotowymi pytaniami](https://anticsapp.com/pl/zabawy-na-wieczor-panienski/): hen party games in Polish, with players, what you need, questions for the couple and tasks for the bride, all written for the page.
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
 - [Impostor hra online](https://anticsapp.com/cs/impostor-hra/)
 - [Slova do hry Impostor](https://anticsapp.com/cs/impostor-hra-slova/)
@@ -234,6 +238,9 @@ question pages, a charades word generator and an app comparison.
 - [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
 - [Jag har aldrig: frågor till festen](https://anticsapp.com/sv/jag-har-aldrig-fragor/)
 - [Sanning eller konsekvens: frågor och uppdrag](https://anticsapp.com/sv/sanning-eller-konsekvens-fragor/)
+- [Pekleken: 100 frågor till festen](https://anticsapp.com/sv/pekleken-fragor/): Most Likely To in Swedish, with 100 questions written for the page and a player that deals free cards from the app.
+- [Skulle du hellre: 100 frågor som delar gänget](https://anticsapp.com/sv/skulle-du-hellre-fragor/): Would You Rather in Swedish, 100 questions written for the page, with a button that draws one.
+- [Imposter-ord på svenska: 210 ord med ledtrådar](https://anticsapp.com/sv/imposter-ord/): Imposter words in Swedish with an easy and a hard hint each, to print or draw at random. Written for the page, not the app's own lists.
 - [Charader: ord på svenska med slumpgenerator](https://anticsapp.com/sv/charader-ord/): browser only, charades is not one of the games in the app.
 - [De bästa festspelsapparna (2026)](https://anticsapp.com/sv/basta-festspel-appar/)
 - [Nyårslekar för vuxna](https://anticsapp.com/sv/nyarslekar/): New Year's Eve party games in Swedish, from the welcome drink to midnight.

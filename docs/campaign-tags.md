@@ -522,6 +522,21 @@ The pages, and `<w>` for each word page:
 | `site-cs-rozlucka-gen-imp` | `/cs/hry-na-rozlucku-se-svobodou/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
 | `site-cs-rozlucka-bar` | `/cs/hry-na-rozlucku-se-svobodou/` | the phone install bar |
 | `site-cs-rozlucka-qr` | `/cs/hry-na-rozlucku-se-svobodou/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-hen-es` | `/es/juegos-despedida-de-soltera/` | the closing box button, "Descarga Antics gratis" (30 Dec 2026) |
+| `site-hen-es-laptop` | `/es/juegos-despedida-de-soltera/` | the "¿Estás en la computadora?" line (30 Dec 2026) |
+| `site-hen-es-footer` | `/es/juegos-despedida-de-soltera/` | footer "Descarga la app" (30 Dec 2026) |
+| `site-hen-es-bar` | `/es/juegos-despedida-de-soltera/` | the phone install bar (30 Dec 2026) |
+| `site-fr-evjf` | `/fr/jeux-evjf/` | the closing box button (30 Dec 2026) |
+| `site-fr-evjf-laptop` | `/fr/jeux-evjf/` | the "Sur ordinateur ?" line (30 Dec 2026) |
+| `site-fr-evjf-footer` | `/fr/jeux-evjf/` | footer "Télécharger l’appli" (30 Dec 2026) |
+| `site-fr-evjf-bar` | `/fr/jeux-evjf/` | the phone install bar (30 Dec 2026) |
+| `site-it-nubilato` | `/it/giochi-addio-al-nubilato/` | the closing box button, "Scarica Antics gratis" (no footer Get link, so no `-footer` tag) (30 Dec 2026) |
+| `site-it-nubilato-laptop` | `/it/giochi-addio-al-nubilato/` | the laptop line (30 Dec 2026) |
+| `site-it-nubilato-bar` | `/it/giochi-addio-al-nubilato/` | the phone install bar (30 Dec 2026) |
+| `site-hen-pl` | `/pl/zabawy-na-wieczor-panienski/` | the closing box button (30 Dec 2026) |
+| `site-hen-pl-laptop` | `/pl/zabawy-na-wieczor-panienski/` | the laptop line (30 Dec 2026) |
+| `site-hen-pl-footer` | `/pl/zabawy-na-wieczor-panienski/` | the footer link (30 Dec 2026) |
+| `site-hen-pl-bar` | `/pl/zabawy-na-wieczor-panienski/` | the phone install bar (30 Dec 2026) |
 | `site-sv-hub` | `/sv/` | the closing box download button (23 Dec 2026) |
 | `site-sv-hub-bar` | `/sv/` | the phone install bar |
 | `site-sv-hub-qr` | `/sv/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
@@ -555,6 +570,21 @@ The pages, and `<w>` for each word page:
 | `site-sv-tod-gen-imp` | `/sv/sanning-eller-konsekvens-fragor/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
 | `site-sv-tod-bar` | `/sv/sanning-eller-konsekvens-fragor/` | the phone install bar |
 | `site-sv-tod-qr` | `/sv/sanning-eller-konsekvens-fragor/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-sv-mlt` | `/sv/pekleken-fragor/` | the closing box download button (30 Dec 2026) |
+| `site-sv-mlt-gen` | `/sv/pekleken-fragor/` | the card player's download button (30 Dec 2026) |
+| `site-sv-mlt-gen-imp` | `/sv/pekleken-fragor/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag (30 Dec 2026) |
+| `site-sv-mlt-laptop` | `/sv/pekleken-fragor/` | the laptop line (30 Dec 2026) |
+| `site-sv-mlt-footer` | `/sv/pekleken-fragor/` | the footer link (30 Dec 2026) |
+| `site-sv-mlt-bar` | `/sv/pekleken-fragor/` | the phone install bar (30 Dec 2026) |
+| `site-sv-wyr` | `/sv/skulle-du-hellre-fragor/` | the closing box download button (30 Dec 2026) |
+| `site-sv-wyr-gen` | `/sv/skulle-du-hellre-fragor/` | the question player's download button; its Imposter button opens the free room, `/j/?host=1`, with no tag (30 Dec 2026) |
+| `site-sv-wyr-laptop` | `/sv/skulle-du-hellre-fragor/` | the laptop line (30 Dec 2026) |
+| `site-sv-wyr-footer` | `/sv/skulle-du-hellre-fragor/` | the footer link (30 Dec 2026) |
+| `site-sv-wyr-bar` | `/sv/skulle-du-hellre-fragor/` | the phone install bar (30 Dec 2026) |
+| `site-sv-wyr-qr` | `/sv/skulle-du-hellre-fragor/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) (30 Dec 2026) |
+| `site-sv-ord` | `/sv/imposter-ord/` | the closing box download button (no footer Get link, so no `-footer` tag) (30 Dec 2026) |
+| `site-sv-ord-bar` | `/sv/imposter-ord/` | the phone install bar (30 Dec 2026) |
+| `site-sv-ord-qr` | `/sv/imposter-ord/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) (30 Dec 2026) |
 | `site-de-trinkspiel` | `/de/trinkspiele-app/` | the closing box download button (28 Dec 2026) |
 | `site-de-trinkspiel-pick` | `/de/trinkspiele-app/` | the download button after what is free |
 | `site-de-trinkspiel-gen` | `/de/trinkspiele-app/` | the card player's download button |

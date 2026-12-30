@@ -167,7 +167,10 @@ const LANGS = (LANG_ARGS.length ? [...new Set(LANG_ARGS)] : Object.keys({ ...CON
 const selectedErrors = LANGS.flatMap((l) => configErrors[l] || []);
 if (selectedErrors.length) { console.error('Refusing to write, bad config:\n  ' + selectedErrors.join('\n  ')); process.exit(1); }
 for (const [l, errs] of Object.entries(configErrors)) if (!LANGS.includes(l)) console.warn(`warning: ${l} left out of the alternates this run (${errs[0]})`);
-const ALTS = Object.values(CONFIGS).sort((a, b) => a.order - b.order || a.lang.localeCompare(b.lang));
+// Word pages written by hand, not from the app's lists, so with no config: only listed in the sisters' hreflang lines,
+// og:locale alternates and switcher (30 Dec 2026).
+const HAND = [{ lang: 'sv', order: 9, hreflang: 'sv', htmlLang: 'sv', path: '/sv/imposter-ord/', ogLocale: 'sv_SE', langName: 'Svenska' }];
+const ALTS = [...Object.values(CONFIGS), ...HAND].sort((a, b) => a.order - b.order || a.lang.localeCompare(b.lang));
 const orders = ALTS.map((c) => c.order);
 if (new Set(orders).size !== orders.length) { console.error(`two configs share an order number (${orders.join(', ')})`); process.exit(1); }
 
