@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="es-419">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Juego de los 5 segundos: 100 preguntas y reloj | Antics</title>
+  <meta name="description" content="Nombra 3 cosas en 5 segundos: 100 preguntas por tema, fáciles, graciosas, difíciles y para adultos, con reloj y puntos en línea. Gratis y sin registro.">
+  <link rel="canonical" href="https://anticsapp.com/es/juego-5-segundos-preguntas/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/name-3/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/juego-5-segundos-preguntas/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/nenne-3-spiel/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/jeu-cite-3-choses/">
+  <link rel="alternate" hreflang="it" href="https://anticsapp.com/it/gioco-dimmi-3-cose/">
+  <link rel="alternate" hreflang="nl" href="https://anticsapp.com/nl/5-seconden-spel-vragen/">
+  <link rel="alternate" hreflang="pl" href="https://anticsapp.com/pl/5-sekund-pytania/">
+  <link rel="alternate" hreflang="cs" href="https://anticsapp.com/cs/rekni-3-veci-za-5-sekund/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/name-3/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Juego de los 5 segundos: 100 preguntas y reloj">
+  <meta property="og:description" content="Nombra 3 cosas en 5 segundos: 100 preguntas por tema, fáciles, graciosas, difíciles y para adultos, con reloj y puntos en línea. Gratis y sin registro.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anticsapp.com/es/juego-5-segundos-preguntas/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Antics: juegos de fiesta",
+      "item": "https://anticsapp.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Juego de los 5 segundos",
+      "item": "https://anticsapp.com/es/juego-5-segundos-preguntas/"
+    }
+  ]
+}
+</script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/js/deal.js" defer></script>
+  <style>
+    /* The site's laptop hero places #antics-gen by id; this is the same spot */
+    @media (min-width: 1024px) { .hero > .tool > #name3-tool { grid-column: 2; grid-row: 1 / span 3; } }
+    .n3-set { margin-top: var(--space-s); text-align: left; border-top: 1px solid var(--line); }
+    .n3-set summary { min-height: 44px; padding: 12px 0; font-weight: 800; font-size: var(--step--1); color: var(--text-1); cursor: pointer; }
+    .n3-set summary:focus-visible, .n3-chip:focus-visible, .n3-names:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+    .n3-label { display: block; margin: 14px 0 8px; font-size: var(--step--1); font-weight: 800; color: var(--text-2); }
+    .n3-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .n3-chip { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-control); background: transparent; color: var(--text-1); font: inherit; font-size: var(--step--1); font-weight: 700; cursor: pointer; }
+    .n3-chip[aria-pressed="true"] { background: var(--text-1); color: var(--on-tone); }
+    .n3-names { box-sizing: border-box; width: 100%; min-height: 48px; padding: 0 14px; border-radius: 14px; border: 1px solid var(--line-control); background: var(--bg); color: var(--text-0); font: inherit; font-size: 16px; }
+    .n3-help { margin: 8px 0 0; font-size: var(--step--1); color: var(--text-2); }
+    .n3-score { margin: 6px 0 0; font-size: var(--step--1); font-weight: 700; color: var(--text-1); overflow-wrap: anywhere; }
+    .agen .agen-count.is-live { font-size: 1.75rem; line-height: 1.2; font-weight: 800; letter-spacing: 0; color: var(--lime); }
+    .agen .agen-controls[hidden] { display: none; }
+    .n3-print { min-height: 44px; padding: 0 18px; border-radius: 14px; border: 1px solid var(--line-control); background: transparent; color: var(--text-0); font: inherit; font-weight: 700; cursor: pointer; }
+    @media print {
+      html, body { background: #FFFFFF; }
+      body, .page, main, .guide-body, .prose { min-height: 0 !important; padding-bottom: 0 !important; margin-bottom: 0 !important; }
+      .installbar, .skip { display: none !important; }
+      .page * { color: #000000 !important; background: transparent !important; }
+      .crumb, .standfirst, .tool, .rules, .section, .midcta, .safety, .cta-block, .n3-room, .guides, .site-foot { display: none !important; }
+      .tier-card { margin-top: 6mm; border: 0; overflow: visible; }
+      .tier-card > h2 { padding: 0; font-size: 15pt; }
+      .tier-card > h2 .tier { display: none; }
+      .tier-card > p { padding: 0; }
+      .tier-card > .stack { columns: 2; column-gap: 8mm; }
+      .tier-card ol.stack > li { min-height: 0; padding-top: 1.5mm; padding-bottom: 1.5mm; font-size: 10.5pt; break-inside: avoid; }
+      .tier-card ol.stack > li::before { top: 1.5mm; color: #000000 !important; }
+    }
+  </style>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="page">
+  <nav class="crumb" aria-label="Ruta de navegación"><a href="/es/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics: juegos de fiesta</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Juego de los 5 segundos</span></nav>
+<main id="main" tabindex="-1">
+<article>
+
+  <div class="hero">
+    <header class="page-head">
+      <h1>Juego de los 5 segundos: nombra 3 cosas</h1>
+      <p class="standfirst">Una pregunta, cinco segundos, tres respuestas. Inicien el reloj y jueguen ya, o elijan entre las 100 preguntas de la lista.</p>
+    </header>
+    <div class="tool">
+      <div class="agen" id="name3-tool" data-game="name3" data-lang="es">
+        <div class="agen-card" role="status" aria-live="polite"><p class="agen-k">Nombra…</p><p class="agen-q" id="name3-q">Tres frutas tropicales</p></div>
+        <div class="agen-controls" id="name3-play">
+          <button class="agen-next" type="button" id="name3-clock">Iniciar el reloj</button>
+          <button class="agen-copy" type="button" id="name3-next">Otra</button>
+        </div>
+        <div class="agen-controls" id="name3-verdict" hidden>
+          <button class="agen-next" type="button" id="name3-yes">Lo logró</button>
+          <button class="agen-copy" type="button" id="name3-no">Falló</button>
+        </div>
+        <p class="agen-count" id="name3-count" role="status">Tienes 5 segundos.</p>
+        <p class="n3-score" id="name3-score" hidden></p>
+        <details class="n3-set">
+          <summary>Temas, jugadores y tiempo</summary>
+          <p class="n3-label" id="n3-l1">Tema</p>
+          <div class="n3-chips" role="group" aria-labelledby="n3-l1">
+            <button class="n3-chip" type="button" aria-pressed="true" data-pick="">Mezcla</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="faciles">Fáciles</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="graciosas">Graciosas</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="grupo">Del grupo</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="comida">Comida</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="paises">Países y viajes</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="pantalla">Cine, música y deporte</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="dia-a-dia">Del día a día</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="dificiles">Difíciles</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="parejas">Parejas y citas</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="adultos">Para adultos</button>
+          </div>
+          <label class="n3-label" for="name3-names">Nombres, separados por comas</label>
+          <input class="n3-names" id="name3-names" type="text" autocomplete="off" maxlength="200" placeholder="Ana, Luis, Sofi">
+          <p class="n3-help">Escriban al menos dos y la página lleva los turnos y los puntos. Con el tema Del grupo, sus nombres salen en las preguntas. Los nombres no salen de esta pestaña.</p>
+          <p class="n3-label" id="n3-l2">Tiempo</p>
+          <div class="n3-chips" role="group" aria-labelledby="n3-l2">
+            <button class="n3-chip" type="button" aria-pressed="true" data-sec="5">5 s</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-sec="7">7 s</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-sec="10">10 s</button>
+          </div>
+          <p class="n3-label" id="n3-l3">Sonido al acabarse el tiempo</p>
+          <div class="n3-chips" role="group" aria-labelledby="n3-l3">
+            <button class="n3-chip" type="button" aria-pressed="true" id="name3-sound">Activado</button>
+            <button class="n3-chip" type="button" id="name3-reset">Poner los puntos en cero</button>
+          </div>
+        </details>
+      </div>
+      <noscript><p class="tool-note">El reloj necesita JavaScript. Las 100 preguntas están en la lista de más abajo.</p></noscript>
+      <p class="tool-note">Gratis y sin registro. <a href="/get/?c=site-es-name3-tool">La app trae otros nueve juegos</a></p>
+      <nav class="ilang" aria-label="Idioma">
+        <a href="/name-3/" hreflang="en" lang="en">English</a>
+        <span aria-current="page">Español</span>
+      </nav>
+    </div>
+  </div>
+
+  <div class="guide-body">
+    <nav class="toc" aria-label="En esta página">
+      <span class="label">En esta página</span>
+      <ol>
+        <li class="tone-cyan"><a href="#como-se-juega">Cómo se juega</a></li>
+        <li class="tone-lime"><a href="#faciles">Fáciles</a></li>
+        <li class="tone-cyan"><a href="#graciosas">Graciosas</a></li>
+        <li class="tone-pink"><a href="#grupo">Del grupo</a></li>
+        <li class="tone-orange"><a href="#comida">Comida</a></li>
+        <li class="tone-lime"><a href="#paises">Países y viajes</a></li>
+        <li class="tone-purple"><a href="#pantalla">Cine, música y deporte</a></li>
+        <li class="tone-cyan"><a href="#dia-a-dia">Del día a día</a></li>
+        <li class="tone-orange"><a href="#dificiles">Difíciles</a></li>
+        <li class="tone-cyan"><a href="#parejas">Parejas y citas</a></li>
+        <li class="tone-pink"><a href="#adultos">Para adultos</a></li>
+        <li class="tone-cyan"><a href="#que-vale">Qué vale</a></li>
+        <li class="tone-orange"><a href="#variantes">Variantes</a></li>
+        <li class="tone-purple"><a href="#dudas">Dudas</a></li>
+      </ol>
+    </nav>
+
+    <div class="prose count-run">
+      <div class="rules tone-cyan" id="como-se-juega">
+        <p><strong>1. Lee.</strong> Quien tiene el celular lee la pregunta en voz alta, por ejemplo “Tres frutas que hay que pelar”, e inicia el reloj.</p>
+        <p><strong>2. Nombra tres.</strong> Quien tiene el turno cuenta con <strong>cinco segundos</strong> para decir tres respuestas distintas. Repetir no vale.</p>
+        <p><strong>3. Suma.</strong> Tres respuestas a tiempo son un punto. Dos, o ninguna, son cero. Sigue la próxima persona, y gana quien llegue primero a diez puntos.</p>
+      </div>
+
+      <section class="section tone-purple" id="preguntas">
+        <h2>Cómo usar las preguntas</h2>
+        <p>Empiecen con dos o tres fáciles para que todos entiendan el ritmo. Después mezclen graciosas y difíciles, y dejen las del grupo para cuando ya haya confianza. Cada pregunta se lee tal como está escrita: si quieren, digan “Nombra” o “Di” al principio.</p>
+        <p class="note">¿Prefieren papelitos? Impriman la lista o guárdenla como PDF, recorten las preguntas y saquen una por turno.</p>
+        <p><button class="n3-print" type="button" id="name3-print">Imprimir las 100 preguntas</button></p>
+      </section>
+
+      <section class="tier-card tone-lime" id="faciles" aria-labelledby="faciles-h">
+        <h2 id="faciles-h"><span class="tier">PARA ARRANCAR</span> Preguntas fáciles para empezar</h2>
+        <p>Para la primera ronda, mientras todos agarran el ritmo.</p>
+        <ol class="qs stack" start="1" data-cat="Fáciles">
+          <li>Tres frutas tropicales</li>
+          <li>Tres animales con cuernos</li>
+          <li>Tres prendas de ropa</li>
+          <li>Tres profesiones</li>
+          <li>Tres cosas de color rojo</li>
+          <li>Tres animales que ponen huevos</li>
+          <li>Tres cosas que usas en la ducha</li>
+          <li>Tres medios de transporte</li>
+          <li>Tres muebles de una casa</li>
+          <li>Tres cosas que se venden en una papelería</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-cyan" id="graciosas" aria-labelledby="graciosas-h">
+        <h2 id="graciosas-h"><span class="tier">PARA REÍRSE</span> Preguntas graciosas</h2>
+        <p>Aquí no hay respuestas correctas, solo respuestas que el grupo acepta.</p>
+        <ol class="qs stack" start="11" data-cat="Graciosas">
+          <li>Tres nombres ridículos para un gato</li>
+          <li>Tres excusas para no ir a un cumpleaños</li>
+          <li>Tres cosas que no quieres oírle decir a tu dentista</li>
+          <li>Tres regalos horribles para tu suegra</li>
+          <li>Tres cosas que gritarías si ganaras la lotería</li>
+          <li>Tres pésimas ideas para una fiesta de oficina</li>
+          <li>Tres superpoderes que no sirven para nada</li>
+          <li>Tres cosas que jamás dirías en una entrevista de trabajo</li>
+          <li>Tres frases que dicen todas las mamás</li>
+          <li>Tres inventos que el mundo todavía necesita</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-pink" id="grupo" aria-labelledby="grupo-h">
+        <h2 id="grupo-h"><span class="tier">¿QUIÉN LO DIRÍA?</span> Preguntas sobre el grupo</h2>
+        <p>Cambien [nombre] por alguien que esté ahí. Responde otra persona, y quien fue nombrado decide qué respuestas valen.</p>
+        <ol class="qs stack" start="21" data-cat="Del grupo">
+          <li>Tres frases típicas de [nombre]</li>
+          <li>Tres cosas que [nombre] siempre pide para comer</li>
+          <li>Tres excusas clásicas de [nombre]</li>
+          <li>Tres países donde [nombre] podría vivir</li>
+          <li>Tres cosas que [nombre] salvaría de un incendio</li>
+          <li>Tres cosas que [nombre] prohibiría por ley</li>
+          <li>Tres talentos de [nombre]</li>
+          <li>Tres títulos para la biografía de [nombre]</li>
+          <li>Tres canciones que [nombre] se sabe de memoria</li>
+          <li>Tres cosas que [nombre] haría con un millón de dólares</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-orange" id="comida" aria-labelledby="comida-h">
+        <h2 id="comida-h"><span class="tier">CON HAMBRE</span> Comida y bebida</h2>
+        <p>Mejor antes de cenar que después.</p>
+        <ol class="qs stack" start="31" data-cat="Comida">
+          <li>Tres platos que llevan arroz</li>
+          <li>Tres cosas que se comen con cuchara</li>
+          <li>Tres comidas que llevan queso</li>
+          <li>Tres bebidas que se toman con hielo</li>
+          <li>Tres platos que se preparan con huevo</li>
+          <li>Tres frutas que hay que pelar</li>
+          <li>Tres cosas que se fríen</li>
+          <li>Tres comidas que se comen con la mano</li>
+          <li>Tres cosas que le pones a una hamburguesa</li>
+          <li>Tres cosas que compras en una panadería</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-lime" id="paises" aria-labelledby="paises-h">
+        <h2 id="paises-h"><span class="tier">CON MALETA</span> Países y viajes</h2>
+        <p>Geografía de la escuela, pero sin tiempo para pensarla.</p>
+        <ol class="qs stack" start="41" data-cat="Países y viajes">
+          <li>Tres países de Sudamérica</li>
+          <li>Tres países de Europa</li>
+          <li>Tres países que empiezan con M</li>
+          <li>Tres países con costa en el Caribe</li>
+          <li>Tres ciudades de España</li>
+          <li>Tres ciudades de México</li>
+          <li>Tres ríos famosos</li>
+          <li>Tres idiomas que se hablan en Europa</li>
+          <li>Tres cosas que hace la gente al sentarse en el avión</li>
+          <li>Tres recuerdos típicos que se traen de un viaje</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-purple" id="pantalla" aria-labelledby="pantalla-h">
+        <h2 id="pantalla-h"><span class="tier">PANTALLA Y CANCHA</span> Cine, música y deporte</h2>
+        <p>Todos tienen aquí un tema fuerte y otro en el que se quedan mudos.</p>
+        <ol class="qs stack" start="51" data-cat="Cine, música y deporte">
+          <li>Tres películas de terror</li>
+          <li>Tres películas animadas</li>
+          <li>Tres villanos de película</li>
+          <li>Tres parejas famosas del cine</li>
+          <li>Tres series que todo el mundo recomienda</li>
+          <li>Tres cantantes que cantan en español</li>
+          <li>Tres instrumentos de cuerda</li>
+          <li>Tres palabras que salen en todas las canciones de amor</li>
+          <li>Tres deportes sin pelota</li>
+          <li>Tres tenistas famosos</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-cyan" id="dia-a-dia" aria-labelledby="dia-a-dia-h">
+        <h2 id="dia-a-dia-h"><span class="tier">SIN IR MÁS LEJOS</span> Preguntas del día a día</h2>
+        <p>Las respuestas están en tu casa, en tu bolsillo o en tu semana.</p>
+        <ol class="qs stack" start="61" data-cat="Del día a día">
+          <li>Tres cosas que llevas puestas</li>
+          <li>Tres cosas que puedes tocar sin levantarte</li>
+          <li>Tres cosas que haces antes de dormir</li>
+          <li>Tres apps que abriste hoy</li>
+          <li>Tres cosas que compraste esta semana</li>
+          <li>Tres ruidos que se oyen en una oficina</li>
+          <li>Tres tareas de la casa que nadie quiere hacer</li>
+          <li>Tres cosas que siempre dejas para mañana</li>
+          <li>Tres vecinos que hay en todos los edificios</li>
+          <li>Tres planes para un sábado sin dinero</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-orange" id="dificiles" aria-labelledby="dificiles-h">
+        <h2 id="dificiles-h"><span class="tier">CUESTA ARRIBA</span> Preguntas difíciles</h2>
+        <p>La primera sale sola. La tercera es otra historia.</p>
+        <ol class="qs stack" start="71" data-cat="Difíciles">
+          <li>Tres países sin salida al mar</li>
+          <li>Tres palabras que terminan en Z</li>
+          <li>Tres animales que empiezan con R</li>
+          <li>Tres cosas transparentes</li>
+          <li>Tres verbos que terminan en IR</li>
+          <li>Tres inventos que funcionan sin electricidad</li>
+          <li>Tres cosas que vienen en pares</li>
+          <li>Tres partes de una bicicleta</li>
+          <li>Tres escritores de habla hispana</li>
+          <li>Tres cosas que se doblan</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-cyan" id="parejas" aria-labelledby="parejas-h">
+        <h2 id="parejas-h"><span class="tier">DE A DOS</span> Preguntas para parejas y sobre citas</h2>
+        <p>Para una noche de a dos, o para un grupo que lo cuenta todo.</p>
+        <ol class="qs stack" start="81" data-cat="Parejas y citas">
+          <li>Tres planes gratis para una primera cita</li>
+          <li>Tres temas que es mejor no tocar en la primera cita</li>
+          <li>Tres pretextos para escribirle a alguien que te gusta</li>
+          <li>Tres regalos de aniversario que nunca fallan</li>
+          <li>Tres canciones para bailar abrazados</li>
+          <li>Tres cosas que hay que hablar antes de vivir juntos</li>
+          <li>Tres planes para un domingo en pareja</li>
+          <li>Tres señales de que le gustas a alguien</li>
+          <li>Tres parejas famosas que se separaron</li>
+          <li>Tres maneras de pedir perdón sin decir “perdón”</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-pink" id="adultos" aria-labelledby="adultos-h">
+        <h2 id="adultos-h"><span class="tier">DE NOCHE</span> Juego de los 5 segundos para adultos</h2>
+        <p>Exes, fiestas y malas decisiones con el celular. Si una pregunta no va con alguien, saquen otra.</p>
+        <ol class="qs stack" start="91" data-cat="Para adultos">
+          <li>Tres cosas que le dirías a tu ex en un ascensor</li>
+          <li>Tres mentiras que se dicen al terminar una relación</li>
+          <li>Tres cosas que no conviene hacer con el celular de madrugada</li>
+          <li>Tres cosas en las que se te va el sueldo</li>
+          <li>Tres frases gastadas para coquetear</li>
+          <li>Tres señales de que la fiesta ya se acabó</li>
+          <li>Tres maneras de irte de una fiesta sin despedirte</li>
+          <li>Tres cosas que borrarías de tu historial</li>
+          <li>Tres razones para bloquear a alguien</li>
+          <li>Tres cosas que hace en una boda quien bebió de más</li>
+        </ol>
+      </section>
+
+      <p class="midcta tone-pink">¿Quieren que el celular haga todo? En Nombra 3, el juego de la app Antics, el celular pone la categoría, el reloj y la clasificación. <a href="/get/?c=site-es-name3-mid">Descarga Antics gratis</a>.</p>
+
+      <section class="section tone-cyan" id="que-vale">
+        <h2>¿Eso vale? Respuestas que siempre se discuten</h2>
+        <p>Algunas preguntas terminan en pelea. Aquí van respuestas seguras y las trampas de cada una.</p>
+        <h3>Tres países de Sudamérica</h3>
+        <p>Valen Perú, Chile, Uruguay, Guyana o Surinam. No valen México, que está en Norteamérica, ni Panamá y Costa Rica, que están en Centroamérica.</p>
+        <h3>Tres países con costa en el Caribe</h3>
+        <p>Valen Cuba, República Dominicana, Colombia, Venezuela y México. El Salvador no, porque solo tiene costa en el Pacífico. Brasil tampoco: la suya da al Atlántico.</p>
+        <h3>Tres países sin salida al mar</h3>
+        <p>Valen Bolivia, Paraguay, Suiza, Austria y Mongolia. Uruguay y Ecuador tienen playa, así que no suman.</p>
+        <h3>Tres animales que ponen huevos</h3>
+        <p>Valen la gallina, la tortuga, la rana y hasta el ornitorrinco. El murciélago vuela, pero es mamífero y no pone huevos.</p>
+        <h3>Tres animales con cuernos</h3>
+        <p>Valen el toro, la cabra y el rinoceronte. Lo del elefante son colmillos. ¿Y las astas del ciervo? No son lo mismo que los cuernos, pero en la mesa casi todos las aceptan.</p>
+        <h3>Tres instrumentos de cuerda</h3>
+        <p>Valen la guitarra, el violín, el arpa y el charango. El piano también tiene cuerdas, golpeadas por martillos, así que decidan antes de jugar.</p>
+        <h3>Tres palabras que terminan en Z</h3>
+        <p>Valen luz, arroz, nariz y feliz. “Mes” y “compás” van con S, aunque en casi toda América Latina suenen igual. Si nadie se pone de acuerdo, que decida el diccionario.</p>
+      </section>
+
+      <section class="section tone-orange" id="variantes">
+        <h2>Variantes para que no se vuelva fácil</h2>
+        <h3>El robo</h3>
+        <p>Si alguien falla, no toquen nada todavía. La próxima persona recibe la misma pregunta mientras el grupo cuenta cinco segundos en voz alta. No puede repetir lo que ya se dijo. Si logra tres nuevas, se lleva el punto. Para esta variante, anoten los puntos en un papel.</p>
+        <h3>Por equipos</h3>
+        <p>Hagan dos equipos y escriban el nombre de cada equipo donde van los jugadores. En cada turno responde una persona distinta. Si alguien de su equipo le sopla, no hay punto. Usen cualquier tema, menos Del grupo.</p>
+        <h3>Tres vidas</h3>
+        <p>Olviden los puntos y anoten las vidas en un papel. Cada falla quita una, y gana la última persona que quede en juego.</p>
+        <h3>Cinco en diez</h3>
+        <p>Pongan el reloj en 10 segundos y pidan cinco respuestas en vez de tres. Es para quien presume de que tres es muy fácil.</p>
+        <h3>Con más calma</h3>
+        <p>¿Alguien está aprendiendo español o juega por primera vez? Denle 7 o 10 segundos. Los demás se quedan con 5.</p>
+      </section>
+
+      <section class="section tone-lime" id="inventar">
+        <h2>Cómo inventar sus propias preguntas</h2>
+        <p>Una buena pregunta tiene muchas respuestas, y aun así la mente se queda en blanco. Estos trucos funcionan:</p>
+        <ul>
+          <li><strong>Pongan una letra.</strong> “Tres animales” es fácil. “Tres animales que empiezan con R” ya no tanto.</li>
+          <li><strong>Pidan una característica.</strong> Para “Tres cosas que se doblan” hay que buscar por toda la casa.</li>
+          <li><strong>Pidan lo peor.</strong> Los regalos horribles dan más risa que los buenos.</li>
+          <li><strong>Usen a alguien del grupo.</strong> Pongan su nombre y que esa persona sea el juez.</li>
+        </ul>
+        <p>Antes de leerla, respóndanla ustedes. Si quien la inventó no llega a tres sin reloj, hay que cambiarla.</p>
+      </section>
+
+      <section class="section tone-pink n3-room" id="impostor">
+        <h2>¿Son tres o más? Sigan con Impostor</h2>
+        <p>Todos reciben la misma palabra secreta, menos una persona, que tiene que disimular. También es nuestro y se juega gratis en el navegador, cada quien en su celular, de 3 a 12 jugadores y sin descargas.</p>
+        <p><a class="cta btn--ghost" href="/j/?host=1">Crea una sala de Impostor</a></p>
+        <p><a class="inline" href="/es/impostor-online-con-amigos/">&rarr; Cómo funciona la sala, paso a paso</a></p>
+      </section>
+
+      <section class="section faq tone-purple" id="dudas">
+        <h2>Juego de los 5 segundos: dudas</h2>
+        <h3>¿Cuántas personas se necesitan para jugar?</h3>
+        <p>Con dos alcanza: una lee y maneja el reloj, y la otra responde. Entre cuatro y ocho es más divertido, porque hay público para reclamar y nadie espera mucho su turno. Si son más, hagan equipos.</p>
+        <h3>¿Quién decide si una respuesta vale?</h3>
+        <p>El grupo, y rápido. Si la mayoría la acepta, vale. Si hay que explicarla, no. En las preguntas sobre alguien del grupo, esa persona tiene la última palabra.</p>
+        <h3>¿Qué pasa si alguien no llega a tres?</h3>
+        <p>No suma punto y sigue la próxima persona. En esta página y en la app se juega por puntos, sin castigos.</p>
+        <h3>¿Se puede cambiar el tiempo del reloj?</h3>
+        <p>Sí. En esta página pueden elegir 5, 7 o 10 segundos en “Temas, jugadores y tiempo”. En la app Antics, el reloj va de 2 a 10 segundos.</p>
+        <h3>¿Se puede jugar por videollamada?</h3>
+        <p>Sí. Una persona abre esta página, lee la pregunta en voz alta y maneja el reloj. Los demás responden desde la llamada, sin abrir nada. Si la conexión tiene retraso, pongan el reloj en 7 segundos.</p>
+        <h3>¿Es gratis?</h3>
+        <p>Sí. Las 100 preguntas, el reloj y el marcador de esta página son gratis y sin registro. La app Antics también se descarga gratis en iPhone y Android, sin anuncios. Su juego Nombra 3 trae categorías gratis, y Antics Premium abre el mazo completo.</p>
+        <h3>¿Es lo mismo que los juegos de mesa de 5 segundos?</h3>
+        <p>No. Hay juegos de mesa y otras apps que también piden tres respuestas en cinco segundos, y son de otras empresas. Esta página y Nombra 3 son de Antics, y no tienen relación con ellos.</p>
+      </section>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>Cinco segundos. ¡Ya!</h2>
+        <p>Nombra 3 es uno de los diez juegos de Antics, nuestra app de juegos de fiesta. Pone la categoría, lleva el reloj, dice a quién le toca y guarda la clasificación. iPhone y Android, sin anuncios y sin registro.</p>
+        <a class="cta" href="/get/?c=site-es-name3">Descarga Antics gratis</a>
+        <p class="note" style="margin-top:var(--space-s)">¿Estás en la computadora? En <a href="/get/?c=site-es-name3-laptop">anticsapp.com/get</a> tienes las dos tiendas y un código QR para tu celular.</p>
+      </div>
+
+      <nav class="guides tone-cyan" aria-label="Más juegos en español">
+        <strong>Más juegos en español</strong>
+        <ul class="link-list">
+          <li><a href="/es/juego-del-impostor/">Juego del impostor en el navegador: pasen el celular</a></li>
+          <li><a href="/es/palabras-para-mimica/">Palabras para mímica: generador con reloj y equipos</a></li>
+          <li><a href="/es/preguntas-que-prefieres/">¿Qué prefieres? Preguntas para dividir al grupo</a></li>
+          <li><a href="/es/preguntas-quien-es-mas-probable/">¿Quién es más probable que…? Preguntas para señalar</a></li>
+          <li><a href="/es/preguntas-verdad-o-reto/">Verdad o reto: preguntas y retos</a></li>
+          <li><a href="/es/castigos-para-juegos/">Castigos divertidos para el que pierde</a></li>
+          <li><a href="/es/juegos-por-videollamada/">Juegos por videollamada para jugar con amigos</a></li>
+          <li><a href="/es/juegos-para-jugar-con-amigos/">Juegos para jugar con amigos en casa</a></li>
+          <li><a href="/es/">Antics en español: todos los juegos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</article>
+</main>
+
+  <footer class="site-foot">
+    <a href="/es/">Antics: juegos de fiesta</a> · <a href="/get/?c=site-es-name3-footer">Descarga la app</a> · <a href="/privacy.html" hreflang="en">Privacidad (en inglés)</a><br>
+    Una app de juegos de fiesta para iPhone y Android. Diez juegos, miles de cartas, sin anuncios. 18+ · Cuiden a sus amigos.
+  </footer>
+</div>
+
+<aside class="installbar" aria-label="Descarga la app">
+  <img src="/img/icon-192.png" alt="" width="40" height="40">
+  <p><strong>Antics</strong><span>Juegos de fiesta</span></p>
+  <a class="btn btn--sm" href="/get/?c=site-es-name3-bar">Descargar gratis</a>
+</aside>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var each = function (sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); };
+  var q = $('name3-q'), clockBtn = $('name3-clock'), nextBtn = $('name3-next'), count = $('name3-count');
+  var play = $('name3-play'), verdict = $('name3-verdict'), scoreEl = $('name3-score'), namesEl = $('name3-names');
+  if (!q || !clockBtn || !nextBtn || !count || !verdict || !namesEl) return;
+  // The lists on the page are the deck: one source, nothing to keep in step.
+  var lists = {};
+  each('ol.qs', function (ol) {
+    lists[ol.parentNode.id] = Array.prototype.map.call(ol.children, function (li) { return li.textContent; });
+  });
+  var setEl = document.querySelector('.n3-set');
+  var NAME = '[nombre]', WIN = 10;
+  var seconds = 5, pick = '', order = [], at = 0, timer = null, players = [], turn = 0, sound = true, audio = null, over = false, asked = 0;
+
+  // The install bar steps aside while the clock runs or the settings are
+  // open, with its own word in
+  // the shared data-tuck list (see /js/deal.js)
+  function live(on) {
+    count.classList.toggle('is-live', on);
+    var bar = document.querySelector('.installbar');
+    if (!bar) return;
+    var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(function (w) { return w && w !== 'name3'; });
+    if (on || setEl.open) list.push('name3');
+    if (list.length) bar.setAttribute('data-tuck', list.join(' ')); else bar.removeAttribute('data-tuck');
+    bar.classList.toggle('is-tucked', list.length > 0);
+  }
+  function hasName(c) { return c.indexOf(NAME) > -1; }
+  function deal() {
+    order = [];
+    Object.keys(lists).forEach(function (k) { if (!pick || k === pick) order = order.concat(lists[k]); });
+    // The cards about a player only come up when that theme is picked, so
+    // team names in the box never land inside a question
+    if (!pick) order = order.filter(function (c) { return !hasName(c); });
+    for (var i = order.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = order[i]; order[i] = order[j]; order[j] = t; }
+    at = 0;
+  }
+  function text(c) {
+    if (!hasName(c)) return c;
+    if (players.length < 2) return c.replace(NAME, 'la persona de al lado');
+    var others = players.filter(function (p, i) { return i !== turn; });
+    var who = others[Math.floor(Math.random() * others.length)].name;
+    return c.split(NAME).join(who);
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function mode(judging) { play.hidden = judging; verdict.hidden = !judging; }
+  function scores() {
+    scoreEl.hidden = players.length < 2;
+    scoreEl.textContent = players.map(function (p) { return p.name + ' ' + p.points; }).join(' · ');
+  }
+  function ready() {
+    return (players.length > 1 ? 'Responde ' + players[turn].name + '. ' : '') + 'Tienes ' + seconds + ' segundos.';
+  }
+  function show() {
+    stop(); mode(false); live(false);
+    q.textContent = text(order[at]);
+    count.textContent = ready();
+    clockBtn.textContent = 'Iniciar el reloj';
+  }
+  function next() { at++; if (at >= order.length) deal(); show(); }
+  function beep() {
+    if (!sound || !audio) return;
+    try {
+      var o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
+      o.type = 'square'; o.frequency.value = 220; g.gain.setValueAtTime(0.12, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
+      o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t + 0.5);
+    } catch (e) {}
+  }
+  function finish(late) {
+    stop();
+    if (late) beep();
+    count.classList.remove('is-live');
+    count.textContent = late ? '¡Tiempo! ¿Dijo las tres?' : '¡Alto! ¿Valen las tres?';
+    mode(true);
+    asked = Date.now();
+    $('name3-yes').focus({ preventScroll: true });
+  }
+  function judge(ok) {
+    // A tap meant for Stop, landing just as time runs out, is not a verdict
+    if (Date.now() - asked < 500) return;
+    if (players.length > 1) {
+      var p = players[turn];
+      if (ok) p.points++;
+      if (p.points >= WIN) {
+        over = true; mode(false); live(false); scores();
+        count.textContent = '¡Fin del juego! Gana ' + p.name + '.';
+        clockBtn.textContent = 'Jugar otra vez';
+        clockBtn.focus();
+        return;
+      }
+      turn = (turn + 1) % players.length;
+      scores();
+    }
+    next();
+    clockBtn.focus();
+  }
+  function reset() {
+    players.forEach(function (p) { p.points = 0; });
+    over = false; turn = 0; scores(); next();
+  }
+  clockBtn.addEventListener('click', function () {
+    if (over) { reset(); return; }
+    if (timer) { finish(false); return; }
+    if (sound && !audio) { var A = window.AudioContext || window.webkitAudioContext; if (A) { try { audio = new A(); } catch (e) {} } }
+    if (audio && audio.state === 'suspended') audio.resume();
+    var end = Date.now() + seconds * 1000, shown = seconds;
+    live(true);
+    count.textContent = shown + '…';
+    clockBtn.textContent = '¡Alto, ya van tres!';
+    timer = setInterval(function () {
+      var left = Math.ceil((end - Date.now()) / 1000);
+      if (left <= 0) { finish(true); return; }
+      if (left !== shown) { shown = left; count.textContent = left + '…'; }
+    }, 100);
+  });
+  nextBtn.addEventListener('click', function () { if (over) reset(); else next(); });
+  $('name3-yes').addEventListener('click', function () { judge(true); });
+  $('name3-no').addEventListener('click', function () { judge(false); });
+  function press(sel, on) { each(sel, function (b) { b.setAttribute('aria-pressed', b === on ? 'true' : 'false'); }); }
+  each('[data-pick]', function (b) {
+    b.addEventListener('click', function () { pick = b.getAttribute('data-pick'); press('[data-pick]', b); if (over) reset(); deal(); show(); });
+  });
+  each('[data-sec]', function (b) {
+    b.addEventListener('click', function () { seconds = +b.getAttribute('data-sec'); press('[data-sec]', b); if (over) reset(); show(); });
+  });
+  namesEl.addEventListener('change', function () {
+    var had = {};
+    players.forEach(function (p) { had['$' + p.name] = p.points; });
+    var names = namesEl.value.split(',').map(function (s) { return s.trim().slice(0, 20); }).filter(Boolean);
+    names = names.filter(function (s, i) { return names.indexOf(s) === i; });
+    players = names.map(function (s) { return { name: s, points: over ? 0 : had['$' + s] || 0 }; });
+    over = false; turn = 0; deal(); scores(); show();
+  });
+  $('name3-sound').addEventListener('click', function () {
+    sound = !sound; this.setAttribute('aria-pressed', String(sound)); this.textContent = sound ? 'Activado' : 'Desactivado';
+  });
+  setEl.addEventListener('toggle', function () { live(!!timer); });
+  $('name3-reset').addEventListener('click', reset);
+  var pr = $('name3-print');
+  if (pr) pr.addEventListener('click', function () { window.print(); });
+  deal();
+  show();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "es-419",
+  "name": "Cómo se juega el juego de los 5 segundos",
+  "description": "Una persona lee una pregunta y otra tiene cinco segundos para nombrar tres cosas en voz alta. Tres respuestas a tiempo valen un punto.",
+  "totalTime": "PT1M",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Lee la pregunta",
+      "text": "Quien tiene el celular lee la pregunta en voz alta, por ejemplo “Tres frutas que hay que pelar”."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Inicia el reloj",
+      "text": "El reloj arranca en cuanto termina la lectura y corre cinco segundos."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Nombra tres cosas",
+      "text": "Quien tiene el turno dice en voz alta tres respuestas distintas. El grupo decide si valen."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Anota el punto",
+      "text": "Tres respuestas a tiempo suman un punto. Con menos de tres no se suma nada. Después sigue la próxima persona."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es-419",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cuántas personas se necesitan para jugar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Con dos alcanza: una lee y maneja el reloj, y la otra responde. Entre cuatro y ocho es más divertido, porque hay público para reclamar y nadie espera mucho su turno. Si son más, hagan equipos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Quién decide si una respuesta vale?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El grupo, y rápido. Si la mayoría la acepta, vale. Si hay que explicarla, no. En las preguntas sobre alguien del grupo, esa persona tiene la última palabra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si alguien no llega a tres?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No suma punto y sigue la próxima persona. En esta página y en la app se juega por puntos, sin castigos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se puede cambiar el tiempo del reloj?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. En esta página pueden elegir 5, 7 o 10 segundos en “Temas, jugadores y tiempo”. En la app Antics, el reloj va de 2 a 10 segundos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se puede jugar por videollamada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Una persona abre esta página, lee la pregunta en voz alta y maneja el reloj. Los demás responden desde la llamada, sin abrir nada. Si la conexión tiene retraso, pongan el reloj en 7 segundos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es gratis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Las 100 preguntas, el reloj y el marcador de esta página son gratis y sin registro. La app Antics también se descarga gratis en iPhone y Android, sin anuncios. Su juego Nombra 3 trae categorías gratis, y Antics Premium abre el mazo completo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es lo mismo que los juegos de mesa de 5 segundos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Hay juegos de mesa y otras apps que también piden tres respuestas en cinco segundos, y son de otras empresas. Esta página y Nombra 3 son de Antics, y no tienen relación con ellos."
+      }
+    }
+  ]
+}
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

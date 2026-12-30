@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Řekni 3 věci za 5 sekund: 100 otázek a časovač | Antics</title>
+  <meta name="description" content="Hra, ve které máte 5 sekund na 3 odpovědi: 100 otázek podle témat, časovač s počítáním bodů a jasná pravidla. Zdarma v prohlížeči i k vytištění.">
+  <link rel="canonical" href="https://anticsapp.com/cs/rekni-3-veci-za-5-sekund/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/name-3/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/juego-5-segundos-preguntas/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/nenne-3-spiel/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/jeu-cite-3-choses/">
+  <link rel="alternate" hreflang="it" href="https://anticsapp.com/it/gioco-dimmi-3-cose/">
+  <link rel="alternate" hreflang="nl" href="https://anticsapp.com/nl/5-seconden-spel-vragen/">
+  <link rel="alternate" hreflang="pl" href="https://anticsapp.com/pl/5-sekund-pytania/">
+  <link rel="alternate" hreflang="cs" href="https://anticsapp.com/cs/rekni-3-veci-za-5-sekund/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/name-3/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Řekni 3 věci za 5 sekund: 100 otázek a časovač">
+  <meta property="og:description" content="Hra, ve které máte 5 sekund na 3 odpovědi: 100 otázek podle témat, časovač s počítáním bodů a jasná pravidla. Zdarma v prohlížeči i k vytištění.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anticsapp.com/cs/rekni-3-veci-za-5-sekund/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Antics",
+      "item": "https://anticsapp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Čeština",
+      "item": "https://anticsapp.com/cs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "3 věci za 5 sekund",
+      "item": "https://anticsapp.com/cs/rekni-3-veci-za-5-sekund/"
+    }
+  ]
+}
+</script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/js/generator.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/bricolage-800-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/js/deal.js" defer></script>
+  <style>
+    /* The site's laptop hero places #antics-gen by id; this is the same spot */
+    @media (min-width: 1024px) { .hero > .tool > #name3-tool { grid-column: 2; grid-row: 1 / span 3; } }
+    .n3-set { margin-top: var(--space-s); text-align: left; border-top: 1px solid var(--line); }
+    .n3-set summary { min-height: 44px; padding: 12px 0; font-weight: 800; font-size: var(--step--1); color: var(--text-1); cursor: pointer; }
+    .n3-set summary:focus-visible, .n3-chip:focus-visible, .n3-names:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+    .n3-label { display: block; margin: 14px 0 8px; font-size: var(--step--1); font-weight: 800; color: var(--text-2); }
+    .n3-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .n3-chip { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-control); background: transparent; color: var(--text-1); font: inherit; font-size: var(--step--1); font-weight: 700; cursor: pointer; }
+    .n3-chip[aria-pressed="true"] { background: var(--text-1); color: var(--on-tone); }
+    .n3-names { box-sizing: border-box; width: 100%; min-height: 48px; padding: 0 14px; border-radius: 14px; border: 1px solid var(--line-control); background: var(--bg); color: var(--text-0); font: inherit; font-size: 16px; }
+    .n3-help { margin: 8px 0 0; font-size: var(--step--1); color: var(--text-2); }
+    .n3-score { margin: 6px 0 0; font-size: var(--step--1); font-weight: 700; color: var(--text-1); overflow-wrap: anywhere; }
+    .agen .agen-count.is-live { font-size: 1.75rem; line-height: 1.2; font-weight: 800; letter-spacing: 0; color: var(--lime); }
+    .agen .agen-controls[hidden] { display: none; }
+    .n3-print { min-height: 44px; padding: 0 18px; border-radius: 14px; border: 1px solid var(--line-control); background: transparent; color: var(--text-0); font: inherit; font-weight: 700; cursor: pointer; }
+    @media print {
+      html, body { background: #FFFFFF; }
+      body, .page, main, .guide-body, .prose { min-height: 0 !important; padding-bottom: 0 !important; margin-bottom: 0 !important; }
+      .installbar, .skip { display: none !important; }
+      .page * { color: #000000 !important; background: transparent !important; }
+      .crumb, .standfirst, .tool, .rules, .section, .midcta, .safety, .cta-block, .guides, .site-foot { display: none !important; }
+      .tier-card { margin-top: 6mm; border: 0; overflow: visible; }
+      .tier-card > h2 { padding: 0; font-size: 15pt; }
+      .tier-card > h2, .tier-card > p { break-after: avoid; }
+      .tier-card > h2 .tier { display: none; }
+      .tier-card > p { padding: 0; }
+      .tier-card > .stack { columns: 2; column-gap: 8mm; }
+      .tier-card ol.stack > li { min-height: 0; padding-top: 1.5mm; padding-bottom: 1.5mm; font-size: 10.5pt; break-inside: avoid; }
+      .tier-card ol.stack > li::before { top: 1.5mm; color: #000000 !important; }
+    }
+  </style>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Přeskočit na obsah</a>
+<div class="page">
+  <nav class="crumb" aria-label="Drobečková navigace"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;<a href="/cs/">Čeština</a></span> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;3 věci za 5 sekund</span></nav>
+<main id="main" tabindex="-1">
+<article>
+
+  <div class="hero">
+    <header class="page-head">
+      <h1>Řekni 3 věci za 5 sekund: 100 otázek do hry</h1>
+      <p class="standfirst">Jedna kategorie, pět sekund, tři odpovědi. Zní to jako hračka, dokud neběží čas a vy si nevzpomenete ani na jedinou českou řeku. Hrajte rovnou tady s časovačem, nebo si vyberte otázky ze seznamu.</p>
+    </header>
+    <div class="tool">
+      <div class="agen" id="name3-tool" data-game="name3" data-lang="cs">
+        <div class="agen-card" role="status" aria-live="polite"><p class="agen-k">Vyjmenuj 3…</p><p class="agen-q" id="name3-q">Zvířata, která žijí v lese</p></div>
+        <div class="agen-controls" id="name3-play">
+          <button class="agen-next" type="button" id="name3-clock">Spustit čas</button>
+          <button class="agen-copy" type="button" id="name3-next">Další</button>
+        </div>
+        <div class="agen-controls" id="name3-verdict" hidden>
+          <button class="agen-next" type="button" id="name3-yes">Zvládnuto</button>
+          <button class="agen-copy" type="button" id="name3-no">Vedle</button>
+        </div>
+        <p class="agen-count" id="name3-count" role="status">Máš 5 sekund.</p>
+        <p class="n3-score" id="name3-score" hidden></p>
+        <details class="n3-set">
+          <summary>Témata, hráči a čas</summary>
+          <p class="n3-label" id="n3-l1">Téma</p>
+          <div class="n3-chips" role="group" aria-labelledby="n3-l1">
+            <button class="n3-chip" type="button" aria-pressed="true" data-pick="">Všechno</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="lehke">Lehké</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="cesko">Česko</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="jidlo">Jídlo</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="doma">Doma</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="cesty">Cestování</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="film">Film, hudba, sport</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="vtipne">Vtipné</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="parta">O partě</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="pary">Pro páry</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-pick="pro-dospele">Pro dospělé</button>
+          </div>
+          <label class="n3-label" for="name3-names">Jména hráčů, oddělená čárkou</label>
+          <input class="n3-names" id="name3-names" type="text" autocomplete="off" maxlength="200" placeholder="Petra, Honza, Klára">
+          <p class="n3-help">Napište aspoň dvě a stránka bude počítat body a přidá otázky o vaší partě. Jména zůstanou jen tady v prohlížeči.</p>
+          <p class="n3-label" id="n3-l2">Čas</p>
+          <div class="n3-chips" role="group" aria-labelledby="n3-l2">
+            <button class="n3-chip" type="button" aria-pressed="true" data-sec="5">5 s</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-sec="7">7 s</button>
+            <button class="n3-chip" type="button" aria-pressed="false" data-sec="10">10 s</button>
+          </div>
+          <p class="n3-label" id="n3-l3">Zvuk, když vyprší čas</p>
+          <div class="n3-chips" role="group" aria-labelledby="n3-l3">
+            <button class="n3-chip" type="button" aria-pressed="true" id="name3-sound">Zapnutý</button>
+            <button class="n3-chip" type="button" id="name3-reset">Vynulovat body</button>
+          </div>
+        </details>
+      </div>
+      <p class="tool-note">Zdarma a bez registrace. <a href="/get/?c=site-cs-name3-tool">V aplikaci čeká dalších devět her</a></p>
+      <nav class="ilang" aria-label="Jazyk">
+        <a href="/name-3/" hreflang="en" lang="en">English</a>
+        <span aria-current="page">Čeština</span>
+      </nav>
+    </div>
+  </div>
+
+  <div class="guide-body">
+    <nav class="toc" aria-label="Na této stránce">
+      <span class="label">Na této stránce</span>
+      <ol>
+        <li class="tone-cyan"><a href="#jak-se-hraje">Jak se hraje</a></li>
+        <li class="tone-lime"><a href="#lehke">Lehké</a></li>
+        <li class="tone-cyan"><a href="#cesko">Česko</a></li>
+        <li class="tone-orange"><a href="#jidlo">Jídlo</a></li>
+        <li class="tone-purple"><a href="#doma">Doma</a></li>
+        <li class="tone-lime"><a href="#cesty">Cestování</a></li>
+        <li class="tone-purple"><a href="#film">Film, hudba, sport</a></li>
+        <li class="tone-cyan"><a href="#vtipne">Vtipné</a></li>
+        <li class="tone-pink"><a href="#parta">O partě</a></li>
+        <li class="tone-cyan"><a href="#pary">Pro páry</a></li>
+        <li class="tone-pink"><a href="#pro-dospele">Pro dospělé</a></li>
+        <li class="tone-cyan"><a href="#co-plati">Co platí</a></li>
+        <li class="tone-orange"><a href="#varianty">Varianty</a></li>
+        <li class="tone-lime"><a href="#vlastni">Vlastní otázky</a></li>
+        <li class="tone-purple"><a href="#dotazy">Časté dotazy</a></li>
+      </ol>
+    </nav>
+
+    <div class="prose count-run">
+      <div class="rules tone-cyan" id="jak-se-hraje">
+        <p><strong>1. Přečtěte.</strong> Kdo drží telefon, přečte kategorii nahlas, třeba „Vyjmenuj 3 české řeky“, a hned spustí čas.</p>
+        <p><strong>2. Řekněte tři věci.</strong> Kdo je na řadě, má <strong>pět sekund</strong> na tři různé odpovědi. Dvakrát totéž se počítá jednou. Když se neshodnete, rozhodne většina.</p>
+        <p><strong>3. Počítejte.</strong> Tři platné odpovědi včas jsou jeden bod, méně než tři nula. Pak hraje další. Vyhrává, kdo má první deset bodů.</p>
+      </div>
+
+      <section class="section tone-purple" id="otazky">
+        <h2>Které otázky vybrat</h2>
+        <p>Začněte těmi lehkými, ať si každý jednou vyzkouší, jak krátkých je pět sekund. Pak střídejte Česko, jídlo a vtipné otázky. Ty o vaší partě si nechte na chvíli, kdy se všichni rozkoukají, a ty pro dospělé na lidi, které dobře znáte. Otázky pro páry časovač do výběru Všechno nemíchá, ty si musíte zapnout zvlášť. Každou kategorii čtěte i se začátkem: „Vyjmenuj 3…“</p>
+        <p class="note">Hrajete radši na papíře? Vytisknou se jen samotné otázky. Rozstříhejte je na lístečky a losujte třeba z hrnku.</p>
+        <p><button class="n3-print" type="button" id="name3-print">Vytisknout otázky</button></p>
+      </section>
+
+      <section class="tier-card tone-lime" id="lehke" aria-labelledby="lehke-h">
+        <h2 id="lehke-h"><span class="tier">NA ROZEHŘÁTÍ</span> Lehké otázky na začátek</h2>
+        <p>První kolo, než si všichni zvyknou na odpočet.</p>
+        <ol class="qs stack" start="1" data-cat="Lehké">
+          <li>Zvířata, která žijí v lese</li>
+          <li>Druhy ovoce</li>
+          <li>Kusy nábytku</li>
+          <li>Dopravní prostředky</li>
+          <li>Bílé věci</li>
+          <li>Kusy oblečení</li>
+          <li>Luční květiny</li>
+          <li>Věci, které se dají zamknout</li>
+          <li>Věci, které se perou v pračce</li>
+          <li>Věci, které patří do myčky</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-cyan" id="cesko" aria-labelledby="cesko-h">
+        <h2 id="cesko-h"><span class="tier">MÍSTNÍ ZNALOSTI</span> Otázky o Česku</h2>
+        <p>Tohle přece ví každý. Tak schválně.</p>
+        <ol class="qs stack" start="11" data-cat="Česko">
+          <li>České řeky</li>
+          <li>Česká krajská města</li>
+          <li>Pražské čtvrti</li>
+          <li>České hrady a zámky</li>
+          <li>Česká pohoří</li>
+          <li>České filmové pohádky</li>
+          <li>České večerníčky</li>
+          <li>Značky českého piva</li>
+          <li>Česká příjmení</li>
+          <li>České zpěvačky</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-orange" id="jidlo" aria-labelledby="jidlo-h">
+        <h2 id="jidlo-h"><span class="tier">U STOLU</span> Jídlo a pití</h2>
+        <p>Nejlíp se hraje, než přinesou večeři.</p>
+        <ol class="qs stack" start="21" data-cat="Jídlo">
+          <li>Věci, které se mažou na chleba</li>
+          <li>Polévky</li>
+          <li>Přílohy k řízku</li>
+          <li>Druhy vánočního cukroví</li>
+          <li>Jídla, která si dáš v hospodě</li>
+          <li>Sladká jídla, která se dají mít k obědu</li>
+          <li>Věci, které patří do bramborového salátu</li>
+          <li>Zákusky z cukrárny</li>
+          <li>Nealkoholické nápoje</li>
+          <li>Jídla z brambor</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-purple" id="doma" aria-labelledby="doma-h">
+        <h2 id="doma-h"><span class="tier">VŠEDNÍ DEN</span> Doma a kolem domu</h2>
+        <p>Odpovědi máte kolem sebe, jen je najít včas.</p>
+        <ol class="qs stack" start="31" data-cat="Doma">
+          <li>Věci v šuplíku, kam se hází všechno</li>
+          <li>Věci, které věčně někdo hledá</li>
+          <li>Domácí práce, do kterých se nikomu nechce</li>
+          <li>Věci, které se dobíjejí</li>
+          <li>Výmluvy, proč jdeš pozdě</li>
+          <li>Zvuky, které tě vzbudí</li>
+          <li>Věci, které lidi vozí v kufru auta</li>
+          <li>Obchody v nákupním centru</li>
+          <li>Věci, které si půjčíš od sousedů</li>
+          <li>Důvody, proč se lidi hádají se sousedy</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-lime" id="cesty" aria-labelledby="cesty-h">
+        <h2 id="cesty-h"><span class="tier">NA CESTÁCH</span> Cestování a zeměpis</h2>
+        <p>Zeměpis za pět sekund, k tomu kemp a Chorvatsko.</p>
+        <ol class="qs stack" start="41" data-cat="Cestování">
+          <li>Státy, které sousedí s Českem</li>
+          <li>Evropská hlavní města</li>
+          <li>Ostrovy, kam se jezdí na dovolenou</li>
+          <li>Státy, kde se mluví anglicky</li>
+          <li>Státy v Africe</li>
+          <li>Řeky, které netečou přes Česko</li>
+          <li>Města, která leží u moře</li>
+          <li>Důvody, proč Češi jezdí do Chorvatska</li>
+          <li>Věci, bez kterých se nedá stanovat</li>
+          <li>Věci, které vidíš z okna vlaku</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-purple" id="film" aria-labelledby="film-h">
+        <h2 id="film-h"><span class="tier">PLÁTNO, PÓDIUM, HŘIŠTĚ</span> Film, hudba a sport</h2>
+        <p>Na něco máte ve skupině experta. Na zbytek nikoho.</p>
+        <ol class="qs stack" start="51" data-cat="Film, hudba, sport">
+          <li>Písničky, které se zpívají u táboráku</li>
+          <li>Hudební styly</li>
+          <li>Nástroje, které hrají v kapele</li>
+          <li>Filmy, u kterých se brečí</li>
+          <li>Seriály, které zná skoro každý</li>
+          <li>Herečky, které zná celý svět</li>
+          <li>Zvířecí postavy z filmů</li>
+          <li>Sporty, při kterých se nosí helma</li>
+          <li>České hokejové kluby</li>
+          <li>Věci, které si fanoušci berou na zápas</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-cyan" id="vtipne" aria-labelledby="vtipne-h">
+        <h2 id="vtipne-h"><span class="tier">PRO ZASMÁNÍ</span> Vtipné otázky</h2>
+        <p>Správné odpovědi tu nejsou. Stačí, když je parta uzná.</p>
+        <ol class="qs stack" start="61" data-cat="Vtipné">
+          <li>Nejhorší jména pro psa</li>
+          <li>Věty, které nechceš slyšet od kadeřníka</li>
+          <li>Nejhorší dárky pod stromeček</li>
+          <li>Místa, kde ti nesmí zazvonit mobil</li>
+          <li>Zvířecí zvuky, které umíš napodobit</li>
+          <li>Věci, bez kterých se neobejde správný vodník</li>
+          <li>Jídla, která se nedají jíst příborem</li>
+          <li>Věci, které jsou na horách úplně k ničemu</li>
+          <li>Věci, které se nedají dělat potichu</li>
+          <li>Věty, kterými ukončíš nudný telefonát</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-pink" id="parta" aria-labelledby="parta-h">
+        <h2 id="parta-h"><span class="tier">KDO JE KDO</span> Otázky o vaší partě</h2>
+        <p>Místo [jméno] řekněte někoho, kdo sedí s vámi. Odpovídá někdo jiný a dotyčný rozhodne, co je pravda.</p>
+        <ol class="qs stack" start="71" data-cat="O partě">
+          <li>Věci, které má [jméno] právě u sebe</li>
+          <li>Slova, která [jméno] pořád opakuje</li>
+          <li>Jídla, která si [jméno] dává nejradši</li>
+          <li>Místa, kde [jméno] tráví nejvíc času</li>
+          <li>Věci, za které [jméno] zbytečně utrácí</li>
+          <li>Věci, na které [jméno] nemá trpělivost</li>
+          <li>Věci, kterým [jméno] vůbec nerozumí</li>
+          <li>Věci, které [jméno] umí líp než ty</li>
+          <li>Písničky, které [jméno] zná nazpaměť</li>
+          <li>Filmy a seriály, na které se [jméno] vydrží dívat pořád dokola</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-cyan" id="pary" aria-labelledby="pary-h">
+        <h2 id="pary-h"><span class="tier">VE DVOU</span> Otázky pro páry</h2>
+        <p>Na večer ve dvou. Jeden se ptá, druhý odpovídá a pak si to vyměníte.</p>
+        <ol class="qs stack" start="81" data-cat="Pro páry">
+          <li>Filmy, které jste viděli spolu</li>
+          <li>Místa, kam se chcete spolu podívat</li>
+          <li>Dárky, které jste si navzájem dali</li>
+          <li>Věci, které spolu děláte každý týden</li>
+          <li>Věci, na kterých se nikdy neshodnete</li>
+          <li>Jídla, která tvoje polovička miluje</li>
+          <li>Maličkosti, které tvoji polovičku potěší</li>
+          <li>Vlastnosti, kterých si na své polovičce nejvíc vážíš</li>
+          <li>Rande, která nic nestojí</li>
+          <li>Místa, kam se chodí na první rande</li>
+        </ol>
+      </section>
+      <section class="tier-card tone-pink" id="pro-dospele" aria-labelledby="pro-dospele-h">
+        <h2 id="pro-dospele-h"><span class="tier">PO SETMĚNÍ</span> Otázky pro dospělé</h2>
+        <p>Bary, bývalí a pozdní hodiny. Komu kategorie nesedí, ten si vezme další.</p>
+        <ol class="qs stack" start="91" data-cat="Pro dospělé">
+          <li>Drinky, které zvládne namíchat každý</li>
+          <li>Věty, které se píšou bývalým ve dvě ráno</li>
+          <li>Věci, po kterých toužíš při kocovině</li>
+          <li>Věci, které se na flámu ztrácejí</li>
+          <li>Věci, které po půlnoci vypadají jako dobrý nápad</li>
+          <li>Místa, kde je trapas se líbat</li>
+          <li>Témata, která zkazí první rande</li>
+          <li>Důvody, proč z rande utéct dřív</li>
+          <li>Věci, které nechceš najít doma u někoho, s kým randíš</li>
+          <li>Věci, které mají lidi schované v nočním stolku</li>
+        </ol>
+      </section>
+
+      <p class="midcta tone-pink">Líbí se vám to? V naší aplikaci Antics se tahle hra jmenuje Vyjmenuj 3, má vlastní kategorie a hlídá, kdo je na řadě. <a href="/get/?c=site-cs-name3-mid">Stáhni si Antics zdarma</a>.</p>
+
+      <section class="section tone-cyan" id="co-plati">
+        <h2>Co platí a co ne: tahák na hádky</h2>
+        <p>U těchhle kategorií se lidi pohádají nejspíš. Nejdřív jisté odpovědi, potom chytáky.</p>
+        <h3>České řeky</h3>
+        <p>Platí třeba Vltava, Labe, Morava, Odra, Ohře, Sázava nebo Dyje. Dunaj ne, ten přes Česko neteče. Lipno taky ne, je to přehrada.</p>
+        <h3>Česká krajská města</h3>
+        <p>Platí Brno, Ostrava, Plzeň, Olomouc, Liberec, Zlín, Jihlava, Pardubice, Hradec Králové, České Budějovice, Karlovy Vary a Ústí nad Labem. Prahu uznejte, i když je samostatným krajem. Opava, Kladno ani Mladá Boleslav krajská města nejsou.</p>
+        <h3>České hrady a zámky</h3>
+        <p>Platí Karlštejn, Křivoklát, Hluboká, Lednice nebo Trosky. Bojnice jsou krásné, jenže na Slovensku.</p>
+        <h3>Státy, které sousedí s Českem</h3>
+        <p>Jsou jen čtyři: Německo, Polsko, Slovensko a Rakousko. Maďarsko k nim nepatří.</p>
+        <h3>Evropská hlavní města</h3>
+        <p>Platí Bern, Lublaň, Lisabon, Oslo i Bratislava. Curych, Barcelona ani Istanbul hlavní města nejsou.</p>
+        <h3>Ostrovy, kam se jezdí na dovolenou</h3>
+        <p>Platí Kréta, Rhodos, Korfu, Krk, Hvar nebo Mallorca. Istrie a Chalkidiki jsou poloostrovy.</p>
+        <h3>Řeky, které netečou přes Česko</h3>
+        <p>Platí Dunaj, Nil, Temže, Seina nebo Amazonka. Labe, Odra a Morava sice tečou i za hranicemi, ale u nás taky, takže bod není.</p>
+        <h3>Druhy ovoce</h3>
+        <p>Meloun se pěstuje jako zelenina, ale jí se jako ovoce, takže ho klidně uznejte. Rajče je sice plod, do ovocného salátu ho ale nikdo nedá.</p>
+      </section>
+
+      <section class="section tone-orange" id="varianty">
+        <h2>Varianty hry</h2>
+        <h3>Víc času</h3>
+        <p>Hraje s vámi někdo poprvé, nebo se teprve učí česky? Nastavte 7 nebo 10 sekund.</p>
+        <h3>Přebírání</h3>
+        <p>Kdo to nestihne, předává stejnou kategorii dál. Další v pořadí má nových pět sekund, ale nesmí opakovat, co už zaznělo. Za tři nové odpovědi bere bod on. Časovač na téhle stránce dá po každém pokusu novou kategorii, takže tady odpočítávejte nahlas a body si pište na papír.</p>
+        <h3>Týmy</h3>
+        <p>Od čtyř lidí se můžete rozdělit na dva týmy. Pokaždé odpovídá někdo jiný a spoluhráči nesmějí napovídat, jinak bod neplatí. Do políčka pro jména napište názvy týmů a vyberte jedno konkrétní téma, jen ne O partě.</p>
+        <h3>Na tři životy</h3>
+        <p>Místo bodů má každý tři životy a za každé „vedle“ o jeden přijde. Odpočítávejte je na prstech a jména do políčka tentokrát nepište. Vyhrává, kdo ve hře zůstane poslední.</p>
+        <h3>Pět věcí za deset sekund</h3>
+        <p>Pro ty, komu jdou tři odpovědi moc snadno. Čas nastavte na 10 sekund a berte otázky, kde je z čeho vybírat, třeba jídla z brambor.</p>
+      </section>
+
+      <section class="section tone-lime" id="vlastni">
+        <h2>Jak vymyslet vlastní otázky</h2>
+        <p>Dobrá kategorie má spoustu odpovědí, ale pod tlakem vás napadne jen jedna. Vyzkoušejte tohle:</p>
+        <ul>
+          <li><strong>Přidejte písmeno.</strong> Z obyčejných zvířat se stanou zvířata na K a hned je to těžší.</li>
+          <li><strong>Ptejte se na vlastnost.</strong> „Bílé věci“ potrápí víc než „Kusy oblečení“, protože nevíte, kde začít hledat.</li>
+          <li><strong>Chtějte to nejhorší.</strong> Nejhorší dárek si vybaví každý, na ten nejlepší se vzpomíná dlouho.</li>
+          <li><strong>Zapojte partu.</strong> Doplňte jméno někoho u stolu a nechte ho rozhodnout, co je pravda.</li>
+        </ul>
+        <p>Než kategorii přečtete, zkuste si v duchu tři odpovědi sami. Když to nejde, vymyslete širší.</p>
+      </section>
+
+      <section class="section tone-pink" id="dalsi-hra">
+        <h2>Jste aspoň tři? Pak zkuste ještě Impostora</h2>
+        <p>Všichni dostanou stejné slovo, jen impostor ne a musí blafovat. Založte místnost, pošlete ostatním kód a každý hraje na svém telefonu. Je to zdarma v prohlížeči, pro 3 až 12 hráčů a bez stahování.</p>
+        <p><a class="cta" href="/j/?host=1">Vytvořit místnost</a></p>
+      </section>
+
+      <section class="section faq tone-purple" id="dotazy">
+        <h2>3 věci za 5 sekund: časté dotazy</h2>
+        <h3>Kolik lidí je na hru potřeba?</h3>
+        <p>Stačí dva: jeden čte a hlídá čas, druhý odpovídá, a pak se vystřídáte. Nejlíp se hraje ve čtyřech až osmi, protože nikdo dlouho nečeká, než na něj přijde řada. Když je vás víc, rozdělte se na týmy.</p>
+        <h3>Kdo rozhoduje, jestli odpověď platí?</h3>
+        <p>Všichni dohromady. Když ji většina uzná, platí. Při nerozhodném hlasování ji uznejte. U otázek o někom z vás má poslední slovo ten, o kom jsou.</p>
+        <h3>Dá se změnit čas na odpověď?</h3>
+        <p>Ano. Tady na stránce si v nabídce „Témata, hráči a čas“ zvolíte 5, 7 nebo 10 sekund. V aplikaci Antics nastavíte ve hře Vyjmenuj 3 čas od 2 do 10 sekund.</p>
+        <h3>Co se stane, když to někdo nestihne?</h3>
+        <p>Nic hrozného: nedostane bod a hraje další. Žádný úkol ani fant k téhle hře nepatří, ale jestli chcete, domluvte si vlastní.</p>
+        <h3>Dá se hrát přes videohovor?</h3>
+        <p>Ano. Jeden čte otázky a měří čas, ostatní odpovídají nahlas. Zvuk se v hovoru trochu zpožďuje, proto nastavte raději 7 sekund. Další tipy najdete na stránce <a href="/cs/hry-pres-videohovor/">Hry přes videohovor</a>.</p>
+        <h3>Je to zdarma?</h3>
+        <p>Ano. Otázky, časovač i počítání bodů jsou na téhle stránce zdarma a bez registrace. Zdarma je i stažení aplikace Antics pro iPhone a Android. Vyjmenuj 3 v ní má část kategorií zdarma, celý balíček odemkne Antics Premium.</p>
+        <h3>Je to stejná hra jako krabicové „5 sekund“?</h3>
+        <p>Ne. Na podobném nápadu stojí i stolní hry jiných firem, třeba 5 Second Rule, a Antics s nimi nemá nic společného. Otázky na téhle stránce jsme napsali sami a krabici k nim nepotřebujete.</p>
+      </section>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>Pět sekund. Teď!</h2>
+        <p>Vyjmenuj 3 je jedna z deseti her v Antics, naší aplikaci s párty hrami pro dospělé. Měří čas, hlásí, kdo je na řadě, a vede žebříček. Hraje se na jednom telefonu, česky, bez reklam a bez registrace.</p>
+        <a class="cta" href="/get/?c=site-cs-name3">Stáhni si Antics zdarma</a>
+        <p class="note" style="margin-top:var(--space-s)">Pro iPhone a Android. Jsi u počítače? Na <a href="/get/?c=site-cs-name3-laptop">anticsapp.com/get</a> najdeš QR kód pro telefon.</p>
+      </div>
+      <nav class="guides tone-cyan" aria-label="Další hry v češtině">
+        <strong>Další hry v češtině</strong>
+        <ul class="link-list">
+          <li><a href="/cs/hry-na-party/">Hry na párty bez pomůcek pro dospělé</a></li>
+          <li><a href="/cs/pantomima-slova/">Pantomima: slova a náměty s generátorem</a></li>
+          <li><a href="/cs/impostor-hra/">Impostor hra online na jednom telefonu</a></li>
+          <li><a href="/cs/co-bys-radsi-otazky/">Co bys radši: otázky, které rozdělí partu</a></li>
+          <li><a href="/cs/kdo-by-spis-otazky/">Kdo by spíš: otázky na párty</a></li>
+          <li><a href="/cs/nikdy-jsem-otazky/">Nikdy jsem: otázky a jak se hraje</a></li>
+          <li><a href="/cs/pravda-nebo-ukol-otazky/">Pravda nebo úkol: otázky a úkoly</a></li>
+          <li><a href="/cs/fanty/">Fanty na párty: nápady a úkoly</a></li>
+          <li><a href="/cs/">Antics česky: všechny hry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</article>
+</main>
+
+  <footer class="site-foot">
+    <a href="/cs/">Antics: párty hry</a> · <a href="/get/?c=site-cs-name3-footer">Stáhnout aplikaci</a> · <a href="/privacy.html" hreflang="en">Ochrana soukromí (anglicky)</a><br>
+    Dávejte na sebe pozor.
+  </footer>
+</div>
+
+<aside class="installbar" aria-label="Stáhni si aplikaci">
+  <img src="/img/icon-192.png" alt="" width="40" height="40">
+  <p><strong>Antics</strong><span>Párty hry</span></p>
+  <a class="btn btn--sm" href="/get/?c=site-cs-name3-bar">Stáhnout zdarma</a>
+</aside>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var each = function (sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); };
+  var q = $('name3-q'), clockBtn = $('name3-clock'), nextBtn = $('name3-next'), count = $('name3-count');
+  var play = $('name3-play'), verdict = $('name3-verdict'), scoreEl = $('name3-score'), namesEl = $('name3-names');
+  if (!q || !clockBtn || !nextBtn || !count || !verdict || !namesEl) return;
+  // The lists on the page are the deck: one source, nothing to keep in step.
+  var lists = {};
+  each('ol.qs', function (ol) {
+    lists[ol.parentNode.id] = Array.prototype.map.call(ol.children, function (li) { return li.textContent; });
+  });
+  var setEl = document.querySelector('.n3-set');
+  var NAME = '[jméno]', WIN = 10;
+  var seconds = 5, pick = '', order = [], at = 0, timer = null, players = [], turn = 0, sound = true, audio = null, over = false, asked = 0;
+
+  // The install bar steps aside while the clock runs or the settings are
+  // open, with its own word in
+  // the shared data-tuck list (see /js/deal.js)
+  function live(on) {
+    count.classList.toggle('is-live', on);
+    var bar = document.querySelector('.installbar');
+    if (!bar) return;
+    var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(function (w) { return w && w !== 'name3'; });
+    if (on || setEl.open) list.push('name3');
+    if (list.length) bar.setAttribute('data-tuck', list.join(' ')); else bar.removeAttribute('data-tuck');
+    bar.classList.toggle('is-tucked', list.length > 0);
+  }
+  function hasName(c) { return c.indexOf(NAME) > -1; }
+  function deal() {
+    order = [];
+    Object.keys(lists).forEach(function (k) { if (pick ? k === pick : k !== 'pary') order = order.concat(lists[k]); });
+    // The couples' set only comes up when picked: a mixed room has no 'you two'.
+    // With no names typed, the cards about a player only come up when picked
+    if (!pick && players.length < 2) order = order.filter(function (c) { return !hasName(c); });
+    for (var i = order.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = order[i]; order[i] = order[j]; order[j] = t; }
+    at = 0;
+  }
+  function text(c) {
+    if (!hasName(c)) return c;
+    if (players.length < 2) return c.replace(NAME, 'člověk vedle tebe');
+    var others = players.filter(function (p, i) { return i !== turn; });
+    var who = others[Math.floor(Math.random() * others.length)].name;
+    return c.split(NAME).join(who);
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function mode(judging) { play.hidden = judging; verdict.hidden = !judging; }
+  function scores() {
+    scoreEl.hidden = players.length < 2;
+    scoreEl.textContent = players.map(function (p) { return p.name + ' ' + p.points; }).join(' · ');
+  }
+  function ready() {
+    return (players.length > 1 ? 'Odpovídá ' + players[turn].name + '. ' : '') + 'Máš ' + seconds + ' sekund.';
+  }
+  function show() {
+    stop(); mode(false); live(false);
+    q.textContent = text(order[at]);
+    count.textContent = ready();
+    clockBtn.textContent = 'Spustit čas';
+  }
+  function next() { at++; if (at >= order.length) deal(); show(); }
+  function beep() {
+    if (!sound || !audio) return;
+    try {
+      var o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
+      o.type = 'square'; o.frequency.value = 220; g.gain.setValueAtTime(0.12, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
+      o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t + 0.5);
+    } catch (e) {}
+  }
+  function finish(late) {
+    stop();
+    if (late) beep();
+    count.classList.remove('is-live');
+    count.textContent = late ? 'Čas! Padly tři odpovědi?' : 'Stop! Platí všechny tři?';
+    mode(true);
+    asked = Date.now();
+    $('name3-yes').focus({ preventScroll: true });
+  }
+  function judge(ok) {
+    // A tap meant for Stop, landing just as time runs out, is not a verdict
+    if (Date.now() - asked < 500) return;
+    if (players.length > 1) {
+      var p = players[turn];
+      if (ok) p.points++;
+      if (p.points >= WIN) {
+        over = true; mode(false); live(false); scores();
+        count.textContent = 'Konec hry! Vyhrává ' + p.name + '.';
+        clockBtn.textContent = 'Nová hra';
+        clockBtn.focus();
+        return;
+      }
+      turn = (turn + 1) % players.length;
+      scores();
+    }
+    next();
+    clockBtn.focus();
+  }
+  function reset() {
+    players.forEach(function (p) { p.points = 0; });
+    over = false; turn = 0; scores(); next();
+  }
+  clockBtn.addEventListener('click', function () {
+    if (over) { reset(); return; }
+    if (timer) { finish(false); return; }
+    if (sound && !audio) { var A = window.AudioContext || window.webkitAudioContext; if (A) { try { audio = new A(); } catch (e) {} } }
+    if (audio && audio.state === 'suspended') audio.resume();
+    var end = Date.now() + seconds * 1000, shown = seconds;
+    live(true);
+    count.textContent = shown + '…';
+    clockBtn.textContent = 'Stop, jsou tři!';
+    timer = setInterval(function () {
+      var left = Math.ceil((end - Date.now()) / 1000);
+      if (left <= 0) { finish(true); return; }
+      if (left !== shown) { shown = left; count.textContent = left + '…'; }
+    }, 100);
+  });
+  nextBtn.addEventListener('click', function () { if (over) reset(); else next(); });
+  $('name3-yes').addEventListener('click', function () { judge(true); });
+  $('name3-no').addEventListener('click', function () { judge(false); });
+  function press(sel, on) { each(sel, function (b) { b.setAttribute('aria-pressed', b === on ? 'true' : 'false'); }); }
+  each('[data-pick]', function (b) {
+    b.addEventListener('click', function () { pick = b.getAttribute('data-pick'); press('[data-pick]', b); if (over) reset(); deal(); show(); });
+  });
+  each('[data-sec]', function (b) {
+    b.addEventListener('click', function () { seconds = +b.getAttribute('data-sec'); press('[data-sec]', b); if (over) reset(); show(); });
+  });
+  namesEl.addEventListener('change', function () {
+    var had = {};
+    players.forEach(function (p) { had['$' + p.name] = p.points; });
+    var names = namesEl.value.split(',').map(function (s) { return s.trim().slice(0, 20); }).filter(Boolean);
+    names = names.filter(function (s, i) { return names.indexOf(s) === i; });
+    players = names.map(function (s) { return { name: s, points: over ? 0 : had['$' + s] || 0 }; });
+    over = false; turn = 0; deal(); scores(); show();
+  });
+  $('name3-sound').addEventListener('click', function () {
+    sound = !sound; this.setAttribute('aria-pressed', String(sound)); this.textContent = sound ? 'Zapnutý' : 'Vypnutý';
+  });
+  setEl.addEventListener('toggle', function () { live(!!timer); });
+  $('name3-reset').addEventListener('click', reset);
+  var pr = $('name3-print');
+  if (pr) pr.addEventListener('click', function () { window.print(); });
+  deal();
+  show();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "cs",
+  "name": "Jak se hraje hra 3 věci za 5 sekund",
+  "description": "Jeden přečte kategorii a druhý má pět sekund na to, aby nahlas řekl tři věci, které do ní patří. Kdo to stihne, má bod.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Přečtěte kategorii",
+      "text": "Kdo drží telefon, přečte ji nahlas, třeba „Vyjmenuj 3 české řeky“."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Spusťte čas",
+      "text": "Odpočet začíná, až když je kategorie dočtená. Běží pět sekund."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Řekněte tři věci",
+      "text": "Kdo je na řadě, řekne nahlas tři různé odpovědi. Ostatní rozhodnou, jestli platí."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Zapište bod",
+      "text": "Tři platné odpovědi včas jsou jeden bod, méně než tři nula. Pak hraje další."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "cs",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kolik lidí je na hru potřeba?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stačí dva: jeden čte a hlídá čas, druhý odpovídá, a pak se vystřídáte. Nejlíp se hraje ve čtyřech až osmi, protože nikdo dlouho nečeká, než na něj přijde řada. Když je vás víc, rozdělte se na týmy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kdo rozhoduje, jestli odpověď platí?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Všichni dohromady. Když ji většina uzná, platí. Při nerozhodném hlasování ji uznejte. U otázek o někom z vás má poslední slovo ten, o kom jsou."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dá se změnit čas na odpověď?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Tady na stránce si v nabídce „Témata, hráči a čas“ zvolíte 5, 7 nebo 10 sekund. V aplikaci Antics nastavíte ve hře Vyjmenuj 3 čas od 2 do 10 sekund."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co se stane, když to někdo nestihne?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nic hrozného: nedostane bod a hraje další. Žádný úkol ani fant k téhle hře nepatří, ale jestli chcete, domluvte si vlastní."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dá se hrát přes videohovor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Jeden čte otázky a měří čas, ostatní odpovídají nahlas. Zvuk se v hovoru trochu zpožďuje, proto nastavte raději 7 sekund. Další tipy najdete na stránce Hry přes videohovor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je to zdarma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Otázky, časovač i počítání bodů jsou na téhle stránce zdarma a bez registrace. Zdarma je i stažení aplikace Antics pro iPhone a Android. Vyjmenuj 3 v ní má část kategorií zdarma, celý balíček odemkne Antics Premium."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je to stejná hra jako krabicové „5 sekund“?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Na podobném nápadu stojí i stolní hry jiných firem, třeba 5 Second Rule, a Antics s nimi nemá nic společného. Otázky na téhle stránce jsme napsali sami a krabici k nim nepotřebujete."
+      }
+    }
+  ]
+}
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

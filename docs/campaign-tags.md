@@ -498,6 +498,23 @@ The pages, and `<w>` for each word page:
 | `site-pl-name3-mid` | `/pl/5-sekund-pytania/` | the line under the categories |
 | `site-pl-name3-bar` | `/pl/5-sekund-pytania/` | the phone install bar |
 | `site-pl-name3-qr` | `/pl/5-sekund-pytania/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-es-name3` | `/es/juego-5-segundos-preguntas/` | the closing box button, "Descarga Antics gratis" (30 Dec 2026) |
+| `site-es-name3-tool` | `/es/juego-5-segundos-preguntas/` | the line under the clock (30 Dec 2026) |
+| `site-es-name3-mid` | `/es/juego-5-segundos-preguntas/` | the line under the categories (30 Dec 2026) |
+| `site-es-name3-laptop` | `/es/juego-5-segundos-preguntas/` | the "¿Estás en la computadora?" line (no `qr.png`: it opens `/get/`) (30 Dec 2026) |
+| `site-es-name3-footer` | `/es/juego-5-segundos-preguntas/` | footer "Descarga la app" (30 Dec 2026) |
+| `site-es-name3-bar` | `/es/juego-5-segundos-preguntas/` | the phone install bar, "Descargar gratis" (30 Dec 2026) |
+| `site-it-name3` | `/it/gioco-dimmi-3-cose/` | the closing box button, "Scarica Antics gratis" (30 Dec 2026) |
+| `site-it-name3-tool` | `/it/gioco-dimmi-3-cose/` | the line under the clock (30 Dec 2026) |
+| `site-it-name3-mid` | `/it/gioco-dimmi-3-cose/` | the line under the categories (30 Dec 2026) |
+| `site-it-name3-laptop` | `/it/gioco-dimmi-3-cose/` | the "Sei al computer?" line (no `qr.png`: it opens `/get/`) (30 Dec 2026) |
+| `site-it-name3-bar` | `/it/gioco-dimmi-3-cose/` | the phone install bar, "Scarica gratis" (30 Dec 2026) |
+| `site-cs-name3` | `/cs/rekni-3-veci-za-5-sekund/` | the closing box button, "Stáhni si Antics zdarma" (30 Dec 2026) |
+| `site-cs-name3-tool` | `/cs/rekni-3-veci-za-5-sekund/` | the line under the clock (30 Dec 2026) |
+| `site-cs-name3-mid` | `/cs/rekni-3-veci-za-5-sekund/` | the line under the categories (30 Dec 2026) |
+| `site-cs-name3-laptop` | `/cs/rekni-3-veci-za-5-sekund/` | the "Jsi u počítače?" line (no `qr.png`: it opens `/get/`) (30 Dec 2026) |
+| `site-cs-name3-footer` | `/cs/rekni-3-veci-za-5-sekund/` | footer "Stáhnout aplikaci" (30 Dec 2026) |
+| `site-cs-name3-bar` | `/cs/rekni-3-veci-za-5-sekund/` | the phone install bar, "Stáhnout zdarma" (30 Dec 2026) |
 | `site-pl-bez-niczego` | `/pl/gry-na-impreze-bez-niczego/` | the closing box download button (23 Dec 2026) |
 | `site-pl-bez-niczego-bar` | `/pl/gry-na-impreze-bez-niczego/` | the phone install bar |
 | `site-pl-bez-niczego-qr` | `/pl/gry-na-impreze-bez-niczego/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
@@ -624,6 +641,18 @@ The pages, and `<w>` for each word page:
 | `site-pt-beber-gen-imp` | `/pt/jogos-para-beber-com-os-amigos/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
 | `site-pt-beber-bar` | `/pt/jogos-para-beber-com-os-amigos/` | the phone install bar |
 | `site-pt-beber-qr` | `/pt/jogos-para-beber-com-os-amigos/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-pl-alkoholowe` | `/pl/gry-alkoholowe/` | the closing box button, "Pobierz Antics za darmo" (30 Dec 2026) |
+| `site-pl-alkoholowe-laptop` | `/pl/gry-alkoholowe/` | the "Jesteś przy komputerze?" line (no `qr.png`: it opens `/get/`) (30 Dec 2026) |
+| `site-pl-alkoholowe-footer` | `/pl/gry-alkoholowe/` | footer "Pobierz aplikację" (30 Dec 2026) |
+| `site-pl-alkoholowe-bar` | `/pl/gry-alkoholowe/` | the phone install bar, "Pobierz za darmo" (30 Dec 2026) |
+| `site-cs-alkohol` | `/cs/alkoholove-hry/` | the closing box button, "Stáhni si Antics zdarma" (30 Dec 2026) |
+| `site-cs-alkohol-laptop` | `/cs/alkoholove-hry/` | the "Jsi u počítače?" line (no `qr.png`: it opens `/get/`) (30 Dec 2026) |
+| `site-cs-alkohol-footer` | `/cs/alkoholove-hry/` | footer "Stáhnout aplikaci" (30 Dec 2026) |
+| `site-cs-alkohol-bar` | `/cs/alkoholove-hry/` | the phone install bar, "Stáhnout zdarma" (30 Dec 2026) |
+| `site-sv-dryck` | `/sv/dryckeslekar/` | the closing box button, "Ladda ner Antics gratis" (30 Dec 2026) |
+| `site-sv-dryck-laptop` | `/sv/dryckeslekar/` | the "Sitter du vid datorn?" line (no `qr.png`: it opens `/get/`) (30 Dec 2026) |
+| `site-sv-dryck-footer` | `/sv/dryckeslekar/` | footer "Ladda ner appen" (30 Dec 2026) |
+| `site-sv-dryck-bar` | `/sv/dryckeslekar/` | the phone install bar, "Ladda ner gratis" (30 Dec 2026) |
 | `site-pl-tod-app` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the closing box download button (28 Dec 2026) |
 | `site-pl-tod-app-gen` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the card player's download button |
 | `site-pl-tod-app-gen-imp` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
@@ -791,6 +820,10 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-videocall-pl-laptop` | `/pl/gry-przez-wideorozmowe/` | the "Jesteś przy komputerze?" line (30 Dec 2026) |
 | `site-videocall-pl-footer` | `/pl/gry-przez-wideorozmowe/` | footer "Pobierz aplikację" (30 Dec 2026) |
 | `site-videocall-pl-bar` | `/pl/gry-przez-wideorozmowe/` | the phone install bar, "Pobierz za darmo" (30 Dec 2026) |
+| `site-videocall-sv` | `/sv/lekar-over-videosamtal/` | the closing box button, "Ladda ner Antics gratis" (30 Dec 2026) |
+| `site-videocall-sv-laptop` | `/sv/lekar-over-videosamtal/` | the "Sitter du vid datorn?" line (30 Dec 2026) |
+| `site-videocall-sv-footer` | `/sv/lekar-over-videosamtal/` | footer "Ladda ner appen" (30 Dec 2026) |
+| `site-videocall-sv-bar` | `/sv/lekar-over-videosamtal/` | the phone install bar, "Ladda ner gratis" (30 Dec 2026) |
 
 ### Games for a sober night in (29 Dec 2026)
 
@@ -841,7 +874,7 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 
 ### Valentine's and Galentine's games (29 Dec 2026)
 
-None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are three separate pages, not translations of each other (different games, and the English one is about Galentine's Day), so they carry no hreflang.
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are four separate pages, not translations of each other (different games, and the English one is about Galentine's Day), so they carry no hreflang.
 
 | Tag | Page | Which link |
 | --- | --- | --- |
@@ -857,6 +890,10 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-saintvalentin-fr-laptop` | `/fr/jeux-saint-valentin/` | the "Sur ordinateur ?" line |
 | `site-saintvalentin-fr-footer` | `/fr/jeux-saint-valentin/` | footer "Télécharger l’appli" |
 | `site-saintvalentin-fr-bar` | `/fr/jeux-saint-valentin/` | the phone install bar |
+| `site-sanvalentino-it` | `/it/giochi-san-valentino/` | the closing box button, "Scarica Antics gratis" (30 Dec 2026) |
+| `site-sanvalentino-it-laptop` | `/it/giochi-san-valentino/` | the "Sei al computer?" line (30 Dec 2026) |
+| `site-sanvalentino-it-footer` | `/it/giochi-san-valentino/` | footer "Scarica l'app" (30 Dec 2026) |
+| `site-sanvalentino-it-bar` | `/it/giochi-san-valentino/` | the phone install bar, "Scarica gratis" (30 Dec 2026) |
 
 ### Pub quiz answer slips (23 Dec 2026)
 

@@ -108,6 +108,7 @@ cards from the app's own translations and a generator on each page.
 - [Castigos divertidos para el que pierde: retos para jugar con amigos](https://anticsapp.com/es/castigos-para-juegos/)
 - [Juegos para jugar con amigos en casa, sin nada que preparar](https://anticsapp.com/es/juegos-para-jugar-con-amigos/)
 - [Juegos para tomar con amigos, con y sin cartas](https://anticsapp.com/es/juegos-para-tomar-con-amigos/)
+- [Juego de los 5 segundos: nombra 3 cosas](https://anticsapp.com/es/juego-5-segundos-preguntas/): the name three things in five seconds game in Spanish, with 100 prompts by theme written for the page, a clock with scores in the browser, and rules. Nombra 3 is also one of the games in Antics.
 - [Palabras para mímica: generador con reloj y equipos](https://anticsapp.com/es/palabras-para-mimica/): the charades generator in Spanish, with its own Spanish word lists. Browser only: charades is not one of the games in the app.
 - [Juegos para Nochevieja y fin de año](https://anticsapp.com/es/juegos-para-nochevieja/): New Year's Eve party games in Spanish, from the first arrivals to after midnight.
 - [14 juegos para San Valentín, con amigos o en pareja](https://anticsapp.com/es/juegos-para-san-valentin/): Valentine's games in Spanish, eleven for a group of friends and three to play in pairs, with prompts and a running order. Two of them, Impostor (free browser room, no download) and ¿Quién es más probable?, are also in Antics.
@@ -187,9 +188,11 @@ question games, a charades word generator and an app comparison.
 - [Le migliori app di giochi di gruppo](https://anticsapp.com/it/migliori-app-giochi-di-gruppo/)
 - [App Obbligo o verità in italiano: quale scegliere](https://anticsapp.com/it/app-obbligo-o-verita/): Antics and three other Truth or Dare apps in Italian, from their Italian store listings on 28 December 2026. Written by Antics, and says so.
 - [Giochi per Capodanno in casa](https://anticsapp.com/it/giochi-capodanno/): New Year's Eve party games in Italian, at the table, before midnight and after the toast.
+- [Giochi per San Valentino: 14 idee per coppie e per amici](https://anticsapp.com/it/giochi-san-valentino/): Valentine's games in Italian, eight for two people and six for a group of friends, with prompts and rules. Impostore (free browser room, 3 to 12 players, no download), Obbligo o verità and Chi è più probabile are also in Antics.
 - [12 giochi da fare in videochiamata con amici e famiglia](https://anticsapp.com/it/giochi-da-fare-in-videochiamata/): games for a video call, in Italian, starting with the free browser Imposter room (3 to 12 players), no download.
 - [Giochi per l'addio al nubilato, con le domande già scritte](https://anticsapp.com/it/giochi-addio-al-nubilato/): six hen party games in Italian, with a quiz on the groom, questions for the bride and forfeits, all written for the page.
 - [15 giochi da fare con gli amici senza alcol](https://anticsapp.com/it/giochi-senza-alcol/): games for a night in without alcohol, in Italian, with players, what you need, rules and a running order. Thirteen need no app; the other two, Impostore (free browser room, 3 to 12 players) and The Four Kings, are ours.
+- [Dimmi 3 cose in 5 secondi: 120 domande per giocare](https://anticsapp.com/it/gioco-dimmi-3-cose/): the name three things in five seconds game in Italian, with 120 prompts by theme written for the page, a timer with scores in the browser, rules and variants. It is also in Antics, as Nomina 3.
 - [Antics in het Nederlands: partyspellen op één telefoon](https://anticsapp.com/nl/)
 - [Imposter spel online](https://anticsapp.com/nl/imposter-spel/)
 - [Woorden voor het imposter spel](https://anticsapp.com/nl/imposter-woorden/)
@@ -223,6 +226,7 @@ question games, a charades word generator and an app comparison.
 - [48 śmiesznych kar dla przegranego](https://anticsapp.com/pl/smieszne-kary-dla-przegranego/): party forfeits in Polish, with a button that draws one and how to play the classic game of fanty. Written for the page, not cards from the app.
 - [Zabawy na wieczór panieński: 12 gier z gotowymi pytaniami](https://anticsapp.com/pl/zabawy-na-wieczor-panienski/): hen party games in Polish, with players, what you need, questions for the couple and tasks for the bride, all written for the page.
 - [12 gier przez wideorozmowę, w które zagracie ze znajomymi](https://anticsapp.com/pl/gry-przez-wideorozmowe/): games for a video call, in Polish, starting with the free browser Imposter room (3 to 12 players), no download.
+- [Gry alkoholowe ze znajomymi: 12 na domówkę, bez kart i z kartami](https://anticsapp.com/pl/gry-alkoholowe/): 12 drinking games in Polish for adults (18+), seven without cards, four with a pack of cards and Impostor (free browser room, 3 to 12 players), with rules. Every one can be played for points instead of sips.
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
 - [Impostor hra online](https://anticsapp.com/cs/impostor-hra/)
 - [Slova do hry Impostor](https://anticsapp.com/cs/impostor-hra-slova/)
@@ -240,6 +244,8 @@ question games, a charades word generator and an app comparison.
 - [12 her přes videohovor pro kamarády i rodinu](https://anticsapp.com/cs/hry-pres-videohovor/): games for a video call, in Czech, starting with the free browser Imposter room (3 to 12 players), no download.
 - [14 her bez alkoholu na večer s přáteli](https://anticsapp.com/cs/hry-bez-alkoholu/): games for a night in without alcohol, in Czech, with players, what you need, rules and a running order. Twelve need no app; the other two, Impostor (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [Kings Cup (Králův pohár): pravidla všech karet](https://anticsapp.com/cs/kings-cup-pravidla/): Kings Cup rules in Czech, the classic rule for every card beside our own version, The Four Kings, with the whole 52-card deck to draw free in the browser.
+- [Alkoholové hry na párty: 12 her s kartami i bez karet](https://anticsapp.com/cs/alkoholove-hry/): 12 drinking games in Czech for adults (18+), seven with no props, four with cards and Impostor (free browser room, 3 to 12 players), with rules. Every one can be played for points instead of sips.
+- [Řekni 3 věci za 5 sekund: 100 otázek do hry](https://anticsapp.com/cs/rekni-3-veci-za-5-sekund/): the name three things in five seconds game in Czech, with 100 prompts by theme written for the page, a timer with scores in the browser, and rules. It is also in Antics, as Vyjmenuj 3.
 - [Partyspel på svenska där mobilen går runt](https://anticsapp.com/sv/)
 - [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
 - [Jag har aldrig: frågor till festen](https://anticsapp.com/sv/jag-har-aldrig-fragor/)
@@ -253,6 +259,8 @@ question games, a charades word generator and an app comparison.
 - [14 festlekar utan alkohol för en kväll med vänner](https://anticsapp.com/sv/festlekar-utan-alkohol/): games for a night in without alcohol, in Swedish, with players, what you need, rules and a running order. Twelve need no app; the other two, Imposter (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [12 lekar till möhippan, utan att ni behöver köpa något](https://anticsapp.com/sv/mohippa-lekar/): hen party games in Swedish, with players, what you need, questions for the bride and her partner, and a plan for the day, all written for the page. Imposter (free browser room, 3 to 12 players, no download) and four others are also in Antics.
 - [50 roliga straff till förloraren](https://anticsapp.com/sv/roliga-straff-till-forloraren/): party forfeits in Swedish, with a button that draws one and how to play the classic game of pantlek. Written for the page, not cards from the app.
+- [11 dryckeslekar till förfesten, med enkla regler](https://anticsapp.com/sv/dryckeslekar/): 11 drinking games in Swedish for adults (18+), six with no props, three with a pack of cards, one with dice and Imposter (free browser room, 3 to 12 players), with rules. Every one can be played for points or with soft drinks.
+- [12 lekar och spel över videosamtal](https://anticsapp.com/sv/lekar-over-videosamtal/): games for a video call, in Swedish, starting with the free browser Imposter room (3 to 12 players), no download.
 
 ## Guides for occasions
 
