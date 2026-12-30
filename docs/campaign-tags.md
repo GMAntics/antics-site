@@ -539,6 +539,12 @@ The pages, and `<w>` for each word page:
 | `site-generator-charades-sv-bar` | `/sv/charader-ord/` | the phone install bar |
 | `embed-generator-charades-sv` | `/sv/charader-ord/` | the download button when embedded on another site |
 | `embed-generator-charades-sv-imp` | `/sv/charader-ord/` | the Imposter button when embedded |
+| `site-generator-charades-cs` | `/cs/pantomima-slova/` | the charades tool's own download button; its Impostor button opens the free room, `/j/?host=1`, with no tag (30 Dec 2026) |
+| `site-generator-charades-cs-copy` | `/cs/pantomima-slova/` | the app link in the questions (30 Dec 2026) |
+| `site-generator-charades-cs-box` | `/cs/pantomima-slova/` | the closing box download button (30 Dec 2026) |
+| `site-generator-charades-cs-pc` | `/cs/pantomima-slova/` | the "Jsi u počítače?" line (`-pc` because `-laptop` would pass the 32 character limit) (30 Dec 2026) |
+| `site-generator-charades-cs-bar` | `/cs/pantomima-slova/` | the phone install bar (30 Dec 2026) |
+| `embed-generator-charades-cs` | `/cs/pantomima-slova/` | the download button when embedded on another site (30 Dec 2026) |
 | `site-sv-nhie` | `/sv/jag-har-aldrig-fragor/` | the closing box download button (28 Dec 2026) |
 | `site-sv-nhie-gen` | `/sv/jag-har-aldrig-fragor/` | the card player's download button |
 | `site-sv-nhie-gen-imp` | `/sv/jag-har-aldrig-fragor/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
@@ -688,6 +694,9 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-de-strafen-gen` | `/de/strafen-fuer-verlierer/` | the forfeit picker's download button |
 | `site-de-strafen-laptop` | `/de/strafen-fuer-verlierer/` | the laptop line in the closing box |
 | `site-de-strafen-bar` | `/de/strafen-fuer-verlierer/` | the phone install bar |
+| `site-pl-fanty` | `/pl/smieszne-kary-dla-przegranego/` | the closing box download button (no footer Get link, so no `-footer` tag) (30 Dec 2026) |
+| `site-pl-fanty-laptop` | `/pl/smieszne-kary-dla-przegranego/` | the "Jesteś przy komputerze?" line (30 Dec 2026) |
+| `site-pl-fanty-bar` | `/pl/smieszne-kary-dla-przegranego/` | the phone install bar (30 Dec 2026) |
 
 ### Games to play on a video call (29 Dec 2026)
 
@@ -722,6 +731,10 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-videocall-nl-laptop` | `/nl/spelletjes-tijdens-videobellen/` | the "Zit je achter een laptop?" line (30 Dec 2026) |
 | `site-videocall-nl-footer` | `/nl/spelletjes-tijdens-videobellen/` | footer "Download de app" (30 Dec 2026) |
 | `site-videocall-nl-bar` | `/nl/spelletjes-tijdens-videobellen/` | the phone install bar (30 Dec 2026) |
+| `site-videocall-cs` | `/cs/hry-pres-videohovor/` | the closing box button, "Stáhni si Antics zdarma" (30 Dec 2026) |
+| `site-videocall-cs-laptop` | `/cs/hry-pres-videohovor/` | the "Jsi u počítače?" line (30 Dec 2026) |
+| `site-videocall-cs-footer` | `/cs/hry-pres-videohovor/` | footer "Stáhnout aplikaci" (30 Dec 2026) |
+| `site-videocall-cs-bar` | `/cs/hry-pres-videohovor/` | the phone install bar (30 Dec 2026) |
 
 ### Games for a sober night in (29 Dec 2026)
 
@@ -749,6 +762,18 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-dryjan-nl-laptop` | `/nl/spelletjes-zonder-alcohol/` | the "Zit je achter een laptop?" line (30 Dec 2026) |
 | `site-dryjan-nl-footer` | `/nl/spelletjes-zonder-alcohol/` | footer "Download de app" (30 Dec 2026) |
 | `site-dryjan-nl-bar` | `/nl/spelletjes-zonder-alcohol/` | the phone install bar, "Gratis downloaden" (30 Dec 2026) |
+| `site-dryjan-pl` | `/pl/gry-na-impreze-bez-alkoholu/` | the closing box button, "Pobierz Antics za darmo" (30 Dec 2026) |
+| `site-dryjan-pl-laptop` | `/pl/gry-na-impreze-bez-alkoholu/` | the "Jesteś przy komputerze?" line (30 Dec 2026) |
+| `site-dryjan-pl-footer` | `/pl/gry-na-impreze-bez-alkoholu/` | footer "Pobierz aplikację" (30 Dec 2026) |
+| `site-dryjan-pl-bar` | `/pl/gry-na-impreze-bez-alkoholu/` | the phone install bar, "Pobierz za darmo" (30 Dec 2026) |
+| `site-dryjan-cs` | `/cs/hry-bez-alkoholu/` | the closing box button, "Stáhni si Antics zdarma" (30 Dec 2026) |
+| `site-dryjan-cs-laptop` | `/cs/hry-bez-alkoholu/` | the "Jsi u počítače?" line (30 Dec 2026) |
+| `site-dryjan-cs-footer` | `/cs/hry-bez-alkoholu/` | footer "Stáhnout aplikaci" (30 Dec 2026) |
+| `site-dryjan-cs-bar` | `/cs/hry-bez-alkoholu/` | the phone install bar, "Stáhnout zdarma" (30 Dec 2026) |
+| `site-dryjan-sv` | `/sv/festlekar-utan-alkohol/` | the closing box button, "Ladda ner Antics gratis" (30 Dec 2026) |
+| `site-dryjan-sv-laptop` | `/sv/festlekar-utan-alkohol/` | the "Sitter du vid datorn?" line (30 Dec 2026) |
+| `site-dryjan-sv-footer` | `/sv/festlekar-utan-alkohol/` | footer "Ladda ner appen" (30 Dec 2026) |
+| `site-dryjan-sv-bar` | `/sv/festlekar-utan-alkohol/` | the phone install bar, "Ladda ner gratis" (30 Dec 2026) |
 
 ### Valentine's and Galentine's games (29 Dec 2026)
 

@@ -212,6 +212,8 @@ question pages, a charades word generator and an app comparison.
 - [Najlepsze gry imprezowe na telefon (2026)](https://anticsapp.com/pl/najlepsze-gry-imprezowe-na-telefon/)
 - [Aplikacja Prawda czy wyzwanie po polsku](https://anticsapp.com/pl/aplikacja-prawda-czy-wyzwanie/): Antics and three other Truth or Dare apps in Polish, from their Polish store listings on 28 December 2026. Written by Antics, and says so.
 - [Gry na sylwestra w domu](https://anticsapp.com/pl/gry-na-sylwestra/): New Year's Eve party games in Polish, for a night at home.
+- [14 gier na imprezę bez alkoholu](https://anticsapp.com/pl/gry-na-impreze-bez-alkoholu/): games for a night in without alcohol, in Polish, with players, what you need, rules and a running order. Twelve need no app; the other two, Impostor (free browser room, 3 to 12 players) and The Four Kings, are ours.
+- [48 śmiesznych kar dla przegranego](https://anticsapp.com/pl/smieszne-kary-dla-przegranego/): party forfeits in Polish, with a button that draws one and how to play the classic game of fanty. Written for the page, not cards from the app.
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
 - [Impostor hra online](https://anticsapp.com/cs/impostor-hra/)
 - [Slova do hry Impostor](https://anticsapp.com/cs/impostor-hra-slova/)
@@ -225,6 +227,9 @@ question pages, a charades word generator and an app comparison.
 - [Nejlepší aplikace s hrami na párty (2026)](https://anticsapp.com/cs/nejlepsi-aplikace-na-party/): Antics and six other party game apps (Kdo vlastně jsem?, Najdi Impostera, Nikdy jsem!, PartyPal, Picolo and TOZ), on what each has, how you play, Czech, paying and ads, from their Czech store listings on 28 December 2026. Written by Antics, and says so.
 - [Aplikace Pravda nebo úkol v češtině](https://anticsapp.com/cs/aplikace-pravda-nebo-ukol/): Antics and five other Truth or Dare apps in Czech, from their Czech store listings on 28 December 2026. Written by Antics, and says so.
 - [Hry na Silvestra pro dospělé](https://anticsapp.com/cs/hry-na-silvestra/): New Year's Eve party games in Czech, for before and after midnight.
+- [Pantomima: slova a generátor](https://anticsapp.com/cs/pantomima-slova/): Czech charades words by theme, with a turn timer and scores for two teams on one phone. Browser only: charades is not one of the games in the app.
+- [12 her přes videohovor pro kamarády i rodinu](https://anticsapp.com/cs/hry-pres-videohovor/): games for a video call, in Czech, starting with the free browser Imposter room (3 to 12 players), no download.
+- [14 her bez alkoholu na večer s přáteli](https://anticsapp.com/cs/hry-bez-alkoholu/): games for a night in without alcohol, in Czech, with players, what you need, rules and a running order. Twelve need no app; the other two, Impostor (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [Partyspel på svenska där mobilen går runt](https://anticsapp.com/sv/)
 - [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
 - [Jag har aldrig: frågor till festen](https://anticsapp.com/sv/jag-har-aldrig-fragor/)
@@ -232,6 +237,7 @@ question pages, a charades word generator and an app comparison.
 - [Charader: ord på svenska med slumpgenerator](https://anticsapp.com/sv/charader-ord/): browser only, charades is not one of the games in the app.
 - [De bästa festspelsapparna (2026)](https://anticsapp.com/sv/basta-festspel-appar/)
 - [Nyårslekar för vuxna](https://anticsapp.com/sv/nyarslekar/): New Year's Eve party games in Swedish, from the welcome drink to midnight.
+- [14 festlekar utan alkohol för en kväll med vänner](https://anticsapp.com/sv/festlekar-utan-alkohol/): games for a night in without alcohol, in Swedish, with players, what you need, rules and a running order. Twelve need no app; the other two, Imposter (free browser room, 3 to 12 players) and The Four Kings, are ours.
 
 ## Guides for occasions
 
