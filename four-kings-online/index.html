@@ -229,6 +229,7 @@
           </div>
           <button type="button" class="btn" id="fk-draw">Draw a card</button>
           <button type="button" class="btn btn--ghost" id="fk-restart" hidden>Shuffle and start again</button>
+          <p class="note" id="fk-app" hidden>The Four Kings is free in the <a id="fk-app-get" href="/get/?c=site-fourkings-play">Antics app</a> too, with nine more games.</p>
           <noscript><p class="note">The game needs JavaScript switched on. Every card&rsquo;s rule is on <a href="/the-four-kings/">The Four Kings rules</a> page.</p></noscript>
         </section>
 
@@ -415,6 +416,7 @@
       promo.code = code; promo.offer = offer;
       var a = $('fk-get');
       a.href = '/get/?c=' + (code || 'site-fourkings-end') + (offer ? '&o=' + offer : '');
+      $('fk-app-get').href = '/get/?c=' + (code || 'site-fourkings-play') + (offer ? '&o=' + offer : '');
       if (offer && /iphone|ipad|ipod/i.test(navigator.userAgent)) {
         var line = document.createElement('p');
         line.className = 'note';
@@ -522,6 +524,7 @@
       $('fk-live').textContent = '';
       $('fk-draw').textContent = 'Draw a card';
       $('fk-restart').hidden = true;
+      $('fk-app').hidden = true;
       renderCounts();
       showScreen('play');
     }
@@ -558,6 +561,7 @@
       $('fk-live').textContent = cardName(card) + '. ' + title + '. ' + card.party + (idea ? ' ' + forfeitIdea(idea) : '');
       $('fk-draw').textContent = state.drawn >= state.deck.length ? 'Finish the game' : 'Next card';
       $('fk-restart').hidden = false;
+      $('fk-app').hidden = false;
       renderCounts();
       if (card.rank === 'K') { try { if (navigator.vibrate) navigator.vibrate(60); } catch (e) {} }
       keepInView();

@@ -199,6 +199,7 @@ left on a content page.
 | `site-fourkings-qr` | `/four-kings-online/` | the closing box QR, laptops and tablets only (`/four-kings-online/qr.png`) |
 | `site-fourkings-bar` | `/four-kings-online/` | the phone install bar |
 | `site-fourkings-end` | `/four-kings-online/` | the finish screen's "Get Antics free" button (after the 52nd card); a `?c=` on the page URL replaces it, as on `/play/` |
+| `site-fourkings-play` | `/four-kings-online/` | the "Antics app" link under the buttons while a game is being played (30 Dec 2026); a `?c=` on the page URL replaces it |
 | `site-imposter-es` | `/es/juego-del-impostor/` | the wall's "Descarga Antics gratis" button (after every third round); a `?c=` on the page URL replaces it, as on `/play/` |
 | `site-imposter-es-qr` | `/es/juego-del-impostor/` | the wall's QR, wide screens only (`/qr-imposter-es.png`) |
 | `site-imposter-es-bar` | `/es/juego-del-impostor/` | the phone install bar |
