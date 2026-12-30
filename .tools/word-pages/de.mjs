@@ -90,6 +90,7 @@ export default {
     thEasy: 'Leichter Tipp', thHard: 'Schwerer Tipp',
     follow: 'In der App Antics schaltet ihr diese Kategorie kostenlos frei, wenn ihr Antics auf TikTok oder Instagram folgt.',
     christmasLine: 'Kostenlos in der App Antics vom 1. Dezember bis 1. Januar.',
+    christmasLinkHtml: 'Mehr Ideen für den Jahreswechsel: <a class="inline" href="/de/silvester-spiele/">Silvester-Spiele bis Mitternacht</a>.',
     christmasToc: 'Weihnachten',
     draw: 'Zufälliges Wort ziehen',
     hard: {

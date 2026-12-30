@@ -490,7 +490,8 @@ function moreBlocks(lang) {
     order.push({ type: 'deck', ...d });
     if (d.id === 'places') for (const id of ['brands', 'sports']) if (extra[id]) order.push({ type: 'deck', ...extra[id], app: true, note: C.more.follow });
   }
-  if (extra.christmas) order.push({ type: 'deck', ...extra.christmas, app: true, note: C.more.christmasLine, tocLabel: C.more.christmasToc });
+  // christmasLinkHtml (optional, 30 Dec 2026): a ready-made sentence with a link, printed as it is after christmasLine
+  if (extra.christmas) order.push({ type: 'deck', ...extra.christmas, app: true, note: C.more.christmasLine, noteHtml: C.more.christmasLinkHtml, tocLabel: C.more.christmasToc });
   let n = 0;
   return order.map((b) => (b.type === 'deck' ? { ...b, anchor: slugify(b.name, lang), tone: TONES[n++ % TONES.length] } : b));
 }
@@ -502,7 +503,7 @@ ${HARD_P[lang].map((p) => `        <p>${esc(p)}</p>`).join('\n')}
       </section>`
     : `      <section class="section ${c.tone} wl-cat${c.app ? ' wl-app' : ''}" id="${c.anchor}">
         <h2>${esc(c.name)}</h2>
-${c.note ? `        <p class="note">${esc(c.note)}</p>\n` : ''}        <div class="table-wrap">
+${c.note ? `        <p class="note">${esc(c.note)}${c.noteHtml ? ' ' + c.noteHtml : ''}</p>\n` : ''}        <div class="table-wrap">
           <table class="wl-table">
             <thead>
               <tr><th>${esc(C.thWord)}</th><th>${esc(C.more.thEasy)}</th><th>${esc(C.more.thHard)}</th></tr>
