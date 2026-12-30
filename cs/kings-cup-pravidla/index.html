@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Kings Cup (Králův pohár): pravidla všech karet | Antics</title>
+  <meta name="description" content="Kings Cup pravidla česky: co znamená každá karta od esa po krále, kdo dostane pohár u čtvrtého krále a domácí pravidla. Karty si můžete tahat i online.">
+  <link rel="canonical" href="https://anticsapp.com/cs/kings-cup-pravidla/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/kings-cup-rules/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/cuarto-rey-reglas/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/kings-cup-regeln/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/regles-cercle-de-la-mort/">
+  <link rel="alternate" hreflang="cs" href="https://anticsapp.com/cs/kings-cup-pravidla/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/kings-cup-rules/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Kings Cup (Králův pohár): pravidla všech karet">
+  <meta property="og:description" content="Co znamená každá karta od esa po krále, domácí pravidla a karty, které si můžete tahat v prohlížeči.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anticsapp.com/cs/kings-cup-pravidla/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Antics",
+      "item": "https://anticsapp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Čeština",
+      "item": "https://anticsapp.com/cs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kings Cup pravidla",
+      "item": "https://anticsapp.com/cs/kings-cup-pravidla/"
+    }
+  ]
+}
+</script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/bricolage-800-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/js/deal.js" defer></script>
+  <style>
+    /* The Four Kings table, as on /four-kings-online/. The panel, buttons, titles and QR reuse the
+       Imposter dealer's .idl classes in /css/site.css; only the playing card
+       and the two counters are drawn here, after the app's own card
+       (src/screens/RingOfFireScreen.tsx: white face, pink back, corners). */
+    .fk-hint { color: var(--text-2); font-size: var(--step--1); line-height: 1.4; text-wrap: balance; }
+    .idl .fk-hint { margin-inline: auto; }
+    .fk-card {
+      position: relative;
+      container-type: inline-size;
+      width: min(290px, 100%, 40vh);
+      aspect-ratio: 100 / 145;
+      margin: 0 auto 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      box-shadow: var(--deck-edge), 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .fk-back, .fk-face {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100%;
+      padding: 30px 20px;
+      border-radius: 20px;
+      text-align: center;
+    }
+    /* The back is the site's card back, the home page's face-down game tile
+       (index.html .back): the Four Kings tile's own gradient (.tile-kings in
+       /css/site.css), a white frame inset 8px, the emoji centred. Its words
+       are --on-tone, the token for text on a brand colour (AA at both ends
+       of the gradient, where white is not); pink stays the one thing to do
+       (7 Nov 2026, IT-6). */
+    .fk-back {
+      --a: #FF2E7E;
+      --b: #FFB02E;
+      position: relative;
+      background: linear-gradient(140deg, var(--a), var(--b));
+    }
+    .fk-back::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+    /* The emoji scales with the card, as the home tile's does (32cqi there),
+       so the laptop back is not a small emoji on a big card (7 Nov 2026, R-5) */
+    .fk-back-emoji { font-size: 64px; font-size: clamp(56px, 30cqi, 96px); line-height: 1; }
+    .fk-back-logo { margin-top: 10px; color: var(--on-tone); font-family: var(--font-display); font-size: 24px; font-weight: 800; letter-spacing: 4px; }
+    .fk-back-hint { margin-top: 18px; color: var(--on-tone); font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+    .fk-face { position: relative; background: #FDF9FF; border: 2px solid transparent; }
+    .fk-face.is-finale { border-color: var(--orange); box-shadow: 0 0 0 4px rgba(255, 176, 46, 0.35); }
+    .fk-corner { position: absolute; font-size: 19px; font-weight: 800; line-height: 1; }
+    .fk-tl { top: 12px; left: 14px; }
+    .fk-br { bottom: 12px; right: 14px; transform: rotate(180deg); }
+    .fk-red { color: #E0005F; }
+    .fk-black { color: #14102A; }
+    .fk-title {
+      margin: 0 0 12px;
+      color: #14102A;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 1.35rem + 0.6vw, 1.75rem);
+      font-weight: 800;
+      line-height: 1.1;
+      text-wrap: balance;
+    }
+    .fk-rule { margin: 0; color: #3A3355; font-size: 1rem; line-height: 1.45; text-wrap: pretty; }
+    .fk-forfeit { margin: 14px 0 0; color: #5B35C9; font-size: 0.875rem; font-style: italic; line-height: 1.4; text-wrap: pretty; }
+    .fk-status { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .fk-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .fk-pill.is-full { border-color: var(--orange); color: var(--orange); }
+    .fk-end-emoji { font-size: 48px; line-height: 1; }
+    @media (prefers-reduced-motion: no-preference) {
+      .fk-face.is-new { animation: fk-flip 260ms ease-out; }
+      @keyframes fk-flip { from { transform: perspective(900px) rotateY(80deg); opacity: 0.4; } to { transform: none; opacity: 1; } }
+    }
+    @media (max-width: 559px) {
+      .fk-card { width: min(270px, 100%, 40vh); }
+      .fk-back, .fk-face { padding: 28px 16px; }
+    }
+    /* Short phones (an iPhone SE): a smaller drawn card, so "Next card" stays
+       on the screen after every draw (PLAN A22, 7 Nov 2026) */
+    @media (max-width: 559px) and (max-height: 700px) {
+      .fk-card { width: min(270px, 100%, 34vh); }
+    }
+    /* A phone held sideways: the app locks to portrait, the page cannot. A
+       wide, short card instead of a tall thin strip under the install bar. */
+    @media (orientation: landscape) and (max-height: 500px) {
+      #fk.idl { padding: 12px; }
+      #fk .idl-screen { gap: 8px; }
+      .fk-card { width: min(460px, 100%); aspect-ratio: auto; margin-bottom: 4px; }
+      .fk-back, .fk-face { min-height: 0; padding: 20px 40px; }
+      .fk-back-emoji { font-size: 36px; }
+      .fk-back-hint { margin-top: 8px; }
+      .fk-title { margin-bottom: 6px; font-size: 1.375rem; }
+      .fk-forfeit { margin-top: 8px; }
+    }
+  </style>
+</head>
+<body class="has-installbar">
+<a class="skip" href="#main">Přeskočit na obsah</a>
+<div class="page">
+  <nav class="crumb" aria-label="Drobečková navigace"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;<a href="/cs/">Čeština</a></span> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Kings Cup pravidla</span></nav>
+<main id="main" tabindex="-1">
+<article>
+
+  <header class="page-head">
+    <h1>Kings Cup (Králův pohár): pravidla všech karet</h1>
+    <p class="standfirst">Karty leží v kruhu kolem poháru, popořadě si je berete a každá hodnota má svoje pravidlo. Kdo vytáhne čtvrtého krále, dostane pohár. Ať tomu u vás říkáte Kings Cup, královský pohár, nebo prostě Král, tady máte celý tahák.</p>
+    <div class="reasons-cta">
+      <a class="cta" href="#bez-karet">Táhnout karty online</a>
+      <a class="cta btn--ghost" href="#karty">Pravidla karet</a>
+      <p>Zdarma v prohlížeči, celé partě stačí jeden telefon.</p>
+    </div>
+  </header>
+  <nav class="ilang" aria-label="Jazyk" style="justify-content:flex-start;margin:var(--space-m) 0">
+    <a href="/kings-cup-rules/" hreflang="en" lang="en">English</a>
+    <span aria-current="page">Čeština</span>
+  </nav>
+
+  <div class="guide-body">
+    <nav class="toc" aria-label="Na této stránce">
+      <span class="label">Na této stránce</span>
+      <ol>
+        <li class="tone-orange"><a href="#karty">Všechny karty</a></li>
+        <li class="tone-cyan"><a href="#bez-karet">Hrát bez karet</a></li>
+        <li class="tone-pink"><a href="#priprava">Příprava</a></li>
+        <li class="tone-lime"><a href="#domluvte-se">Na čem se domluvit</a></li>
+        <li class="tone-orange"><a href="#domaci-pravidla">Domácí pravidla</a></li>
+        <li class="tone-cyan"><a href="#bez-alkoholu">Bez alkoholu</a></li>
+        <li class="tone-purple"><a href="#dotazy">Časté dotazy</a></li>
+      </ol>
+    </nav>
+
+    <div class="prose">
+      <section class="section tone-orange" id="karty">
+        <h2 id="karty-h">Co znamená která karta</h2>
+        <p>Oficiální pravidla neexistují a každá parta hraje trochu jinak. Ve sloupci Klasika je běžná verze. Vedle ní je The Four Kings, naše verze z aplikace Antics, kde se místo pití dávají fanty.</p>
+        <div class="table-wrap">
+          <table aria-labelledby="karty-h">
+            <thead><tr><th>Karta</th><th>Klasika</th><th>The Four Kings</th></tr></thead>
+            <tbody>
+              <tr><td>Eso (A)</td><td><strong>Vodopád</strong><br>Všichni začnou pít naráz. Ty můžeš přestat, kdy chceš. Každý další smí přestat, až když přestane ten před ním.</td><td><strong>Vlna</strong><br>Všichni si dřepněte a držte dřep. Ty můžeš vstát, kdy chceš. Ostatní můžou vstát, až vstane ten napravo od nich.</td></tr>
+              <tr><td>2</td><td><strong>Ty</strong><br>Vyber někoho, kdo si dá lok.</td><td><strong>Ty</strong><br>Ukaž na někoho. Ten dá fant.</td></tr>
+              <tr><td>3</td><td><strong>Já</strong><br>Lok si dáváš ty.</td><td><strong>Já</strong><br>Smůla, tahle je na tobě. Dej fant.</td></tr>
+              <tr><td>4</td><td><strong>Podlaha</strong><br>Všichni sáhnou na zem. Kdo to stihne poslední, pije.</td><td><strong>Holky</strong><br>Holky, to jste vy, každá dá fant.</td></tr>
+              <tr><td>5</td><td><strong>Kluci</strong><br>Pijí všichni kluci.</td><td><strong>Thumbmaster</strong><br>Jsi Thumbmaster až do další pětky. Kdykoli chceš, nenápadně polož palec na stůl. Kdo tě napodobí poslední, dá fant.</td></tr>
+              <tr><td>6</td><td><strong>Holky</strong><br>Pijí všechny holky.</td><td><strong>Kluci</strong><br>Kluci, to jste vy, každý dá fant.</td></tr>
+              <tr><td>7</td><td><strong>Nebe</strong><br>Všichni zvednou ruku. Kdo je poslední, pije.</td><td><strong>Nebe</strong><br>Ruce vzhůru! Kdo zvedne ruku poslední, dá fant.</td></tr>
+              <tr><td>8</td><td><strong>Parťák</strong><br>Vyber si parťáka. Až do další osmičky platí, že když pije jeden z vás, pije i druhý.</td><td><strong>Parťák</strong><br>Vyber si parťáka. Dokud nepadne další osmička, kdykoli má jeden z vás dát fant, dáváte ho oba.</td></tr>
+              <tr><td>9</td><td><strong>Rým</strong><br>Řekni slovo a ostatní po kruhu přidávají rýmy. Kdo se zasekne nebo zopakuje, co už padlo, pije.</td><td><strong>Rým</strong><br>Řekni slovo. Pak po kruhu každý řekne slovo, které se s ním rýmuje. Kdo první zaváhá nebo se zopakuje, dá fant.</td></tr>
+              <tr><td>10</td><td><strong>Kategorie</strong><br>Vyber téma, třeba nealko z benzinky. Po kruhu každý něco jmenuje. Koho nic nenapadne, ten pije.</td><td><strong>Kategorie</strong><br>Vyber kategorii: značky aut, fotbalisté, věci v penálu. Postupně je jmenujte po kruhu. Kdo první nic nevymyslí, dá fant.</td></tr>
+              <tr><td>Kluk (J)</td><td><strong>Nové pravidlo</strong><br>Vymysli pravidlo pro všechny. Platí do dalšího kluka a kdo ho poruší, pije.</td><td><strong>Mistr pravidel</strong><br>Vymysli pravidlo (žádná křestní jména, zákaz říkat „ano“…). Platí, dokud nepadne další J. Kdo ho poruší, dá fant.</td></tr>
+              <tr><td>Dáma (Q)</td><td><strong>Otázky</strong><br>Až do další dámy pije každý, kdo ti odpoví na otázku. Odpovědět jinou otázkou se smí.</td><td><strong>Mistr otázek</strong><br>Jsi Mistr otázek až do další Q. Kdo odpoví na tvou otázku, dá fant.</td></tr>
+              <tr><td>Král (K)</td><td><strong>Pohár</strong><br>Přilij trochu svého pití do poháru uprostřed. Kdo vytáhne čtvrtého krále, dostane pohár a hra končí.</td><td><strong>Čtvrtý král</strong><br>Přidej krok do společného tanečku. Kdo vytáhne ČTVRTÉHO krále, předvede celý taneček od začátku do konce.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-cyan" id="bez-karet">
+        <h2>Nemáte karty? Tahejte tady</h2>
+        <p>Zamíchaný balíček 52 karet s pravidly The Four Kings. Posílejte telefon po kruhu a ťuknutím táhněte.</p>
+        <div class="idl" id="fk" role="group" aria-label="Zahrát si The Four Kings">
+
+          <div class="idl-screen" id="fk-play">
+            <p class="fk-hint">Každý král přidá krok do společného tanečku.&nbsp;👑</p>
+            <div class="fk-card" id="fk-card">
+              <div class="fk-back" id="fk-back" aria-hidden="true">
+                <span class="fk-back-emoji">🔥</span>
+                <span class="fk-back-logo">ANTICS</span>
+                <span class="fk-back-hint">ŤUKNI A TÁHNI</span>
+              </div>
+              <div class="fk-face" id="fk-face" aria-hidden="true" hidden>
+                <span class="fk-corner fk-tl" id="fk-tl"></span>
+                <span class="fk-corner fk-br" id="fk-br"></span>
+                <p class="fk-title" id="fk-title"></p>
+                <p class="fk-rule" id="fk-rule"></p>
+                <p class="fk-forfeit" id="fk-forfeit" hidden></p>
+              </div>
+            </div>
+            <p class="visually-hidden" id="fk-live" aria-live="polite" aria-atomic="true"></p>
+            <div class="fk-status">
+              <span class="fk-pill"><span aria-hidden="true">🎴</span> ještě <span id="fk-left">52</span></span>
+              <span class="fk-pill" id="fk-kings-pill"><span aria-hidden="true">👑</span><span class="visually-hidden">Vytažení králové:</span> <span id="fk-kings">0</span> / 4</span>
+            </div>
+            <button type="button" class="btn" id="fk-draw">Táhnout kartu</button>
+            <button type="button" class="btn btn--ghost" id="fk-restart" hidden>Zamíchat znovu</button>
+            <noscript><p class="note">K tahání karet je potřeba JavaScript. Všechna pravidla najdeš nahoře v tabulce.</p></noscript>
+          </div>
+
+          <div class="idl-screen" id="fk-end" hidden>
+            <p class="fk-end-emoji" aria-hidden="true">🔥🏁</p>
+            <p class="idl-title" id="fk-end-title" tabindex="-1">Balíček rozcupován!</p>
+            <p class="idl-body">Všech 52 karet je pryč. Ten závěrečný taneček si zaslouží přídavek.</p>
+            <button type="button" class="btn" id="fk-again">Hrát znovu</button>
+            <p class="idl-body">The Four Kings je zdarma i v aplikaci Antics, spolu s devíti dalšími hrami.</p>
+            <a class="btn btn--ghost" id="fk-get" href="/get/?c=site-cs-kings-end">Stáhni si Antics zdarma</a>
+          </div>
+
+        </div>
+        <p class="tool-note">Pravidla karet i fanty jsou z české verze naší aplikace Antics.</p>
+      </section>
+
+      <section class="section tone-pink" id="priprava">
+        <h2>Jak Kings Cup připravit a hrát</h2>
+        <ol>
+          <li>Postavte doprostřed stolu prázdný pohár. Kelímek nebo půllitr poslouží stejně.</li>
+          <li>Zamíchejte 52 žolíkových karet bez žolíků a rozložte je rubem nahoru do kruhu kolem poháru.</li>
+          <li>Sedněte si okolo, aspoň tři. Každý má svoje pití, klidně vodu.</li>
+          <li>Ve směru hodinových ručiček si každý vezme jednu kartu, ukáže ji ostatním a udělá, co karta říká.</li>
+          <li>Pravidla parťáka, kluka a dámy platí, dokud někdo nevytáhne stejnou hodnotu.</li>
+          <li>V klasické verzi hra končí čtvrtým králem a ten může přijít kdykoli. The Four Kings se hraje až do poslední karty.</li>
+        </ol>
+        <h3>Máte doma jen mariášky?</h3>
+        <p>I s nimi se dá hrát. Spodek je kluk, svršek je dáma a krále najdete v balíčku taky čtyři. Karet je 32 a začínají sedmičkou, takže pravidla pro 2 až 6 vynecháte a hra bude kratší.</p>
+      </section>
+
+      <section class="section faq tone-lime" id="domluvte-se">
+        <h2>Na čem se domluvit předem</h2>
+        <p>U těchhle karet má skoro každý svou verzi. Vyřešte je, než padne první.</p>
+        <h3>Čtyřka, pětka a šestka</h3>
+        <p>V klasické verzi je čtyřka podlaha, pětka kluci a šestka holky. V The Four Kings jsou čtyřka holky, šestka kluci a pětka patří palci na stole. Nechcete se dělit na kluky a holky? Tak ať místo toho u jedné karty pijí ti, co mají na sobě něco černého, a u druhé všichni ostatní.</p>
+        <h3>Osmička</h3>
+        <p>Buď parťáci drží spolu do další osmičky, nebo až do konce hry. První varianta je k nim milosrdnější.</p>
+        <h3>Kluk</h3>
+        <p>Někde se místo vymýšlení pravidla hraje jedno kolo Nikdy jsem: řekneš něco, co se ti v životě nestalo, a komu ano, ten pije. Věty na zahřátí najdete na stránce <a class="inline" href="/cs/nikdy-jsem-otazky/">Nikdy jsem: otázky</a>.</p>
+        <h3>Král a pohár</h3>
+        <p>Do poháru stačí přilít trošku a nikdo ho nemusí vypít celý. Jde to i úplně bez pití: první tři králové hodí do poháru lísteček s úkolem a čtvrtý král si jeden vylosuje a splní ho.</p>
+      </section>
+
+      <section class="section tone-orange" id="domaci-pravidla">
+        <h2>Domácí pravidla</h2>
+        <h3>Osm pravidel, když vytáhneš kluka (J)</h3>
+        <p>Nic tě nenapadá? Vyber si jedno a přečti ho nahlas. Platí do dalšího kluka. Kdo ho poruší, pije, nebo dá fant.</p>
+        <ol class="stack">
+          <li>Všichni si vykáme. I ti, co spolu bydlí.</li>
+          <li>Pití se jmenuje jedině zdrobněle: pivečko, vínko, vodička.</li>
+          <li>Slovo „karta“ neexistuje. Od teď jsou to „doklady“.</li>
+          <li>Kdo si jde pro kartu, nejdřív pozdraví krále: „Dovolíte, Veličenstvo?“</li>
+          <li>Neukazuje se prstem, jenom loktem.</li>
+          <li>Skleničku zvedáme levou rukou. Leváci pravou.</li>
+          <li>Žádná křestní jména. Přezdívky projdou.</li>
+          <li>Na každé skleničce sedí neviditelný mužíček. Než se napiješ, sundej ho, a pak ho zase posaď zpátky.</li>
+        </ol>
+        <h3>Pravidla na celou hru</h3>
+        <ul class="stack">
+          <li><strong>Přetržený kruh.</strong> Kdo při tahu udělá v kruhu karet mezeru, pije, nebo dá fant.</li>
+          <li><strong>Dvojčata.</strong> Vytáhneš stejnou hodnotu, jaká padla těsně před tebou? Kartu za tebe splní někdo, koho si vybereš. Na krále to neplatí.</li>
+          <li><strong>Odpočet.</strong> U rýmů a kategorií ukazuje soused na prstech pět, čtyři, tři, dva, jedna. Kdo do té doby nic neřekne, prohrál.</li>
+          <li><strong>Žolík v záloze.</strong> Nechte v balíčku oba žolíky. Kdo žolíka vytáhne, schová si ho a může jím jednou odmítnout cokoli, třeba i pohár.</li>
+        </ul>
+      </section>
+
+      <section class="section tone-cyan" id="bez-alkoholu">
+        <h2>Kings Cup bez alkoholu</h2>
+        <p>Nalijte si limonádu, nebo každý lok vyměňte za fant. U jednoho stolu jde obojí, ať si každý vybere sám. Tady je šest fantů z aplikace Antics:</p>
+        <ul class="stack">
+          <li>Předveď chůzi po přehlídkovém mole.</li>
+          <li>Tvoje příští věta musí být ve zpomaleném záběru.</li>
+          <li>Přečti další kartu jako hlášení na nádraží.</li>
+          <li>Přejdi místnost rakem: dlaně a chodidla na zemi, břichem vzhůru.</li>
+          <li>Prohlédni gauč jako řemeslník na obhlídce. Sykni skrz zuby, zavrť hlavou, řekni cenu.</li>
+          <li>Přečti další kartu tím nejnóblovějším hlasem, jaký svedeš.</li>
+        </ul>
+        <p>Další najdete na stránce <a class="inline" href="/cs/fanty/">Fanty na párty</a>. A kdybyste chtěli úplně jinou hru, máme i <a class="inline" href="/cs/hry-bez-alkoholu/">14 her bez alkoholu</a>.</p>
+        <h3>Co hrát, až padne čtvrtý král</h3>
+        <p>Zkuste Impostora. Všichni kromě jednoho znají tajné slovo a ten jeden blafuje. Každý hraje na svém telefonu v prohlížeči, je to zdarma pro 3 až 12 hráčů a nic se nestahuje. V místnosti se hra jmenuje Podvodník.</p>
+        <p><a class="btn btn--ghost" href="/j/?host=1">Vytvořit místnost</a></p>
+      </section>
+
+      <section class="section faq tone-purple" id="dotazy">
+        <h2>Kings Cup: časté dotazy</h2>
+        <h3>Je Kings Cup totéž co Králův pohár a Ring of Fire?</h3>
+        <p>Ano, princip je stejný: karty leží v kruhu, každá hodnota má své pravidlo a nejvíc se čeká na krále. Králův pohár je český překlad, Ring of Fire se hře říká hlavně v Británii. Význam jednotlivých karet se parta od party trochu liší.</p>
+        <h3>Co se stane u čtvrtého krále?</h3>
+        <p>V klasické verzi dostane pohár uprostřed ten, kdo čtvrtého krále vytáhl, a hra končí. Pohár nemusí vypít: stačí lok, nebo fant. V naší verzi The Four Kings žádný pohár není a čtvrtý král tančí taneček, který jste společně poskládali.</p>
+        <h3>Kolik lidí je potřeba?</h3>
+        <p>Aspoň tři. Čím víc vás je, tím déle čekáte na svůj tah, takže velká parta se klidně může rozdělit na dva kruhy se dvěma balíčky.</p>
+        <h3>S jakými kartami se Kings Cup hraje?</h3>
+        <p>S balíčkem 52 žolíkových karet bez žolíků. S mariášovými kartami to jde taky, jen bez pravidel pro dvojku až šestku, protože tyhle karty v balíčku nejsou.</p>
+        <h3>Dá se Kings Cup hrát bez karet?</h3>
+        <p>Ano. Karty si můžete tahat zdarma tady na stránce, nebo v aplikaci Antics. Celé partě stačí jeden telefon.</p>
+        <h3>Dá se hrát bez alkoholu?</h3>
+        <p>Ano. Místo loku se dává fant, nebo si každý nalije nealko. Obojí jde míchat u jednoho stolu a nikdo nemusí vysvětlovat, proč nepije.</p>
+        <h3>Je The Four Kings zdarma?</h3>
+        <p>Ano, celá hra. Tady na stránce i v aplikaci Antics, bez reklam a bez registrace.</p>
+      </section>
+
+      <div class="safety">
+        <strong>Hrajte v pohodě:</strong> Hra s pitím je jen pro dospělé, 18+. Stačí malé loky a kdo pít nechce, nepije. Dávejte na sebe pozor.
+      </div>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>Celý balíček v telefonu</h2>
+        <p>The Four Kings je v naší aplikaci Antics zdarma, česky, pro iPhone a Android. Žádná karta v ní po vás nechce, abyste pili. Bez reklam a bez registrace.</p>
+        <a class="cta" href="/get/?c=site-cs-kings">Stáhni si Antics zdarma</a>
+        <p class="note" style="margin-top:var(--space-s)">Jsi u počítače? Na <a href="/get/?c=site-cs-kings-laptop">anticsapp.com/get</a> najdeš QR kód pro telefon.</p>
+      </div>
+
+      <nav class="guides tone-cyan" aria-label="Další hry v češtině">
+        <strong>Další hry v češtině</strong>
+        <ul class="link-list">
+          <li><a href="/cs/hry-na-party/">Hry na párty bez pomůcek pro dospělé</a></li>
+          <li><a href="/cs/fanty/">Fanty na párty: nápady a úkoly</a></li>
+          <li><a href="/cs/nikdy-jsem-otazky/">Nikdy jsem: otázky a jak se hraje</a></li>
+          <li><a href="/cs/pravda-nebo-ukol-otazky/">Pravda nebo úkol: otázky a úkoly</a></li>
+          <li><a href="/cs/kdo-by-spis-otazky/">Kdo by spíš? Otázky, při kterých se ukazuje prstem</a></li>
+          <li><a href="/cs/impostor-hra/">Impostor hra online na jednom telefonu</a></li>
+          <li><a href="/cs/hry-na-silvestra/">Hry na Silvestra pro dospělé</a></li>
+          <li><a href="/cs/nejlepsi-aplikace-na-party/">Nejlepší aplikace s hrami na párty: srovnání</a></li>
+          <li><a href="/cs/">Antics česky: všechny hry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</article>
+</main>
+
+  <footer class="site-foot">
+    <a href="/cs/">Antics: párty hry</a> · <a href="/get/?c=site-cs-kings-footer">Stáhnout aplikaci</a> · <a href="/privacy.html" hreflang="en">Ochrana soukromí (anglicky)</a><br>
+    18+ · Dávejte na sebe pozor.
+  </footer>
+</div>
+
+<aside class="installbar" aria-label="Stáhni si aplikaci">
+  <img src="/img/icon-192.png" alt="" width="40" height="40">
+  <p><strong>Antics</strong><span>Párty hry</span></p>
+  <a class="btn btn--sm" href="/get/?c=site-cs-kings-bar">Stáhnout zdarma</a>
+</aside>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "cs",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je Kings Cup totéž co Králův pohár a Ring of Fire?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, princip je stejný: karty leží v kruhu, každá hodnota má své pravidlo a nejvíc se čeká na krále. Králův pohár je český překlad, Ring of Fire se hře říká hlavně v Británii. Význam jednotlivých karet se parta od party trochu liší."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co se stane u čtvrtého krále?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "V klasické verzi dostane pohár uprostřed ten, kdo čtvrtého krále vytáhl, a hra končí. Pohár nemusí vypít: stačí lok, nebo fant. V naší verzi The Four Kings žádný pohár není a čtvrtý král tančí taneček, který jste společně poskládali."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik lidí je potřeba?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aspoň tři. Čím víc vás je, tím déle čekáte na svůj tah, takže velká parta se klidně může rozdělit na dva kruhy se dvěma balíčky."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "S jakými kartami se Kings Cup hraje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "S balíčkem 52 žolíkových karet bez žolíků. S mariášovými kartami to jde taky, jen bez pravidel pro dvojku až šestku, protože tyhle karty v balíčku nejsou."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dá se Kings Cup hrát bez karet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Karty si můžete tahat zdarma tady na stránce, nebo v aplikaci Antics. Celé partě stačí jeden telefon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dá se hrát bez alkoholu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Místo loku se dává fant, nebo si každý nalije nealko. Obojí jde míchat u jednoho stolu a nikdo nemusí vysvětlovat, proč nepije."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je The Four Kings zdarma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, celá hra. Tady na stránce i v aplikaci Antics, bez reklam a bez registrace."
+      }
+    }
+  ]
+}
+</script>
+  <script src="/cs/kings-cup-pravidla/cards.js"></script>
+  <script>
+  // The Four Kings in Czech: the dealer from /four-kings-online/ with the
+  // Czech deck (/cs/kings-cup-pravidla/cards.js, exported from the app) and the
+  // app's own Czech labels. Card text is only ever written with textContent.
+  // MEASUREMENT: no new event names. play_started and play_wall_reached with
+  // game 'fourKings', plus lang 'cs', as /imposter-game/dealer.js sends it.
+  (function () {
+    'use strict';
+    var DATA = window.ANTICS_FOUR_KINGS;
+    function $(id) { return document.getElementById(id); }
+    if (!DATA || !DATA.ranks || !DATA.suits || !DATA.kingTitles || !$('fk')) return;
+    var FORFEITS = DATA.forfeits || [];
+
+    // --- the app's rules, pure ------------------------------------------------
+    // buildDeck(): every rank once per suit, suit by suit, as the app builds it.
+    function buildDeck(ranks, suits) {
+      var out = [];
+      suits.forEach(function (suit) {
+        ranks.forEach(function (r) { out.push({ rank: r.rank, title: r.title, party: r.party, suit: suit }); });
+      });
+      return out;
+    }
+    function shuffle(arr) {
+      var a = arr.slice();
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+    // displayTitle(): a K shows the King it is (1 to 4), every other rank its title.
+    function displayTitle(card, kingsDrawn) {
+      if (card.rank !== 'K') return card.title;
+      var n = Math.min(4, Math.max(1, Math.round(kingsDrawn)));
+      return DATA.kingTitles[n - 1] || card.title;
+    }
+    // FORFEIT_RANKS: read from the English rules at export, as the app does.
+    var FORFEIT_RANKS = {};
+    (DATA.forfeitRanks || []).forEach(function (r) { FORFEIT_RANKS[r] = true; });
+    var RANK_NAMES = { A: 'Eso', J: 'Kluk', Q: 'Dáma', K: 'Král' };
+    var SUIT_NAMES = { '♠': 'piky', '♥': 'srdce', '♦': 'káry', '♣': 'kříže' };
+    function cardName(c) { return (RANK_NAMES[c.rank] || c.rank) + ', ' + (SUIT_NAMES[c.suit] || c.suit); }
+    function isRed(c) { return c.suit === '♥' || c.suit === '♦'; }
+    function forfeitIdea(f) { return 'Nápad na fant: ' + f; }   // APP rof.forfeitIdea
+
+    // --- promoter passthrough, as /play/ and /imposter-game/ do it -----------
+    var promo = { code: null, offer: null };
+    try {
+      var q = location.search.toLowerCase();
+      var mc = /[?&]c=([a-z0-9-]{1,32})(&|$)/.exec(q);
+      var mo = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
+      if (mc) promo.code = mc[1];
+      if (mo) promo.offer = mo[1].toUpperCase();
+      if (promo.code || promo.offer) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
+      else { var saved = sessionStorage.getItem('anticsPlayPromo'); if (saved) promo = JSON.parse(saved) || promo; }
+    } catch (e) {}
+    (function applyPromo() {
+      var code = /^[a-z0-9-]{1,32}$/.test(promo.code || '') ? promo.code : null;
+      var offer = /^[A-Z0-9]{1,20}$/.test(promo.offer || '') ? promo.offer : null;
+      promo.code = code; promo.offer = offer;
+      var a = $('fk-get');
+      a.href = '/get/?c=' + (code || 'site-cs-kings-end') + (offer ? '&o=' + offer : '');
+      if (offer && /iphone|ipad|ipod/i.test(navigator.userAgent)) {
+        var line = document.createElement('p');
+        line.className = 'note';
+        line.textContent = 'Tvůj týden Premium zdarma z letáku už je v tomhle tlačítku.';
+        a.parentNode.insertBefore(line, a.nextSibling);
+      }
+    })();
+
+    // --- beacon, the /play/ shape: no identifiers, one random id per visit ----
+    var PLAY_SID = 'web-' + Math.random().toString(36).slice(2, 10);
+    function beacon(name, props) {
+      // Only the live site reports: a local or preview copy of the page
+      // sends nothing, so test runs never reach the production sink (W6).
+      if (!/(^|\.)anticsapp\.com$/.test(location.hostname)) return;
+      try {
+        fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
+          method: 'POST',
+          keepalive: true,
+          headers: { 'Content-Type': 'application/json', 'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504' },
+          body: JSON.stringify({ events: [{ name: name, props: props, ts: new Date().toISOString(), sessionId: PLAY_SID, appVersion: 'site', platform: 'web' }] })
+        }).catch(function () {});
+      } catch (e) {}
+    }
+
+    // --- the table -------------------------------------------------------------
+    var state = { deck: [], drawn: 0, kings: 0, started: false, over: false, fOrder: [], fIdx: -1 };
+    var shownAt = 0;
+    var SETTLE_MS = 400;   // a quick double tap never skips a card
+
+    function nextForfeit() {
+      if (!FORFEITS.length) return '';
+      state.fIdx++;
+      if (state.fIdx >= state.fOrder.length) { state.fOrder = shuffle(FORFEITS); state.fIdx = 0; }
+      return state.fOrder[state.fIdx];
+    }
+    function showScreen(name) {
+      $('fk-play').hidden = name !== 'play';
+      $('fk-end').hidden = name !== 'end';
+    }
+    // A tucked bar (below) is off the screen and counts as no bar.
+    function visibleBottom() {
+      var bar = document.querySelector('.installbar');
+      if (bar && !bar.classList.contains('is-tucked') && bar.getBoundingClientRect().height > 0) {
+        return Math.min(bar.getBoundingClientRect().top - 8, window.innerHeight);
+      }
+      return window.innerHeight;
+    }
+    // INSTALL BAR (7 Nov 2026, PLAN A1): while the table is 40 percent or
+    // more in view the floating install bar tucks away (.is-tucked,
+    // /css/site.css section 21), so "Next card" is never under it; scroll
+    // past the table and it comes back. /js/generator.js and
+    // /imposter-game/dealer.js run the same rule.
+    // The bar has other owners (/js/deal.js tucks it at the closing box):
+    // each writes only its own word in the bar's data-tuck list, "four-kings"
+    // here, and .is-tucked is on while the list is not empty (the same
+    // tuck() as /js/deal.js), so no owner can untuck what another needs.
+    (function tuckBar() {
+      var bar = document.querySelector('.installbar');
+      if (!bar || !('IntersectionObserver' in window)) return;
+      function tuck(on, still) {
+        var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(Boolean);
+        var i = list.indexOf('four-kings');
+        if (on && i < 0) list.push('four-kings');
+        if (!on && i > -1) list.splice(i, 1);
+        if (list.length) bar.setAttribute('data-tuck', list.join(' '));
+        else bar.removeAttribute('data-tuck');
+        if (bar.classList.contains('is-tucked') === list.length > 0) return;
+        if (still) bar.style.transition = 'none';
+        bar.classList.toggle('is-tucked', list.length > 0);
+        if (still) { void bar.offsetWidth; bar.style.transition = ''; }
+      }
+      // On arrival the bar starts where it belongs, with no slide.
+      var r = $('fk').getBoundingClientRect();
+      var seen = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+      if (r.height > 0 && seen / r.height >= 0.4) tuck(true, true);
+      new IntersectionObserver(function (entries) {
+        var e = entries[entries.length - 1];
+        tuck(e.isIntersecting && e.intersectionRatio >= 0.399);
+      }, { threshold: [0, 0.4, 1] }).observe($('fk'));
+    })();
+    function keepInView() {
+      var root = $('fk');
+      var r = root.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > visibleBottom()) {
+        // A short screen (a phone held sideways) cannot show the whole table:
+        // line the card itself up at the top so its rule is never under the
+        // install bar.
+        var target = root;
+        var c = $('fk-card').getBoundingClientRect();
+        if (!$('fk-play').hidden && c.bottom - r.top > visibleBottom()) target = $('fk-card');
+        try { target.scrollIntoView({ block: 'start' }); } catch (e) { target.scrollIntoView(true); }
+      }
+    }
+    function renderCounts() {
+      $('fk-left').textContent = String(state.deck.length - state.drawn);
+      $('fk-kings').textContent = String(state.kings);
+      $('fk-kings-pill').classList.toggle('is-full', state.kings >= 4);
+    }
+
+    function newGame() {
+      state.deck = shuffle(buildDeck(DATA.ranks, DATA.suits));
+      state.drawn = 0; state.kings = 0; state.started = false; state.over = false;
+      $('fk-face').hidden = true;
+      $('fk-back').hidden = false;
+      $('fk-live').textContent = '';
+      $('fk-draw').textContent = 'Táhnout kartu';
+      $('fk-restart').hidden = true;
+      renderCounts();
+      showScreen('play');
+    }
+
+    function draw() {
+      if (state.over || Date.now() - shownAt < SETTLE_MS) return;
+      if (state.drawn >= state.deck.length) { finish(); return; }
+      var card = state.deck[state.drawn];
+      if (!state.started) {
+        state.started = true;
+        beacon('play_started', { game: 'fourKings', names: 'no', code: promo.code || 'none', lang: 'cs' });
+      }
+      state.drawn++;
+      if (card.rank === 'K') state.kings++;
+      shownAt = Date.now();
+
+      var face = $('fk-face');
+      var corner = card.rank + card.suit;
+      var tone = isRed(card) ? 'fk-corner fk-red' : 'fk-corner fk-black';
+      $('fk-tl').className = tone + ' fk-tl'; $('fk-tl').textContent = corner;
+      $('fk-br').className = tone + ' fk-br'; $('fk-br').textContent = corner;
+      var title = displayTitle(card, state.kings);
+      $('fk-title').textContent = title;
+      $('fk-rule').textContent = card.party;
+      var idea = FORFEIT_RANKS[card.rank] ? nextForfeit() : '';
+      $('fk-forfeit').hidden = !idea;
+      $('fk-forfeit').textContent = idea ? forfeitIdea(idea) : '';
+      face.classList.toggle('is-finale', card.rank === 'K' && state.kings >= 4);
+      face.classList.remove('is-new');
+      void face.offsetWidth;   // restart the flip
+      face.classList.add('is-new');
+      $('fk-back').hidden = true;
+      face.hidden = false;
+      $('fk-live').textContent = cardName(card) + '. ' + title + '. ' + card.party + (idea ? ' ' + forfeitIdea(idea) : '');
+      $('fk-draw').textContent = state.drawn >= state.deck.length ? 'Dohrát' : 'Další karta';
+      $('fk-restart').hidden = false;
+      renderCounts();
+      if (card.rank === 'K') { try { if (navigator.vibrate) navigator.vibrate(60); } catch (e) {} }
+      keepInView();
+    }
+
+    function finish() {
+      state.over = true;
+      beacon('play_wall_reached', { game: 'fourKings', cards: state.drawn, code: promo.code || 'none', reason: 'complete', lang: 'cs' });
+      showScreen('end');
+      keepInView();
+      try { $('fk-end-title').focus({ preventScroll: true }); } catch (e) {}
+    }
+
+    $('fk-card').addEventListener('click', draw);
+    $('fk-draw').addEventListener('click', draw);
+    $('fk-restart').addEventListener('click', function () {
+      if (state.drawn > 0 && !window.confirm('Zamíchat a začít znovu od začátku?')) return;
+      newGame();
+      $('fk-draw').focus();
+    });
+    $('fk-again').addEventListener('click', function () {
+      newGame();
+      keepInView();
+      $('fk-draw').focus();
+    });
+
+    newGame();
+  })();
+  </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

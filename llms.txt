@@ -128,6 +128,8 @@ cards from the app's own translations and a generator on each page.
 - [Melhores apps de jogos para festa (2026)](https://anticsapp.com/pt/melhores-apps-de-jogos-para-festa/)
 - [App Verdade ou Desafio em português: qual usar](https://anticsapp.com/pt/app-verdade-ou-desafio/): Antics and four other Truth or Dare apps in Portuguese, from their Brazilian store listings on 28 December 2026. Written by Antics, and says so.
 - [Brincadeiras para Ano Novo](https://anticsapp.com/pt/brincadeiras-para-ano-novo/): New Year's Eve party games in Brazilian Portuguese, from arrival to the countdown.
+- [Jogos para despedida de solteira: 10 brincadeiras com tudo pronto](https://anticsapp.com/pt/jogos-para-despedida-de-solteira/): hen party games in Brazilian Portuguese, nothing to buy, with questions for the bride, a quiz on the groom and what suits small and big groups, all written for the page. Impostor (free browser room, 3 to 12 players, no download) and four others are also in Antics.
+- [15 brincadeiras para festa de adultos em casa, sem álcool](https://anticsapp.com/pt/brincadeiras-para-festa-sem-alcool/): games for a night in without alcohol, in Brazilian Portuguese, with players, what you need, rules and a running order. Thirteen need no app; the other two, Impostor (free browser room, 3 to 12 players) and The Four Kings, are ours.
 
 ## Other languages
 
@@ -187,6 +189,7 @@ question games, a charades word generator and an app comparison.
 - [Giochi per Capodanno in casa](https://anticsapp.com/it/giochi-capodanno/): New Year's Eve party games in Italian, at the table, before midnight and after the toast.
 - [12 giochi da fare in videochiamata con amici e famiglia](https://anticsapp.com/it/giochi-da-fare-in-videochiamata/): games for a video call, in Italian, starting with the free browser Imposter room (3 to 12 players), no download.
 - [Giochi per l'addio al nubilato, con le domande già scritte](https://anticsapp.com/it/giochi-addio-al-nubilato/): six hen party games in Italian, with a quiz on the groom, questions for the bride and forfeits, all written for the page.
+- [15 giochi da fare con gli amici senza alcol](https://anticsapp.com/it/giochi-senza-alcol/): games for a night in without alcohol, in Italian, with players, what you need, rules and a running order. Thirteen need no app; the other two, Impostore (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [Antics in het Nederlands: partyspellen op één telefoon](https://anticsapp.com/nl/)
 - [Imposter spel online](https://anticsapp.com/nl/imposter-spel/)
 - [Woorden voor het imposter spel](https://anticsapp.com/nl/imposter-woorden/)
@@ -202,6 +205,7 @@ question games, a charades word generator and an app comparison.
 - [Spelletjes voor oud en nieuw](https://anticsapp.com/nl/spelletjes-oud-en-nieuw/): New Year's Eve party games in Dutch, in the order of the evening.
 - [12 spelletjes voor tijdens het videobellen](https://anticsapp.com/nl/spelletjes-tijdens-videobellen/): games for a video call, in Dutch, starting with the free browser Imposter room (3 to 12 players), no download.
 - [14 spelletjes zonder alcohol voor een avond met vrienden](https://anticsapp.com/nl/spelletjes-zonder-alcohol/): games for a night in without alcohol, in Dutch, with players, what you need, rules and a running order. Twelve need no app; the other two, Imposter (free browser room, 3 to 12 players) and The Four Kings, are ours.
+- [Vrijgezellenfeest: 12 spelletjes, met vragen voor de bruid](https://anticsapp.com/nl/vrijgezellenfeest-spelletjes/): hen party games in Dutch, with players, what you need, questions for the bride and dares, all written for the page. Imposter (free browser room, 3 to 12 players, no download) and four others are also in Antics.
 - [Antics po polsku: gry imprezowe na jeden telefon](https://anticsapp.com/pl/)
 - [Gra w impostora online](https://anticsapp.com/pl/gra-w-impostora/)
 - [Hasła do gry w impostora](https://anticsapp.com/pl/hasla-do-impostora/)
@@ -218,6 +222,7 @@ question games, a charades word generator and an app comparison.
 - [14 gier na imprezę bez alkoholu](https://anticsapp.com/pl/gry-na-impreze-bez-alkoholu/): games for a night in without alcohol, in Polish, with players, what you need, rules and a running order. Twelve need no app; the other two, Impostor (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [48 śmiesznych kar dla przegranego](https://anticsapp.com/pl/smieszne-kary-dla-przegranego/): party forfeits in Polish, with a button that draws one and how to play the classic game of fanty. Written for the page, not cards from the app.
 - [Zabawy na wieczór panieński: 12 gier z gotowymi pytaniami](https://anticsapp.com/pl/zabawy-na-wieczor-panienski/): hen party games in Polish, with players, what you need, questions for the couple and tasks for the bride, all written for the page.
+- [12 gier przez wideorozmowę, w które zagracie ze znajomymi](https://anticsapp.com/pl/gry-przez-wideorozmowe/): games for a video call, in Polish, starting with the free browser Imposter room (3 to 12 players), no download.
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
 - [Impostor hra online](https://anticsapp.com/cs/impostor-hra/)
 - [Slova do hry Impostor](https://anticsapp.com/cs/impostor-hra-slova/)
@@ -234,6 +239,7 @@ question games, a charades word generator and an app comparison.
 - [Pantomima: slova a generátor](https://anticsapp.com/cs/pantomima-slova/): Czech charades words by theme, with a turn timer and scores for two teams on one phone. Browser only: charades is not one of the games in the app.
 - [12 her přes videohovor pro kamarády i rodinu](https://anticsapp.com/cs/hry-pres-videohovor/): games for a video call, in Czech, starting with the free browser Imposter room (3 to 12 players), no download.
 - [14 her bez alkoholu na večer s přáteli](https://anticsapp.com/cs/hry-bez-alkoholu/): games for a night in without alcohol, in Czech, with players, what you need, rules and a running order. Twelve need no app; the other two, Impostor (free browser room, 3 to 12 players) and The Four Kings, are ours.
+- [Kings Cup (Králův pohár): pravidla všech karet](https://anticsapp.com/cs/kings-cup-pravidla/): Kings Cup rules in Czech, the classic rule for every card beside our own version, The Four Kings, with the whole 52-card deck to draw free in the browser.
 - [Partyspel på svenska där mobilen går runt](https://anticsapp.com/sv/)
 - [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
 - [Jag har aldrig: frågor till festen](https://anticsapp.com/sv/jag-har-aldrig-fragor/)
@@ -245,6 +251,8 @@ question games, a charades word generator and an app comparison.
 - [De bästa festspelsapparna (2026)](https://anticsapp.com/sv/basta-festspel-appar/)
 - [Nyårslekar för vuxna](https://anticsapp.com/sv/nyarslekar/): New Year's Eve party games in Swedish, from the welcome drink to midnight.
 - [14 festlekar utan alkohol för en kväll med vänner](https://anticsapp.com/sv/festlekar-utan-alkohol/): games for a night in without alcohol, in Swedish, with players, what you need, rules and a running order. Twelve need no app; the other two, Imposter (free browser room, 3 to 12 players) and The Four Kings, are ours.
+- [12 lekar till möhippan, utan att ni behöver köpa något](https://anticsapp.com/sv/mohippa-lekar/): hen party games in Swedish, with players, what you need, questions for the bride and her partner, and a plan for the day, all written for the page. Imposter (free browser room, 3 to 12 players, no download) and four others are also in Antics.
+- [50 roliga straff till förloraren](https://anticsapp.com/sv/roliga-straff-till-forloraren/): party forfeits in Swedish, with a button that draws one and how to play the classic game of pantlek. Written for the page, not cards from the app.
 
 ## Guides for occasions
 

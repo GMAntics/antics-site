@@ -514,6 +514,11 @@ The pages, and `<w>` for each word page:
 | `site-cs-fanty` | `/cs/fanty/` | the closing box download button (23 Dec 2026) |
 | `site-cs-fanty-bar` | `/cs/fanty/` | the phone install bar |
 | `site-cs-fanty-qr` | `/cs/fanty/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
+| `site-cs-kings` | `/cs/kings-cup-pravidla/` | the closing box button, "Stáhni si Antics zdarma" (30 Dec 2026) |
+| `site-cs-kings-end` | `/cs/kings-cup-pravidla/` | the download button when the card dealer runs out (30 Dec 2026) |
+| `site-cs-kings-laptop` | `/cs/kings-cup-pravidla/` | the "Jsi u počítače?" line (30 Dec 2026) |
+| `site-cs-kings-footer` | `/cs/kings-cup-pravidla/` | footer "Stáhnout aplikaci" (30 Dec 2026) |
+| `site-cs-kings-bar` | `/cs/kings-cup-pravidla/` | the phone install bar, "Stáhnout zdarma" (30 Dec 2026) |
 | `site-cs-hry-na-party` | `/cs/hry-na-party/` | the closing box download button (23 Dec 2026) |
 | `site-cs-hry-na-party-bar` | `/cs/hry-na-party/` | the phone install bar |
 | `site-cs-hry-na-party-qr` | `/cs/hry-na-party/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
@@ -537,6 +542,18 @@ The pages, and `<w>` for each word page:
 | `site-hen-pl-laptop` | `/pl/zabawy-na-wieczor-panienski/` | the laptop line (30 Dec 2026) |
 | `site-hen-pl-footer` | `/pl/zabawy-na-wieczor-panienski/` | the footer link (30 Dec 2026) |
 | `site-hen-pl-bar` | `/pl/zabawy-na-wieczor-panienski/` | the phone install bar (30 Dec 2026) |
+| `site-hen-pt` | `/pt/jogos-para-despedida-de-solteira/` | the closing box button, "Baixe o Antics grátis" (30 Dec 2026) |
+| `site-hen-pt-laptop` | `/pt/jogos-para-despedida-de-solteira/` | the "Está no computador?" line (30 Dec 2026) |
+| `site-hen-pt-footer` | `/pt/jogos-para-despedida-de-solteira/` | footer "Baixe o app" (30 Dec 2026) |
+| `site-hen-pt-bar` | `/pt/jogos-para-despedida-de-solteira/` | the phone install bar, "Baixar grátis" (30 Dec 2026) |
+| `site-hen-nl` | `/nl/vrijgezellenfeest-spelletjes/` | the closing box button, "Download Antics gratis" (30 Dec 2026) |
+| `site-hen-nl-laptop` | `/nl/vrijgezellenfeest-spelletjes/` | the "Zit je achter een laptop?" line (30 Dec 2026) |
+| `site-hen-nl-footer` | `/nl/vrijgezellenfeest-spelletjes/` | footer "Download de app" (30 Dec 2026) |
+| `site-hen-nl-bar` | `/nl/vrijgezellenfeest-spelletjes/` | the phone install bar, "Gratis downloaden" (30 Dec 2026) |
+| `site-hen-sv` | `/sv/mohippa-lekar/` | the closing box button, "Ladda ner Antics gratis" (30 Dec 2026) |
+| `site-hen-sv-laptop` | `/sv/mohippa-lekar/` | the "Sitter du vid datorn?" line (30 Dec 2026) |
+| `site-hen-sv-footer` | `/sv/mohippa-lekar/` | footer "Ladda ner appen" (30 Dec 2026) |
+| `site-hen-sv-bar` | `/sv/mohippa-lekar/` | the phone install bar, "Ladda ner gratis" (30 Dec 2026) |
 | `site-sv-hub` | `/sv/` | the closing box download button (23 Dec 2026) |
 | `site-sv-hub-bar` | `/sv/` | the phone install bar |
 | `site-sv-hub-qr` | `/sv/` | the closing box QR, laptops and tablets only (`qr.png` in the page's folder) |
@@ -727,6 +744,10 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-pl-fanty` | `/pl/smieszne-kary-dla-przegranego/` | the closing box download button (no footer Get link, so no `-footer` tag) (30 Dec 2026) |
 | `site-pl-fanty-laptop` | `/pl/smieszne-kary-dla-przegranego/` | the "Jesteś przy komputerze?" line (30 Dec 2026) |
 | `site-pl-fanty-bar` | `/pl/smieszne-kary-dla-przegranego/` | the phone install bar (30 Dec 2026) |
+| `site-sv-straff` | `/sv/roliga-straff-till-forloraren/` | the closing box button, "Ladda ner Antics gratis" (30 Dec 2026) |
+| `site-sv-straff-laptop` | `/sv/roliga-straff-till-forloraren/` | the "Sitter du vid datorn?" line (30 Dec 2026) |
+| `site-sv-straff-footer` | `/sv/roliga-straff-till-forloraren/` | footer "Ladda ner appen" (30 Dec 2026) |
+| `site-sv-straff-bar` | `/sv/roliga-straff-till-forloraren/` | the phone install bar, "Ladda ner gratis" (30 Dec 2026) |
 
 ### Games to play on a video call (29 Dec 2026)
 
@@ -765,6 +786,10 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-videocall-cs-laptop` | `/cs/hry-pres-videohovor/` | the "Jsi u počítače?" line (30 Dec 2026) |
 | `site-videocall-cs-footer` | `/cs/hry-pres-videohovor/` | footer "Stáhnout aplikaci" (30 Dec 2026) |
 | `site-videocall-cs-bar` | `/cs/hry-pres-videohovor/` | the phone install bar (30 Dec 2026) |
+| `site-videocall-pl` | `/pl/gry-przez-wideorozmowe/` | the closing box button, "Pobierz Antics za darmo" (30 Dec 2026) |
+| `site-videocall-pl-laptop` | `/pl/gry-przez-wideorozmowe/` | the "Jesteś przy komputerze?" line (30 Dec 2026) |
+| `site-videocall-pl-footer` | `/pl/gry-przez-wideorozmowe/` | footer "Pobierz aplikację" (30 Dec 2026) |
+| `site-videocall-pl-bar` | `/pl/gry-przez-wideorozmowe/` | the phone install bar, "Pobierz za darmo" (30 Dec 2026) |
 
 ### Games for a sober night in (29 Dec 2026)
 
@@ -804,6 +829,14 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-dryjan-sv-laptop` | `/sv/festlekar-utan-alkohol/` | the "Sitter du vid datorn?" line (30 Dec 2026) |
 | `site-dryjan-sv-footer` | `/sv/festlekar-utan-alkohol/` | footer "Ladda ner appen" (30 Dec 2026) |
 | `site-dryjan-sv-bar` | `/sv/festlekar-utan-alkohol/` | the phone install bar, "Ladda ner gratis" (30 Dec 2026) |
+| `site-dryjan-it` | `/it/giochi-senza-alcol/` | the closing box button, "Scarica Antics gratis" (30 Dec 2026) |
+| `site-dryjan-it-laptop` | `/it/giochi-senza-alcol/` | the "Sei al computer?" line (30 Dec 2026) |
+| `site-dryjan-it-footer` | `/it/giochi-senza-alcol/` | footer "Scarica l'app" (30 Dec 2026) |
+| `site-dryjan-it-bar` | `/it/giochi-senza-alcol/` | the phone install bar, "Scarica gratis" (30 Dec 2026) |
+| `site-dryjan-pt` | `/pt/brincadeiras-para-festa-sem-alcool/` | the closing box button, "Baixe o Antics grátis" (30 Dec 2026) |
+| `site-dryjan-pt-laptop` | `/pt/brincadeiras-para-festa-sem-alcool/` | the "Está no computador?" line (30 Dec 2026) |
+| `site-dryjan-pt-footer` | `/pt/brincadeiras-para-festa-sem-alcool/` | footer "Baixe o app" (30 Dec 2026) |
+| `site-dryjan-pt-bar` | `/pt/brincadeiras-para-festa-sem-alcool/` | the phone install bar, "Baixar grátis" (30 Dec 2026) |
 
 ### Valentine's and Galentine's games (29 Dec 2026)
 
