@@ -560,10 +560,12 @@
     // when the Party / Clean switch changes deck. idx -1, the empty "tap
     // below" card, is no longer reached; its branch in render() stays as
     // the fallback.
+    var lead = Math.max(0, parseInt(root.getAttribute('data-lead'), 10) || 0);
+    function deal(p) { return lead ? shuffle(p.slice(0, lead)).concat(shuffle(p.slice(lead))) : shuffle(p); }
     function loadMode(next) {
       mode = next;
       pool = poolFor(mode, game);
-      order = shuffle(pool);
+      order = deal(pool);
       total = pool.length;
       idx = 0;
       current = '';
@@ -653,7 +655,7 @@
     }
 
     nextBtn.addEventListener('click', function () {
-      if (idx >= order.length) { order = shuffle(pool); idx = 0; }
+      if (idx >= order.length) { order = deal(pool); idx = 0; }
       else idx++;
       render();
       dealIn(cardEl);

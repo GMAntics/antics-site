@@ -22,6 +22,7 @@ export const PAGES = [
   // ---------------------------------------------------------------- NYE 1
   {
     slug: 'new-years-eve-never-have-i-ever', tag: 'nye-nhie', game: 'nhie', label: "New Year's Eve Never Have I Ever",
+    openWith: 3,   // data-lead: the deck opens on one of its first 3 cards, the New Year ones
     title: "New Year's Eve Never Have I Ever: 30 Questions to Play",
     description: "Never Have I Ever for New Year's Eve: 30 questions about midnight kisses, broken resolutions and nights out, dealt one at a time in your browser. Free.",
     ogTitle: "New Year's Eve Never Have I Ever, dealt in your browser",
@@ -65,6 +66,7 @@ export const PAGES = [
   // ---------------------------------------------------------------- NYE 2
   {
     slug: 'new-years-eve-would-you-rather', tag: 'nye-wyr', game: 'wyr', label: "New Year's Eve Would You Rather",
+    openWith: 4,   // data-lead: the deck opens on one of its first 4 cards, the New Year ones
     title: "New Year's Eve Would You Rather: 25 Questions for Adults",
     description: "Would You Rather for New Year's Eve: 25 dilemmas about countdowns, resolutions and the year just gone, dealt one at a time in your browser. Free.",
     ogTitle: "New Year's Eve Would You Rather questions",
@@ -108,6 +110,7 @@ export const PAGES = [
   // ---------------------------------------------------------------- NYE 3
   {
     slug: 'new-years-eve-most-likely-to', tag: 'nye-mlt', game: 'mlt', label: "New Year's Eve Most Likely To",
+    openWith: 2,   // data-lead: the deck opens on one of its first 2 cards, the New Year ones
     title: "New Year's Eve Most Likely To: 28 Questions for the Party",
     description: "Most Likely To for New Year's Eve: 28 cards about resolutions, the last one dancing and who leaves without saying goodbye. Free in your browser.",
     ogTitle: "New Year's Eve Most Likely To questions",
@@ -150,6 +153,7 @@ export const PAGES = [
   // ---------------------------------------------------------------- NYE 4
   {
     slug: 'new-years-eve-truth-or-dare', tag: 'nye-tod', game: 'tod', label: "New Year's Eve Truth or Dare",
+    openWith: 3,   // data-lead: the deck opens on one of its first 3 cards, the New Year ones
     title: "New Year's Eve Truth or Dare: Truths and Dares for Adults",
     description: "Truth or Dare for New Year's Eve: 12 truths and 11 dares for the last party of the year, from a countdown dare to a resolution picked for you.",
     ogTitle: "New Year's Eve Truth or Dare, dealt in your browser",

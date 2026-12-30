@@ -272,7 +272,7 @@ function render(p, cards) {
     </header>
 
     <div class="tool-wrap">
-      <div id="antics-gen" class="agen" data-game="${p.game}" data-cta="${tag}" data-label="${p.label}">
+      <div id="antics-gen" class="agen" data-game="${p.game}" data-cta="${tag}" data-label="${p.label}"${p.openWith ? ` data-lead="${p.openWith}"` : ''}>
         <div class="agen-card"><p class="agen-q">Tap below to draw your first ${p.label} card.</p></div>
         <div class="agen-controls"><button class="agen-next" type="button">Draw a card</button></div>
         <p class="agen-count">Free cards here. The app has thousands.</p>
