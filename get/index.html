@@ -408,6 +408,10 @@
       if (offer && EXTENDED.indexOf(offer) !== -1 && new Date() >= new Date('2026-10-31T00:00:00Z')) {
         offer = offer + 'X';
       }
+      // Those four old spellings died on 31 Oct 2026 with nothing in their
+      // place, so an old flyer link drops the offer and opens the normal store
+      // page instead of Apple's redeem sheet with a dead code (30 Dec 2026).
+      if (['CHLOE1','CHLOE2','IZZY','IZZY1'].indexOf(offer) !== -1) offer = null;
       // Guy's own codes GUYWEEK and GUYMONTH go inactive on 31 Dec 2026 and
       // Apple cannot extend a code, so each has a 2027 replacement under the
       // same offer (expires 31 Dec 2027; the app repo's
