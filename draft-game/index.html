@@ -29,7 +29,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0E0A1F">
   <link rel="stylesheet" href="/css/site.css">
-  <link rel="stylesheet" href="/draft-game/game.css?v=2">
+  <link rel="stylesheet" href="/draft-game/game.css?v=3">
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body class="tone-orange">
@@ -45,6 +45,15 @@
       <p class="lead">An auction for daft things. Fight your mates for the best team, then argue about who won.</p>
       <div class="dg-eg">
         <p class="dg-label">Say you&rsquo;re picking a zombie apocalypse team</p>
+        <div class="dg-demo" id="dg-demo" hidden>
+          <div aria-hidden="true">
+            <p class="dm-cap"></p>
+            <div class="dm-stage"><p class="dm-item">🏉 Rugby prop, very hungry</p><p class="dm-price"></p></div>
+            <div class="dm-row"><div class="dm-p"><span class="dm-me">Me!</span><span class="dm-pt"></span><b>Sam</b><small>20 coins</small><span class="dm-slots"><i></i><i></i><i></i></span></div><div class="dm-p"><span class="dm-me">Me!</span><span class="dm-pt"></span><b>Priya</b><small>20 coins</small><span class="dm-slots"><i></i><i></i><i></i></span></div><div class="dm-p"><span class="dm-me">Me!</span><span class="dm-pt"></span><b>Jo</b><small>20 coins</small><span class="dm-slots"><i></i><i></i><i></i></span></div></div>
+          </div>
+          <button type="button" class="dm-pause">Pause</button>
+        </div>
+        <div id="dg-eg-steps">
         <p class="dg-eg-item">Rugby prop, very hungry</p>
         <ol>
           <li><b>Want him? Shout &ldquo;me!&rdquo;</b> Every shout adds a coin.</li>
@@ -52,6 +61,7 @@
           <li><b>Next thing comes up.</b> Keep going until you&rsquo;ve all got 3.</li>
           <li><b>Whose team survives the longest?</b> Everyone points. Most points wins.</li>
         </ol>
+        </div>
       </div>
       <noscript><p class="note">This game needs JavaScript switched on.</p></noscript>
 
@@ -166,6 +176,7 @@
 
 <script src="/draft-game/rules.js?v=2"></script>
 <script src="/draft-game/game.js?v=2"></script>
+<script src="/draft-game/demo.js?v=3"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

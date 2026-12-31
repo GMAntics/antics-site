@@ -143,3 +143,27 @@ body.is-playing .dg-page { padding-block: 12px; }
 .dg-eg b, .dg-brief b { color: var(--text-0); }
 #dg-brief .dg-say { margin: 0; }
 #dg-brief h2.dg-item { font-size: clamp(1.625rem, 8vw, 2.5rem); }
+
+/* The moving example (demo.js) */
+.dg-demo { position: relative; }
+.dm-cap { min-height: 2.7em; margin: 0.35rem 0 0.6rem; color: var(--text-0); font-weight: 700; font-size: 1.125rem; line-height: 1.35; }
+.dm-stage { min-height: 5.6rem; }
+.dm-item { padding: 0.65rem 0.8rem; color: var(--text-0); background: var(--surface-3); border-radius: var(--r-control); font-family: var(--font-display); font-weight: 800; font-size: 1.1875rem; line-height: 1.15; opacity: 0; transform: scale(0.92); transition: opacity 0.25s, transform 0.25s; }
+.dm-item.on { opacity: 1; transform: none; }
+.dm-price { margin-top: 0.45rem; color: var(--text-1); font-weight: 700; }
+.dm-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding-top: 1.9rem; }
+.dm-p { position: relative; display: grid; gap: 2px; padding: 0.5rem; color: var(--text-0); background: var(--surface-2); border: 2px solid var(--line-strong); border-radius: 12px; line-height: 1.2; transition: background 0.15s, border-color 0.15s; }
+.dm-p b { font-size: 1rem; }
+.dm-p small { color: var(--text-1); font-size: 0.8125rem; }
+.dm-p.is-top { background: var(--lime); border-color: var(--lime); }
+.dm-p.is-top :is(b, small) { color: var(--on-tone); }
+.dm-slots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; margin-top: 4px; }
+.dm-slots i { display: grid; place-items: center; height: 1.7rem; background: rgba(9, 6, 26, 0.45); border-radius: 6px; font-style: normal; font-size: 1rem; }
+.dm-slots i.on { animation: dm-pop 0.3s; }
+.dm-me, .dm-pt { position: absolute; left: 50%; bottom: calc(100% + 4px); transform: translateX(-50%); white-space: nowrap; }
+.dm-me { padding: 0.1rem 0.6rem; color: var(--on-tone); background: var(--tone); border-radius: 12px; font-weight: 800; opacity: 0; }
+.dm-pt { font-size: 1.25rem; }
+.dm-p.is-shout .dm-me { animation: dm-shout 0.75s ease-out; }
+.dm-pause { min-height: var(--tap-min); margin-top: 4px; padding: 0; color: var(--text-2); background: none; border: 0; font: inherit; font-size: var(--step--1); text-decoration: underline; cursor: pointer; }
+@keyframes dm-shout { 0% { opacity: 0; transform: translate(-50%, 8px) scale(0.6); } 20%, 75% { opacity: 1; transform: translate(-50%, 0) scale(1.05); } 100% { opacity: 0; transform: translate(-50%, -4px); } }
+@keyframes dm-pop { from { transform: scale(0.3); } 60% { transform: scale(1.2); } to { transform: none; } }
