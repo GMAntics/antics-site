@@ -26,7 +26,7 @@ export default {
   tocLabel: 'Na tej stronie',
   tocAfter: [['bez-telefonu', 'Bez telefonu'], ['we-trojke', 'We trójkę']],
   wordsH2: 'Hasła i podpowiedź dla impostora',
-  wordsP: 'Każde hasło (tajne słowo) z tej strony pojawia się w aplikacji Antics po polsku, z tymi samymi podpowiedziami. Podpowiedź jest tym, co impostor widzi zamiast hasła: czymś, co go naprowadza, ale nie zdradza odpowiedzi. Łatwa rzuca się w oczy, a trudna mówi raczej o chwili albo nastroju, więc impostor musi bardziej blefować. Jeśli trudna jest pusta, aplikacja daje łatwą. Na kartkach sami decydujecie, którą mu dać i czy w ogóle.',
+  wordsP: 'Każde hasło (tajne słowo) z tej strony pojawia się w aplikacji Antics po polsku, z tymi samymi podpowiedziami. Hasła świąteczne są w niej tylko od 1 grudnia do 1 stycznia. Podpowiedź jest tym, co impostor widzi zamiast hasła: czymś, co go naprowadza, ale nie zdradza odpowiedzi. Łatwa rzuca się w oczy, a trudna mówi raczej o chwili albo nastroju, więc impostor musi bardziej blefować. Jeśli trudna jest pusta, aplikacja daje łatwą. Na kartkach sami decydujecie, którą mu dać i czy w ogóle.',
   printTip: 'Do druku: na komputerze wybierzcie Drukuj (Ctrl+P albo Cmd+P na Macu). Każda kategoria drukuje się na osobnej stronie.',
   thWord: 'Hasło', thHint: 'Podpowiedź dla impostora',
   paperId: 'bez-telefonu',

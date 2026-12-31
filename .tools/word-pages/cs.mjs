@@ -25,7 +25,7 @@ export default {
   tocLabel: 'Na této stránce',
   tocAfter: [['bez-telefonu', 'Bez telefonu'], ['ve-trech', 'Ve třech']],
   wordsH2: 'Slova a nápověda pro impostora',
-  wordsP: 'Každé slovo z téhle stránky je i v aplikaci Antics, kde se hra jmenuje Podvodník, a to česky a se stejnými nápovědami. Nápověda je to, co impostor vidí místo slova: něco, co ho k němu postrčí, ale odpověď neprozradí. Lehká je nasnadě, těžká mluví spíš o chvíli nebo náladě, takže impostor musí víc blafovat. Když je těžká prázdná, aplikace dá lehkou. Na papíře si sami rozhodnete, kterou mu dáte, nebo jestli vůbec nějakou.',
+  wordsP: 'Každé slovo z téhle stránky je i v aplikaci Antics, kde se hra jmenuje Podvodník, a to česky a se stejnými nápovědami. Vánoční slova v ní najdete jen od 1. prosince do 1. ledna. Nápověda je to, co impostor vidí místo slova: něco, co ho k němu postrčí, ale odpověď neprozradí. Lehká je nasnadě, těžká mluví spíš o chvíli nebo náladě, takže impostor musí víc blafovat. Když je těžká prázdná, aplikace dá lehkou. Na papíře si sami rozhodnete, kterou mu dáte, nebo jestli vůbec nějakou.',
   printTip: 'Tisk: na počítači použijte Tisk (Ctrl+P, na Macu Cmd+P). Každá kategorie se vytiskne na vlastní stránku.',
   thWord: 'Tajné slovo', thHint: 'Nápověda pro impostora',
   paperId: 'bez-telefonu',
