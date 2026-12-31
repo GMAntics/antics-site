@@ -1,5 +1,5 @@
 {
- "about": "Romanian test page words (31 Dec 2026): 120 everyday words written for Romania, not from an Antics app deck (the app has no Romanian). Written by AI, needs a native read.",
+ "about": "Romanian test page words (31 Dec 2026): everyday words written for Romania, not from an Antics app deck (the app has no Romanian). Written by AI, needs a native read.",
  "lang": "ro",
  "generated": "2026-12-31",
  "decks": [
@@ -22,7 +22,7 @@
     ],
     [
      "Mici",
-     "Muștar"
+     "Bere"
     ],
     [
      "Cozonac",
@@ -66,11 +66,11 @@
     ],
     [
      "Popcorn",
-     "Film"
+     "Crocant"
     ],
     [
      "Înghețată",
-     "Cornet"
+     "Vanilie"
     ],
     [
      "Clătite",
@@ -110,7 +110,7 @@
     ],
     [
      "Miere",
-     "Albine"
+     "Lingură"
     ],
     [
      "Supă cu tăiței",
@@ -137,7 +137,7 @@
    "words": [
     [
      "Plajă",
-     "Nisip"
+     "Prosop"
     ],
     [
      "Mall",
@@ -153,15 +153,15 @@
     ],
     [
      "Aeroport",
-     "Bagaje"
+     "Așteptare"
     ],
     [
      "Piață de legume",
-     "Tarabe"
+     "Sâmbăta"
     ],
     [
      "Supermarket",
-     "Cărucior"
+     "Listă"
     ],
     [
      "Farmacie",
@@ -181,11 +181,11 @@
     ],
     [
      "Bibliotecă",
-     "Liniște"
+     "Rafturi"
     ],
     [
      "Sală de clasă",
-     "Catalog"
+     "Pauză"
     ],
     [
      "Cinema",
@@ -221,7 +221,7 @@
     ],
     [
      "Pârtie de schi",
-     "Telescaun"
+     "Mănuși"
     ],
     [
      "Cabană la munte",
@@ -229,7 +229,7 @@
     ],
     [
      "Camping",
-     "Cort"
+     "Țânțari"
     ],
     [
      "Curtea bunicilor",
@@ -241,11 +241,11 @@
     ],
     [
      "Lift",
-     "Etaj"
+     "Înghesuială"
     ],
     [
      "Grădină zoologică",
-     "Cuști"
+     "Familii"
     ],
     [
      "Parc de distracții",
@@ -253,7 +253,7 @@
     ],
     [
      "Piscină",
-     "Clor"
+     "Șlapi"
     ]
    ]
   },
@@ -268,7 +268,7 @@
     ],
     [
      "Umbrelă",
-     "Ploaie"
+     "Vânt"
     ],
     [
      "Periuță de dinți",
@@ -280,7 +280,7 @@
     ],
     [
      "Frigider",
-     "Rece"
+     "Bucătărie"
     ],
     [
      "Chei",
@@ -304,7 +304,7 @@
     ],
     [
      "Fier de călcat",
-     "Abur"
+     "Cămașă"
     ],
     [
      "Mașină de spălat",
@@ -316,7 +316,7 @@
     ],
     [
      "Pernă",
-     "Somn"
+     "Moale"
     ],
     [
      "Papuci de casă",
@@ -364,19 +364,19 @@
     ],
     [
      "Rucsac",
-     "Spate"
+     "Excursie"
     ],
     [
      "Ochelari de soare",
-     "Vara"
+     "Șofer"
     ],
     [
      "Portofel",
-     "Bani"
+     "Piele"
     ],
     [
      "Magnet de frigider",
-     "Suvenir"
+     "Vacanță"
     ],
     [
      "Pătură",
@@ -386,7 +386,7 @@
   },
   {
    "id": "daily-life",
-   "name": "Viața de zi cu zi",
+   "name": "Viață și sărbători",
    "kind": "word",
    "words": [
     [
@@ -399,23 +399,23 @@
     ],
     [
      "Onomastică",
-     "Prenume"
+     "Felicitări"
     ],
     [
      "Revelion",
-     "Miezul nopții"
+     "Decembrie"
     ],
     [
      "Paște",
-     "Ouă"
+     "Familie"
     ],
     [
      "Moș Nicolae",
-     "Ghete"
+     "Dulciuri"
     ],
     [
      "Mărțișor",
-     "Șnur"
+     "Cadou"
     ],
     [
      "Bacalaureat",
@@ -459,7 +459,7 @@
     ],
     [
      "Ambuteiaj",
-     "Claxon"
+     "Nervi"
     ],
     [
      "Prima întâlnire",
@@ -479,7 +479,7 @@
     ],
     [
      "Table",
-     "Zaruri"
+     "Noroc"
     ],
     [
      "Șah",
@@ -487,11 +487,11 @@
     ],
     [
      "Karaoke",
-     "Microfon"
+     "Curaj"
     ],
     [
      "Horă",
-     "Cerc"
+     "Mâini"
     ],
     [
      "Colindători",
@@ -499,7 +499,7 @@
     ],
     [
      "Petrecere surpriză",
-     "Secret"
+     "Tort"
     ],
     [
      "Zăpadă",
@@ -507,7 +507,7 @@
     ],
     [
      "Curier",
-     "Colet"
+     "Telefon"
     ]
    ]
   }
