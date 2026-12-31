@@ -1,0 +1,167 @@
+{
+ "decks": [
+  {
+   "id": "local-budapest",
+   "name": "Budapest",
+   "kind": "word",
+   "words": [
+    [
+     "Széchenyi Baths",
+     "Sight"
+    ],
+    [
+     "Chain Bridge",
+     "Sight"
+    ],
+    [
+     "Stone lions",
+     "Sight"
+    ],
+    [
+     "Liberty Bridge",
+     "Sight"
+    ],
+    [
+     "Margaret Island",
+     "Sight"
+    ],
+    [
+     "Parliament",
+     "Sight"
+    ],
+    [
+     "Fisherman’s Bastion",
+     "Sight"
+    ],
+    [
+     "Buda Castle",
+     "Sight"
+    ],
+    [
+     "Gellért Hill",
+     "Sight"
+    ],
+    [
+     "Heroes’ Square",
+     "Sight"
+    ],
+    [
+     "City Park",
+     "Sight"
+    ],
+    [
+     "Great Market Hall",
+     "Sight"
+    ],
+    [
+     "Ruin bar",
+     "Sight"
+    ],
+    [
+     "New York Café",
+     "Sight"
+    ],
+    [
+     "Opera House",
+     "Sight"
+    ],
+    [
+     "Ferris wheel",
+     "Sight"
+    ],
+    [
+     "Pinball Museum",
+     "Sight"
+    ],
+    [
+     "Budapest Zoo",
+     "Sight"
+    ],
+    [
+     "The Danube",
+     "Sight"
+    ],
+    [
+     "Boat party",
+     "Night out"
+    ],
+    [
+     "Castle funicular",
+     "Transport"
+    ],
+    [
+     "Chairlift",
+     "Transport"
+    ],
+    [
+     "Tram 2",
+     "Transport"
+    ],
+    [
+     "Yellow metro",
+     "Transport"
+    ],
+    [
+     "Airport bus",
+     "Transport"
+    ],
+    [
+     "Goulash",
+     "Food"
+    ],
+    [
+     "Lángos",
+     "Food"
+    ],
+    [
+     "Chimney cake",
+     "Food"
+    ],
+    [
+     "Paprika",
+     "Food"
+    ],
+    [
+     "Rubik’s Cube",
+     "Shopping"
+    ],
+    [
+     "Lost key card",
+     "Hostel life"
+    ],
+    [
+     "Shared kitchen",
+     "Hostel life"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Snoring",
+     "Hostel life"
+    ],
+    [
+     "Earplugs",
+     "Hostel life"
+    ],
+    [
+     "Wet towel",
+     "Hostel life"
+    ],
+    [
+     "Phone charger",
+     "Hostel life"
+    ],
+    [
+     "Check-out time",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}

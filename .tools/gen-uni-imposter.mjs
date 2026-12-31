@@ -13,6 +13,9 @@
 //   --data <file>   read another data file (the sample, for testing)
 //   --out <dir>     write under another folder instead of the site root
 //   --only <slug>   one university only
+//   --local         the ten TOWN pages for hostel guests instead, /local/<slug>/,
+//                   from .tools/local-imposter.data.json (see SET and T below).
+//                   Name the town only, never a hostel
 //   --sample        allow words that say "placeholder" (only with --out)
 //
 // Writes uni/<slug>/index.html, uni/<slug>/words.json and, with --pictures,
@@ -42,7 +45,10 @@ const val = (flag) => {
   if (!v || v.startsWith('--')) { console.error(`${flag} needs a value`); process.exit(1); }
   return v;
 };
-const DATA = resolve(val('--data') || join(ROOT, '.tools', 'uni-imposter.data.json'));
+const LOCAL = has('--local');
+// folder, tag, deck and picture prefix; the data file; what the log calls them
+const SET = LOCAL ? { dir: 'local', data: 'local-imposter.data.json', many: 'towns' } : { dir: 'uni', data: 'uni-imposter.data.json', many: 'universities' };
+const DATA = resolve(val('--data') || join(ROOT, '.tools', SET.data));
 const OUT = resolve(val('--out') || ROOT);
 const ONLY = val('--only');
 const SAMPLE = has('--sample');
@@ -65,8 +71,8 @@ unis.forEach((u, i) => {
   const at = (u && u.slug) || `entry ${i + 1}`;
   const say = (m) => problems.push(`${at}: ${m}`);
   if (!u || typeof u !== 'object') { say('not an object'); return; }
-  // the install tag is uni-<slug>, and a tag is 32 characters at most
-  if (typeof u.slug !== 'string' || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(u.slug) || u.slug.length > 28) say('slug must be lowercase letters, digits and single hyphens, 28 characters at most');
+  // the install tag is uni-<slug> or local-<slug>, and a tag is 32 characters at most
+  if (typeof u.slug !== 'string' || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(u.slug) || u.slug.length > 31 - SET.dir.length) say(`slug must be lowercase letters, digits and single hyphens, ${31 - SET.dir.length} characters at most`);
   if (seen.has(u.slug)) say('slug is used twice');
   seen.add(u.slug);
   if (!goodText(u.name, 80) || badChars.test(u.name)) say('name is missing, over 80 characters, untrimmed, or has a dash or markup in it');
@@ -104,15 +110,57 @@ function put(rel, body) {
   console.log('wrote ' + rel);
 }
 
+// ---- the words that differ between the two sets --------------------------------
+// The town pages are read by travellers who may have little English and may
+// not know each other: short plain sentences, no idioms.
+function copy(u) {
+  const short = esc(u.short), name = esc(the(u.name));
+  return LOCAL ? {
+    from: '.tools/gen-uni-imposter.mjs --local from .tools/local-imposter.data.json',
+    desc: `One phone, one secret word, one imposter. A free game for travellers ${u.slug === 'ometepe' ? 'on' : 'in'} ${short}, with words from ${short} and from hostel life. Made by Antics.`,
+    made: 'Made by Antics, a party games app.',
+    lead: `A game for 3 or more people. You need one phone. Everyone sees the same secret word, but one person does not. Find that person. <a class="inline" href="#how-it-works">How to play</a>`,
+    peek: 'Everyone else, please look away.',
+    caught: 'Did you find the imposter? The imposter gets one guess at the word. Then tap the button.',
+    offer: 'Your free week of Premium is attached to that button.',
+    share: 'Send this to your group',
+    missing: `Do you know more ${short} words?`,
+    tell: 'Tell us',
+    steps: [
+      'Choose how many people are playing. Pass the phone round. Each person looks at the phone alone.',
+      'Everyone sees the same secret word. Only one person does not see it. That person is the imposter.',
+      'Take turns. Say one thing about the word, but do not say the word. The imposter must pretend to know it.',
+      'Count to three. Everyone points at the person they think is the imposter.',
+      'Did you find the imposter? The imposter can guess the word one time. If the guess is right, the imposter wins.',
+      'Tap the button to see the imposter and the word. Then play again with a new word.'
+    ]
+  } : {
+    from: '.tools/gen-uni-imposter.mjs from .tools/uni-imposter.data.json',
+    desc: `One phone, one secret word, one imposter. The Imposter game with words ${short} students know. Made by Antics, not by ${name}.`,
+    made: `Made by Antics, a party games app. Not made by or linked to ${name}.`,
+    lead: `Pass one phone round. Everyone gets the same ${short} word except the imposter, who has to bluff.`,
+    peek: 'No peeking, everyone else.',
+    caught: 'Caught them? The imposter gets one guess at the secret before you reveal.',
+    offer: 'Your free week of Premium from the flyer is attached to that button.',
+    share: 'Send this to your flat',
+    missing: `Missing a word every ${short} student knows?`,
+    tell: 'What did we miss?',
+    steps: [
+      'Set how many are playing, then pass the phone round. Everyone sees the same secret word, except the imposter.',
+      'Go round the circle, one clue each, without saying the word. The imposter bluffs along.',
+      'On three, everyone points at their suspect. A caught imposter gets one guess at the word, and a right guess still wins. Then tap reveal.'
+    ]
+  };
+}
+
 // ---- the page ----------------------------------------------------------------
 function page(u, picture) {
-  const short = esc(u.short), title = `${short} Imposter`;
-  const url = `https://anticsapp.com/uni/${u.slug}/`;
-  const tag = `uni-${u.slug}`;
-  const desc = `One phone, one secret word, one imposter. The Imposter game with words ${short} students know. Made by Antics, not by ${esc(the(u.name))}.`;
+  const t = copy(u), title = `${esc(u.short)} Imposter`;
+  const url = `https://anticsapp.com/${SET.dir}/${u.slug}/`;
+  const tag = `${SET.dir}-${u.slug}`;
   const mail = `mailto:${MAILBOX}?subject=${encodeURIComponent(`${u.short} Imposter: what did we miss?`)}`;
   return `<!DOCTYPE html>
-<!-- Written by .tools/gen-uni-imposter.mjs from .tools/uni-imposter.data.json. Edit those, not this file. -->
+<!-- Written by ${t.from}. Edit those, not this file. -->
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
@@ -120,11 +168,11 @@ function page(u, picture) {
   <meta name="color-scheme" content="dark">
   <title>${title}</title>
   <meta name="robots" content="noindex">
-  <meta name="description" content="${desc}">
+  <meta name="description" content="${t.desc}">
   <link rel="canonical" href="${url}">
   <meta property="og:site_name" content="Antics">
   <meta property="og:title" content="${title}">
-  <meta property="og:description" content="${desc}">
+  <meta property="og:description" content="${t.desc}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${url}">
   <meta property="og:image" content="https://anticsapp.com${picture}">
@@ -153,12 +201,12 @@ function page(u, picture) {
   <main class="tool-layout" id="main" tabindex="-1">
     <header class="page-head">
       <h1>${title}</h1>
-      <p class="note">Made by Antics, a party games app. Not made by or linked to ${esc(the(u.name))}.</p>
-      <p class="lead">Pass one phone round. Everyone gets the same ${short} word except the imposter, who has to bluff.</p>
+      <p class="note">${t.made}</p>
+      <p class="lead">${t.lead}</p>
     </header>
 
     <div class="tool-wrap">
-      <div class="idl" id="idl" aria-label="Imposter dealer" data-words="/uni/${u.slug}/words.json" data-code="${tag}">
+      <div class="idl" id="idl" aria-label="Imposter dealer" data-words="/${SET.dir}/${u.slug}/words.json" data-code="${tag}">
 
         <section class="idl-screen" id="idl-setup">
           <div class="idl-field idl-players">
@@ -184,7 +232,7 @@ function page(u, picture) {
           <p class="label" id="idl-round">Round 1</p>
           <p class="idl-sub">Pass the phone to</p>
           <p class="idl-name" id="idl-pass-name" tabindex="-1">Player 1</p>
-          <p class="note">No peeking, everyone else.</p>
+          <p class="note">${t.peek}</p>
           <button type="button" class="btn" id="idl-peek">Tap to see your role</button>
         </section>
 
@@ -197,7 +245,7 @@ function page(u, picture) {
           <p class="idl-title" id="idl-talk-title" tabindex="-1">Talk, then vote</p>
           <p class="idl-body" id="idl-talk-body"></p>
           <p class="idl-starter" id="idl-starter"></p>
-          <p class="note">Caught them? The imposter gets one guess at the secret before you reveal.</p>
+          <p class="note">${t.caught}</p>
           <button type="button" class="btn" id="idl-reveal">Reveal the imposter</button>
         </section>
 
@@ -211,36 +259,34 @@ function page(u, picture) {
           <div class="uni-once" id="idl-once" hidden>
             <p class="idl-title">Nine more games in the app</p>
             <a class="btn btn--ghost" id="idl-get" href="/get/?c=${tag}">Get Antics free</a>
-            <p class="note" id="idl-offer" hidden>Your free week of Premium from the flyer is attached to that button.</p>
+            <p class="note" id="idl-offer" hidden>${t.offer}</p>
           </div>
-          <button type="button" class="btn btn--ghost" id="uni-share">Send this to your flat</button>
+          <button type="button" class="btn btn--ghost" id="uni-share">${t.share}</button>
           <p class="note uni-link" id="uni-link" role="status" hidden><span id="uni-copied"></span> <a class="inline" href="${url}">${url.replace('https://', '')}</a></p>
           <button type="button" class="btn btn--ghost" id="idl-settings">Change settings</button>
         </section>
 
       </div>
-      <p class="tool-note">Missing a word every ${short} student knows? <a href="${esc(mail)}">What did we miss?</a></p>
+      <p class="tool-note">${t.missing} <a href="${esc(mail)}">${t.tell}</a></p>
     </div>
 
     <div class="tool-body prose">
       <section class="section tone-cyan" id="how-it-works">
         <h2>How to play</h2>
         <ol class="stack steps">
-          <li>Set how many are playing, then pass the phone round. Everyone sees the same secret word, except the imposter.</li>
-          <li>Go round the circle, one clue each, without saying the word. The imposter bluffs along.</li>
-          <li>On three, everyone points at their suspect. A caught imposter gets one guess at the word, and a right guess still wins. Then tap reveal.</li>
+${t.steps.map((x) => `          <li>${x}</li>`).join('\n')}
         </ol>
       </section>
 
       <footer class="site-foot">
-        Made by <a href="/">Antics</a>, a party games app. Not made by or linked to ${esc(the(u.name))}. · <a href="/privacy.html">Privacy</a>
+        ${t.made.replace('Antics', '<a href="/">Antics</a>')} · <a href="/privacy.html">Privacy</a>
       </footer>
     </div>
   </main>
   </div>
   <script src="/imposter-game/dealer.js?v=20261231"></script>
   <script>
-  // "Send this to your flat": the phone's share sheet, or the plain link
+  // "${t.share}": the phone's share sheet, or the plain link
   // (copied where the browser allows it) when there is no share sheet.
   (function () {
     var btn = document.getElementById('uni-share'), box = document.getElementById('uni-link');
@@ -287,7 +333,7 @@ h1{position:absolute;left:64px;top:64px;width:600px;font:800 ${size}px/0.98 B;le
 </style></head><body>
 <h1>${esc(u.short)} Imposter</h1>
 <div class="s">One phone. One secret word.<br>Free in your browser.</div><div class="w">ANTICS</div>
-<div class="p"><b>You&rsquo;re the imposter</b><span>Everyone else knows the word. Blend in.</span></div>
+<div class="p"><b>You&rsquo;re the imposter</b><span>Everyone else knows the word. ${LOCAL ? 'You do not.' : 'Blend in.'}</span></div>
 </body></html>`;
 }
 function shoot(u) {
@@ -303,7 +349,7 @@ function shoot(u) {
     const body = readFileSync(png);
     const w = body.readUInt32BE(16), h = body.readUInt32BE(20);
     if (w !== 1200 || h !== 630) throw new Error(`picture for ${u.slug} is ${w} x ${h}, not 1200 x 630`);
-    put(`img/og/uni-${u.slug}.png`, body);
+    put(`img/og/${SET.dir}-${u.slug}.png`, body);
   } finally { rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); }
 }
 
@@ -311,15 +357,15 @@ function shoot(u) {
 for (const u of unis) {
   if (ONLY && u.slug !== ONLY) continue;
   if (has('--pictures')) shoot(u);
-  const rel = `/img/og/uni-${u.slug}.png`;
+  const rel = `/img/og/${SET.dir}-${u.slug}.png`;
   const own = existsSync(join(OUT, rel));
   if (!own) console.warn(`${u.slug}: no picture of its own yet, using /img/og-card.png (run with --pictures)`);
-  put(`uni/${u.slug}/words.json`, JSON.stringify({ decks: [{ id: `uni-${u.slug}`, name: u.short, kind: 'word', words: u.words.map((x) => [x.w.replace(/'/g, '\u2019'), cap(x.kind)]) }] }, null, 1) + '\n');
-  put(`uni/${u.slug}/index.html`, page(u, own ? rel : '/img/og-card.png'));
+  put(`${SET.dir}/${u.slug}/words.json`, JSON.stringify({ decks: [{ id: `${SET.dir}-${u.slug}`, name: u.short, kind: 'word', words: u.words.map((x) => [x.w.replace(/'/g, '\u2019'), cap(x.kind)]) }] }, null, 1) + '\n');
+  put(`${SET.dir}/${u.slug}/index.html`, page(u, own ? rel : '/img/og-card.png'));
 }
-if (!ONLY && existsSync(join(OUT, 'uni'))) {
-  for (const d of readdirSync(join(OUT, 'uni'), { withFileTypes: true })) {
-    if (d.isDirectory() && !seen.has(d.name)) console.warn(`uni/${d.name}/ is not in the data file any more; it was left alone`);
+if (!ONLY && existsSync(join(OUT, SET.dir))) {
+  for (const d of readdirSync(join(OUT, SET.dir), { withFileTypes: true })) {
+    if (d.isDirectory() && !seen.has(d.name)) console.warn(`${SET.dir}/${d.name}/ is not in the data file any more; it was left alone`);
   }
 }
-console.log(`${ONLY ? 1 : unis.length} universities checked`);
+console.log(`${ONLY ? 1 : unis.length} ${SET.many} checked`);

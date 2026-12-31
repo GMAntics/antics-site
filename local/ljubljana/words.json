@@ -1,0 +1,151 @@
+{
+ "decks": [
+  {
+   "id": "local-ljubljana",
+   "name": "Ljubljana",
+   "kind": "word",
+   "words": [
+    [
+     "Dragon Bridge",
+     "Sight"
+    ],
+    [
+     "Triple Bridge",
+     "Sight"
+    ],
+    [
+     "Love locks",
+     "Sight"
+    ],
+    [
+     "Ljubljana Castle",
+     "Sight"
+    ],
+    [
+     "Castle funicular",
+     "Transport"
+    ],
+    [
+     "Prešeren Square",
+     "Sight"
+    ],
+    [
+     "Central Market",
+     "Sight"
+    ],
+    [
+     "Tivoli Park",
+     "Sight"
+    ],
+    [
+     "Ljubljana Zoo",
+     "Sight"
+    ],
+    [
+     "River cruise",
+     "Transport"
+    ],
+    [
+     "Lake Bled",
+     "Day trip"
+    ],
+    [
+     "Bled Castle",
+     "Day trip"
+    ],
+    [
+     "Bled Island",
+     "Day trip"
+    ],
+    [
+     "Wishing bell",
+     "Day trip"
+    ],
+    [
+     "Lake Bohinj",
+     "Day trip"
+    ],
+    [
+     "Postojna Cave",
+     "Day trip"
+    ],
+    [
+     "Cave train",
+     "Transport"
+    ],
+    [
+     "Piran",
+     "Day trip"
+    ],
+    [
+     "Dragon",
+     "Animal"
+    ],
+    [
+     "Honey bee",
+     "Animal"
+    ],
+    [
+     "Brown bear",
+     "Animal"
+    ],
+    [
+     "Squirrel",
+     "Animal"
+    ],
+    [
+     "Bled cream cake",
+     "Food"
+    ],
+    [
+     "Burek",
+     "Food"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Morning fog",
+     "Weather"
+    ],
+    [
+     "Breakfast",
+     "Hostel life"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Lost padlock",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Snoring",
+     "Hostel life"
+    ],
+    [
+     "Earplugs",
+     "Hostel life"
+    ],
+    [
+     "Shared shower",
+     "Hostel life"
+    ],
+    [
+     "Phone charger",
+     "Hostel life"
+    ],
+    [
+     "Big backpack",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}

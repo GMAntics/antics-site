@@ -1,0 +1,171 @@
+{
+ "decks": [
+  {
+   "id": "local-antigua",
+   "name": "Antigua",
+   "kind": "word",
+   "words": [
+    [
+     "Yellow arch",
+     "Sight"
+    ],
+    [
+     "Cobbled street",
+     "Sight"
+    ],
+    [
+     "Central Park",
+     "Sight"
+    ],
+    [
+     "Fountain",
+     "Sight"
+    ],
+    [
+     "Cathedral",
+     "Sight"
+    ],
+    [
+     "Old ruins",
+     "Sight"
+    ],
+    [
+     "Cerro de la Cruz",
+     "Sight"
+    ],
+    [
+     "Volcán de Agua",
+     "Sight"
+    ],
+    [
+     "Pacaya volcano",
+     "Day trip"
+    ],
+    [
+     "Roast marshmallows",
+     "Day trip"
+    ],
+    [
+     "Lake Atitlán",
+     "Day trip"
+    ],
+    [
+     "Coffee farm",
+     "Day trip"
+    ],
+    [
+     "Macadamia nuts",
+     "Food"
+    ],
+    [
+     "Horse ride",
+     "Activity"
+    ],
+    [
+     "Chicken bus",
+     "Transport"
+    ],
+    [
+     "Tuk-tuk",
+     "Transport"
+    ],
+    [
+     "Shuttle bus",
+     "Transport"
+    ],
+    [
+     "Spanish lesson",
+     "Activity"
+    ],
+    [
+     "Cooking class",
+     "Activity"
+    ],
+    [
+     "Chocolate museum",
+     "Sight"
+    ],
+    [
+     "Central market",
+     "Shopping"
+    ],
+    [
+     "Rooftop terrace",
+     "Sight"
+    ],
+    [
+     "Jade",
+     "Shopping"
+    ],
+    [
+     "Woven blanket",
+     "Shopping"
+    ],
+    [
+     "Tostada",
+     "Food"
+    ],
+    [
+     "Pupusa",
+     "Food"
+    ],
+    [
+     "Guacamole",
+     "Food"
+    ],
+    [
+     "Black beans",
+     "Food"
+    ],
+    [
+     "Corn on the cob",
+     "Food"
+    ],
+    [
+     "Churros",
+     "Food"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Lost padlock",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Snoring",
+     "Hostel life"
+    ],
+    [
+     "Shared kitchen",
+     "Hostel life"
+    ],
+    [
+     "Wi-Fi password",
+     "Hostel life"
+    ],
+    [
+     "Big backpack",
+     "Hostel life"
+    ],
+    [
+     "Phone charger",
+     "Hostel life"
+    ],
+    [
+     "Check-out time",
+     "Hostel life"
+    ],
+    [
+     "Earplugs",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}

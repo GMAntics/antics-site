@@ -1,0 +1,175 @@
+{
+ "decks": [
+  {
+   "id": "local-quito",
+   "name": "Quito",
+   "kind": "word",
+   "words": [
+    [
+     "Equator line",
+     "Day trip"
+    ],
+    [
+     "Basilica",
+     "Sight"
+    ],
+    [
+     "Plaza Grande",
+     "Sight"
+    ],
+    [
+     "Old Town",
+     "Sight"
+    ],
+    [
+     "Cable car",
+     "Transport"
+    ],
+    [
+     "Quito metro",
+     "Transport"
+    ],
+    [
+     "Taxi",
+     "Transport"
+    ],
+    [
+     "Botanical garden",
+     "Sight"
+    ],
+    [
+     "Cotopaxi",
+     "Day trip"
+    ],
+    [
+     "Quilotoa lake",
+     "Day trip"
+    ],
+    [
+     "Otavalo market",
+     "Day trip"
+    ],
+    [
+     "Hot springs",
+     "Day trip"
+    ],
+    [
+     "Pichincha volcano",
+     "Day trip"
+    ],
+    [
+     "Waterfall",
+     "Day trip"
+    ],
+    [
+     "Zip line",
+     "Day trip"
+    ],
+    [
+     "Hummingbird",
+     "Animal"
+    ],
+    [
+     "Llama",
+     "Animal"
+    ],
+    [
+     "Condor",
+     "Animal"
+    ],
+    [
+     "Alpaca blanket",
+     "Shopping"
+    ],
+    [
+     "Poncho",
+     "Shopping"
+    ],
+    [
+     "Potato soup",
+     "Food"
+    ],
+    [
+     "Empanada",
+     "Food"
+    ],
+    [
+     "Ceviche",
+     "Food"
+    ],
+    [
+     "Plantain",
+     "Food"
+    ],
+    [
+     "Popcorn",
+     "Food"
+    ],
+    [
+     "Roast pork",
+     "Food"
+    ],
+    [
+     "Hot chocolate",
+     "Drink"
+    ],
+    [
+     "Chocolate bar",
+     "Food"
+    ],
+    [
+     "High altitude",
+     "City life"
+    ],
+    [
+     "Umbrella",
+     "Weather"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Lost padlock",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Snoring",
+     "Hostel life"
+    ],
+    [
+     "Shared kitchen",
+     "Hostel life"
+    ],
+    [
+     "Wi-Fi password",
+     "Hostel life"
+    ],
+    [
+     "Big backpack",
+     "Hostel life"
+    ],
+    [
+     "Wet towel",
+     "Hostel life"
+    ],
+    [
+     "Check-out time",
+     "Hostel life"
+    ],
+    [
+     "Walking tour",
+     "Hostel life"
+    ],
+    [
+     "Board game",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}

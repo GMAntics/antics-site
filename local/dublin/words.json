@@ -1,0 +1,167 @@
+{
+ "decks": [
+  {
+   "id": "local-dublin",
+   "name": "Dublin",
+   "kind": "word",
+   "words": [
+    [
+     "Temple Bar",
+     "Sight"
+    ],
+    [
+     "Ha’penny Bridge",
+     "Sight"
+    ],
+    [
+     "The Spire",
+     "Sight"
+    ],
+    [
+     "Molly Malone",
+     "Sight"
+    ],
+    [
+     "Guinness Storehouse",
+     "Sight"
+    ],
+    [
+     "Trinity College",
+     "Sight"
+    ],
+    [
+     "Book of Kells",
+     "Sight"
+    ],
+    [
+     "Croke Park",
+     "Sight"
+    ],
+    [
+     "Phoenix Park",
+     "Sight"
+    ],
+    [
+     "Dublin Zoo",
+     "Sight"
+    ],
+    [
+     "St Stephen’s Green",
+     "Sight"
+    ],
+    [
+     "River Liffey",
+     "Sight"
+    ],
+    [
+     "Coloured front doors",
+     "Sight"
+    ],
+    [
+     "Grafton Street",
+     "Sight"
+    ],
+    [
+     "O’Connell Street",
+     "Part of the city"
+    ],
+    [
+     "Cliffs of Moher",
+     "Day trip"
+    ],
+    [
+     "Giant’s Causeway",
+     "Day trip"
+    ],
+    [
+     "Wild deer",
+     "Animal"
+    ],
+    [
+     "Seals",
+     "Animal"
+    ],
+    [
+     "Seagull",
+     "Animal"
+    ],
+    [
+     "Irish stew",
+     "Food"
+    ],
+    [
+     "Soda bread",
+     "Food"
+    ],
+    [
+     "Fish and chips",
+     "Food"
+    ],
+    [
+     "Irish breakfast",
+     "Food"
+    ],
+    [
+     "Double-decker bus",
+     "Transport"
+    ],
+    [
+     "Rain jacket",
+     "Weather"
+    ],
+    [
+     "Leprechaun",
+     "Symbol"
+    ],
+    [
+     "Shamrock",
+     "Symbol"
+    ],
+    [
+     "Irish harp",
+     "Symbol"
+    ],
+    [
+     "Irish dancing",
+     "Night out"
+    ],
+    [
+     "Vikings",
+     "History"
+    ],
+    [
+     "Shared kitchen",
+     "Hostel life"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Lost padlock",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Snoring",
+     "Hostel life"
+    ],
+    [
+     "Phone charger",
+     "Hostel life"
+    ],
+    [
+     "Big backpack",
+     "Hostel life"
+    ],
+    [
+     "Wi-Fi password",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}
