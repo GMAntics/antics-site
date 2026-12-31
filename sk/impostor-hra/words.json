@@ -1,0 +1,515 @@
+{
+ "about": "Slovak words and hints written for this page (31 Dec 2026). NOT exported from the Antics app, which has no Slovak. Written by AI, needs a native read.",
+ "lang": "sk",
+ "generated": "2026-12-31",
+ "decks": [
+  {
+   "id": "food",
+   "name": "Jedlo a pitie",
+   "kind": "word",
+   "words": [
+    [
+     "Bryndzové halušky",
+     "Slanina"
+    ],
+    [
+     "Vyprážaný syr",
+     "Hranolky"
+    ],
+    [
+     "Kapustnica",
+     "Vianoce"
+    ],
+    [
+     "Treska v majonéze",
+     "Rožok"
+    ],
+    [
+     "Lokše",
+     "Husacina"
+    ],
+    [
+     "Zemiakové placky",
+     "Cesnak"
+    ],
+    [
+     "Rezeň",
+     "Strúhanka"
+    ],
+    [
+     "Šišky",
+     "Džem"
+    ],
+    [
+     "Parené buchty",
+     "Mak"
+    ],
+    [
+     "Horalky",
+     "Arašidy"
+    ],
+    [
+     "Kofola",
+     "Bylinky"
+    ],
+    [
+     "Vinea",
+     "Hrozno"
+    ],
+    [
+     "Parenica",
+     "Údené"
+    ],
+    [
+     "Korbáčiky",
+     "Nitky"
+    ],
+    [
+     "Guláš",
+     "Kotlík"
+    ],
+    [
+     "Langoš",
+     "Kúpalisko"
+    ],
+    [
+     "Párok v rožku",
+     "Horčica"
+    ],
+    [
+     "Medovníky",
+     "Korenie"
+    ],
+    [
+     "Vianočné oblátky",
+     "Med"
+    ],
+    [
+     "Káva",
+     "Ráno"
+    ],
+    [
+     "Pizza",
+     "Škatuľa"
+    ],
+    [
+     "Popcorn",
+     "Kino"
+    ],
+    [
+     "Zmrzlina",
+     "Kornút"
+    ],
+    [
+     "Palacinky",
+     "Lekvár"
+    ],
+    [
+     "Praženica",
+     "Panvica"
+    ],
+    [
+     "Čokoláda",
+     "Kocky"
+    ],
+    [
+     "Melón",
+     "Jadierka"
+    ],
+    [
+     "Slepačia polievka",
+     "Nedeľa"
+    ],
+    [
+     "Jablkový závin",
+     "Škorica"
+    ],
+    [
+     "Kyslé uhorky",
+     "Pohár"
+    ]
+   ]
+  },
+  {
+   "id": "places",
+   "name": "Miesta",
+   "kind": "place",
+   "words": [
+    [
+     "Pláž",
+     "Piesok"
+    ],
+    [
+     "Nákupné centrum",
+     "Výklady"
+    ],
+    [
+     "Železničná stanica",
+     "Meškanie"
+    ],
+    [
+     "Letisko",
+     "Kufre"
+    ],
+    [
+     "Vianočné trhy",
+     "Punč"
+    ],
+    [
+     "Potraviny",
+     "Košík"
+    ],
+    [
+     "Lekáreň",
+     "Recept"
+    ],
+    [
+     "Zubná ambulancia",
+     "Kreslo"
+    ],
+    [
+     "Posilňovňa",
+     "Pot"
+    ],
+    [
+     "Knižnica",
+     "Ticho"
+    ],
+    [
+     "Školská jedáleň",
+     "Tácka"
+    ],
+    [
+     "Kino",
+     "Tma"
+    ],
+    [
+     "Futbalový štadión",
+     "Tráva"
+    ],
+    [
+     "Kaderníctvo",
+     "Zrkadlo"
+    ],
+    [
+     "Čerpacia stanica",
+     "Káva"
+    ],
+    [
+     "Pošta",
+     "Okienko"
+    ],
+    [
+     "Mestský úrad",
+     "Tlačivá"
+    ],
+    [
+     "Hrad",
+     "Povesti"
+    ],
+    [
+     "Lyžiarsky svah",
+     "Vlek"
+    ],
+    [
+     "Horská chata",
+     "Čaj"
+    ],
+    [
+     "Kemp",
+     "Stan"
+    ],
+    [
+     "Sídlisko",
+     "Parkovanie"
+    ],
+    [
+     "Výťah",
+     "Poschodie"
+    ],
+    [
+     "Zoologická záhrada",
+     "Rodiny"
+    ],
+    [
+     "Kúpalisko",
+     "Uterák"
+    ],
+    [
+     "Jaskyňa",
+     "Chlad"
+    ],
+    [
+     "Kostol",
+     "Zvony"
+    ],
+    [
+     "Krčma",
+     "Štamgasti"
+    ],
+    [
+     "Autobusová zastávka",
+     "Dážď"
+    ],
+    [
+     "Termálne kúpele",
+     "Para"
+    ]
+   ]
+  },
+  {
+   "id": "everyday-objects",
+   "name": "Veci z domácnosti",
+   "kind": "word",
+   "words": [
+    [
+     "Diaľkový ovládač",
+     "Tlačidlá"
+    ],
+    [
+     "Dáždnik",
+     "Vietor"
+    ],
+    [
+     "Zubná kefka",
+     "Kúpeľňa"
+    ],
+    [
+     "Vysávač",
+     "Hluk"
+    ],
+    [
+     "Chladnička",
+     "Jogurt"
+    ],
+    [
+     "Kľúče",
+     "Vrecko"
+    ],
+    [
+     "Nabíjačka",
+     "Zásuvka"
+    ],
+    [
+     "Budík",
+     "Ráno"
+    ],
+    [
+     "Zrkadlo",
+     "Tvár"
+    ],
+    [
+     "Nožnice",
+     "Papier"
+    ],
+    [
+     "Žehlička",
+     "Košeľa"
+    ],
+    [
+     "Práčka",
+     "Ponožky"
+    ],
+    [
+     "Fén",
+     "Vzduch"
+    ],
+    [
+     "Vankúš",
+     "Spánok"
+    ],
+    [
+     "Papuče",
+     "Návšteva"
+    ],
+    [
+     "Koberec",
+     "Prach"
+    ],
+    [
+     "Záclona",
+     "Okno"
+    ],
+    [
+     "Nákupná taška",
+     "Igelit"
+    ],
+    [
+     "Panvica",
+     "Olej"
+    ],
+    [
+     "Vývrtka",
+     "Fľaša"
+    ],
+    [
+     "Špáradlo",
+     "Drevo"
+    ],
+    [
+     "Metla",
+     "Kút"
+    ],
+    [
+     "Vedro",
+     "Voda"
+    ],
+    [
+     "Žiarovka",
+     "Strop"
+    ],
+    [
+     "Baterka",
+     "Tma"
+    ],
+    [
+     "Peňaženka",
+     "Doklady"
+    ],
+    [
+     "Deka",
+     "Gauč"
+    ],
+    [
+     "Sánky",
+     "Kopec"
+    ],
+    [
+     "Gumáky",
+     "Blato"
+    ],
+    [
+     "Magnetka",
+     "Suvenír"
+    ]
+   ]
+  },
+  {
+   "id": "slovak",
+   "name": "Typicky slovenské",
+   "kind": "word",
+   "words": [
+    [
+     "Šibačka",
+     "Voda"
+    ],
+    [
+     "Veľkonočný korbáč",
+     "Vŕba"
+    ],
+    [
+     "Mikuláš",
+     "Čižmy"
+    ],
+    [
+     "Štedrý večer",
+     "Kapor"
+    ],
+    [
+     "Stužková",
+     "Šaty"
+    ],
+    [
+     "Maturita",
+     "Nervy"
+    ],
+    [
+     "Meniny",
+     "Kalendár"
+    ],
+    [
+     "Svadba",
+     "Prsteň"
+    ],
+    [
+     "Krstiny",
+     "Bábätko"
+    ],
+    [
+     "Zabíjačka",
+     "Klobásy"
+    ],
+    [
+     "Opekačka",
+     "Oheň"
+    ],
+    [
+     "Zber húb",
+     "Košík"
+    ],
+    [
+     "Túra v Tatrách",
+     "Počasie"
+    ],
+    [
+     "Fujara",
+     "Pastier"
+    ],
+    [
+     "Kroj",
+     "Výšivka"
+    ],
+    [
+     "Folklórny festival",
+     "Tanec"
+    ],
+    [
+     "Majstrovstvá v hokeji",
+     "Fanúšikovia"
+    ],
+    [
+     "Víkend na chate",
+     "Gril"
+    ],
+    [
+     "Diaľničná známka",
+     "Auto"
+    ],
+    [
+     "Občiansky preukaz",
+     "Fotka"
+    ],
+    [
+     "Výplata",
+     "Účet"
+    ],
+    [
+     "Veľké upratovanie",
+     "Jar"
+    ],
+    [
+     "Dopravná zápcha",
+     "Trúbenie"
+    ],
+    [
+     "Vodičák",
+     "Skúška"
+    ],
+    [
+     "Fašiangy",
+     "Masky"
+    ],
+    [
+     "Stavanie mája",
+     "Stuhy"
+    ],
+    [
+     "Silvester",
+     "Polnoc"
+    ],
+    [
+     "Jánošík",
+     "Valaška"
+    ],
+    [
+     "Dušičky",
+     "Sviečky"
+    ],
+    [
+     "Vysvedčenie",
+     "Známky"
+    ]
+   ]
+  }
+ ]
+}

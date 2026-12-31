@@ -91,7 +91,7 @@ any edit to one of them (the 7 Sep 2026 freshers-eve incident).
 | `ig-`, `tt-` | social bio links |
 | `web-`, `app-` | the browser demo (`/play`) and the in-app wall (`/room`) |
 | `meta-` | Instagram and Facebook ads (the only tags that load the Meta Pixel on `/get/`) |
-| `lang-` | a language test page, for a language the app does not have (`lang-ro`, `lang-da`, 31 Dec 2026). One tag for every link on the page, so the tag's `get_visit` count is the test's result |
+| `lang-` | a language test page, for a language the app does not have (`lang-ro`, `lang-da`, `lang-no`, `lang-sk`, 31 Dec 2026). One tag for every link on the page, so the tag's `get_visit` count is the test's result |
 | `reddit-` | Reddit posts and comments (`reddit-<sub>`, e.g. `/claude`) |
 | `referral-` | `/r/` share links that fell through to `/get/` (`referral-android`, `referral-desktop`) |
 | `hostel`, `hostel-` | hostel and pub crawl posters (`/h/<slug>`, `h/README.md`, 16 Dec 2026): `hostel-<slug>` per venue, plain `hostel` on the generic page. `/h/` builds its own store links with `utm_medium=qr`; it does not go through `/get/` |
@@ -972,6 +972,8 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 
 `/pl/kings-cup-zasady/` joins the Kings Cup hreflang set (en, es, de, fr, cs). `/ro/joc-impostor/` and `/da/imposter-spil/` join the `/imposter-game/` set; they are tests, and the app has neither language. `/fr/jeux-de-soiree-sans-materiel/` has no hreflang: its games are its own.
 
+`/no/imposter-spill/` (Norwegian Bokmål) and `/sk/impostor-hra/` (Slovak) join the same `/imposter-game/` set on the same terms: tests, and the app has neither language.
+
 | Tag | Page | Which link |
 | --- | --- | --- |
 | `site-fr-materiel` | `/fr/jeux-de-soiree-sans-materiel/` | the closing box button, "Télécharge Antics gratuitement" (31 Dec 2026) |
@@ -985,6 +987,8 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-pl-kings-bar` | `/pl/kings-cup-zasady/` | the phone install bar, "Pobierz za darmo" (31 Dec 2026) |
 | `lang-ro` | `/ro/joc-impostor/` | every download link: the button after three rounds, its QR (`qr.png`) and the phone install bar (31 Dec 2026) |
 | `lang-da` | `/da/imposter-spil/` | every download link: the button after three rounds, the closing box, both QRs (`qr.png`) and the phone install bar (31 Dec 2026) |
+| `lang-no` | `/no/imposter-spill/` | every download link: the button after three rounds, the closing box, both QRs (`qr.png`) and the phone install bar (31 Dec 2026) |
+| `lang-sk` | `/sk/impostor-hra/` | every download link: the button after three rounds, the closing box, both QRs (`qr.png`) and the phone install bar (31 Dec 2026) |
 
 ### Pub quiz answer slips (23 Dec 2026)
 
