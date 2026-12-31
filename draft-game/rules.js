@@ -10,6 +10,8 @@
 //        'n' next, 'w2' player 2's team wins.
 // Phases: bid, sold (item just handed over), rest (last player gets what is
 //        left), judge (everyone points), done.
+// last.skint: it went free because nobody could pay. last.kept: whoever got it
+// already had the phone, which passes to each new owner.
 (function (root, make) {
   if (typeof module === 'object' && module.exports) module.exports = make();
   else root.DraftRules = make();
@@ -54,7 +56,7 @@
 
   function start(set) {
     return {
-      phase: 'bid', at: 0, bid: 0, leader: -1, last: null, rest: null, winner: -1,
+      phase: 'bid', at: 0, bid: 0, leader: -1, last: null, rest: null, winner: -1, holder: -1,
       items: set.items, luck: set.luck, category: set.category,
       players: set.names.map(function (n) { return { name: n, coins: COINS, team: [] }; })
     };
@@ -92,7 +94,8 @@
     }
     if (kind === 's' && s.phase === 'bid' && s.leader >= 0) {
       var who = s.leader, paid = s.bid;
-      s.last = { item: give(s, who, paid), who: who, tie: false };
+      s.last = { item: give(s, who, paid), who: who, tie: false, skint: false, kept: s.holder === who };
+      s.holder = who;
       s.phase = 'sold';
       return true;
     }
@@ -100,7 +103,9 @@
       var few = Math.min.apply(null, s.players.map(function (x) { return x.team.length; }));
       var level = open(s).filter(function (i) { return s.players[i].team.length === few; });
       var lucky = level[Math.min(level.length - 1, Math.floor(s.luck[s.at] * level.length))];
-      s.last = { item: give(s, lucky, 0), who: lucky, tie: level.length > 1 };
+      var skint = open(s).every(function (i) { return s.players[i].coins < 1; });
+      s.last = { item: give(s, lucky, 0), who: lucky, tie: level.length > 1, skint: skint, kept: s.holder === lucky };
+      s.holder = lucky;
       s.phase = 'sold';
       return true;
     }

@@ -77,7 +77,19 @@ test('sold: the leader pays the bid, and only then', () => {
   const set = make(3), s = R.replay(set, ['b0', 'b1', 'b1', 's']);
   assert.equal(s.players[1].coins, 17);
   assert.equal(s.players[0].coins, 20);
-  assert.deepEqual(s.last, { item: { text: set.items[0], paid: 3 }, who: 1, tie: false });
+  assert.deepEqual(s.last, { item: { text: set.items[0], paid: 3 }, who: 1, tie: false, skint: false, kept: false });
+});
+
+test('the phone: kept by whoever already has it, and skint is not the same as unwanted', () => {
+  const set = make(3);
+  assert.equal(R.replay(set, [...buy(1, 2), 'b1', 's']).last.kept, true);
+  assert.equal(R.replay(set, [...buy(1, 2), 'b0', 's']).last.kept, false);
+  assert.equal(R.replay(set, ['f']).last.skint, false);
+  assert.equal(R.replay(set, [...buy(0, 20), 'f']).last.skint, false, 'others could have paid');
+  // Ann is full with coins to spare; the two who still need items have none
+  const m = [...buy(0, 1), ...buy(0, 1), ...buy(0, 1), ...buy(1, 20), ...buy(2, 20)];
+  assert.equal(R.replay(set, m).players[0].coins, 17);
+  assert.equal(R.replay(set, [...m, 'f']).last.skint, true);
 });
 
 test('nobody bids: free to whoever has the fewest, level ones settled by luck', () => {
@@ -145,11 +157,14 @@ test('the share text has every team and the link', () => {
 });
 
 test('the item file and the page keep the house rules', () => {
+  assert.equal(categories.length, 10);
+  const every = categories.flatMap((c) => c.items.map((i) => i.text.toLowerCase()));
+  assert.equal(new Set(every).size, 240, 'an item appears twice');
   for (const c of categories) {
     assert.ok(c.id && c.name && c.ask);
     assert.equal(new Set(c.items.map((i) => i.text)).size, c.items.length, 'a repeat in ' + c.id);
     for (const g of [1, 2, 3]) assert.ok(c.items.filter((i) => i.grade === g).length >= 6);
-    c.items.forEach((i) => assert.ok(i.text.length <= 40, i.text));
+    c.items.forEach((i) => assert.ok(i.text.length <= 30, i.text));
   }
   const files = ['index.html', 'game.js', 'game.css', 'rules.js', 'categories.json'].map((f) => read('draft-game/' + f)).join('\n');
   assert.doesNotMatch(files, /[\u2013\u2014]|&[mn]dash;/);

@@ -196,6 +196,9 @@
     var top = s.leader, box = $('people'), stuck = true;
     $('step').textContent = 'Item ' + (s.at + 1) + ' of ' + s.items.length;
     $('cat').textContent = s.category.name;
+    $('goal').textContent = s.category.ask;
+    $('bid').classList.toggle('is-first', s.at === 0);
+    $('bid').classList.toggle('is-many', s.players.length > 4);
     $('item').textContent = s.items[s.at];
     // Tiles are kept between taps, so the finger and the focus stay where they are
     if (box.children.length !== s.players.length) {
@@ -223,10 +226,10 @@
     var none = top < 0;
     $('now').textContent = none ? 'No bids yet' : R.coins(s.bid);
     $('now-say').textContent = !none ? s.players[top].name + ' is winning.'
-      : stuck ? 'Nobody has a coin left.' : 'Read it out, then tap whoever’s winning. One tap, one coin.';
+      : stuck ? 'Everyone with a space left is skint, so it goes free.' : 'Read it out, then tap whoever’s winning. One tap, one coin.';
     $('live').textContent = none ? '' : s.players[top].name + ', ' + R.coins(s.bid);
     var go = $('sold');
-    go.textContent = none ? 'Nobody wants it' : 'Sold to ' + s.players[top].name;
+    go.textContent = none ? (stuck ? 'Give it away' : 'Nobody wants it') : 'Sold to ' + s.players[top].name;
     go.className = none && !stuck ? 'btn btn--ghost' : 'btn';
   }
   $('sold').addEventListener('click', function () { move(state.leader < 0 ? 'f' : 's'); });
@@ -243,12 +246,12 @@
   function drawSold(s) {
     var l = s.last, name = s.players[l.who].name, last = s.at >= s.items.length;
     $('sold-step').textContent = 'Item ' + s.at + ' of ' + s.items.length;
-    $('sold-label').textContent = l.item.paid ? 'Sold!' : 'Nobody wanted it';
-    $('sold-who').textContent = l.item.paid ? name + ' got it' : name + ' is stuck with it';
+    $('sold-label').textContent = l.item.paid ? 'Sold!' : l.skint ? 'Nobody could pay' : 'Nobody wanted it';
+    $('sold-who').textContent = l.item.paid ? name + ' got it' : name + (l.skint ? ' gets it free' : ' is stuck with it');
     got($('got'), [l.item]);
     $('why').textContent = (l.item.paid ? '' : l.tie ? 'Picked at random from whoever has the fewest items.' : 'They had the fewest items.')
       + (l.item.paid ? R.coins(s.players[l.who].coins) + ' left.' : '');
-    $('pass').textContent = last ? '' : 'Pass the phone to ' + name + '.';
+    $('pass').textContent = last ? '' : l.kept ? name + ' keeps the phone.' : 'Pass the phone to ' + name + '.';
     $('next').textContent = last ? 'See the teams' : 'Next item';
   }
   function drawRest(s) {
