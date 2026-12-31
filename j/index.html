@@ -66,13 +66,17 @@
     .check input { flex: none; width: 22px; height: 22px; accent-color: var(--pink); }
     .secret {
       background: linear-gradient(160deg, var(--card1), var(--card2)); border-radius: 24px; padding: 30px 20px;
-      margin-top: 18px; min-height: 250px; display: flex; flex-direction: column; justify-content: center; user-select: none;
+      margin-top: 18px; min-height: 324px; display: flex; flex-direction: column; justify-content: center; user-select: none;
     }
     .secret .kicker { font-size: 12px; letter-spacing: 3px; font-weight: 900; color: var(--dim); }
     .secret .big { font-size: 36px; font-weight: 900; line-height: 1.15; margin: 10px 0; overflow-wrap: anywhere; }
-    .secret .big.imposter { color: var(--pink); }
+    /* Both cards take the same slots (31 Dec 2026), so the next seat cannot
+       read the role: a yellow face, the role line, category, one big line. */
+    .secret .face { font-size: 34px; line-height: 1.2; }
+    .secret .role { font-size: 22px; font-weight: 900; line-height: 1.25; margin: 4px 0 12px; white-space: nowrap; }
+    .secret .role b { color: var(--pink); font-weight: 900; }
+    .secret .big.fit { white-space: nowrap; min-height: 41px; }
     .secret .sub { color: var(--body); font-size: 16px; }
-    .secret .hintline { margin-top: 12px; font-size: 18px; font-weight: 800; }
     /* The scoreboard after a reveal (25 Dec 2026), as pass-the-phone draws it
        in the app: equal outcome buttons, a small Undo pill, then the board. */
     .outcome, .undo { background: var(--surface); color: var(--white); border: 2px solid var(--pink); }
@@ -329,10 +333,11 @@
           <div class="sub" data-t="keepItHidden">Keep your screen to yourself.</div>
         </div>
         <div id="secret-open" hidden>
+          <div class="face" id="secret-face" aria-hidden="true" hidden></div>
+          <div class="role" id="secret-role" hidden></div>
           <div class="kicker" id="secret-kicker"></div>
           <div class="big" id="secret-big"></div>
           <div class="sub" id="secret-sub"></div>
-          <div class="hintline" id="secret-hint"></div>
         </div>
       </div>
       <p class="small" id="card-tip" data-t="tapToHide">Tap the card again to hide it.</p>
@@ -671,8 +676,8 @@
         tapToLook: "Tap to look",
         keepItHidden: "Keep your screen to yourself.",
         tapToHide: "Tap the card again to hide it.",
-        youAreImposter: "You are the imposter",
-        youAreNotImposter: "You are not the imposter",
+        youAreImposter: "You ARE the imposter",
+        youAreNotImposter: "You’re NOT the imposter",
         imposterOne: "Everyone else knows the secret. Blend in and work it out.",
         imposterTwo: "There are two of you. Blend in and work out the secret.",
         yourHint: "Your hint: {0}",
@@ -837,8 +842,8 @@
         tapToLook: "Toca para ver",
         keepItHidden: "Que nadie vea tu pantalla.",
         tapToHide: "Toca la carta otra vez para ocultarla.",
-        youAreImposter: "Eres el impostor",
-        youAreNotImposter: "No eres el impostor",
+        youAreImposter: "ERES el impostor",
+        youAreNotImposter: "NO eres el impostor",
         imposterOne: "Todos los demás saben el secreto. Disimula y descúbrelo.",
         imposterTwo: "Son dos impostores. Disimulen y descubran el secreto.",
         yourHint: "Tu pista: {0}",
@@ -1003,8 +1008,8 @@
         tapToLook: "Toca para verla",
         keepItHidden: "Que nadie vea tu pantalla.",
         tapToHide: "Toca la carta otra vez para ocultarla.",
-        youAreImposter: "Eres el impostor",
-        youAreNotImposter: "No eres el impostor",
+        youAreImposter: "ERES el impostor",
+        youAreNotImposter: "NO eres el impostor",
         imposterOne: "Todos los demás saben el secreto. Disimula y descúbrelo.",
         imposterTwo: "Sois dos impostores. Disimulad y descubrid el secreto.",
         yourHint: "Tu pista: {0}",
@@ -1169,8 +1174,8 @@
         tapToLook: "Toque para ver",
         keepItHidden: "Não deixe ninguém ver sua tela.",
         tapToHide: "Toque na carta de novo para esconder.",
-        youAreImposter: "Você é o impostor",
-        youAreNotImposter: "Você não é o impostor",
+        youAreImposter: "Você É o impostor",
+        youAreNotImposter: "Você NÃO é o impostor",
         imposterOne: "Todo mundo sabe o segredo, menos você. Disfarce e descubra.",
         imposterTwo: "Vocês são dois. Disfarcem e descubram o segredo.",
         yourHint: "Sua dica: {0}",
@@ -1335,8 +1340,8 @@
         tapToLook: "Toca para ver",
         keepItHidden: "Não deixes ninguém ver o teu ecrã.",
         tapToHide: "Toca outra vez na carta para a esconder.",
-        youAreImposter: "És o impostor",
-        youAreNotImposter: "Não és o impostor",
+        youAreImposter: "ÉS o impostor",
+        youAreNotImposter: "NÃO és o impostor",
         imposterOne: "Toda a gente sabe o segredo, menos tu. Disfarça e descobre.",
         imposterTwo: "São dois impostores. Disfarcem e descubram o segredo.",
         yourHint: "A tua pista: {0}",
@@ -1501,8 +1506,8 @@
         tapToLook: "Zum Anschauen tippen",
         keepItHidden: "Lass niemanden auf deinen Bildschirm schauen.",
         tapToHide: "Tipp nochmal auf die Karte, um sie zu verstecken.",
-        youAreImposter: "Du bist der Imposter",
-        youAreNotImposter: "Du bist nicht der Imposter",
+        youAreImposter: "Du BIST der Imposter",
+        youAreNotImposter: "Du bist NICHT der Imposter",
         imposterOne: "Alle anderen kennen das Geheimnis. Tarn dich und find es heraus.",
         imposterTwo: "Ihr seid zu zweit. Tarnt euch und findet das Geheimnis heraus.",
         yourHint: "Dein Hinweis: {0}",
@@ -1667,8 +1672,8 @@
         tapToLook: "Touche pour regarder",
         keepItHidden: "Garde ton écran pour toi.",
         tapToHide: "Touche encore la carte pour la cacher.",
-        youAreImposter: "Tu es l’imposteur",
-        youAreNotImposter: "Tu n’es pas l’imposteur",
+        youAreImposter: "Tu ES l’imposteur",
+        youAreNotImposter: "Tu n’es PAS l’imposteur",
         imposterOne: "Tous les autres connaissent le secret. Fonds-toi dans la masse et devine-le.",
         imposterTwo: "Vous êtes deux. Fondez-vous dans la masse et devinez le secret.",
         yourHint: "Ton indice : {0}",
@@ -1833,8 +1838,8 @@
         tapToLook: "Tocca per guardare",
         keepItHidden: "Non far vedere il tuo schermo a nessuno.",
         tapToHide: "Tocca di nuovo la carta per nasconderla.",
-        youAreImposter: "Sei l’impostore",
-        youAreNotImposter: "Non sei l’impostore",
+        youAreImposter: "SEI l’impostore",
+        youAreNotImposter: "NON sei l’impostore",
         imposterOne: "Tutti gli altri conoscono il segreto. Mimetizzati e scoprilo.",
         imposterTwo: "Siete in due. Mimetizzatevi e scoprite il segreto.",
         yourHint: "Il tuo indizio: {0}",
@@ -1999,8 +2004,8 @@
         tapToLook: "Tik om te kijken",
         keepItHidden: "Laat niemand op je scherm kijken.",
         tapToHide: "Tik nog een keer op de kaart om hem te verbergen.",
-        youAreImposter: "Jij bent de bedrieger",
-        youAreNotImposter: "Jij bent niet de bedrieger",
+        youAreImposter: "Jij BENT de bedrieger",
+        youAreNotImposter: "Jij bent NIET de bedrieger",
         imposterOne: "De rest kent het geheim. Val niet op en kom erachter.",
         imposterTwo: "Jullie zijn met z’n tweeën. Val niet op en kom achter het geheim.",
         yourHint: "Jouw hint: {0}",
@@ -2165,8 +2170,8 @@
         tapToLook: "Dotknij, żeby zobaczyć",
         keepItHidden: "Nie pokazuj nikomu ekranu.",
         tapToHide: "Dotknij karty jeszcze raz, żeby ją ukryć.",
-        youAreImposter: "Jesteś impostorem",
-        youAreNotImposter: "Nie jesteś impostorem",
+        youAreImposter: "JESTEŚ impostorem",
+        youAreNotImposter: "NIE jesteś impostorem",
         imposterOne: "Wszyscy inni znają sekret. Nie daj się złapać i go odgadnij.",
         imposterTwo: "Jest was dwoje. Nie dajcie się złapać i odgadnijcie sekret.",
         yourHint: "Twoja podpowiedź: {0}",
@@ -2331,8 +2336,8 @@
         tapToLook: "Klepni a podívej se",
         keepItHidden: "Nikomu neukazuj svou obrazovku.",
         tapToHide: "Klepni na kartu znovu a schovej ji.",
-        youAreImposter: "Jsi podvodník",
-        youAreNotImposter: "Nejsi podvodník",
+        youAreImposter: "JSI podvodník",
+        youAreNotImposter: "NEJSI podvodník",
         imposterOne: "Všichni ostatní znají tajemství. Nenápadně splyň a přijď na něj.",
         imposterTwo: "Jste dva. Nenápadně splyňte a přijďte na tajemství.",
         yourHint: "Tvoje nápověda: {0}",
@@ -2497,8 +2502,8 @@
         tapToLook: "Tryck för att kika",
         keepItHidden: "Håll skärmen för dig själv.",
         tapToHide: "Tryck på kortet igen för att dölja det.",
-        youAreImposter: "Du är impostern",
-        youAreNotImposter: "Du är inte impostern",
+        youAreImposter: "Du ÄR impostern",
+        youAreNotImposter: "Du är INTE impostern",
         imposterOne: "Alla andra vet hemligheten. Smält in och lista ut den.",
         imposterTwo: "Ni är två. Smält in och lista ut hemligheten.",
         yourHint: "Din ledtråd: {0}",
@@ -3101,6 +3106,35 @@
       });
     }
 
+    // The face and the role line; its one all-capitals word takes the accent.
+    function roleLine(face, line) {
+      $('secret-face').hidden = !face;
+      $('secret-face').textContent = face;
+      var el = $('secret-role');
+      el.hidden = !line;
+      el.textContent = '';
+      line.split(' ').forEach(function (w, i) {
+        if (i) el.appendChild(document.createTextNode(' '));
+        var caps = w === w.toUpperCase() && w !== w.toLowerCase();
+        var part = caps ? document.createElement('b') : document.createTextNode(w);
+        if (caps) part.textContent = w;
+        el.appendChild(part);
+      });
+    }
+    // One line that shrinks to fit, never under `min` of its size; then it wraps.
+    function fitLine(el, min) {
+      el.style.fontSize = '';
+      el.style.whiteSpace = '';
+      if (min >= 1 || el.hidden || !el.clientWidth) return;
+      var full = parseFloat(getComputedStyle(el).fontSize);
+      var size = full;
+      while (el.scrollWidth > el.clientWidth && size > full * min) {
+        size = Math.max(size - 1, full * min);
+        el.style.fontSize = size + 'px';
+      }
+      if (el.scrollWidth > el.clientWidth) el.style.whiteSpace = 'normal';
+    }
+
     function categoryLabel(id) { return CATEGORY_NAMES[id] || tr('mystery'); }
     function roomLine(code) { return fmt('roomLine', code); }
 
@@ -3175,25 +3209,29 @@
           $('secret-kicker').textContent = tr('roundInProgress');
           $('secret-big').className = 'big';
           $('secret-big').textContent = tr('nextOne');
+          $('secret-big').hidden = false;
           $('secret-sub').textContent = tr('nextOneBody');
-          $('secret-hint').textContent = '';
+          roleLine('', '');
         } else if (c.role === 'imposter') {
           $('secret-kicker').textContent = categoryLabel(c.categoryId).toUpperCase();
-          $('secret-big').className = 'big imposter';
-          $('secret-big').textContent = tr('youAreImposter');
+          roleLine('\uD83E\uDD2B', tr('youAreImposter'));
+          // "Your hint: X" takes the word's place; with hints off there is none.
+          $('secret-big').className = 'big fit';
+          $('secret-big').hidden = !c.hint;
+          $('secret-big').textContent = c.hint ? fmt('yourHint', c.hint) : '';
           $('secret-sub').textContent = c.twoImposters
             ? tr('imposterTwo')
             : tr('imposterOne');
-          $('secret-hint').textContent = c.hint ? fmt('yourHint', c.hint) : '';
         } else {
           $('secret-kicker').textContent = categoryLabel(c.categoryId).toUpperCase();
+          roleLine('\uD83D\uDE07', tr('youAreNotImposter'));
           $('secret-big').className = 'big';
+          $('secret-big').hidden = false;
           $('secret-big').textContent = c.word;
           $('secret-sub').textContent = c.categoryKind === 'place' ? tr('crewPlace') : tr('crewWord');
-          // The role in words (Guy, 8 Dec 2026): players were not always sure
-          // they were NOT the imposter. Same slot and style as the imposter's hint.
-          $('secret-hint').textContent = tr('youAreNotImposter');
         }
+        fitLine($('secret-role'), 0.75);
+        fitLine($('secret-big'), c.role === 'imposter' ? 0.6 : 1);
         var dealt = dealtIn(view.players);
         var looked = dealt.filter(function (p) { return p.ready; }).length;
         $('card-ready').textContent = fmt('whoLooked', looked, dealt.length);
