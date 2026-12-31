@@ -1,0 +1,159 @@
+{
+ "decks": [
+  {
+   "id": "local-porto",
+   "name": "Porto",
+   "kind": "word",
+   "words": [
+    [
+     "Dom Luís I Bridge",
+     "Sight"
+    ],
+    [
+     "Ribeira",
+     "Part of the city"
+    ],
+    [
+     "São Bento Station",
+     "Sight"
+    ],
+    [
+     "Blue tiles",
+     "Sight"
+    ],
+    [
+     "Livraria Lello",
+     "Sight"
+    ],
+    [
+     "Clérigos Tower",
+     "Sight"
+    ],
+    [
+     "Bolhão Market",
+     "Sight"
+    ],
+    [
+     "Dragon Stadium",
+     "Sight"
+    ],
+    [
+     "Crystal Palace Garden",
+     "Sight"
+    ],
+    [
+     "Wine cellar",
+     "Sight"
+    ],
+    [
+     "Cable car",
+     "Transport"
+    ],
+    [
+     "Old tram",
+     "Transport"
+    ],
+    [
+     "Porto Metro",
+     "Transport"
+    ],
+    [
+     "River cruise",
+     "Transport"
+    ],
+    [
+     "Douro River",
+     "Sight"
+    ],
+    [
+     "Matosinhos Beach",
+     "Day trip"
+    ],
+    [
+     "Surf lesson",
+     "Day trip"
+    ],
+    [
+     "Douro Valley",
+     "Day trip"
+    ],
+    [
+     "Aveiro",
+     "Day trip"
+    ],
+    [
+     "Francesinha",
+     "Food"
+    ],
+    [
+     "Custard tart",
+     "Food"
+    ],
+    [
+     "Salted cod",
+     "Food"
+    ],
+    [
+     "Grilled sardines",
+     "Food"
+    ],
+    [
+     "Port wine",
+     "Drink"
+    ],
+    [
+     "Peacock",
+     "Animal"
+    ],
+    [
+     "Seagull",
+     "Animal"
+    ],
+    [
+     "Steep hill",
+     "Getting around"
+    ],
+    [
+     "Rain jacket",
+     "Weather"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Lost padlock",
+     "Hostel life"
+    ],
+    [
+     "Loud snoring",
+     "Hostel life"
+    ],
+    [
+     "Wet towel",
+     "Hostel life"
+    ],
+    [
+     "Shower queue",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Phone charger",
+     "Hostel life"
+    ],
+    [
+     "Wi-Fi password",
+     "Hostel life"
+    ],
+    [
+     "Heavy backpack",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}

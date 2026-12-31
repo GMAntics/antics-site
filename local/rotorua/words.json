@@ -1,0 +1,167 @@
+{
+ "decks": [
+  {
+   "id": "local-rotorua",
+   "name": "Rotorua",
+   "kind": "word",
+   "words": [
+    [
+     "Pōhutu Geyser",
+     "Sight"
+    ],
+    [
+     "Champagne Pool",
+     "Sight"
+    ],
+    [
+     "Mud pool",
+     "Sight"
+    ],
+    [
+     "Mud bath",
+     "Activity"
+    ],
+    [
+     "Hot pool",
+     "Activity"
+    ],
+    [
+     "Foot bath",
+     "Activity"
+    ],
+    [
+     "Steam",
+     "Weather"
+    ],
+    [
+     "Egg smell",
+     "Weather"
+    ],
+    [
+     "Lake Rotorua",
+     "Sight"
+    ],
+    [
+     "Blue Lake",
+     "Day trip"
+    ],
+    [
+     "Redwood tree",
+     "Sight"
+    ],
+    [
+     "Luge",
+     "Activity"
+    ],
+    [
+     "Gondola",
+     "Transport"
+    ],
+    [
+     "Mountain bike",
+     "Activity"
+    ],
+    [
+     "White water rafting",
+     "Day trip"
+    ],
+    [
+     "Night market",
+     "Shopping"
+    ],
+    [
+     "Hobbiton",
+     "Day trip"
+    ],
+    [
+     "Waitomo Caves",
+     "Day trip"
+    ],
+    [
+     "Glow worm",
+     "Animal"
+    ],
+    [
+     "Kiwi bird",
+     "Animal"
+    ],
+    [
+     "Sheep",
+     "Animal"
+    ],
+    [
+     "Tractor ride",
+     "Transport"
+    ],
+    [
+     "Wood carving",
+     "Art"
+    ],
+    [
+     "Kia ora",
+     "Greeting"
+    ],
+    [
+     "Pavlova",
+     "Food"
+    ],
+    [
+     "Meat pie",
+     "Food"
+    ],
+    [
+     "Flat white",
+     "Drink"
+    ],
+    [
+     "Silver fern",
+     "Plant"
+    ],
+    [
+     "Campervan",
+     "Transport"
+    ],
+    [
+     "Shared kitchen",
+     "Hostel life"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Lost padlock",
+     "Hostel life"
+    ],
+    [
+     "Loud snoring",
+     "Hostel life"
+    ],
+    [
+     "Wet towel",
+     "Hostel life"
+    ],
+    [
+     "Shower queue",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Phone charger",
+     "Hostel life"
+    ],
+    [
+     "Wi-Fi password",
+     "Hostel life"
+    ],
+    [
+     "Heavy backpack",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}

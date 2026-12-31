@@ -1,0 +1,187 @@
+{
+ "decks": [
+  {
+   "id": "local-rio",
+   "name": "Rio",
+   "kind": "word",
+   "words": [
+    [
+     "Christ the Redeemer",
+     "Sight"
+    ],
+    [
+     "Corcovado train",
+     "Transport"
+    ],
+    [
+     "Sugarloaf Mountain",
+     "Sight"
+    ],
+    [
+     "Cable car",
+     "Transport"
+    ],
+    [
+     "Copacabana Beach",
+     "Sight"
+    ],
+    [
+     "Wavy pavement",
+     "Sight"
+    ],
+    [
+     "Ipanema Beach",
+     "Sight"
+    ],
+    [
+     "Selarón Steps",
+     "Sight"
+    ],
+    [
+     "Lapa Arches",
+     "Sight"
+    ],
+    [
+     "Santa Teresa tram",
+     "Transport"
+    ],
+    [
+     "Maracanã Stadium",
+     "Sight"
+    ],
+    [
+     "Botanical Garden",
+     "Sight"
+    ],
+    [
+     "Museum of Tomorrow",
+     "Sight"
+    ],
+    [
+     "Ferris wheel",
+     "Sight"
+    ],
+    [
+     "Tijuca Forest",
+     "Day trip"
+    ],
+    [
+     "Waterfall",
+     "Day trip"
+    ],
+    [
+     "Sambadrome",
+     "Sight"
+    ],
+    [
+     "Metro",
+     "Transport"
+    ],
+    [
+     "Ilha Grande",
+     "Day trip"
+    ],
+    [
+     "Açaí",
+     "Food"
+    ],
+    [
+     "Feijoada",
+     "Food"
+    ],
+    [
+     "Pão de queijo",
+     "Food"
+    ],
+    [
+     "Coconut water",
+     "Drink"
+    ],
+    [
+     "Caipirinha",
+     "Drink"
+    ],
+    [
+     "Flip-flops",
+     "Clothes"
+    ],
+    [
+     "Beach umbrella",
+     "Sunny day"
+    ],
+    [
+     "Sunscreen",
+     "Sunny day"
+    ],
+    [
+     "Beach football",
+     "Sport"
+    ],
+    [
+     "Samba",
+     "Music"
+    ],
+    [
+     "Carnival",
+     "Party"
+    ],
+    [
+     "New Year fireworks",
+     "Party"
+    ],
+    [
+     "Capybara",
+     "Animal"
+    ],
+    [
+     "Small monkey",
+     "Animal"
+    ],
+    [
+     "Locker key",
+     "Hostel life"
+    ],
+    [
+     "Air conditioning",
+     "Hostel life"
+    ],
+    [
+     "Top bunk",
+     "Hostel life"
+    ],
+    [
+     "Lost padlock",
+     "Hostel life"
+    ],
+    [
+     "Loud snoring",
+     "Hostel life"
+    ],
+    [
+     "Sandy towel",
+     "Hostel life"
+    ],
+    [
+     "Shower queue",
+     "Hostel life"
+    ],
+    [
+     "Night bus",
+     "Hostel life"
+    ],
+    [
+     "Phone charger",
+     "Hostel life"
+    ],
+    [
+     "Wi-Fi password",
+     "Hostel life"
+    ],
+    [
+     "Heavy backpack",
+     "Hostel life"
+    ]
+   ]
+  }
+ ]
+}
