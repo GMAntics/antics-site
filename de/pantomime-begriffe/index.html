@@ -188,7 +188,7 @@
         <h2>Pantomime spielen: so geht’s mit einem Handy</h2>
         <ol class="stack">
           <li>Teilt euch in zwei Teams auf und tippt auf <strong>Teams mit Uhr</strong>. Wählt eine Kategorie und die Zeit pro Runde.</li>
-          <li>Wer anfängt, nimmt das Handy, hält den Bildschirm für sich und tippt auf <strong>Start</strong>.</li>
+          <li>Wer anfängt, nimmt das Handy, hält den Bildschirm so, dass niemand mitliest, und tippt auf <strong>Start</strong>.</li>
           <li>Stell den Begriff für dein eigenes Team dar. Nicht sprechen, nichts mit den Lippen formen und auf nichts im Raum zeigen.</li>
           <li>Hat dein Team es erraten, tippst du auf <strong>Erraten</strong>, und der nächste Begriff kommt. Fällt dir nichts ein, tipp auf <strong>Weiter</strong>. Das kostet nur Zeit, keine Punkte.</li>
           <li>Ist die Zeit um, steht das auf dem Bildschirm. Wer auch den Signalton hören will, macht den Ton an und den Stummmodus aus. War der letzte Begriff gerade noch richtig, tippt auf <strong>Zählt noch</strong>. Dann bekommt das andere Team das Handy. Wenn alle einmal dran waren, gewinnt das Team mit mehr Punkten.</li>
@@ -381,7 +381,7 @@
         main.textContent = 'Begriff zeigen'; side.textContent = 'Neuer Begriff';
       } else if (state === 'ready') {
         kick.textContent = name(team); word.textContent = 'Ihr seid dran. Wer spielt, bekommt das Handy.';
-        sub.hidden = false; sub.textContent = 'Halte den Bildschirm für dich. Der erste Begriff kommt, wenn du auf Start tippst.';
+        sub.hidden = false; sub.textContent = 'Halte den Bildschirm so, dass niemand mitliest. Der erste Begriff kommt, wenn du auf Start tippst.';
         main.textContent = 'Start'; side.style.visibility = 'hidden';
       } else {
         kick.textContent = 'Zeit um'; word.textContent = name(team) + ': ' + points(turn) + ' in dieser Runde.';

@@ -28,7 +28,7 @@ window.ANTICS_FREE_DE = {
     "Was ist die größte Red Flag, die du ignoriert hast, weil die Person heiß war?",
     "An wen ging deine letzte riskante Nachricht?",
     "Wessen Profil hast du zuletzt auf Social Media angeschaut?",
-    "Was ist das Schlimmste, das du je beim Feiern gemacht hast?",
+    "Was ist das Schlimmste, was du je beim Feiern gemacht hast?",
     "Wenn du eine Person hier im Raum daten MÜSSTEST, wen?",
     "Womit hat dich jemand schon mal am heftigsten abgeturnt?",
     "Was war dein ehrlicher erster Eindruck von der Person links neben dir?",
@@ -134,7 +134,7 @@ window.ANTICS_FREE_DE = {
     },
     {
       "a": "Nur noch erste Dates, für den Rest deines Lebens",
-      "b": "Bis Montag mit jemandem aus diesem Raum verheiratet"
+      "b": "Bis spätestens Montag jemanden aus diesem Raum heiraten"
     },
     {
       "a": "Jetzt sofort ein Tattoo bekommen, das diese Gruppe aussucht",

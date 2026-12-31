@@ -39,7 +39,7 @@ window.ANTICS_FOUR_KINGS = {
     {
       "rank": "7",
       "title": "Himmel",
-      "party": "Hände hoch! Wer als Letztes die Hand oben hat, kassiert eine Strafe."
+      "party": "Hände hoch! Wer als Letztes die Hand hebt, kassiert eine Strafe."
     },
     {
       "rank": "8",

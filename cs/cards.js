@@ -121,8 +121,8 @@ window.ANTICS_FREE_CS = {
       "b": "Políbit nejlepšího kámoše svého sourozence"
     },
     {
-      "a": "Vzít si nejlepší sex svého života",
-      "b": "Vzít si nejlepší pokec svého života"
+      "a": "Vzít si toho, s kým byl nejlepší sex",
+      "b": "Vzít si toho, s kým byl nejlepší pokec"
     },
     {
       "a": "Vzdát se na rok sexu",

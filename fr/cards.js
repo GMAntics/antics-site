@@ -38,7 +38,7 @@ window.ANTICS_FREE_FR = {
     "C’est quoi l’endroit le plus risqué où tu l’as fait ?",
     "À qui de cette pièce tu confierais le moins ton téléphone déverrouillé ?",
     "Qui dans cette pièce survit le plus longtemps dans un film d’horreur, et qui y passe en premier ?",
-    "Si tu te faisais cancel demain, ce serait le plus probablement pour quoi ?"
+    "Si tu te faisais cancel demain, ce serait pour quoi, à ton avis ?"
   ],
   "dares": [
     "Montre au groupe ton rapport de temps d’écran. Aucune explication autorisée.",
@@ -46,7 +46,7 @@ window.ANTICS_FREE_FR = {
     "Lis à voix haute le dernier truc tapé dans ton appli Notes.",
     "Fais ta meilleure imitation du joueur à ta gauche.",
     "Laisse le joueur à ta droite envoyer un emoji depuis ton téléphone à la personne de son choix.",
-    "À trois, sors ton pas de danse de drague signature.",
+    "À trois, fais le pas de danse que tu sors toujours pour draguer.",
     "Échange de téléphone avec la personne à ta gauche jusqu’à ton prochain tour.",
     "Fais une démo de ta meilleure phrase de drague sur la personne à ta gauche, engagement total.",
     "Gémis l’alphabet jusqu’à ce que quelqu’un rie.",

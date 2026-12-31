@@ -10,15 +10,15 @@ window.ANTICS_FREE_PL = {
     "Nie wysłałem(-am) na grupę wiadomości, która była przeznaczona dla jednej osoby.",
     "Nie zdarzyło mi się być w prawie-związku, którego nie chciałem(-am) nazwać prawie-związkiem.",
     "Nie obudziłem(-am) się gdzieś bez cienia pojęcia, jak to się w ogóle stało.",
-    "Nie zniknąłem(-ęłam) komuś z życia bez słowa, żeby potem wpaść na tę osobę na żywo.",
-    "Nie skłamałem(-am), ile osób mam na koncie.",
+    "Nie zdarzyło mi się zniknąć komuś z życia bez słowa, a potem wpaść na tę osobę na żywo.",
+    "Nie skłamałem(-am) o tym, ile osób mam na koncie.",
     "Nie udawałem(-am), że nie jestem w związku.",
     "Nie zdarzył mi się walk of shame obok kogoś znajomego.",
     "Nie śnił mi się nikt z tego pokoju.",
     "Nie rzygałem(-am) w taksówce.",
     "Nie wymknąłem(-ęłam) się, zanim druga osoba się obudziła.",
     "Nie miałem(-am) akcji z nikim z tej paczki.",
-    "Nie zablokowałem(-am) nikogo, żeby potem odblokować i tylko zerknąć.",
+    "Nie zdarzyło mi się kogoś zablokować, a potem odblokować, żeby tylko zerknąć.",
     "Nie miałem(-am) układu „przyjaźń z benefitami”.",
     "Nie zaliczyłem(-am) akcji w miejscu, gdzie realnie mogli nas przyłapać.",
     "Nie kłamałem(-am) o swoim wieku, żeby kogoś poderwać."
@@ -59,7 +59,7 @@ window.ANTICS_FREE_PL = {
   ],
   "mostLikelyTo": [
     "Napisze dziś w nocy do eksa.",
-    "Zaliczy akcję z kimś z tego pokoju.",
+    "Poderwie kogoś z tego pokoju.",
     "Rozpęta dramę na czacie grupowym.",
     "Zrobi ghosting komuś z tego pokoju.",
     "Wyleci z klubu.",
@@ -75,7 +75,7 @@ window.ANTICS_FREE_PL = {
     "Wyląduje w trójkącie miłosnym.",
     "Ma najdzikszą ukrytą przeszłość.",
     "Przypadkiem dołączy do sekty.",
-    "Ma już w tym tygodniu za sobą googlowanie własnego nazwiska.",
+    "W tym tygodniu już googlował własne nazwisko.",
     "Rozpłacze się w środku kłótni, żeby ją wygrać.",
     "Spóźni się na własny ślub.",
     "Zostanie na mieście, gdy wszyscy inni już pójdą do domu.",
@@ -121,20 +121,20 @@ window.ANTICS_FREE_PL = {
       "b": "Pocałować najlepszego kumpla swojego brata lub siostry"
     },
     {
-      "a": "Poślubić najlepszy seks swojego życia",
-      "b": "Poślubić najlepszą rozmowę swojego życia"
+      "a": "Ślub z osobą, z którą był najlepszy seks w życiu",
+      "b": "Ślub z osobą, z którą najlepiej ci się gada"
     },
     {
       "a": "Odpuścić seks na rok",
       "b": "Odpuścić telefon na rok"
     },
     {
-      "a": "Dać się przyłapać na głębokim stalkowaniu profilu swojego crusha",
+      "a": "Dać się przyłapać na przekopywaniu całego profilu swojego crusha",
       "b": "Dać się przyłapać na ćwiczeniu rozmowy ze swoim crushem"
     },
     {
       "a": "Tylko pierwsze randki do końca życia",
-      "b": "Ślub do poniedziałku z kimś z tego pokoju"
+      "b": "Ślub najpóźniej w poniedziałek z kimś z tego pokoju"
     },
     {
       "a": "Zrobić sobie teraz tatuaż wybrany przez tę grupę",
