@@ -653,6 +653,14 @@ The pages, and `<w>` for each word page:
 | `site-sv-dryck-laptop` | `/sv/dryckeslekar/` | the "Sitter du vid datorn?" line (no `qr.png`: it opens `/get/`) (30 Dec 2026) |
 | `site-sv-dryck-footer` | `/sv/dryckeslekar/` | footer "Ladda ner appen" (30 Dec 2026) |
 | `site-sv-dryck-bar` | `/sv/dryckeslekar/` | the phone install bar, "Ladda ner gratis" (30 Dec 2026) |
+| `site-de-trinkregeln` | `/de/trinkspiele/` | the closing box button, "Antics gratis laden" (31 Dec 2026) |
+| `site-de-trinkregeln-laptop` | `/de/trinkspiele/` | the "Am Laptop?" line (no `qr.png`: it opens `/get/`) (31 Dec 2026) |
+| `site-de-trinkregeln-footer` | `/de/trinkspiele/` | footer "App laden" (31 Dec 2026) |
+| `site-de-trinkregeln-bar` | `/de/trinkspiele/` | the phone install bar, "Gratis laden" (31 Dec 2026) |
+| `site-nl-drankregels` | `/nl/drankspelletjes/` | the closing box button, "Download Antics gratis" (31 Dec 2026) |
+| `site-nl-drankregels-laptop` | `/nl/drankspelletjes/` | the "Zit je achter een laptop?" line (no `qr.png`: it opens `/get/`) (31 Dec 2026) |
+| `site-nl-drankregels-footer` | `/nl/drankspelletjes/` | footer "Download de app" (31 Dec 2026) |
+| `site-nl-drankregels-bar` | `/nl/drankspelletjes/` | the phone install bar, "Gratis downloaden" (31 Dec 2026) |
 | `site-pl-tod-app` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the closing box download button (28 Dec 2026) |
 | `site-pl-tod-app-gen` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the card player's download button |
 | `site-pl-tod-app-gen-imp` | `/pl/aplikacja-prawda-czy-wyzwanie/` | the card player's "play Imposter free" button: it opens the language's own Imposter page with this tag |
@@ -917,7 +925,7 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 
 ### Birthday games for adults (31 Dec 2026)
 
-None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are three separate pages, with no hreflang: each has its own games. They are not joined to `/birthday-party-games-for-adults/` either: that page deals cards from four Antics games, while these explain the rules of 11 or 12 games, most of them about the birthday person and playable without Antics.
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are nine separate pages, with no hreflang: each has its own games. They are not joined to `/birthday-party-games-for-adults/` either: that page deals cards from four Antics games, while these explain the rules of 11 to 13 games, most of them about the birthday person and playable without Antics.
 
 | Tag | Page | Which link |
 | --- | --- | --- |
@@ -933,6 +941,30 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-narozeniny-cs-laptop` | `/cs/hry-na-narozeniny-pro-dospele/` | the "Jsi u počítače?" line (31 Dec 2026) |
 | `site-narozeniny-cs-footer` | `/cs/hry-na-narozeniny-pro-dospele/` | footer "Stáhnout aplikaci" (31 Dec 2026) |
 | `site-narozeniny-cs-bar` | `/cs/hry-na-narozeniny-pro-dospele/` | the phone install bar, "Stáhnout zdarma" (31 Dec 2026) |
+| `site-cumple-es` | `/es/juegos-para-cumpleanos-de-adultos/` | the closing box button, "Descarga Antics gratis" (31 Dec 2026) |
+| `site-cumple-es-laptop` | `/es/juegos-para-cumpleanos-de-adultos/` | the "¿Estás en la computadora?" line (31 Dec 2026) |
+| `site-cumple-es-footer` | `/es/juegos-para-cumpleanos-de-adultos/` | footer "Descarga la app" (31 Dec 2026) |
+| `site-cumple-es-bar` | `/es/juegos-para-cumpleanos-de-adultos/` | the phone install bar, "Descargar gratis" (31 Dec 2026) |
+| `site-anniversaire-fr` | `/fr/jeux-anniversaire-adulte/` | the closing box button, "Télécharge Antics gratuitement" (31 Dec 2026) |
+| `site-anniversaire-fr-laptop` | `/fr/jeux-anniversaire-adulte/` | the "Sur ordinateur ?" line (31 Dec 2026) |
+| `site-anniversaire-fr-footer` | `/fr/jeux-anniversaire-adulte/` | footer "Télécharger l’appli" (31 Dec 2026) |
+| `site-anniversaire-fr-bar` | `/fr/jeux-anniversaire-adulte/` | the phone install bar, "Télécharger" (31 Dec 2026) |
+| `site-compleanno-it` | `/it/giochi-compleanno-adulti/` | the closing box button, "Scarica Antics gratis" (31 Dec 2026) |
+| `site-compleanno-it-laptop` | `/it/giochi-compleanno-adulti/` | the "Sei al computer?" line (31 Dec 2026) |
+| `site-compleanno-it-footer` | `/it/giochi-compleanno-adulti/` | footer "Scarica l'app" (31 Dec 2026) |
+| `site-compleanno-it-bar` | `/it/giochi-compleanno-adulti/` | the phone install bar, "Scarica gratis" (31 Dec 2026) |
+| `site-verjaardag-nl` | `/nl/spelletjes-verjaardag-volwassenen/` | the closing box button, "Download Antics gratis" (31 Dec 2026) |
+| `site-verjaardag-nl-laptop` | `/nl/spelletjes-verjaardag-volwassenen/` | the "Zit je achter een laptop?" line (31 Dec 2026) |
+| `site-verjaardag-nl-footer` | `/nl/spelletjes-verjaardag-volwassenen/` | footer "Download de app" (31 Dec 2026) |
+| `site-verjaardag-nl-bar` | `/nl/spelletjes-verjaardag-volwassenen/` | the phone install bar, "Gratis downloaden" (31 Dec 2026) |
+| `site-aniversario-pt` | `/pt/brincadeiras-para-aniversario-de-adulto/` | the closing box button, "Baixe o Antics grátis" (31 Dec 2026) |
+| `site-aniversario-pt-laptop` | `/pt/brincadeiras-para-aniversario-de-adulto/` | the "Está no computador?" line (31 Dec 2026) |
+| `site-aniversario-pt-footer` | `/pt/brincadeiras-para-aniversario-de-adulto/` | footer "Baixe o app" (31 Dec 2026) |
+| `site-aniversario-pt-bar` | `/pt/brincadeiras-para-aniversario-de-adulto/` | the phone install bar, "Baixar grátis" (31 Dec 2026) |
+| `site-fodelsedag-sv` | `/sv/fodelsedagslekar-vuxna/` | the closing box button, "Ladda ner Antics gratis" (31 Dec 2026) |
+| `site-fodelsedag-sv-laptop` | `/sv/fodelsedagslekar-vuxna/` | the "Sitter du vid datorn?" line (31 Dec 2026) |
+| `site-fodelsedag-sv-footer` | `/sv/fodelsedagslekar-vuxna/` | footer "Ladda ner appen" (31 Dec 2026) |
+| `site-fodelsedag-sv-bar` | `/sv/fodelsedagslekar-vuxna/` | the phone install bar, "Ladda ner gratis" (31 Dec 2026) |
 
 ### Pub quiz answer slips (23 Dec 2026)
 
