@@ -117,7 +117,7 @@ function copy(u) {
   const short = esc(u.short), name = esc(the(u.name));
   return LOCAL ? {
     from: '.tools/gen-uni-imposter.mjs --local from .tools/local-imposter.data.json',
-    desc: `One phone, one secret word, one imposter. A free game for travellers in ${short}, with words from ${short} and from hostel life. Made by Antics.`,
+    desc: `One phone, one secret word, one imposter. A free game for travellers ${u.slug === 'ometepe' ? 'on' : 'in'} ${short}, with words from ${short} and from hostel life. Made by Antics.`,
     made: 'Made by Antics, a party games app.',
     lead: `A game for 3 or more people. You need one phone. Everyone sees the same secret word, but one person does not. Find that person. <a class="inline" href="#how-it-works">How to play</a>`,
     peek: 'Everyone else, please look away.',
