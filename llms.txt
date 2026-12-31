@@ -162,18 +162,18 @@ question games, a charades word generator and an app comparison.
 - [Valentinstag-Spiele: 14 Ideen für Paare und für Freunde](https://anticsapp.com/de/valentinstag-spiele/): Valentine's games in German, seven for two people and seven for a group of friends, with questions, prompts and rules. Imposter (free browser room, 3 to 12 players, no download), Wahrheit oder Pflicht and Wer würde am ehesten are also in Antics.
 - [12 Geburtstagsspiele für Erwachsene, vom 18. bis zum 60.](https://anticsapp.com/de/geburtstagsspiele-fuer-erwachsene/): birthday games for adults in German, most of them about the birthday person, with rules and prompts for a flat, a garden or a bar. Imposter (free browser room, 3 to 12 players, no download) is ours and Wer würde eher is also in Antics; the other ten need no app.
 - [12 Trinkspiele mit und ohne Karten](https://anticsapp.com/de/trinkspiele/): 12 drinking games in German for adults (18+), six with no props, four with a pack of cards, one with dice and Imposter (free browser room, 3 to 12 players), with rules. Every one can be played for points or with soft drinks.
-- [Antics en français : jeux de soirée sur un seul téléphone](https://anticsapp.com/fr/)
+- [Jeux de soirée entre amis, sur un seul téléphone](https://anticsapp.com/fr/)
 - [Le jeu de l’imposteur en ligne](https://anticsapp.com/fr/jeu-imposteur/)
 - [Mots pour le jeu de l’imposteur](https://anticsapp.com/fr/mots-jeu-imposteur/)
 - [Je n’ai jamais : questions et règles du jeu](https://anticsapp.com/fr/questions-je-n-ai-jamais/)
 - [Action ou vérité : idées de vérités et d’actions entre amis](https://anticsapp.com/fr/questions-action-ou-verite/)
 - [Tu préfères… ? Des dilemmes pour diviser le groupe](https://anticsapp.com/fr/questions-tu-preferes/)
-- [Qui est le plus susceptible de… ? Des questions pour montrer du doigt](https://anticsapp.com/fr/questions-qui-est-le-plus-susceptible-de/)
+- [Qui pourrait… ? ou Qui est le plus susceptible de… ? Des questions pour montrer du doigt](https://anticsapp.com/fr/questions-qui-est-le-plus-susceptible-de/)
 - [Meilleures applis de jeux de soirée (2026), comparées](https://anticsapp.com/fr/meilleures-applis-jeux-de-soiree/): Antics and seven other party game apps available in French (Chouic's Action ou Vérité, JUDUKU, Picolo, Sans Tact, Splash, TOZ and Undercover), on what each has, how you play, paying and ads, from the French App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
 - [Application Action ou vérité : laquelle choisir entre amis ?](https://anticsapp.com/fr/application-action-ou-verite/): Antics and three other Truth or Dare apps in French, from their French store listings on 28 December 2026. Written by Antics, and says so.
 - [Cite 3 choses en 5 secondes : le jeu et sa liste de thèmes](https://anticsapp.com/fr/jeu-cite-3-choses/)
 - [Idées de gages drôles entre amis](https://anticsapp.com/fr/idees-de-gages/)
-- [Règles du cercle de la mort, carte par carte](https://anticsapp.com/fr/regles-cercle-de-la-mort/)
+- [Règles du jeu du palmier (cercle de la mort), carte par carte](https://anticsapp.com/fr/regles-cercle-de-la-mort/)
 - [Générateur de mots à mimer](https://anticsapp.com/fr/mots-a-mimer/): French charades words by theme, with a turn timer and scores for two teams on one phone. Browser only: not one of the games in the app.
 - [Jeux du Nouvel An entre amis](https://anticsapp.com/fr/jeux-nouvel-an/): New Year's Eve party games in French, from the apéro to midnight.
 - [13 jeux de Saint-Valentin pour une soirée entre amis à la maison](https://anticsapp.com/fr/jeux-saint-valentin/): Valentine's games in French, ten for a group of friends and three in pairs, with rules, prompts and a running order. Only L'Imposteur (free browser room, no download) is ours.
@@ -181,6 +181,7 @@ question games, a charades word generator and an app comparison.
 - [15 jeux de soirée sans alcool, à faire à la maison entre amis](https://anticsapp.com/fr/jeux-de-soiree-sans-alcool/): games for a night in without alcohol, in French, with players, what you need, rules and a running order. Thirteen need no app; the other two, L’Imposteur (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [10 jeux EVJF à faire à la maison, au gîte ou à table](https://anticsapp.com/fr/jeux-evjf/): hen party games in French, with questions about the bride and forfeits written for the page. Only L’Imposteur (free browser room, 3 to 12 players, no download) is ours.
 - [12 jeux d’anniversaire pour adultes, de 18 à 60 ans et plus](https://anticsapp.com/fr/jeux-anniversaire-adulte/): birthday games for adults in French, with rules, questions and missions for a flat, a garden or a bar. Seven need nothing. L’Imposteur (free browser room, 3 to 12 players, no download) is ours and Qui de nous (Qui risque le plus in the app) is also in Antics; the other ten need no app.
+- [14 jeux de soirée sans matériel, à faire entre amis](https://anticsapp.com/fr/jeux-de-soiree-sans-materiel/): party games in French that need no cards, paper or props, with rules, player counts and ready questions. Twelve need nothing at all; L’Imposteur and Cite 3 are ours and play free in the browser on one phone.
 - [Antics in italiano: giochi di gruppo con un solo telefono](https://anticsapp.com/it/)
 - [Gioco dell'impostore online](https://anticsapp.com/it/gioco-dell-impostore/)
 - [Parole per il gioco dell'impostore](https://anticsapp.com/it/parole-gioco-dell-impostore/)
