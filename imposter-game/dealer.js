@@ -26,6 +26,14 @@
 // From 10 Oct 2026 data-lang also takes 'de', 'fr', 'it', 'nl', 'pl' and 'cs',
 // which then ride the same `lang` prop (contract delta A-68 in the app repo);
 // any other value, or none, is the English dealer.
+//
+// PAGES WITH NO WALL (31 Dec 2026). The university pages, /uni/<slug>/
+// (.tools/gen-uni-imposter.mjs), load this same file but have no #idl-wall.
+// There the app is offered once, in #idl-once under "New round" on the first
+// finished round's result, and the next round is never held up. play_started
+// still fires once per block of three rounds, with `deck` 'uni-<slug>';
+// play_wall_reached is never sent, because no wall is shown. A page that has
+// #idl-wall behaves exactly as before.
 (function () {
   'use strict';
 
@@ -259,6 +267,8 @@
   function $(id) { return document.getElementById(id); }
   var root = $('idl');
   if (!root) return;
+  var HAS_WALL = !!$('idl-wall');
+  var once = $('idl-once');     // the one-time app offer, on pages with no wall
 
   var LANG = root.getAttribute('data-lang');
   if (!COPY_INTL.hasOwnProperty(LANG)) LANG = 'en';
@@ -392,7 +402,8 @@
     turn: 0
   };
 
-  var screens = ['setup', 'pass', 'secret', 'talk', 'result', 'wall'];
+  var screens = ['setup', 'pass', 'secret', 'talk', 'result'];
+  if (HAS_WALL) screens.push('wall');
   // DOUBLE-TAP GUARD. A quick second tap on "Pass to the next player" would
   // otherwise land on the next screen's "Tap to see your role" and show the
   // NEXT player's role to the one still holding the phone. Every button on a
@@ -674,6 +685,7 @@
     var hintEl = $('idl-res-hint');
     hintEl.hidden = !r.hint;
     hintEl.textContent = r.hint ? COPY.hintWas(r.hint) : '';
+    if (once) once.hidden = state.roundNo !== 1;
     show('result', 'idl-res-name');
     fitBig($('idl-res-word'));
     turnOver($('idl-res-name'), 0);
@@ -701,9 +713,11 @@
     if (!settled()) return;
     if (state.blockOpen && state.blockRounds >= ROUNDS_PER_BLOCK) {
       state.blockOpen = false;
-      beacon('play_wall_reached', { game: 'imposter', cards: state.blockRounds, code: promo.code || 'none', reason: 'complete', lang: LANG });
-      show('wall', 'idl-wall-title');
-      return;
+      if (HAS_WALL) {
+        beacon('play_wall_reached', { game: 'imposter', cards: state.blockRounds, code: promo.code || 'none', reason: 'complete', lang: LANG });
+        show('wall', 'idl-wall-title');
+        return;
+      }
     }
     if (!state.blockOpen) startBlock();
     dealRound();
@@ -717,5 +731,5 @@
     show('setup', null);
   });
 
-  $('idl-more').addEventListener('click', nextRound);   // the block is closed, so this opens a new one
+  if (HAS_WALL) $('idl-more').addEventListener('click', nextRound);   // the block is closed, so this opens a new one
 })();

@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "durham",
+    "name": "Durham University",
+    "short": "Durham",
+    "words": [
+      { "w": "Palace Green", "kind": "place" },
+      { "w": "Placeholder two", "kind": "place" },
+      { "w": "Placeholder three", "kind": "tradition" },
+      { "w": "Placeholder four", "kind": "food" },
+      { "w": "Placeholder five", "kind": "building" }
+    ]
+  }
+]
