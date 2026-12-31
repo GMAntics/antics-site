@@ -157,6 +157,8 @@ question games, a charades word generator and an app comparison.
 - [Silvester-Spiele, von den ersten Gästen bis nach Mitternacht](https://anticsapp.com/de/silvester-spiele/): New Year's Eve party games in German, in the order of the evening, with pen and paper, on one phone or a phone each.
 - [12 Spiele für den Videocall mit Freunden und Familie](https://anticsapp.com/de/spiele-ueber-videocall/): games for a video call, in German, starting with the free browser Imposter room (3 to 12 players), no download.
 - [14 Partyspiele ohne Alkohol für einen Abend mit Freunden](https://anticsapp.com/de/partyspiele-ohne-alkohol/): games for a night in without alcohol, in German, with players, what you need, rules and a running order. Twelve need no app; the other two, Imposter (free browser room, 3 to 12 players) and The Four Kings, are ours.
+- [Valentinstag-Spiele: 14 Ideen für Paare und für Freunde](https://anticsapp.com/de/valentinstag-spiele/): Valentine's games in German, seven for two people and seven for a group of friends, with questions, prompts and rules. Imposter (free browser room, 3 to 12 players, no download), Wahrheit oder Pflicht and Wer würde am ehesten are also in Antics.
+- [12 Geburtstagsspiele für Erwachsene, vom 18. bis zum 60.](https://anticsapp.com/de/geburtstagsspiele-fuer-erwachsene/): birthday games for adults in German, most of them about the birthday person, with rules and prompts for a flat, a garden or a bar. Imposter (free browser room, 3 to 12 players, no download) is ours and Wer würde eher is also in Antics; the other ten need no app.
 - [Antics en français : jeux de soirée sur un seul téléphone](https://anticsapp.com/fr/)
 - [Le jeu de l’imposteur en ligne](https://anticsapp.com/fr/jeu-imposteur/)
 - [Mots pour le jeu de l’imposteur](https://anticsapp.com/fr/mots-jeu-imposteur/)
@@ -209,6 +211,7 @@ question games, a charades word generator and an app comparison.
 - [12 spelletjes voor tijdens het videobellen](https://anticsapp.com/nl/spelletjes-tijdens-videobellen/): games for a video call, in Dutch, starting with the free browser Imposter room (3 to 12 players), no download.
 - [14 spelletjes zonder alcohol voor een avond met vrienden](https://anticsapp.com/nl/spelletjes-zonder-alcohol/): games for a night in without alcohol, in Dutch, with players, what you need, rules and a running order. Twelve need no app; the other two, Imposter (free browser room, 3 to 12 players) and The Four Kings, are ours.
 - [Vrijgezellenfeest: 12 spelletjes, met vragen voor de bruid](https://anticsapp.com/nl/vrijgezellenfeest-spelletjes/): hen party games in Dutch, with players, what you need, questions for the bride and dares, all written for the page. Imposter (free browser room, 3 to 12 players, no download) and four others are also in Antics.
+- [Valentijnsdag spelletjes: 14 ideeën voor koppels en vrienden](https://anticsapp.com/nl/valentijnsdag-spelletjes/): Valentine's games in Dutch, seven for couples and seven for a group of friends, with questions and rules. Imposter (free browser room, 3 to 12 players, no download), Truth or dare and Wie van ons zou are also in Antics.
 - [Antics po polsku: gry imprezowe na jeden telefon](https://anticsapp.com/pl/)
 - [Gra w impostora online](https://anticsapp.com/pl/gra-w-impostora/)
 - [Hasła do gry w impostora](https://anticsapp.com/pl/hasla-do-impostora/)
@@ -227,6 +230,8 @@ question games, a charades word generator and an app comparison.
 - [Zabawy na wieczór panieński: 12 gier z gotowymi pytaniami](https://anticsapp.com/pl/zabawy-na-wieczor-panienski/): hen party games in Polish, with players, what you need, questions for the couple and tasks for the bride, all written for the page.
 - [12 gier przez wideorozmowę, w które zagracie ze znajomymi](https://anticsapp.com/pl/gry-przez-wideorozmowe/): games for a video call, in Polish, starting with the free browser Imposter room (3 to 12 players), no download.
 - [Gry alkoholowe ze znajomymi: 12 na domówkę, bez kart i z kartami](https://anticsapp.com/pl/gry-alkoholowe/): 12 drinking games in Polish for adults (18+), seven without cards, four with a pack of cards and Impostor (free browser room, 3 to 12 players), with rules. Every one can be played for points instead of sips.
+- [Gry na walentynki: 14 pomysłów dla par i znajomych](https://anticsapp.com/pl/gry-na-walentynki/): Valentine's games in Polish, eight for couples and six for a group of friends, with questions and rules. Impostor (free browser room, 3 to 12 players, no download), Co wolisz, Prawda czy wyzwanie and Kto z nas are also in Antics.
+- [Zabawy na urodziny dla dorosłych: 12 gier z gotowymi pytaniami](https://anticsapp.com/pl/zabawy-na-urodziny-dla-doroslych/): birthday games for adults in Polish, for an 18th, 30th, 40th and later, with questions about the birthday person and rules. Six need nothing. Impostor (free browser room, 3 to 12 players, no download), Kto z nas and Nigdy przenigdy are also in Antics.
 - [Antics česky: párty hry na jeden telefon](https://anticsapp.com/cs/)
 - [Impostor hra online](https://anticsapp.com/cs/impostor-hra/)
 - [Slova do hry Impostor](https://anticsapp.com/cs/impostor-hra-slova/)
@@ -246,6 +251,8 @@ question games, a charades word generator and an app comparison.
 - [Kings Cup (Králův pohár): pravidla všech karet](https://anticsapp.com/cs/kings-cup-pravidla/): Kings Cup rules in Czech, the classic rule for every card beside our own version, The Four Kings, with the whole 52-card deck to draw free in the browser.
 - [Alkoholové hry na párty: 12 her s kartami i bez karet](https://anticsapp.com/cs/alkoholove-hry/): 12 drinking games in Czech for adults (18+), seven with no props, four with cards and Impostor (free browser room, 3 to 12 players), with rules. Every one can be played for points instead of sips.
 - [Řekni 3 věci za 5 sekund: 100 otázek do hry](https://anticsapp.com/cs/rekni-3-veci-za-5-sekund/): the name three things in five seconds game in Czech, with 100 prompts by theme written for the page, a timer with scores in the browser, and rules. It is also in Antics, as Vyjmenuj 3.
+- [Hry na Valentýna: 14 her pro páry i pro partu](https://anticsapp.com/cs/hry-na-valentyna/): Valentine's games in Czech, seven for two people and seven for a group, with questions and rules. Impostor (free browser room, 3 to 12 players, no download), Pravda nebo úkol and Kdo by spíš are also in Antics.
+- [Hry na narozeniny pro dospělé: 11 her na oslavu](https://anticsapp.com/cs/hry-na-narozeniny-pro-dospele/): birthday games for adults in Czech, from an 18th to a 60th, with rules for a flat, a garden or a pub. Impostor (free browser room, 3 to 12 players, no download) and Kdo by spíš are also in Antics; the other nine need no phone.
 - [Partyspel på svenska där mobilen går runt](https://anticsapp.com/sv/)
 - [Imposter-spelet på svenska, med bara en mobil](https://anticsapp.com/sv/imposter-spel/)
 - [Jag har aldrig: frågor till festen](https://anticsapp.com/sv/jag-har-aldrig-fragor/)
@@ -261,6 +268,7 @@ question games, a charades word generator and an app comparison.
 - [50 roliga straff till förloraren](https://anticsapp.com/sv/roliga-straff-till-forloraren/): party forfeits in Swedish, with a button that draws one and how to play the classic game of pantlek. Written for the page, not cards from the app.
 - [11 dryckeslekar till förfesten, med enkla regler](https://anticsapp.com/sv/dryckeslekar/): 11 drinking games in Swedish for adults (18+), six with no props, three with a pack of cards, one with dice and Imposter (free browser room, 3 to 12 players), with rules. Every one can be played for points or with soft drinks.
 - [12 lekar och spel över videosamtal](https://anticsapp.com/sv/lekar-over-videosamtal/): games for a video call, in Swedish, starting with the free browser Imposter room (3 to 12 players), no download.
+- [Alla hjärtans dag: 12 lekar för er två eller hela gänget](https://anticsapp.com/sv/alla-hjartans-dag-lekar/): Valentine's games in Swedish, seven for two people and five for a group of friends, with 26 questions for a partner and rules. Imposter (free browser room, 3 to 12 players, no download), Pekleken and Sanning eller konsekvens are also in Antics.
 
 ## Guides for occasions
 

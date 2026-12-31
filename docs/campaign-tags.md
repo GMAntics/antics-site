@@ -874,7 +874,7 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 
 ### Valentine's and Galentine's games (29 Dec 2026)
 
-None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are four separate pages, not translations of each other (different games, and the English one is about Galentine's Day), so they carry no hreflang.
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are nine separate pages, not translations of each other (different games, and the English one is about Galentine's Day), so they carry no hreflang.
 
 | Tag | Page | Which link |
 | --- | --- | --- |
@@ -894,6 +894,45 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-sanvalentino-it-laptop` | `/it/giochi-san-valentino/` | the "Sei al computer?" line (30 Dec 2026) |
 | `site-sanvalentino-it-footer` | `/it/giochi-san-valentino/` | footer "Scarica l'app" (30 Dec 2026) |
 | `site-sanvalentino-it-bar` | `/it/giochi-san-valentino/` | the phone install bar, "Scarica gratis" (30 Dec 2026) |
+| `site-valentin-de` | `/de/valentinstag-spiele/` | the closing box button, "Antics gratis laden" (31 Dec 2026) |
+| `site-valentin-de-laptop` | `/de/valentinstag-spiele/` | the "Am Laptop?" line (31 Dec 2026) |
+| `site-valentin-de-footer` | `/de/valentinstag-spiele/` | footer "App laden" (31 Dec 2026) |
+| `site-valentin-de-bar` | `/de/valentinstag-spiele/` | the phone install bar, "Gratis laden" (31 Dec 2026) |
+| `site-walentynki-pl` | `/pl/gry-na-walentynki/` | the closing box button, "Pobierz Antics za darmo" (31 Dec 2026) |
+| `site-walentynki-pl-laptop` | `/pl/gry-na-walentynki/` | the "Jesteś przy komputerze?" line (31 Dec 2026) |
+| `site-walentynki-pl-footer` | `/pl/gry-na-walentynki/` | footer "Pobierz aplikację" (31 Dec 2026) |
+| `site-walentynki-pl-bar` | `/pl/gry-na-walentynki/` | the phone install bar, "Pobierz za darmo" (31 Dec 2026) |
+| `site-valentyn-cs` | `/cs/hry-na-valentyna/` | the closing box button, "Stáhni si Antics zdarma" (31 Dec 2026) |
+| `site-valentyn-cs-laptop` | `/cs/hry-na-valentyna/` | the "Jsi u počítače?" line (31 Dec 2026) |
+| `site-valentyn-cs-footer` | `/cs/hry-na-valentyna/` | footer "Stáhnout aplikaci" (31 Dec 2026) |
+| `site-valentyn-cs-bar` | `/cs/hry-na-valentyna/` | the phone install bar, "Stáhnout zdarma" (31 Dec 2026) |
+| `site-valentijn-nl` | `/nl/valentijnsdag-spelletjes/` | the closing box button, "Download Antics gratis" (31 Dec 2026) |
+| `site-valentijn-nl-laptop` | `/nl/valentijnsdag-spelletjes/` | the "Zit je achter een laptop?" line (31 Dec 2026) |
+| `site-valentijn-nl-footer` | `/nl/valentijnsdag-spelletjes/` | footer "Download de app" (31 Dec 2026) |
+| `site-valentijn-nl-bar` | `/nl/valentijnsdag-spelletjes/` | the phone install bar, "Gratis downloaden" (31 Dec 2026) |
+| `site-valentin-sv` | `/sv/alla-hjartans-dag-lekar/` | the closing box button, "Ladda ner Antics gratis" (31 Dec 2026) |
+| `site-valentin-sv-laptop` | `/sv/alla-hjartans-dag-lekar/` | the "Sitter du vid datorn?" line (31 Dec 2026) |
+| `site-valentin-sv-footer` | `/sv/alla-hjartans-dag-lekar/` | footer "Ladda ner appen" (31 Dec 2026) |
+| `site-valentin-sv-bar` | `/sv/alla-hjartans-dag-lekar/` | the phone install bar, "Ladda ner gratis" (31 Dec 2026) |
+
+### Birthday games for adults (31 Dec 2026)
+
+None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows the QR code. They are three separate pages, with no hreflang: each has its own games. They are not joined to `/birthday-party-games-for-adults/` either: that page deals cards from four Antics games, while these explain the rules of 11 or 12 games, most of them about the birthday person and playable without Antics.
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-geburtstag-de` | `/de/geburtstagsspiele-fuer-erwachsene/` | the closing box button, "Antics gratis laden" (31 Dec 2026) |
+| `site-geburtstag-de-laptop` | `/de/geburtstagsspiele-fuer-erwachsene/` | the "Am Laptop?" line (31 Dec 2026) |
+| `site-geburtstag-de-footer` | `/de/geburtstagsspiele-fuer-erwachsene/` | footer "App laden" (31 Dec 2026) |
+| `site-geburtstag-de-bar` | `/de/geburtstagsspiele-fuer-erwachsene/` | the phone install bar, "Gratis laden" (31 Dec 2026) |
+| `site-urodziny-pl` | `/pl/zabawy-na-urodziny-dla-doroslych/` | the closing box button, "Pobierz Antics za darmo" (31 Dec 2026) |
+| `site-urodziny-pl-laptop` | `/pl/zabawy-na-urodziny-dla-doroslych/` | the "Jesteś przy komputerze?" line (31 Dec 2026) |
+| `site-urodziny-pl-footer` | `/pl/zabawy-na-urodziny-dla-doroslych/` | footer "Pobierz aplikację" (31 Dec 2026) |
+| `site-urodziny-pl-bar` | `/pl/zabawy-na-urodziny-dla-doroslych/` | the phone install bar, "Pobierz za darmo" (31 Dec 2026) |
+| `site-narozeniny-cs` | `/cs/hry-na-narozeniny-pro-dospele/` | the closing box button, "Stáhni si Antics zdarma" (31 Dec 2026) |
+| `site-narozeniny-cs-laptop` | `/cs/hry-na-narozeniny-pro-dospele/` | the "Jsi u počítače?" line (31 Dec 2026) |
+| `site-narozeniny-cs-footer` | `/cs/hry-na-narozeniny-pro-dospele/` | footer "Stáhnout aplikaci" (31 Dec 2026) |
+| `site-narozeniny-cs-bar` | `/cs/hry-na-narozeniny-pro-dospele/` | the phone install bar, "Stáhnout zdarma" (31 Dec 2026) |
 
 ### Pub quiz answer slips (23 Dec 2026)
 
