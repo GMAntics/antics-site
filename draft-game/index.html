@@ -29,7 +29,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0E0A1F">
   <link rel="stylesheet" href="/css/site.css">
-  <link rel="stylesheet" href="/draft-game/game.css">
+  <link rel="stylesheet" href="/draft-game/game.css?v=2">
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body class="tone-orange">
@@ -42,7 +42,17 @@
     <!-- 1: names and category -->
     <section id="dg-setup">
       <h1 data-title tabindex="-1">&nbsp;</h1>
-      <p class="lead">You each get 20 pretend coins. Outbid your mates for 3 things. Best team wins.</p>
+      <p class="lead">An auction for daft things. Fight your mates for the best team, then argue about who won.</p>
+      <div class="dg-eg">
+        <p class="dg-label">Say you&rsquo;re picking a zombie apocalypse team</p>
+        <p class="dg-eg-item">Rugby prop, very hungry</p>
+        <ol>
+          <li><b>Want him? Shout &ldquo;me!&rdquo;</b> Every shout adds a coin.</li>
+          <li><b>Last one shouting gets him.</b> Jo wins him for 6 coins, so has 14 left.</li>
+          <li><b>Next thing comes up.</b> Keep going until you&rsquo;ve all got 3.</li>
+          <li><b>Whose team survives the longest?</b> Everyone points. Most points wins.</li>
+        </ol>
+      </div>
       <noscript><p class="note">This game needs JavaScript switched on.</p></noscript>
 
       <label class="dg-h" for="dg-name">Who&rsquo;s playing?</label>
@@ -61,14 +71,23 @@
         <button type="button" class="btn btn--ghost" id="dg-reload">Try again</button>
       </div>
 
-      <h2 class="dg-h">How it works</h2>
-      <ol class="stack">
-        <li>Whoever holds the phone reads the item out. Everyone shouts bids, holder included.</li>
-        <li>Highest bid gets the item, and the phone.</li>
-        <li>Everyone ends up with 3 items. Run out of coins and you get what nobody wanted.</li>
-        <li>At the end, everyone points at the best team. Not your own.</li>
-      </ol>
       <p class="note dg-pretend">The coins are pretend. You can&rsquo;t buy them, and all you can win is the argument.</p>
+    </section>
+
+    <!-- 1b: what this game is about, before the first item -->
+    <section id="dg-brief" class="dg-play" hidden>
+      <div class="dg-bar"><p class="dg-step">Before you start</p><button type="button" class="dg-pill" data-quit>Stop</button></div>
+      <div class="dg-card">
+        <p class="dg-label" id="dg-brief-cat"></p>
+        <h2 class="dg-item" id="dg-brief-ask" tabindex="-1"></h2>
+        <p class="dg-say">That&rsquo;s what everyone decides at the end. You want them to pick you.</p>
+        <ul class="dg-brief">
+          <li>You&rsquo;ve each got <b>20 coins</b> to get <b>3 things</b>.</li>
+          <li>Want it? <b>Shout &ldquo;me!&rdquo;</b> Every shout adds a coin.</li>
+          <li>Whoever has the phone <b>taps the name</b> of whoever shouted.</li>
+        </ul>
+      </div>
+      <div class="dg-foot"><button type="button" class="btn" id="dg-go">Show the first one</button></div>
     </section>
 
     <!-- 2: the auction, one item -->
@@ -107,7 +126,7 @@
     <section id="dg-judge" hidden>
       <p class="dg-label" id="dg-judge-cat"></p>
       <h2 class="dg-item" id="dg-ask" tabindex="-1"></h2>
-      <p class="dg-say">On three, everyone points at a team. Not your own. Then tap the winner.</p>
+      <p class="dg-say">Read the teams out. On three, everyone points at the best one, not their own. Then tap the winner.</p>
       <div class="dg-teams" id="dg-teams" role="group" aria-label="Tap the winning team"></div>
       <p class="note">A draw? Point again, just between those teams.</p>
       <div class="dg-foot dg-foot--loose"><button type="button" class="dg-pill" data-undo>Undo</button></div>
@@ -145,8 +164,8 @@
   <button type="button" class="btn btn--ghost dg-wide" id="dg-quit">Stop and start again</button>
 </dialog>
 
-<script src="/draft-game/rules.js"></script>
-<script src="/draft-game/game.js"></script>
+<script src="/draft-game/rules.js?v=2"></script>
+<script src="/draft-game/game.js?v=2"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

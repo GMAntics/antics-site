@@ -72,10 +72,10 @@
   }
 
   // --- screens --------------------------------------------------------------------
-  var SCREENS = ['setup', 'bid', 'sold-to', 'judge', 'done'], shown = '';
+  var SCREENS = ['setup', 'brief', 'bid', 'sold-to', 'judge', 'done'], shown = '';
   function show(name, key) {
     SCREENS.forEach(function (s) { $(s).hidden = s !== name; });
-    document.body.classList.toggle('is-playing', name === 'bid' || name === 'sold-to' || name === 'judge');
+    document.body.classList.toggle('is-playing', name === 'brief' || name === 'bid' || name === 'sold-to' || name === 'judge');
     var was = shown;
     shown = name + key;
     if (was === shown) return;
@@ -86,6 +86,12 @@
   function render() {
     if (!st.set) { drawSetup(); show('setup', ''); return; }
     var s = state, p = s.phase;
+    if (p === 'bid' && !st.moves.length && !st.briefed) {
+      $('brief-cat').textContent = s.category.name;
+      $('brief-ask').textContent = s.category.ask;
+      show('brief', '');
+      return;
+    }
     if (p === 'bid') drawBid(s);
     else if (p === 'sold') drawSold(s);
     else if (p === 'rest') drawRest(s);
@@ -171,6 +177,7 @@
     st.set = R.setup(st.names, cat, seen, Math.random);
     st.seen[cat.id] = seen.filter(function (t) { return st.set.items.indexOf(t) < 0; }).concat(st.set.items);
     st.moves = [];
+    st.briefed = false;
     st.sent = false;
     state = R.replay(st.set, st.moves);
     save();
@@ -191,12 +198,14 @@
   }
   $('reload').addEventListener('click', loadCats);
 
+  $('go').addEventListener('click', function () { st.briefed = true; turned = Date.now(); save(); render(); });
+
   // --- 2: the auction -----------------------------------------------------------------
   function drawBid(s) {
     var top = s.leader, box = $('people'), stuck = true;
     $('step').textContent = 'Item ' + (s.at + 1) + ' of ' + s.items.length;
     $('cat').textContent = s.category.name;
-    $('goal').textContent = s.category.ask;
+    $('goal').textContent = 'At the end: ' + s.category.ask;
     $('bid').classList.toggle('is-first', s.at === 0);
     $('bid').classList.toggle('is-many', s.players.length > 4);
     $('item').textContent = s.items[s.at];
@@ -225,8 +234,8 @@
     });
     var none = top < 0;
     $('now').textContent = none ? 'No bids yet' : R.coins(s.bid);
-    $('now-say').textContent = !none ? s.players[top].name + ' is winning.'
-      : stuck ? 'Everyone with a space left is skint, so it goes free.' : 'Read it out, then tap whoever’s winning. One tap, one coin.';
+    $('now-say').textContent = !none ? s.players[top].name + ' is winning. Anyone else?'
+      : stuck ? 'Everyone with a space left is skint, so it goes free.' : 'Read it out. Want it? Shout “me!” Tap whoever shouts: one tap, one coin.';
     $('live').textContent = none ? '' : s.players[top].name + ', ' + R.coins(s.bid);
     var go = $('sold');
     go.textContent = none ? (stuck ? 'Give it away' : 'Nobody wants it') : 'Sold to ' + s.players[top].name;

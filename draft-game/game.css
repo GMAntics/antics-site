@@ -135,3 +135,11 @@ body.is-playing .dg-page { padding-block: 12px; }
 .dg-dialog h2.dg-h { margin: 0 0 var(--space-2xs); font-size: var(--step-2); }
 .dg-dialog .btn { padding-block: 0.6em; line-height: 1.2; }
 .dg-dialog::backdrop { background: rgba(9, 6, 26, 0.75); }
+
+/* The worked example on the first screen, and the short brief before item one */
+.dg-eg { margin-top: var(--space-s); padding: 1.1rem 1.25rem; background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--r-card); }
+.dg-eg-item { margin: 0.3rem 0 0.8rem; color: var(--text-0); font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; line-height: 1.1; }
+.dg-eg ol, .dg-brief { display: grid; gap: 0.6rem; margin: 0; padding-left: 1.3em; line-height: 1.4; color: var(--text-1); }
+.dg-eg b, .dg-brief b { color: var(--text-0); }
+#dg-brief .dg-say { margin: 0; }
+#dg-brief h2.dg-item { font-size: clamp(1.625rem, 8vw, 2.5rem); }
