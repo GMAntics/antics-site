@@ -10,11 +10,13 @@
      before the room answers. One line of JS: run
      `node --check` on it before any push (the 7 Sep 2026 law). Preview copy
      reuses the live join page's lines without the game's name (DRAFT for
-     Guy's ruling if Blag wants its own). -->
+     Guy's ruling if Blag wants its own). Forwards to /j/index.html, not /j/,
+     so Android never hands the forward to the app: its App Links filter
+     claims /j/ and cannot read web=1 (16 Dec 2026). -->
 <meta property="og:site_name" content="Antics"><meta property="og:title" content="Join our room"><meta property="og:description" content="Tap to join on your own phone. No download, no sign-up."><meta property="og:type" content="website"><meta property="og:image" content="https://anticsapp.com/img/og-card.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <meta name="theme-color" content="#0E0A1F">
-</head><body><p>Redirecting… <a id="go" href="/j/">Tap here</a></p>
-<script>(function(){var s=location.search,q=/[?&]k=blag(&|$)/.test(s)?s:(s?s+'&':'?')+'k=blag';var u='/j/'+q+location.hash;try{var a=document.getElementById('go');if(a)a.href=u;}catch(e){}location.replace(u);})();</script></body></html>
+</head><body><p>Redirecting… <a id="go" href="/j/index.html">Tap here</a></p>
+<script>(function(){var s=location.search,q=/[?&]k=blag(&|$)/.test(s)?s:(s?s+'&':'?')+'k=blag';var u='/j/index.html'+q+location.hash;try{var a=document.getElementById('go');if(a)a.href=u;}catch(e){}location.replace(u);})();</script></body></html>

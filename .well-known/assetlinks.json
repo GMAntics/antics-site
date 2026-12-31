@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.anticsapp.antics",
+      "sha256_cert_fingerprints": [
+        "A1:69:68:FD:20:A8:77:26:09:9F:CC:D6:7A:27:56:1A:9A:65:D8:66:2C:3B:0E:7C:23:B7:76:22:CC:C3:7D:3E"
+      ]
+    }
+  }
+]

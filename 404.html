@@ -2,13 +2,14 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <!-- /j/K7QM is an Imposter room link. GitHub Pages has no rewrites, so an
+  <!-- Room forwards go to /j/index.html, not /j/: the Android app claims /j/ and would take the link back (16 Dec 2026).
+       /j/K7QM is an Imposter room link. GitHub Pages has no rewrites, so an
        unknown /j/<code> lands here and is sent on to the join page. One line,
        and `node --check` must pass on it before any push (AGENTS.md law of
        7 Sep 2026). A /j/ address with a code of the wrong length, or a capital
        J, goes to the join form, so a guest who mistyped can try again
        (27 Dec 2026). -->
-  <script>(function(){var p=location.pathname,m=/^\/j\/([a-z0-9]{4})\/?$/i.exec(p);if(m)location.replace('/j/?room='+m[1].toUpperCase()+location.search.replace(/^\?/,'&'));else if(/^\/j(\/|$)/i.test(p))location.replace('/j/'+location.search);})();</script>
+  <script>(function(){var p=location.pathname,m=/^\/j\/([a-z0-9]{4})\/?$/i.exec(p);if(m)location.replace('/j/index.html?room='+m[1].toUpperCase()+location.search.replace(/^\?/,'&'));else if(/^\/j(\/|$)/i.test(p))location.replace('/j/index.html'+location.search);})();</script>
   <!-- /h/<slug> is a hostel poster QR (h/README.md, 16 Dec 2026). A slug of
        lowercase letters, digits and hyphens, at most 40, goes to /h/?v=<slug>;
        anything else under /h/ goes to the generic /h/ page. One line, and
