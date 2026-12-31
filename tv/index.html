@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Put the room on the TV | Antics</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<!-- anticsapp.com/tv: the address the app tells a Blag host to open on a laptop,
+     tablet or TV. Sends them to the join page's TV view, which asks for the room
+     code in their own language. /j/index.html, not /j/, so an Android tablet with
+     the app never takes the link back. One line of JS: run `node --check` on it
+     before any push (the 7 Sep 2026 law). -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#0E0A1F">
+  <style>body{background:#0E0A1F;color:#fff;font:700 28px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:center;padding:20vh 20px}a{color:#fff}</style>
+</head><body><p><a id="go" href="/j/index.html?tv=1">Put the room on this screen</a></p>
+<script>(function(){var m=/[?&](?:room|code)=([A-Za-z0-9]{4})(?:&|$)/.exec(location.search);location.replace('/j/index.html?'+(m?'room='+m[1].toUpperCase()+'&':'')+'tv=1');})();</script></body></html>
