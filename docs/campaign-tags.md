@@ -91,6 +91,7 @@ any edit to one of them (the 7 Sep 2026 freshers-eve incident).
 | `ig-`, `tt-` | social bio links |
 | `web-`, `app-` | the browser demo (`/play`) and the in-app wall (`/room`) |
 | `meta-` | Instagram and Facebook ads (the only tags that load the Meta Pixel on `/get/`) |
+| `lang-` | a language test page, for a language the app does not have (`lang-ro`, `lang-da`, 31 Dec 2026). One tag for every link on the page, so the tag's `get_visit` count is the test's result |
 | `reddit-` | Reddit posts and comments (`reddit-<sub>`, e.g. `/claude`) |
 | `referral-` | `/r/` share links that fell through to `/get/` (`referral-android`, `referral-desktop`) |
 | `hostel`, `hostel-` | hostel and pub crawl posters (`/h/<slug>`, `h/README.md`, 16 Dec 2026): `hostel-<slug>` per venue, plain `hostel` on the generic page. `/h/` builds its own store links with `utm_medium=qr`; it does not go through `/get/` |
@@ -966,6 +967,24 @@ None of these pages has a `qr.png`: the laptop line opens `/get/`, which shows t
 | `site-fodelsedag-sv-laptop` | `/sv/fodelsedagslekar-vuxna/` | the "Sitter du vid datorn?" line (31 Dec 2026) |
 | `site-fodelsedag-sv-footer` | `/sv/fodelsedagslekar-vuxna/` | footer "Ladda ner appen" (31 Dec 2026) |
 | `site-fodelsedag-sv-bar` | `/sv/fodelsedagslekar-vuxna/` | the phone install bar, "Ladda ner gratis" (31 Dec 2026) |
+
+### French, Polish, Romanian and Danish additions (31 Dec 2026)
+
+`/pl/kings-cup-zasady/` joins the Kings Cup hreflang set (en, es, de, fr, cs). `/ro/joc-impostor/` and `/da/imposter-spil/` join the `/imposter-game/` set; they are tests, and the app has neither language. `/fr/jeux-de-soiree-sans-materiel/` has no hreflang: its games are its own.
+
+| Tag | Page | Which link |
+| --- | --- | --- |
+| `site-fr-materiel` | `/fr/jeux-de-soiree-sans-materiel/` | the closing box button, "Télécharge Antics gratuitement" (31 Dec 2026) |
+| `site-fr-materiel-laptop` | `/fr/jeux-de-soiree-sans-materiel/` | the "Sur ordinateur ?" line (31 Dec 2026) |
+| `site-fr-materiel-footer` | `/fr/jeux-de-soiree-sans-materiel/` | footer "Télécharger l’appli" (31 Dec 2026) |
+| `site-fr-materiel-bar` | `/fr/jeux-de-soiree-sans-materiel/` | the phone install bar (31 Dec 2026) |
+| `site-pl-kings` | `/pl/kings-cup-zasady/` | the closing box button, "Pobierz Antics za darmo" (31 Dec 2026) |
+| `site-pl-kings-end` | `/pl/kings-cup-zasady/` | the download button when the card dealer runs out (31 Dec 2026) |
+| `site-pl-kings-laptop` | `/pl/kings-cup-zasady/` | the "Jesteś przy komputerze?" line (31 Dec 2026) |
+| `site-pl-kings-footer` | `/pl/kings-cup-zasady/` | footer "Pobierz aplikację" (31 Dec 2026) |
+| `site-pl-kings-bar` | `/pl/kings-cup-zasady/` | the phone install bar, "Pobierz za darmo" (31 Dec 2026) |
+| `lang-ro` | `/ro/joc-impostor/` | every download link: the button after three rounds, its QR (`qr.png`) and the phone install bar (31 Dec 2026) |
+| `lang-da` | `/da/imposter-spil/` | every download link: the button after three rounds, the closing box, both QRs (`qr.png`) and the phone install bar (31 Dec 2026) |
 
 ### Pub quiz answer slips (23 Dec 2026)
 

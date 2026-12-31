@@ -21,7 +21,7 @@ export default {
   ldGame: 'Gra w impostora online', ldHere: 'Hasła do gry w impostora',
   h1: 'Hasła do gry w impostora',
   standfirst: 'Sześć pełnych kategorii haseł do gry w impostora i do tego kategoria świąteczna, z łatwą i trudną podpowiedzią dla impostora do każdego słowa. Przydadzą się do gry na kartkach, bez telefonu, a przy drukowaniu każda kategoria trafia na osobną stronę.',
-  note: 'Chcecie zagrać od razu? <a class="inline" href="/pl/gra-w-impostora/">Rozdajcie hasła na jednym telefonie</a>, za darmo i bez pobierania.',
+  note: 'Chcecie zagrać od razu? <a class="inline" href="/pl/gra-w-impostora/">Rozdajcie hasła na jednym telefonie</a>, za darmo i bez pobierania. Każdy ma swój telefon? Zagrajcie w <a class="inline" href="/pl/impostor-online-ze-znajomymi/">impostora online ze znajomymi</a>.',
   ilangLabel: 'Język',
   tocLabel: 'Na tej stronie',
   tocAfter: [['bez-telefonu', 'Bez telefonu'], ['we-trojke', 'We trójkę']],

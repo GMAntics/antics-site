@@ -70,7 +70,7 @@ export default {
           <li><a href="/fr/questions-je-n-ai-jamais/">Je n’ai jamais&nbsp;: questions et règles du jeu</a></li>
           <li><a href="/fr/questions-action-ou-verite/">Action ou vérité&nbsp;: des vérités et des actions entre amis</a></li>
           <li><a href="/fr/questions-tu-preferes/">Tu préfères…&nbsp;? Des dilemmes pour diviser le groupe</a></li>
-          <li><a href="/fr/questions-qui-est-le-plus-susceptible-de/">Qui est le plus susceptible de…&nbsp;? Des questions pour montrer du doigt</a></li>
+          <li><a href="/fr/questions-qui-est-le-plus-susceptible-de/">Qui pourrait…&nbsp;? Des questions pour montrer du doigt</a></li>
           <li><a href="/fr/">Antics en français&nbsp;: tous les jeux</a></li>
         </ul>
       </nav>`,
