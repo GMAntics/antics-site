@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- Language test, 31 Dec 2026: the app has no Greek. No apple-itunes-app banner here on purpose: it would send
+       people to the store without that note, and without the lang-da tag the test is read by. -->
+  <title>Παιχνίδι Imposter στα ελληνικά, δωρεάν σε ένα κινητό | Antics</title>
+  <meta name="description" content="Παίξτε Imposter με λέξεις στα ελληνικά, δωρεάν στον browser και με ένα μόνο κινητό. Διαλέξτε κατηγορία, περάστε το κινητό και βρείτε ποιος μπλοφάρει.">
+  <link rel="canonical" href="https://anticsapp.com/el/paixnidi-imposter/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/imposter-game/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/juego-del-impostor/">
+  <link rel="alternate" hreflang="pt" href="https://anticsapp.com/pt/jogo-do-impostor/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/imposter-spiel/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/jeu-imposteur/">
+  <link rel="alternate" hreflang="it" href="https://anticsapp.com/it/gioco-dell-impostore/">
+  <link rel="alternate" hreflang="nl" href="https://anticsapp.com/nl/imposter-spel/">
+  <link rel="alternate" hreflang="pl" href="https://anticsapp.com/pl/gra-w-impostora/">
+  <link rel="alternate" hreflang="cs" href="https://anticsapp.com/cs/impostor-hra/">
+  <link rel="alternate" hreflang="sv" href="https://anticsapp.com/sv/imposter-spel/">
+  <link rel="alternate" hreflang="da" href="https://anticsapp.com/da/imposter-spil/">
+  <link rel="alternate" hreflang="ro" href="https://anticsapp.com/ro/joc-impostor/">
+  <link rel="alternate" hreflang="no" href="https://anticsapp.com/no/imposter-spill/">
+  <link rel="alternate" hreflang="sk" href="https://anticsapp.com/sk/impostor-hra/">
+  <link rel="alternate" hreflang="el" href="https://anticsapp.com/el/paixnidi-imposter/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/imposter-game/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:locale:alternate" content="nb_NO">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:title" content="Παιχνίδι Imposter στα ελληνικά, με ένα μόνο κινητό">
+  <meta property="og:description" content="Διαλέξτε κατηγορία, περάστε το κινητό από χέρι σε χέρι και βρείτε τον imposter. Δωρεάν στον browser, χωρίς λογαριασμό.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/el/paixnidi-imposter/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Παιχνίδι Imposter στα ελληνικά από το Antics",
+  "url": "https://anticsapp.com/el/paixnidi-imposter/",
+  "inLanguage": "el",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Χρειάζεται JavaScript",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "Imposter με ένα κινητό που περνά από χέρι σε χέρι, για 3 έως 12 παίκτες",
+    "Τέσσερις κατηγορίες λέξεων στα ελληνικά: Φαγητά και ποτά, Μέρη, Καθημερινά πράγματα και Ζωή στην Ελλάδα",
+    "Προαιρετικό στοιχείο μίας λέξης για τον imposter",
+    "Χωρίς λογαριασμό και χωρίς διαφημίσεις"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Antics",
+    "url": "https://anticsapp.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Antics",
+      "item": "https://anticsapp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Παιχνίδι Imposter",
+      "item": "https://anticsapp.com/el/paixnidi-imposter/"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/css/site.css">
+  <script src="/js/deal.js" defer></script>
+  <style>
+    /* Bricolage Grotesque has no Greek letters. One system face for headings, names and the big word,
+       so Greek and Latin letters in the same line ("Παιχνίδι Imposter") match. */
+    .wl-page {
+      --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --tracking-display: -0.015em;
+    }
+    .wl-page :is(h1, h2) { line-height: 1.12; word-spacing: 0.06em; }
+    @media screen and (max-width: 559px) {
+      .wl-page .wl-table th, .wl-page .wl-table td { padding-left: 10px; padding-right: 10px; -webkit-hyphens: auto; hyphens: auto; }
+    }
+    @media print {
+      .wl-page .tool-wrap, .wl-page .page-head .lead, .wl-page #pos-paizetai, .wl-page #syxnes-erotiseis, .wl-page #lista-lexeon > p { display: none !important; }
+      .wl-page .tool-layout { display: block; }
+      .wl-page .wl-cat h3 { font-size: 16pt; margin: 0 0 3mm; }
+    }
+  </style>
+</head>
+<body class="has-installbar wl-page">
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+  <div class="page">
+    <nav class="crumb" aria-label="Διαδρομή πλοήγησης"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Παιχνίδι Imposter</span></nav>
+  <main class="tool-layout" id="main" tabindex="-1">
+    <header class="page-head">
+      <h1>Παιχνίδι Imposter στα ελληνικά, με ένα μόνο κινητό</h1>
+      <p class="lead">Διαλέξτε κατηγορία και περάστε το κινητό από χέρι σε χέρι. Όλοι βλέπουν την ίδια μυστική λέξη, εκτός από τον imposter, που πρέπει να μπλοφάρει. Δωρεάν, χωρίς λήψη και χωρίς λογαριασμό. Προτιμάτε με χαρτάκια; <a class="inline" href="#lista-lexeon">Δείτε τη λίστα με τις λέξεις</a>.</p>
+    </header>
+
+    <div class="tool-wrap">
+      <div class="idl" id="idl" aria-label="Μοίρασμα ρόλων στο Imposter" data-lang="el" data-words="/el/paixnidi-imposter/words.json" data-code="lang-el">
+
+        <section class="idl-screen" id="idl-setup">
+          <div class="idl-field idl-players">
+            <span class="label" id="idl-players-label">Πόσοι παίζετε;</span>
+            <div class="idl-stepper" role="group" aria-labelledby="idl-players-label">
+              <button type="button" class="idl-step" id="idl-minus" aria-label="Ένας παίκτης λιγότερος">&minus;</button>
+              <output class="idl-count" id="idl-count" aria-live="polite">5</output>
+              <button type="button" class="idl-step" id="idl-plus" aria-label="Ένας παίκτης ακόμα">+</button>
+            </div>
+          </div>
+          <fieldset class="idl-field">
+            <legend class="label">Κατηγορία</legend>
+            <div class="idl-chips">
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="mix" checked><span>Όλες οι κατηγορίες</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="food"><span>Φαγητά και ποτά</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="places"><span>Μέρη</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="everyday-objects"><span>Καθημερινά πράγματα</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="greek"><span>Ζωή στην Ελλάδα</span></label>
+            </div>
+          </fieldset>
+          <label class="idl-switch">
+            <input type="checkbox" id="idl-hint" checked>
+            <span class="idl-track" aria-hidden="true"></span>
+            <span class="idl-switch-text"><strong>Στοιχείο για τον imposter</strong><span>Παίρνει μία σχετική λέξη για να μπλοφάρει.</span></span>
+          </label>
+          <button type="button" class="btn" id="idl-deal">Μοίρασε ρόλους (5 παίκτες)</button>
+          <p class="note idl-err" id="idl-err" role="alert" hidden></p>
+          <noscript><p class="note">Το παιχνίδι χρειάζεται JavaScript. Πιο κάτω θα βρείτε όλη τη λίστα με τις λέξεις, για να παίξετε και με χαρτάκια.</p></noscript>
+        </section>
+
+        <section class="idl-screen" id="idl-pass" hidden>
+          <p class="label" id="idl-round">Γύρος 1</p>
+          <p class="idl-sub">Σειρά έχει ο</p>
+          <p class="idl-name" id="idl-pass-name" tabindex="-1">Παίκτης 1</p>
+          <p class="note">Οι υπόλοιποι, μην κρυφοκοιτάτε.</p>
+          <button type="button" class="btn" id="idl-peek">Πάτα για να δεις τον ρόλο σου</button>
+        </section>
+
+        <section class="idl-screen" id="idl-secret" hidden>
+          <div class="idl-card" id="idl-card" tabindex="-1"></div>
+          <button type="button" class="btn" id="idl-next">Δώσε το κινητό στον επόμενο</button>
+        </section>
+
+        <section class="idl-screen" id="idl-talk" hidden>
+          <p class="idl-title" id="idl-talk-title" tabindex="-1">Ποιος μπλοφάρει;</p>
+          <p class="idl-body" id="idl-talk-body"></p>
+          <p class="idl-starter" id="idl-starter"></p>
+          <p class="note">Τον πιάσατε; Πριν δείτε την απάντηση, ο imposter έχει μία ευκαιρία να τη μαντέψει.</p>
+          <button type="button" class="btn" id="idl-reveal">Αποκάλυψη του imposter</button>
+        </section>
+
+        <section class="idl-screen" id="idl-result" hidden>
+          <p class="label">Ο imposter ήταν ο</p>
+          <p class="idl-name" id="idl-res-name" tabindex="-1"></p>
+          <p class="label" id="idl-res-label"></p>
+          <p class="idl-word" id="idl-res-word"></p>
+          <p class="idl-body" id="idl-res-hint" hidden></p>
+          <p class="note">Τον πιάσατε αλλά μάντεψε σωστά; Τότε κερδίζει ο imposter.</p>
+          <button type="button" class="btn" id="idl-new">Νέος γύρος</button>
+          <button type="button" class="btn btn--ghost" id="idl-settings">Αλλαγή ρυθμίσεων</button>
+        </section>
+
+        <section class="idl-screen" id="idl-wall" hidden>
+          <p class="idl-title" id="idl-wall-title" tabindex="-1">Παίξατε τρεις γύρους</p>
+          <p class="idl-body">Θέλετε κι άλλα παιχνίδια; Η εφαρμογή Antics έχει δέκα, και το Imposter είναι δωρεάν. Η εφαρμογή δεν υπάρχει στα ελληνικά, οπότε εκεί θα παίξετε στα αγγλικά.</p>
+          <a class="btn" id="idl-get" href="/get/?c=lang-el">Κατέβασε το Antics στα αγγλικά</a>
+          <p class="note" id="idl-offer" hidden>Πατώντας το κουμπί, παίρνεις και τη δωρεάν εβδομάδα Premium από το φυλλάδιο.</p>
+          <div class="idl-qr">
+            <img src="/el/paixnidi-imposter/qr.png" width="160" height="160" alt="Κωδικός QR που ανοίγει το Antics στο κινητό" loading="lazy">
+            <p>Είσαι σε υπολογιστή; Σκάναρε τον κωδικό με την κάμερα του κινητού σου.</p>
+          </div>
+          <button type="button" class="btn btn--ghost" id="idl-more">Άλλοι τρεις γύροι στα ελληνικά</button>
+        </section>
+
+      </div>
+      <p class="tool-note">Οι λέξεις γράφτηκαν στα ελληνικά για αυτή τη σελίδα. Η εφαρμογή Antics δεν υπάρχει στα ελληνικά.</p>
+      <nav class="ilang" aria-label="Γλώσσες">
+        <a href="/imposter-game/" hreflang="en" lang="en">English</a>
+        <a href="/es/juego-del-impostor/" hreflang="es" lang="es-419">Español</a>
+        <a href="/pt/jogo-do-impostor/" hreflang="pt" lang="pt-BR">Português</a>
+        <a href="/de/imposter-spiel/" hreflang="de" lang="de">Deutsch</a>
+        <a href="/fr/jeu-imposteur/" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/gioco-dell-impostore/" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/imposter-spel/" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/gra-w-impostora/" hreflang="pl" lang="pl">Polski</a>
+        <a href="/cs/impostor-hra/" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/sv/imposter-spel/" hreflang="sv" lang="sv">Svenska</a>
+        <a href="/ro/joc-impostor/" hreflang="ro" lang="ro">Română</a>
+        <a href="/da/imposter-spil/" hreflang="da" lang="da">Dansk</a>
+        <a href="/no/imposter-spill/" hreflang="no" lang="no">Norsk</a>
+        <a href="/sk/impostor-hra/" hreflang="sk" lang="sk">Slovenčina</a>
+        <span aria-current="page">Ελληνικά</span>
+      </nav>
+    </div>
+
+    <div class="tool-body prose">
+      <section class="section tone-cyan" id="pos-paizetai">
+        <h2>Κανόνες: πώς παίζεται το Imposter</h2>
+        <ol class="stack steps">
+          <li>Διαλέξτε πόσοι παίζετε και ποια κατηγορία θέλετε. Αφήστε το στοιχείο ενεργοποιημένο αν θέλετε να βοηθήσετε λίγο τον imposter.</li>
+          <li>Περάστε το κινητό από χέρι σε χέρι. Ο καθένας πατάει, βλέπει τον ρόλο του και δίνει το κινητό στον επόμενο. Όλοι παίρνουν την ίδια μυστική λέξη, εκτός από τον imposter.</li>
+          <li>Με τη σειρά, ο καθένας λέει κάτι για τη λέξη, χωρίς να πει την ίδια τη λέξη. Ο imposter κάνει πως την ξέρει.</li>
+          <li>Μετρήστε ως το τρία και δείξτε όλοι μαζί ποιον υποψιάζεστε. Αν πιάσετε τον imposter, έχει μία ευκαιρία να μαντέψει τη λέξη, και αν τη βρει κερδίζει τον γύρο. Πατήστε «Αποκάλυψη του imposter» για να δείτε ποιος ήταν.</li>
+        </ol>
+        <p class="copy">Το κόλπο είναι να μην πεις ούτε πολλά ούτε λίγα. Αν η λέξη είναι Φραπές και πεις «κρύος καφές με καλαμάκι», την πρόδωσες. Αν πεις μόνο «πίνεται», οι άλλοι θα αρχίσουν να σε κοιτάνε περίεργα.</p>
+        <p class="copy">Θέλετε να παίξει ο καθένας από το δικό του κινητό; Γίνεται κι αυτό δωρεάν στον browser, αλλά εκεί <a class="inline" href="/j/?host=1" hreflang="en">όλα είναι στα αγγλικά, και τα κουμπιά και οι λέξεις</a>.</p>
+      </section>
+
+      <section class="section tone-lime" id="lista-lexeon">
+        <h2>Λέξεις για Imposter στα ελληνικά, με στοιχείο</h2>
+        <p class="copy">Εδώ είναι όλες οι λέξεις που χρησιμοποιεί το παιχνίδι αυτής της σελίδας. Αν παίξετε με χαρτάκια, αποφασίζετε εσείς αν ο imposter θα πάρει το στοιχείο. Αν θα παίξετε στο κινητό, μη διαβάσετε τη λίστα από πριν.</p>
+        <p class="copy">Δείτε κατευθείαν: <a class="inline" href="#fagita-kai-pota">Φαγητά και ποτά</a>, <a class="inline" href="#meri">Μέρη</a>, <a class="inline" href="#kathimerina-pragmata">Καθημερινά πράγματα</a>, <a class="inline" href="#zoi-stin-ellada">Ζωή στην Ελλάδα</a>.</p>
+      </section>
+
+      <section class="section tone-cyan wl-cat" id="fagita-kai-pota">
+        <h3>Φαγητά και ποτά</h3>
+        <p class="note">Καλή αρχή: για το φαγητό όλοι έχουν άποψη.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Μυστική λέξη</th><th>Στοιχείο για τον imposter</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Σουβλάκι</td><td>Κάρβουνα</td></tr>
+              <tr><td>Μουσακάς</td><td>Στρώσεις</td></tr>
+              <tr><td>Παστίτσιο</td><td>Κυριακή</td></tr>
+              <tr><td>Γεμιστά</td><td>Ρύζι</td></tr>
+              <tr><td>Χωριάτικη σαλάτα</td><td>Ντομάτα</td></tr>
+              <tr><td>Τζατζίκι</td><td>Δροσερό</td></tr>
+              <tr><td>Φέτα</td><td>Άσπρο</td></tr>
+              <tr><td>Τυρόπιτα</td><td>Φύλλο</td></tr>
+              <tr><td>Σπανακόπιτα</td><td>Πράσινο</td></tr>
+              <tr><td>Φασολάδα</td><td>Κουτάλι</td></tr>
+              <tr><td>Φακές</td><td>Δάφνη</td></tr>
+              <tr><td>Κεφτεδάκια</td><td>Τηγάνι</td></tr>
+              <tr><td>Κουλούρι</td><td>Στρογγυλό</td></tr>
+              <tr><td>Μπουγάτσα</td><td>Κανέλα</td></tr>
+              <tr><td>Λουκουμάδες</td><td>Μέλι</td></tr>
+              <tr><td>Γιαούρτι</td><td>Πρωινό</td></tr>
+              <tr><td>Φραπές</td><td>Αφρός</td></tr>
+              <tr><td>Ελληνικός καφές</td><td>Φλιτζάνι</td></tr>
+              <tr><td>Πίτσα</td><td>Τυρί</td></tr>
+              <tr><td>Πατάτες τηγανητές</td><td>Αλάτι</td></tr>
+              <tr><td>Παγωτό</td><td>Καλοκαίρι</td></tr>
+              <tr><td>Καρπούζι</td><td>Κουκούτσια</td></tr>
+              <tr><td>Ελιές</td><td>Δέντρο</td></tr>
+              <tr><td>Ποπ κορν</td><td>Τραγανό</td></tr>
+              <tr><td>Σοκολάτα</td><td>Δώρο</td></tr>
+              <tr><td>Μακαρόνια με κιμά</td><td>Πιρούνι</td></tr>
+              <tr><td>Χταπόδι</td><td>Σχάρα</td></tr>
+              <tr><td>Βραστό αυγό</td><td>Κατσαρόλα</td></tr>
+              <tr><td>Λεμονάδα</td><td>Παγάκια</td></tr>
+              <tr><td>Κρέπα</td><td>Γέμιση</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-orange wl-cat" id="meri">
+        <h3>Μέρη</h3>
+        <p class="note">Πείτε τι κάνει κανείς εκεί, τι ακούει ή τι μυρίζει.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Μυστική λέξη</th><th>Στοιχείο για τον imposter</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Παραλία</td><td>Πετσέτα</td></tr>
+              <tr><td>Περίπτερο</td><td>Γωνία</td></tr>
+              <tr><td>Λαϊκή αγορά</td><td>Σακούλες</td></tr>
+              <tr><td>Φούρνος</td><td>Μυρωδιά</td></tr>
+              <tr><td>Ταβέρνα</td><td>Παρέα</td></tr>
+              <tr><td>Καφενείο</td><td>Εφημερίδα</td></tr>
+              <tr><td>ΚΕΠ</td><td>Χαρτιά</td></tr>
+              <tr><td>Εφορία</td><td>Άγχος</td></tr>
+              <tr><td>Αεροδρόμιο</td><td>Καθυστέρηση</td></tr>
+              <tr><td>Λιμάνι</td><td>Αναμονή</td></tr>
+              <tr><td>Πλοίο</td><td>Εισιτήριο</td></tr>
+              <tr><td>Μετρό</td><td>Σκάλες</td></tr>
+              <tr><td>Σούπερ μάρκετ</td><td>Λίστα</td></tr>
+              <tr><td>Φαρμακείο</td><td>Κρυολόγημα</td></tr>
+              <tr><td>Οδοντιατρείο</td><td>Καρέκλα</td></tr>
+              <tr><td>Κομμωτήριο</td><td>Καθρέφτης</td></tr>
+              <tr><td>Γυμναστήριο</td><td>Συνδρομή</td></tr>
+              <tr><td>Βιβλιοθήκη</td><td>Ράφια</td></tr>
+              <tr><td>Θερινό σινεμά</td><td>Αστέρια</td></tr>
+              <tr><td>Γήπεδο</td><td>Φωνές</td></tr>
+              <tr><td>Ακρόπολη</td><td>Ανηφόρα</td></tr>
+              <tr><td>Πλατεία του χωριού</td><td>Παγκάκια</td></tr>
+              <tr><td>Κάμπινγκ</td><td>Γείτονες</td></tr>
+              <tr><td>Εκκλησία</td><td>Ησυχία</td></tr>
+              <tr><td>Ασανσέρ</td><td>Αμηχανία</td></tr>
+              <tr><td>Ταράτσα</td><td>Θέα</td></tr>
+              <tr><td>Σχολική τάξη</td><td>Φασαρία</td></tr>
+              <tr><td>Νοσοκομείο</td><td>Επισκέψεις</td></tr>
+              <tr><td>Βενζινάδικο</td><td>Δρόμος</td></tr>
+              <tr><td>Διόδια</td><td>Ψιλά</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-purple wl-cat" id="kathimerina-pragmata">
+        <h3>Καθημερινά πράγματα</h3>
+        <p class="note">Πράγματα που όλοι ξέρουν, αλλά περιγράφονται πιο δύσκολα απ’ όσο νομίζεις.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Μυστική λέξη</th><th>Στοιχείο για τον imposter</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Τηλεκοντρόλ</td><td>Κουμπιά</td></tr>
+              <tr><td>Ομπρέλα</td><td>Αέρας</td></tr>
+              <tr><td>Οδοντόβουρτσα</td><td>Μπάνιο</td></tr>
+              <tr><td>Ηλεκτρική σκούπα</td><td>Φασαρία</td></tr>
+              <tr><td>Ψυγείο</td><td>Κουζίνα</td></tr>
+              <tr><td>Κλειδιά</td><td>Τσέπη</td></tr>
+              <tr><td>Φορτιστής</td><td>Πρίζα</td></tr>
+              <tr><td>Ξυπνητήρι</td><td>Πρωί</td></tr>
+              <tr><td>Καθρέφτης</td><td>Πρόσωπο</td></tr>
+              <tr><td>Ψαλίδι</td><td>Χαρτί</td></tr>
+              <tr><td>Σίδερο</td><td>Πουκάμισο</td></tr>
+              <tr><td>Πλυντήριο</td><td>Κάλτσες</td></tr>
+              <tr><td>Πιστολάκι μαλλιών</td><td>Ζέστη</td></tr>
+              <tr><td>Μαξιλάρι</td><td>Μαλακό</td></tr>
+              <tr><td>Παντόφλες</td><td>Χειμώνας</td></tr>
+              <tr><td>Χαλί</td><td>Σκόνη</td></tr>
+              <tr><td>Κουρτίνα</td><td>Ύφασμα</td></tr>
+              <tr><td>Τηγάνι</td><td>Λάδι</td></tr>
+              <tr><td>Μπρίκι</td><td>Χερούλι</td></tr>
+              <tr><td>Θερμοσίφωνας</td><td>Διακόπτης</td></tr>
+              <tr><td>Ανεμιστήρας</td><td>Καλοκαίρι</td></tr>
+              <tr><td>Αντηλιακό</td><td>Πλάτη</td></tr>
+              <tr><td>Σαγιονάρες</td><td>Δάχτυλα</td></tr>
+              <tr><td>Γυαλιά ηλίου</td><td>Φως</td></tr>
+              <tr><td>Πορτοφόλι</td><td>Κάρτες</td></tr>
+              <tr><td>Σφουγγαρίστρα</td><td>Νερό</td></tr>
+              <tr><td>Λάμπα</td><td>Ταβάνι</td></tr>
+              <tr><td>Χαρτί υγείας</td><td>Ρολό</td></tr>
+              <tr><td>Μαγνητάκι ψυγείου</td><td>Διακοπές</td></tr>
+              <tr><td>Τάπερ</td><td>Καπάκι</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-pink wl-cat" id="zoi-stin-ellada">
+        <h3>Ζωή στην Ελλάδα</h3>
+        <p class="note">Γιορτές, έθιμα και καθημερινότητα στην Ελλάδα. Ιδανική κατηγορία όταν όλη η παρέα έχει μεγαλώσει με αυτά.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Μυστική λέξη</th><th>Στοιχείο για τον imposter</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Πάσχα</td><td>Άνοιξη</td></tr>
+              <tr><td>Τσουρέκι</td><td>Ζύμη</td></tr>
+              <tr><td>Λαμπάδα</td><td>Νονά</td></tr>
+              <tr><td>Βασιλόπιτα</td><td>Τύχη</td></tr>
+              <tr><td>Κουραμπιέδες</td><td>Βούτυρο</td></tr>
+              <tr><td>Μελομακάρονα</td><td>Καρύδια</td></tr>
+              <tr><td>Καρναβάλι</td><td>Στολή</td></tr>
+              <tr><td>Χαρταετός</td><td>Λόφος</td></tr>
+              <tr><td>Τσικνοπέμπτη</td><td>Γλέντι</td></tr>
+              <tr><td>Παρέλαση</td><td>Μαθητές</td></tr>
+              <tr><td>Δεκαπενταύγουστος</td><td>Νησιά</td></tr>
+              <tr><td>Ονομαστική γιορτή</td><td>Ευχές</td></tr>
+              <tr><td>Γάμος</td><td>Χορός</td></tr>
+              <tr><td>Βάφτιση</td><td>Μπομπονιέρα</td></tr>
+              <tr><td>Κάλαντα</td><td>Παιδιά</td></tr>
+              <tr><td>Κομπολόι</td><td>Χέρι</td></tr>
+              <tr><td>Κακό μάτι</td><td>Γιαγιά</td></tr>
+              <tr><td>Τάβλι</td><td>Καφενείο</td></tr>
+              <tr><td>Μπουζούκι</td><td>Νύχτα</td></tr>
+              <tr><td>Ζεϊμπέκικο</td><td>Κύκλος</td></tr>
+              <tr><td>Συρτάκι</td><td>Τουρίστες</td></tr>
+              <tr><td>Πανελλήνιες</td><td>Ιούνιος</td></tr>
+              <tr><td>Στρατός</td><td>Κούρεμα</td></tr>
+              <tr><td>Eurovision</td><td>Ψήφοι</td></tr>
+              <tr><td>Πρωτομαγιά</td><td>Λουλούδια</td></tr>
+              <tr><td>Κοινόχρηστα</td><td>Λογαριασμός</td></tr>
+              <tr><td>Απεργία</td><td>Ταλαιπωρία</td></tr>
+              <tr><td>Καύσωνας</td><td>Ιούλιος</td></tr>
+              <tr><td>Κουμπάρος</td><td>Δαχτυλίδια</td></tr>
+              <tr><td>Πρωτοχρονιά</td><td>Τράπουλα</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-pink wl-after" id="me-xartakia">
+        <h2>Imposter με χαρτάκια</h2>
+        <p>Χρειάζεστε μόνο χαρτί, ένα στυλό και τη λίστα πιο πάνω. Ένας από εσάς μοιράζει και δεν παίζει σε αυτόν τον γύρο.</p>
+        <ol class="stack steps">
+          <li>Όποιος μοιράζει διαλέγει μια λέξη από τη λίστα και δεν τη λέει σε κανέναν.</li>
+          <li>Γράψτε τη λέξη σε ένα χαρτάκι για κάθε παίκτη, αλλά στο ένα γράψτε Imposter. Προσθέστε εκεί και το στοιχείο, αν θέλετε να βοηθήσετε τον imposter.</li>
+          <li>Διπλώστε τα χαρτάκια, ανακατέψτε τα, και ο καθένας τραβάει ένα χωρίς να το δείξει.</li>
+          <li>Πείτε με τη σειρά από ένα πράγμα για τη λέξη. Μετά μετρήστε ως το τρία και δείξτε ποιον υποψιάζεστε, όπως και στο κινητό.</li>
+          <li>Στον επόμενο γύρο μοιράζει ο παίκτης που κάθεται στα αριστερά.</li>
+        </ol>
+      </section>
+
+      <section class="section tone-orange" id="treis-paiktes">
+        <h2>Imposter με τρεις παίκτες</h2>
+        <p>Με τρεις ο γύρος τελειώνει γρήγορα, γιατί αρκεί οι δύο που ξέρουν τη λέξη να καταλάβουν ο ένας τον άλλον. Για να είναι πιο δίκαιο:</p>
+        <ol class="stack steps">
+          <li>Μοιράστε ρόλους με το κινητό, για να μη μείνει κανείς έξω.</li>
+          <li>Πείτε μόνο μία λέξη ο καθένας, μία φορά, και δείξτε αμέσως.</li>
+          <li>Αφήστε το στοιχείο ενεργοποιημένο και κρατήστε σκορ. Ο imposter παίρνει έναν πόντο αν δεν τον πιάσετε και έναν αν μαντέψει τη λέξη. Οι άλλοι παίρνουν από έναν πόντο αν δείξουν σωστά. Όποιος φτάσει πρώτος στους πέντε, κερδίζει.</li>
+        </ol>
+      </section>
+
+      <section class="section faq tone-purple" id="syxnes-erotiseis">
+        <h2>Συχνές ερωτήσεις για το Imposter</h2>
+        <h3>Παίζεται το Imposter στα ελληνικά με ένα μόνο κινητό;</h3>
+        <p>Ναι. Διαλέξτε εδώ πόσοι παίζετε και ποια κατηγορία θέλετε, και περάστε το κινητό από χέρι σε χέρι. Όταν δουν όλοι τον ρόλο τους, αφήστε το στο τραπέζι και αρχίστε να περιγράφετε τη λέξη.</p>
+        <h3>Πόσα άτομα χρειάζονται;</h3>
+        <p>Από τρία έως δώδεκα. Συνήθως είναι πιο ωραίο με τέσσερα έως οκτώ.</p>
+        <h3>Σε τι χρησιμεύει το στοιχείο;</h3>
+        <p>Ο imposter παίρνει μία λέξη που έχει σχέση με τη μυστική, για παράδειγμα Τυρί όταν η λέξη είναι Πίτσα. Αρκεί για να μπλοφάρει. Απενεργοποιήστε το στοιχείο αν θέλετε πιο δύσκολο παιχνίδι.</p>
+        <h3>Λέγεται imposter, impostor ή απατεώνας;</h3>
+        <p>Είναι το ίδιο παιχνίδι. Το imposter και το impostor είναι δύο γραφές της ίδιας αγγλικής λέξης, που σημαίνει απατεώνας. Θα το δείτε γραμμένο και ιμπόστερ ή ιμπόστορ.</p>
+        <h3>Υπάρχει η εφαρμογή Antics στα ελληνικά;</h3>
+        <p>Όχι. Το παιχνίδι σε αυτή τη σελίδα είναι στα ελληνικά, αλλά η εφαρμογή δεν είναι. Σε κινητό ρυθμισμένο στα ελληνικά ανοίγει στα αγγλικά, και από τις ρυθμίσεις μπορείτε να διαλέξετε και γερμανικά, γαλλικά, ιταλικά, ισπανικά, πορτογαλικά, ολλανδικά, πολωνικά, τσεχικά ή σουηδικά.</p>
+        <h3>Κοστίζει κάτι;</h3>
+        <p>Όχι. Εδώ παίζετε δωρεάν, χωρίς διαφημίσεις και χωρίς λογαριασμό. Το Imposter είναι δωρεάν και στην εφαρμογή, αλλά όχι στα ελληνικά.</p>
+      </section>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>Δέκα παιχνίδια για παρέες σε μία εφαρμογή, στα αγγλικά</h2>
+        <p>Το Antics δεν υπάρχει στα ελληνικά. Αν δεν σας πειράζει να παίξετε στα αγγλικά, το Imposter είναι δωρεάν στην εφαρμογή, χωρίς διαφημίσεις και χωρίς λογαριασμό.</p>
+        <a class="cta" href="/get/?c=lang-el">Κατέβασε το Antics στα αγγλικά</a>
+        <div class="cta-qr">
+          <img src="/el/paixnidi-imposter/qr.png" width="120" height="120" alt="Κωδικός QR που ανοίγει το Antics στο κινητό" loading="lazy">
+          <p>Είσαι σε υπολογιστή; Σκάναρε τον κωδικό με την κάμερα του κινητού σου.</p>
+        </div>
+      </div>
+
+      <footer class="site-foot">
+        <a href="/" hreflang="en">Antics (στα αγγλικά)</a> · <a href="/privacy.html" hreflang="en">Πολιτική απορρήτου (στα αγγλικά)</a><br>
+        Να προσέχετε ο ένας τον άλλον.
+      </footer>
+    </div>
+  </main>
+  </div>
+
+  <aside class="installbar" aria-label="Λήψη της εφαρμογής">
+    <img src="/img/icon-192.png" alt="" width="40" height="40">
+    <p><strong>Antics</strong><span>Παιχνίδια παρέας</span></p>
+    <a class="btn btn--sm" href="/get/?c=lang-el">Λήψη στα αγγλικά</a>
+  </aside>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "el",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Παίζεται το Imposter στα ελληνικά με ένα μόνο κινητό;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ναι. Διαλέξτε εδώ πόσοι παίζετε και ποια κατηγορία θέλετε, και περάστε το κινητό από χέρι σε χέρι. Όταν δουν όλοι τον ρόλο τους, αφήστε το στο τραπέζι και αρχίστε να περιγράφετε τη λέξη."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Πόσα άτομα χρειάζονται;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Από τρία έως δώδεκα. Συνήθως είναι πιο ωραίο με τέσσερα έως οκτώ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Σε τι χρησιμεύει το στοιχείο;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ο imposter παίρνει μία λέξη που έχει σχέση με τη μυστική, για παράδειγμα Τυρί όταν η λέξη είναι Πίτσα. Αρκεί για να μπλοφάρει. Απενεργοποιήστε το στοιχείο αν θέλετε πιο δύσκολο παιχνίδι."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Λέγεται imposter, impostor ή απατεώνας;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Είναι το ίδιο παιχνίδι. Το imposter και το impostor είναι δύο γραφές της ίδιας αγγλικής λέξης, που σημαίνει απατεώνας. Θα το δείτε γραμμένο και ιμπόστερ ή ιμπόστορ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Υπάρχει η εφαρμογή Antics στα ελληνικά;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Το παιχνίδι σε αυτή τη σελίδα είναι στα ελληνικά, αλλά η εφαρμογή δεν είναι. Σε κινητό ρυθμισμένο στα ελληνικά ανοίγει στα αγγλικά, και από τις ρυθμίσεις μπορείτε να διαλέξετε και γερμανικά, γαλλικά, ιταλικά, ισπανικά, πορτογαλικά, ολλανδικά, πολωνικά, τσεχικά ή σουηδικά."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Κοστίζει κάτι;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Εδώ παίζετε δωρεάν, χωρίς διαφημίσεις και χωρίς λογαριασμό. Το Imposter είναι δωρεάν και στην εφαρμογή, αλλά όχι στα ελληνικά."
+      }
+    }
+  ]
+}
+</script>
+<!-- Same code as /imposter-game/dealer.js with the Greek copy, inline because the shared file has no el entry (as /sv/imposter-spel/ does). Once it has one, replace this script with the shared src. -->
+<script>
+(function () {
+  'use strict';
+
+  var MIN_PLAYERS = 3;          // the app's MIN_PLAYERS
+  var MAX_PLAYERS = 12;         // the app's MAX_PLAYERS
+  var ROUNDS_PER_BLOCK = 3;     // the wall comes after the third finished round
+  var WORDS_URL = '/el/paixnidi-imposter/words.json';
+
+  var COPY = {
+    deal: function (n) { return 'Μοίρασε ρόλους (' + n + ' παίκτες)'; },
+    player: function (n) { return 'Παίκτης ' + n; },
+    round: function (n) { return 'Γύρος ' + n; },
+    category: function (name) { return 'Κατηγορία: ' + name; },
+    yourWord: 'Η μυστική λέξη',
+    youreAt: 'Το μυστικό μέρος',
+    wordBody: 'Περίγραψέ την χωρίς να την πεις. Ο imposter ακούει.',
+    placeBody: 'Περίγραψέ το χωρίς να το προδώσεις. Ο imposter ακούει.',
+    impTitle: 'Είσαι ο IMPOSTER',
+    impBodyWord: 'Όλοι οι άλλοι ξέρουν τη λέξη. Κάνε πως την ξέρεις κι εσύ και πρόσεχε μη σε πιάσουν.',
+    impBodyPlace: 'Όλοι οι άλλοι ξέρουν το μέρος. Κάνε πως το ξέρεις κι εσύ και πρόσεχε μη σε πιάσουν.',
+    hintTitle: 'Το στοιχείο σου',
+    next: 'Δώσε το κινητό στον επόμενο',
+    allSeen: 'Είδαν όλοι τον ρόλο τους',
+    talkWord: 'Με τη σειρά, ο καθένας περιγράφει τη λέξη χωρίς να την πει. Όταν ακούσετε αρκετά, μετρήστε ως το τρία και δείξτε όλοι ποιον υποψιάζεστε.',
+    talkPlace: 'Με τη σειρά, ο καθένας περιγράφει το μέρος χωρίς να πει ποιο είναι. Όταν ακούσετε αρκετά, μετρήστε ως το τρία και δείξτε όλοι ποιον υποψιάζεστε.',
+    starts: function (p) { return 'Ξεκινάει ο ' + p; },
+    wasWord: 'Η λέξη ήταν',
+    wasPlace: 'Το μέρος ήταν',
+    hintWas: function (h) { return 'Ο imposter είχε μόνο αυτό το στοιχείο: «' + h + '».'; },
+    loadFail: 'Δεν φορτώθηκαν οι λέξεις. Έλεγξε τη σύνδεσή σου και ανανέωσε τη σελίδα.'
+  };
+  var COPY_INTL = { el: COPY };
+
+  function $(id) { return document.getElementById(id); }
+  var root = $('idl');
+  if (!root) return;
+
+  var LANG = root.getAttribute('data-lang');
+  if (!COPY_INTL.hasOwnProperty(LANG)) LANG = 'en';
+  else COPY = COPY_INTL[LANG];
+  var wordsAttr = root.getAttribute('data-words') || '';
+  if (/^\/[a-z0-9\/-]+\.json$/.test(wordsAttr)) WORDS_URL = wordsAttr;
+  var codeAttr = root.getAttribute('data-code') || '';
+  var DEFAULT_CODE = /^[a-z0-9-]{1,32}$/.test(codeAttr) ? codeAttr : 'lang-el';
+
+  var promo = { code: null, offer: null };
+  try {
+    var q = location.search.toLowerCase();
+    var mc = /[?&]c=([a-z0-9-]{1,32})(&|$)/.exec(q);
+    var mo = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
+    if (mc) promo.code = mc[1];
+    if (mo) promo.offer = mo[1].toUpperCase();
+    if (promo.code || promo.offer) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
+    else { var saved = sessionStorage.getItem('anticsPlayPromo'); if (saved) promo = JSON.parse(saved) || promo; }
+  } catch (e) {}
+  (function applyPromo() {
+    var code = /^[a-z0-9-]{1,32}$/.test(promo.code || '') ? promo.code : null;
+    var offer = /^[A-Z0-9]{1,20}$/.test(promo.offer || '') ? promo.offer : null;
+    promo.code = code; promo.offer = offer;
+    $('idl-get').href = '/get/?c=' + (code || DEFAULT_CODE) + (offer ? '&o=' + offer : '');
+    if (offer && /iphone|ipad|ipod/i.test(navigator.userAgent)) $('idl-offer').hidden = false;
+  })();
+
+  var PLAY_SID = 'web-' + Math.random().toString(36).slice(2, 10);
+  function beacon(name, props) {
+    if (!/(^|\.)anticsapp\.com$/.test(location.hostname)) return;
+    try {
+      fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
+        method: 'POST',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json', 'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504' },
+        body: JSON.stringify({ events: [{ name: name, props: props, ts: new Date().toISOString(), sessionId: PLAY_SID, appVersion: 'site', platform: 'web' }] })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  var decks = null;
+  var loading = null;
+  function isText(s) { return typeof s === 'string' && s.length > 0 && s.length <= 80; }
+  function load() {
+    if (decks) return Promise.resolve(decks);
+    if (loading) return loading;
+    loading = fetch(WORDS_URL, { credentials: 'omit' })
+      .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (data) {
+        var out = [];
+        (data && data.decks || []).forEach(function (d) {
+          if (!d || !isText(d.id) || !isText(d.name) || !Array.isArray(d.words)) return;
+          var words = d.words.filter(function (w) {
+            return Array.isArray(w) && isText(w[0]) && (w[1] === '' || isText(w[1]));
+          });
+          if (words.length) out.push({ id: d.id, name: d.name, kind: d.kind === 'place' ? 'place' : 'word', words: words, queue: null });
+        });
+        if (!out.length) throw new Error('no words');
+        decks = out;
+        return decks;
+      })
+      .catch(function (e) { loading = null; throw e; });
+    return loading;
+  }
+  load().catch(function () {});   // start early; a failure is retried on Deal
+
+  function shuffle(n) {
+    var a = [];
+    for (var i = 0; i < n; i++) a.push(i);
+    for (var j = a.length - 1; j > 0; j--) {
+      var k = Math.floor(Math.random() * (j + 1));
+      var t = a[j]; a[j] = a[k]; a[k] = t;
+    }
+    return a;
+  }
+  function rand(n) { return Math.floor(Math.random() * n); }
+
+  function left(deck) { return deck.queue ? deck.queue.length : deck.words.length; }
+  function drawFrom(deck) {
+    if (!deck.queue || !deck.queue.length) deck.queue = shuffle(deck.words.length);
+    return deck.words[deck.queue.pop()];
+  }
+  function pickDeck(id) {
+    if (id !== 'mix') {
+      for (var i = 0; i < decks.length; i++) if (decks[i].id === id) return decks[i];
+    }
+    var total = 0;
+    decks.forEach(function (d) { total += left(d); });
+    if (total === 0) {
+      decks.forEach(function (d) { d.queue = null; });
+      decks.forEach(function (d) { total += left(d); });
+    }
+    var roll = Math.random() * total;
+    for (var j = 0; j < decks.length; j++) {
+      roll -= left(decks[j]);
+      if (roll < 0) return decks[j];
+    }
+    return decks[decks.length - 1];
+  }
+
+  var state = {
+    players: 5,              // the app's default
+    deckId: 'mix',
+    hintOn: true,            // the app's default
+    roundNo: 0,              // rounds dealt this visit
+    blockOpen: false,        // a block of three has started and not hit the wall
+    blockRounds: 0,          // finished rounds in the open block
+    round: null,             // { deck, word, hint, imposter, starter }
+    turn: 0
+  };
+
+  var screens = ['setup', 'pass', 'secret', 'talk', 'result', 'wall'];
+  var shownAt = 0;
+  var SETTLE_MS = 450;
+  function settled() { return Date.now() - shownAt >= SETTLE_MS; }
+  // The page takes no taps until a new screen settles, so the second tap of a
+  // double tap cannot land on a link and leave mid-round (as in dealer.js).
+  document.addEventListener('click', function (e) {
+    if (settled()) return;
+    e.preventDefault();
+    e.stopPropagation();
+  }, true);
+  function visibleBottom() {
+    var bar = document.querySelector('.installbar');
+    if (bar && !bar.classList.contains('is-tucked') && bar.getBoundingClientRect().height > 0) {
+      return Math.min(bar.getBoundingClientRect().top - 8, window.innerHeight);
+    }
+    return window.innerHeight;
+  }
+
+  (function tuckBar() {
+    var bar = document.querySelector('.installbar');
+    if (!bar || !('IntersectionObserver' in window)) return;
+    function tuck(on, still) {
+      var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(Boolean);
+      var i = list.indexOf('imposter');
+      if (on && i < 0) list.push('imposter');
+      if (!on && i > -1) list.splice(i, 1);
+      if (list.length) bar.setAttribute('data-tuck', list.join(' '));
+      else bar.removeAttribute('data-tuck');
+      if (bar.classList.contains('is-tucked') === list.length > 0) return;
+      if (still) bar.style.transition = 'none';
+      bar.classList.toggle('is-tucked', list.length > 0);
+      if (still) { void bar.offsetWidth; bar.style.transition = ''; }
+    }
+    var r = root.getBoundingClientRect();
+    var seen = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+    if (r.height > 0 && seen / r.height >= 0.4) tuck(true, true);
+    new IntersectionObserver(function (entries) {
+      var e = entries[entries.length - 1];
+      tuck(e.isIntersecting && e.intersectionRatio >= 0.399);
+    }, { threshold: [0, 0.4, 1] }).observe(root);
+  })();
+
+  function fitBig(el) {
+    el.style.fontSize = '';
+    if (!el.clientWidth) return;
+    var size = parseFloat(getComputedStyle(el).fontSize);
+    var floor = 16;
+    while (size > floor && splitsAWord(el)) {
+      size -= 2;
+      el.style.fontSize = size + 'px';
+    }
+  }
+  function splitsAWord(el) {
+    el.classList.add('is-fitting');
+    var over = el.scrollWidth > el.clientWidth;
+    el.classList.remove('is-fitting');
+    if (over) return true;
+    var t = el.firstChild;
+    if (!t || t.nodeType !== 3) return false;
+    var range = document.createRange(), top = null, prev = '';
+    for (var i = 0; i < t.length; i++) {
+      var ch = t.data.charAt(i);
+      range.setStart(t, i);
+      range.setEnd(t, i + 1);
+      var box = range.getClientRects()[0];
+      if (box) {
+        if (top !== null && box.top - top > box.height / 2 && !/[\s-]/.test(prev) && !/\s/.test(ch)) return true;
+        if (!/\s/.test(ch)) top = box.top;
+      }
+      prev = ch;
+    }
+    return false;
+  }
+  function show(name, focusId) {
+    shownAt = Date.now();
+    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== name); });
+    var r = root.getBoundingClientRect();
+    var bottom = visibleBottom();
+    var off = r.top < 0 || r.top > window.innerHeight * 0.6;
+    if (name !== 'setup') off = off || r.top > bottom * 0.25 || r.bottom > bottom;
+    if (off) {
+      try { root.scrollIntoView({ block: 'start' }); } catch (e) { root.scrollIntoView(true); }
+    }
+    if (focusId) { try { $(focusId).focus({ preventScroll: true }); } catch (e) {} }
+  }
+
+  function renderCount() {
+    $('idl-count').textContent = String(state.players);
+    $('idl-minus').disabled = state.players <= MIN_PLAYERS;
+    $('idl-plus').disabled = state.players >= MAX_PLAYERS;
+    $('idl-deal').textContent = COPY.deal(state.players);
+  }
+  $('idl-minus').addEventListener('click', function () {
+    state.players = Math.max(MIN_PLAYERS, state.players - 1); renderCount();
+  });
+  $('idl-plus').addEventListener('click', function () {
+    state.players = Math.min(MAX_PLAYERS, state.players + 1); renderCount();
+  });
+  Array.prototype.forEach.call(root.querySelectorAll('input[name="idl-deck"]'), function (r) {
+    r.addEventListener('change', function () { if (r.checked) state.deckId = r.value; });
+    if (r.checked) state.deckId = r.value;   // a restored form keeps its choice
+  });
+  var hintBox = $('idl-hint');
+  state.hintOn = hintBox.checked;
+  hintBox.addEventListener('change', function () { state.hintOn = hintBox.checked; });
+  renderCount();
+
+  function startBlock() {
+    state.blockOpen = true;
+    state.blockRounds = 0;
+    beacon('play_started', {
+      game: 'imposter', names: 'no', code: promo.code || 'none',
+      players: state.players, deck: state.deckId, hint: state.hintOn ? 'on' : 'off', lang: LANG
+    });
+  }
+
+  var dealBtn = $('idl-deal');
+  var errEl = $('idl-err');
+  dealBtn.addEventListener('click', function () {
+    errEl.hidden = true;
+    dealBtn.disabled = true;
+    load().then(function () {
+      dealBtn.disabled = false;
+      nextRound();
+    }, function () {
+      dealBtn.disabled = false;
+      errEl.textContent = COPY.loadFail;
+      errEl.hidden = false;
+    });
+  });
+
+  function dealRound() {
+    var deck = pickDeck(state.deckId);
+    var pair = drawFrom(deck);
+    state.round = {
+      deck: deck,
+      word: pair[0],
+      hint: state.hintOn ? (pair[1] || '') : '',
+      imposter: rand(state.players),
+      starter: rand(state.players)
+    };
+    state.roundNo++;
+    state.turn = 0;
+    $('idl-round').textContent = COPY.round(state.roundNo);
+    showPass();
+  }
+
+  function showPass() {
+    $('idl-pass-name').textContent = COPY.player(state.turn + 1);
+    show('pass', 'idl-pass-name');
+  }
+
+  function line(cls, text) {
+    var p = document.createElement('p');
+    p.className = cls;
+    p.textContent = text;
+    return p;
+  }
+
+  function fillCard(card, r, imp) {
+    while (card.firstChild) card.removeChild(card.firstChild);
+    var place = r.deck.kind === 'place';
+    card.appendChild(line('label', COPY.category(r.deck.name)));
+    if (imp) {
+      card.appendChild(line('idl-imp', COPY.impTitle));
+      card.appendChild(line('idl-body', place ? COPY.impBodyPlace : COPY.impBodyWord));
+      if (r.hint) {
+        card.appendChild(line('label', COPY.hintTitle));
+        card.appendChild(line('idl-word idl-hint', r.hint));
+      }
+    } else {
+      card.appendChild(line('label', place ? COPY.youreAt : COPY.yourWord));
+      card.appendChild(line('idl-word', r.word));
+      card.appendChild(line('idl-body', place ? COPY.placeBody : COPY.wordBody));
+    }
+    Array.prototype.forEach.call(card.querySelectorAll('.idl-imp, .idl-word'), fitBig);
+  }
+
+  $('idl-peek').addEventListener('click', function () {
+    if (!settled()) return;
+    var r = state.round;
+    var card = $('idl-card');
+    card.className = 'idl-card';
+    card.style.minHeight = '';
+    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== 'secret'); });
+    var tallest = 0;
+    fillCard(card, r, true);
+    tallest = Math.max(tallest, card.offsetHeight);
+    fillCard(card, r, false);
+    tallest = Math.max(tallest, card.offsetHeight);
+    fillCard(card, r, state.turn === r.imposter);
+    if (tallest) card.style.minHeight = tallest + 'px';
+    $('idl-next').textContent = state.turn + 1 < state.players ? COPY.next : COPY.allSeen;
+    card.classList.add('is-revealed');
+    show('secret', 'idl-card');
+  });
+
+  $('idl-next').addEventListener('click', function () {
+    if (!settled()) return;
+    var card = $('idl-card');
+    while (card.firstChild) card.removeChild(card.firstChild);
+    card.classList.remove('is-revealed');
+    card.style.minHeight = '';
+    if (state.turn + 1 < state.players) {
+      state.turn++;
+      showPass();
+      return;
+    }
+    var r = state.round;
+    $('idl-talk-body').textContent = r.deck.kind === 'place' ? COPY.talkPlace : COPY.talkWord;
+    $('idl-starter').textContent = COPY.starts(COPY.player(r.starter + 1));
+    show('talk', 'idl-talk-title');
+  });
+
+  $('idl-reveal').addEventListener('click', function () {
+    if (!settled()) return;
+    var r = state.round;
+    state.blockRounds++;
+    $('idl-res-name').textContent = COPY.player(r.imposter + 1);
+    $('idl-res-label').textContent = r.deck.kind === 'place' ? COPY.wasPlace : COPY.wasWord;
+    $('idl-res-word').textContent = r.word;
+    var hintEl = $('idl-res-hint');
+    hintEl.hidden = !r.hint;
+    hintEl.textContent = r.hint ? COPY.hintWas(r.hint) : '';
+    show('result', 'idl-res-name');
+    fitBig($('idl-res-word'));
+    turnOver($('idl-res-name'), 0);
+    turnOver($('idl-res-word'), 120);
+  });
+
+  function turnOver(el, delay) {
+    if (!el || typeof el.animate !== 'function') return;
+    try {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      el.animate(
+        [{ transform: 'perspective(900px) rotateY(-90deg)', opacity: 0 }, { transform: 'none', opacity: 1 }],
+        { duration: 300, delay: delay, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)', fill: 'backwards' }
+      );
+    } catch (e) {}
+  }
+
+  function nextRound() {
+    if (!settled()) return;
+    if (state.blockOpen && state.blockRounds >= ROUNDS_PER_BLOCK) {
+      state.blockOpen = false;
+      beacon('play_wall_reached', { game: 'imposter', cards: state.blockRounds, code: promo.code || 'none', reason: 'complete', lang: LANG });
+      show('wall', 'idl-wall-title');
+      return;
+    }
+    if (!state.blockOpen) startBlock();
+    dealRound();
+  }
+
+  $('idl-new').addEventListener('click', nextRound);
+
+  $('idl-settings').addEventListener('click', function () {
+    if (!settled()) return;
+    renderCount();
+    show('setup', null);
+  });
+
+  $('idl-more').addEventListener('click', nextRound);   // the block is closed, so this opens a new one
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

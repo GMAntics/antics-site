@@ -283,6 +283,7 @@ question games, a charades word generator and an app comparison.
 - [Imposter-spil på dansk, med kun én telefon](https://anticsapp.com/da/imposter-spil/): the free Imposter game in the browser in Danish, one phone passed round, 3 to 12 players, with a Danish word and hint list to print. Only this page is in Danish: the Antics app is not.
 - [Imposter-spill på norsk, med bare én mobil](https://anticsapp.com/no/imposter-spill/): the free Imposter game in the browser in Norwegian (Bokmål), one phone passed round, 3 to 12 players, with a Norwegian word and hint list to print. Only this page is in Norwegian: the Antics app is not.
 - [Hra Impostor po slovensky, na jednom mobile](https://anticsapp.com/sk/impostor-hra/): the free Imposter game in the browser in Slovak, one phone passed round, 3 to 12 players, with a Slovak word and hint list to print. Only this page is in Slovak: the Antics app is not.
+- [Παιχνίδι Imposter στα ελληνικά, με ένα μόνο κινητό](https://anticsapp.com/el/paixnidi-imposter/): the free Imposter game in the browser in Greek, one phone passed round, 3 to 12 players, with a Greek word and hint list to print. Only this page is in Greek: the Antics app is not.
 
 ## Guides for occasions
 
