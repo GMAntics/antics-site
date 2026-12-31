@@ -731,5 +731,15 @@
     show('setup', null);
   });
 
+  // Back, then forward again: the browser can bring the page back exactly as
+  // it was left. On the pages with no wall a role card left open is wiped and
+  // the same player is asked to tap again, so nobody else is met by the word.
+  if (!HAS_WALL) window.addEventListener('pageshow', function (e) {
+    if (!e.persisted || $('idl-secret').hidden) return;
+    var card = $('idl-card');
+    while (card.firstChild) card.removeChild(card.firstChild);
+    showPass();
+  });
+
   if (HAS_WALL) $('idl-more').addEventListener('click', nextRound);   // the block is closed, so this opens a new one
 })();

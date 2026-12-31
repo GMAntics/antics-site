@@ -78,7 +78,12 @@ unis.forEach((u, i) => {
     const label = `word ${n + 1} (${JSON.stringify(w)})`;
     if (!goodText(w, 40) || badChars.test(w)) { say(`${label}: missing, over 40 characters, untrimmed, or has a dash or markup in it`); return; }
     if (!goodText(kind, 24) || badChars.test(kind)) say(`${label}: kind is missing, over 24 characters, untrimmed, or has a dash or markup in it`);
-    else if (kind.toLowerCase() === w.toLowerCase()) say(`${label}: kind is the word itself, and the imposter sees it`);
+    else {
+      // the hint must not hold any word of the answer ("town" for "The Town Moor")
+      const bits = (s) => s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((b) => b.length > 2 && b !== 'the' && b !== 'and');
+      const shared = bits(kind).filter((b) => bits(w).includes(b));
+      if (shared.length) say(`${label}: its kind says "${shared[0]}", which is in the word, and the imposter sees it`);
+    }
     if (words.has(w.toLowerCase())) say(`${label}: listed twice`);
     words.add(w.toLowerCase());
     if (!SAMPLE && /placeholder/i.test(w)) say(`${label}: a placeholder`);
@@ -138,6 +143,7 @@ function page(u, picture) {
     .uni-once { display: grid; gap: var(--space-xs); margin-top: var(--space-2xs); padding: var(--space-s); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--r-card); }
     .page-head .note { margin: 0 0 var(--space-s); }
     .uni-link { overflow-wrap: anywhere; }
+    .tool-note a { display: inline-block; }
   </style>
 </head>
 <body>
@@ -264,7 +270,9 @@ function page(u, picture) {
 function pictureHtml(u) {
   const font = pathToFileURL(join(ROOT, 'fonts', 'bricolage-800-latin.woff2')).href;
   const longest = Math.max(...`${u.short} Imposter`.split(' ').map((w) => w.length));
-  const size = Math.min(116, Math.floor(980 / longest));
+  // a two-word name that fits one line ("Queen Mary") keeps clear of the panel
+  const oneLine = u.short.includes(' ') && u.short.length <= 12 ? u.short.length : 0;
+  const size = Math.min(116, Math.floor(980 / longest), oneLine ? Math.floor(1000 / oneLine) : 116);
   return `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><style>
 @font-face{font-family:B;font-weight:800;src:url("${font}") format("woff2")}
 *{box-sizing:border-box;margin:0}
@@ -306,7 +314,7 @@ for (const u of unis) {
   const rel = `/img/og/uni-${u.slug}.png`;
   const own = existsSync(join(OUT, rel));
   if (!own) console.warn(`${u.slug}: no picture of its own yet, using /img/og-card.png (run with --pictures)`);
-  put(`uni/${u.slug}/words.json`, JSON.stringify({ decks: [{ id: `uni-${u.slug}`, name: u.short, kind: 'word', words: u.words.map((x) => [x.w, cap(x.kind)]) }] }, null, 1) + '\n');
+  put(`uni/${u.slug}/words.json`, JSON.stringify({ decks: [{ id: `uni-${u.slug}`, name: u.short, kind: 'word', words: u.words.map((x) => [x.w.replace(/'/g, '\u2019'), cap(x.kind)]) }] }, null, 1) + '\n');
   put(`uni/${u.slug}/index.html`, page(u, own ? rel : '/img/og-card.png'));
 }
 if (!ONLY && existsSync(join(OUT, 'uni'))) {

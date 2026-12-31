@@ -1,0 +1,239 @@
+{
+ "decks": [
+  {
+   "id": "uni-durham",
+   "name": "Durham",
+   "kind": "word",
+   "words": [
+    [
+     "The Billy B",
+     "Campus"
+    ],
+    [
+     "The TLC",
+     "Campus"
+    ],
+    [
+     "Palace Green",
+     "Campus"
+    ],
+    [
+     "Elvet Riverside",
+     "Campus"
+    ],
+    [
+     "The Science Site",
+     "Campus"
+    ],
+    [
+     "Maiden Castle",
+     "Campus"
+    ],
+    [
+     "Dunelm House",
+     "Campus"
+    ],
+    [
+     "The Assembly Rooms",
+     "Campus"
+    ],
+    [
+     "Castle",
+     "Campus"
+    ],
+    [
+     "Hatfield",
+     "Campus"
+    ],
+    [
+     "Collingwood",
+     "Campus"
+    ],
+    [
+     "Van Mildert",
+     "Campus"
+    ],
+    [
+     "Josephine Butler",
+     "Campus"
+    ],
+    [
+     "Trevs",
+     "Campus"
+    ],
+    [
+     "Aidan’s",
+     "Campus"
+    ],
+    [
+     "Cuth’s",
+     "Campus"
+    ],
+    [
+     "Chad’s",
+     "Campus"
+    ],
+    [
+     "Hild Bede",
+     "Campus"
+    ],
+    [
+     "The Bailey",
+     "Campus"
+    ],
+    [
+     "Jimmy’s",
+     "Night out"
+    ],
+    [
+     "Woodgate",
+     "Night out"
+    ],
+    [
+     "Babylon",
+     "Night out"
+    ],
+    [
+     "Fabio’s",
+     "Night out"
+    ],
+    [
+     "Ozzy’s",
+     "Night out"
+    ],
+    [
+     "The Bishops’ Mill",
+     "Night out"
+    ],
+    [
+     "The Boat Club",
+     "Night out"
+    ],
+    [
+     "The Swan",
+     "Night out"
+    ],
+    [
+     "College bar crawl",
+     "Night out"
+    ],
+    [
+     "Paddy’s",
+     "Food and drink"
+    ],
+    [
+     "Urban Oven",
+     "Food and drink"
+    ],
+    [
+     "Big Bird",
+     "Food and drink"
+    ],
+    [
+     "Spags",
+     "Food and drink"
+    ],
+    [
+     "Flat White",
+     "Food and drink"
+    ],
+    [
+     "Whitechurch",
+     "Food and drink"
+    ],
+    [
+     "Vennels",
+     "Food and drink"
+    ],
+    [
+     "Chapters",
+     "Food and drink"
+    ],
+    [
+     "Market Square Tesco",
+     "Food and drink"
+    ],
+    [
+     "Durham Cathedral",
+     "Around town"
+    ],
+    [
+     "Cathedral tower",
+     "Student life"
+    ],
+    [
+     "Cardiac Hill",
+     "Around town"
+    ],
+    [
+     "Observatory Hill",
+     "Around town"
+    ],
+    [
+     "Prebends Bridge",
+     "Around town"
+    ],
+    [
+     "Elvet Bridge",
+     "Around town"
+    ],
+    [
+     "The Viaduct",
+     "Around town"
+    ],
+    [
+     "Gilesgate",
+     "Around town"
+    ],
+    [
+     "Claypath",
+     "Around town"
+    ],
+    [
+     "Whinney Hill",
+     "Around town"
+    ],
+    [
+     "North Road",
+     "Around town"
+    ],
+    [
+     "River Wear",
+     "Around town"
+    ],
+    [
+     "Rowing boats",
+     "Around town"
+    ],
+    [
+     "Matriculation",
+     "Student life"
+    ],
+    [
+     "Formals",
+     "Student life"
+    ],
+    [
+     "Durham Regatta",
+     "Big event"
+    ],
+    [
+     "Chad’s Tree",
+     "Student life"
+    ],
+    [
+     "Quarter zips",
+     "Student life"
+    ],
+    [
+     "Stash",
+     "Student life"
+    ],
+    [
+     "Doxbridge",
+     "Student life"
+    ]
+   ]
+  }
+ ]
+}
