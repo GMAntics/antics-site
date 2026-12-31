@@ -1,0 +1,515 @@
+{
+ "about": "Romanian test page words (31 Dec 2026): 120 everyday words written for Romania, not from an Antics app deck (the app has no Romanian). Written by AI, needs a native read.",
+ "lang": "ro",
+ "generated": "2026-12-31",
+ "decks": [
+  {
+   "id": "food",
+   "name": "Mâncare și băutură",
+   "kind": "word",
+   "words": [
+    [
+     "Ciorbă de burtă",
+     "Oțet"
+    ],
+    [
+     "Sarmale",
+     "Varză"
+    ],
+    [
+     "Mămăligă",
+     "Porumb"
+    ],
+    [
+     "Mici",
+     "Muștar"
+    ],
+    [
+     "Cozonac",
+     "Nucă"
+    ],
+    [
+     "Papanași",
+     "Smântână"
+    ],
+    [
+     "Zacuscă",
+     "Borcan"
+    ],
+    [
+     "Salată de boeuf",
+     "Maioneză"
+    ],
+    [
+     "Salată de vinete",
+     "Ceapă"
+    ],
+    [
+     "Șaorma",
+     "Noaptea"
+    ],
+    [
+     "Covrigi",
+     "Susan"
+    ],
+    [
+     "Pufuleți",
+     "Pungă"
+    ],
+    [
+     "Cafea",
+     "Dimineața"
+    ],
+    [
+     "Pizza",
+     "Cutie"
+    ],
+    [
+     "Popcorn",
+     "Film"
+    ],
+    [
+     "Înghețată",
+     "Cornet"
+    ],
+    [
+     "Clătite",
+     "Gem"
+    ],
+    [
+     "Cartofi prăjiți",
+     "Sare"
+    ],
+    [
+     "Ou fiert",
+     "Coajă"
+    ],
+    [
+     "Ciocolată",
+     "Pătrățele"
+    ],
+    [
+     "Pepene verde",
+     "Semințe"
+    ],
+    [
+     "Murături",
+     "Iarna"
+    ],
+    [
+     "Telemea",
+     "Saramură"
+    ],
+    [
+     "Plăcintă cu brânză",
+     "Patiserie"
+    ],
+    [
+     "Limonadă",
+     "Mentă"
+    ],
+    [
+     "Miere",
+     "Albine"
+    ],
+    [
+     "Supă cu tăiței",
+     "Duminica"
+    ],
+    [
+     "Gogoși",
+     "Zahăr"
+    ],
+    [
+     "Ceai",
+     "Răceală"
+    ],
+    [
+     "Usturoi",
+     "Miros"
+    ]
+   ]
+  },
+  {
+   "id": "places",
+   "name": "Locuri",
+   "kind": "place",
+   "words": [
+    [
+     "Plajă",
+     "Nisip"
+    ],
+    [
+     "Mall",
+     "Vitrine"
+    ],
+    [
+     "Metrou",
+     "Aglomerație"
+    ],
+    [
+     "Gară",
+     "Întârziere"
+    ],
+    [
+     "Aeroport",
+     "Bagaje"
+    ],
+    [
+     "Piață de legume",
+     "Tarabe"
+    ],
+    [
+     "Supermarket",
+     "Cărucior"
+    ],
+    [
+     "Farmacie",
+     "Rețetă"
+    ],
+    [
+     "Cabinet stomatologic",
+     "Programare"
+    ],
+    [
+     "Spital",
+     "Halat"
+    ],
+    [
+     "Sală de sport",
+     "Transpirație"
+    ],
+    [
+     "Bibliotecă",
+     "Liniște"
+    ],
+    [
+     "Sală de clasă",
+     "Catalog"
+    ],
+    [
+     "Cinema",
+     "Întuneric"
+    ],
+    [
+     "Stadion",
+     "Galerie"
+    ],
+    [
+     "Frizerie",
+     "Oglindă"
+    ],
+    [
+     "Benzinărie",
+     "Drum"
+    ],
+    [
+     "Poștă",
+     "Ghișeu"
+    ],
+    [
+     "Primărie",
+     "Acte"
+    ],
+    [
+     "Secție de poliție",
+     "Declarație"
+    ],
+    [
+     "Mănăstire",
+     "Clopot"
+    ],
+    [
+     "Pârtie de schi",
+     "Telescaun"
+    ],
+    [
+     "Cabană la munte",
+     "Lemne"
+    ],
+    [
+     "Camping",
+     "Cort"
+    ],
+    [
+     "Curtea bunicilor",
+     "Găini"
+    ],
+    [
+     "Scara blocului",
+     "Vecini"
+    ],
+    [
+     "Lift",
+     "Etaj"
+    ],
+    [
+     "Grădină zoologică",
+     "Cuști"
+    ],
+    [
+     "Parc de distracții",
+     "Țipete"
+    ],
+    [
+     "Piscină",
+     "Clor"
+    ]
+   ]
+  },
+  {
+   "id": "everyday-objects",
+   "name": "Obiecte din casă",
+   "kind": "word",
+   "words": [
+    [
+     "Telecomandă",
+     "Butoane"
+    ],
+    [
+     "Umbrelă",
+     "Ploaie"
+    ],
+    [
+     "Periuță de dinți",
+     "Baie"
+    ],
+    [
+     "Aspirator",
+     "Zgomot"
+    ],
+    [
+     "Frigider",
+     "Rece"
+    ],
+    [
+     "Chei",
+     "Buzunar"
+    ],
+    [
+     "Încărcător",
+     "Priză"
+    ],
+    [
+     "Ceas deșteptător",
+     "Dimineața"
+    ],
+    [
+     "Oglindă",
+     "Față"
+    ],
+    [
+     "Foarfecă",
+     "Hârtie"
+    ],
+    [
+     "Fier de călcat",
+     "Abur"
+    ],
+    [
+     "Mașină de spălat",
+     "Program"
+    ],
+    [
+     "Uscător de păr",
+     "Aer"
+    ],
+    [
+     "Pernă",
+     "Somn"
+    ],
+    [
+     "Papuci de casă",
+     "Hol"
+    ],
+    [
+     "Covor",
+     "Praf"
+    ],
+    [
+     "Perdea",
+     "Geam"
+    ],
+    [
+     "Sacoșă",
+     "Cumpărături"
+    ],
+    [
+     "Tigaie",
+     "Ulei"
+    ],
+    [
+     "Tirbușon",
+     "Sticlă"
+    ],
+    [
+     "Scobitoare",
+     "Lemn"
+    ],
+    [
+     "Mătură",
+     "Colț"
+    ],
+    [
+     "Găleată",
+     "Apă"
+    ],
+    [
+     "Bec",
+     "Tavan"
+    ],
+    [
+     "Lanternă",
+     "Baterii"
+    ],
+    [
+     "Rucsac",
+     "Spate"
+    ],
+    [
+     "Ochelari de soare",
+     "Vara"
+    ],
+    [
+     "Portofel",
+     "Bani"
+    ],
+    [
+     "Magnet de frigider",
+     "Suvenir"
+    ],
+    [
+     "Pătură",
+     "Canapea"
+    ]
+   ]
+  },
+  {
+   "id": "daily-life",
+   "name": "Viața de zi cu zi",
+   "kind": "word",
+   "words": [
+    [
+     "Nuntă",
+     "Plic"
+    ],
+    [
+     "Botez",
+     "Naș"
+    ],
+    [
+     "Onomastică",
+     "Prenume"
+    ],
+    [
+     "Revelion",
+     "Miezul nopții"
+    ],
+    [
+     "Paște",
+     "Ouă"
+    ],
+    [
+     "Moș Nicolae",
+     "Ghete"
+    ],
+    [
+     "Mărțișor",
+     "Șnur"
+    ],
+    [
+     "Bacalaureat",
+     "Emoții"
+    ],
+    [
+     "Permis de conducere",
+     "Examen"
+    ],
+    [
+     "Grătar",
+     "Fum"
+    ],
+    [
+     "Concediu la mare",
+     "Soare"
+    ],
+    [
+     "Navetă la serviciu",
+     "Zilnic"
+    ],
+    [
+     "Ședință",
+     "Birou"
+    ],
+    [
+     "Zi de salariu",
+     "Cont"
+    ],
+    [
+     "Mutare în casă nouă",
+     "Cutii"
+    ],
+    [
+     "Curățenie generală",
+     "Primăvara"
+    ],
+    [
+     "Coadă la ghișeu",
+     "Răbdare"
+    ],
+    [
+     "Ambuteiaj",
+     "Claxon"
+    ],
+    [
+     "Prima întâlnire",
+     "Restaurant"
+    ],
+    [
+     "Selfie",
+     "Braț"
+    ],
+    [
+     "Grup de WhatsApp",
+     "Mesaje"
+    ],
+    [
+     "Meci de fotbal",
+     "Fluier"
+    ],
+    [
+     "Table",
+     "Zaruri"
+    ],
+    [
+     "Șah",
+     "Gândire"
+    ],
+    [
+     "Karaoke",
+     "Microfon"
+    ],
+    [
+     "Horă",
+     "Cerc"
+    ],
+    [
+     "Colindători",
+     "Ușă"
+    ],
+    [
+     "Petrecere surpriză",
+     "Secret"
+    ],
+    [
+     "Zăpadă",
+     "Lopată"
+    ],
+    [
+     "Curier",
+     "Colet"
+    ]
+   ]
+  }
+ ]
+}

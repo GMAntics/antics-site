@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- Language test, 31 Dec 2026: the app has no Danish. No apple-itunes-app banner here on purpose: it would send
+       people to the store without that note, and without the lang-da tag the test is read by. -->
+  <title>Imposter-spil på dansk: gratis på én telefon | Antics</title>
+  <meta name="description" content="Spil Imposter på dansk i browseren med kun én telefon. Vælg kategori, send telefonen rundt, og find imposteren. Gratis, med regler og 120 danske ord.">
+  <link rel="canonical" href="https://anticsapp.com/da/imposter-spil/">
+  <link rel="alternate" hreflang="en" href="https://anticsapp.com/imposter-game/">
+  <link rel="alternate" hreflang="es" href="https://anticsapp.com/es/juego-del-impostor/">
+  <link rel="alternate" hreflang="pt" href="https://anticsapp.com/pt/jogo-do-impostor/">
+  <link rel="alternate" hreflang="de" href="https://anticsapp.com/de/imposter-spiel/">
+  <link rel="alternate" hreflang="fr" href="https://anticsapp.com/fr/jeu-imposteur/">
+  <link rel="alternate" hreflang="it" href="https://anticsapp.com/it/gioco-dell-impostore/">
+  <link rel="alternate" hreflang="nl" href="https://anticsapp.com/nl/imposter-spel/">
+  <link rel="alternate" hreflang="pl" href="https://anticsapp.com/pl/gra-w-impostora/">
+  <link rel="alternate" hreflang="cs" href="https://anticsapp.com/cs/impostor-hra/">
+  <link rel="alternate" hreflang="sv" href="https://anticsapp.com/sv/imposter-spel/">
+  <link rel="alternate" hreflang="da" href="https://anticsapp.com/da/imposter-spil/">
+  <link rel="alternate" hreflang="ro" href="https://anticsapp.com/ro/joc-impostor/">
+  <link rel="alternate" hreflang="x-default" href="https://anticsapp.com/imposter-game/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:locale" content="da_DK">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <meta property="og:title" content="Imposter-spil på dansk, med kun én telefon">
+  <meta property="og:description" content="Vælg kategori, send telefonen rundt, og find imposteren. Gratis i browseren, uden konto.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/da/imposter-spil/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Imposter-spil på dansk fra Antics",
+  "url": "https://anticsapp.com/da/imposter-spil/",
+  "inLanguage": "da",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Kræver JavaScript",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "Imposter på én telefon, der går på omgang, for 3 til 12 spillere",
+    "Fire ordkategorier på dansk: Mad og drikke, Steder, Hverdagsting og Typisk dansk",
+    "Valgfri ledetråd på ét ord til imposteren",
+    "Ingen konto og ingen reklamer"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "DKK"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Antics",
+    "url": "https://anticsapp.com/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Antics",
+      "item": "https://anticsapp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Imposter-spil",
+      "item": "https://anticsapp.com/da/imposter-spil/"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/js/deal.js" defer></script>
+  <style>
+    @media screen and (max-width: 559px) {
+      .wl-page .wl-table th, .wl-page .wl-table td { padding-left: 10px; padding-right: 10px; -webkit-hyphens: auto; hyphens: auto; }
+    }
+    @media print {
+      .wl-page .tool-wrap, .wl-page .page-head .lead, .wl-page #saadan-spiller-i, .wl-page #spoergsmaal, .wl-page #ordliste > p { display: none !important; }
+      .wl-page .tool-layout { display: block; }
+      .wl-page .wl-cat h3 { font-size: 16pt; margin: 0 0 3mm; }
+    }
+  </style>
+</head>
+<body class="has-installbar wl-page">
+<a class="skip" href="#main">Spring til indholdet</a>
+  <div class="page">
+    <nav class="crumb" aria-label="Brødkrummesti"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics</a> <span class="crumb-step"><span aria-hidden="true">&rsaquo;</span>&nbsp;Imposter-spil</span></nav>
+  <main class="tool-layout" id="main" tabindex="-1">
+    <header class="page-head">
+      <h1>Imposter-spil på dansk, med kun én telefon</h1>
+      <p class="lead">Vælg en kategori, og send telefonen rundt. Alle ser det samme hemmelige ord, undtagen imposteren, som må bluffe sig igennem. Gratis, uden download og uden konto. Vil I hellere spille på papir? <a class="inline" href="#ordliste">Hop til ordlisten</a>.</p>
+    </header>
+
+    <div class="tool-wrap">
+      <div class="idl" id="idl" aria-label="Del roller ud i Imposter" data-lang="da" data-words="/da/imposter-spil/words.json" data-code="lang-da">
+
+        <section class="idl-screen" id="idl-setup">
+          <div class="idl-field idl-players">
+            <span class="label" id="idl-players-label">Hvor mange spillere?</span>
+            <div class="idl-stepper" role="group" aria-labelledby="idl-players-label">
+              <button type="button" class="idl-step" id="idl-minus" aria-label="Én spiller færre">&minus;</button>
+              <output class="idl-count" id="idl-count" aria-live="polite">5</output>
+              <button type="button" class="idl-step" id="idl-plus" aria-label="Én spiller mere">+</button>
+            </div>
+          </div>
+          <fieldset class="idl-field">
+            <legend class="label">Kategori</legend>
+            <div class="idl-chips">
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="mix" checked><span>Alle kategorier</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="food"><span>Mad og drikke</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="places"><span>Steder</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="everyday-objects"><span>Hverdagsting</span></label>
+              <label class="idl-chip"><input type="radio" name="idl-deck" value="danish"><span>Typisk dansk</span></label>
+            </div>
+          </fieldset>
+          <label class="idl-switch">
+            <input type="checkbox" id="idl-hint" checked>
+            <span class="idl-track" aria-hidden="true"></span>
+            <span class="idl-switch-text"><strong>Ledetråd til imposteren</strong><span>Imposteren får ét ord at bluffe med.</span></span>
+          </label>
+          <button type="button" class="btn" id="idl-deal">Start runden (5 spillere)</button>
+          <p class="note idl-err" id="idl-err" role="alert" hidden></p>
+          <noscript><p class="note">Spillet kræver JavaScript. Længere nede finder I hele ordlisten, som også kan bruges på papir.</p></noscript>
+        </section>
+
+        <section class="idl-screen" id="idl-pass" hidden>
+          <p class="label" id="idl-round">Runde 1</p>
+          <p class="idl-sub">Giv telefonen til</p>
+          <p class="idl-name" id="idl-pass-name" tabindex="-1">Spiller 1</p>
+          <p class="note">I andre må ikke kigge med.</p>
+          <button type="button" class="btn" id="idl-peek">Tryk for at se din rolle</button>
+        </section>
+
+        <section class="idl-screen" id="idl-secret" hidden>
+          <div class="idl-card" id="idl-card" tabindex="-1"></div>
+          <button type="button" class="btn" id="idl-next">Giv telefonen videre</button>
+        </section>
+
+        <section class="idl-screen" id="idl-talk" hidden>
+          <p class="idl-title" id="idl-talk-title" tabindex="-1">Hvem bluffer?</p>
+          <p class="idl-body" id="idl-talk-body"></p>
+          <p class="idl-starter" id="idl-starter"></p>
+          <p class="note">Blev imposteren fanget? Så har imposteren ét gæt, før I viser svaret.</p>
+          <button type="button" class="btn" id="idl-reveal">Afslør imposteren</button>
+        </section>
+
+        <section class="idl-screen" id="idl-result" hidden>
+          <p class="label">Imposteren var</p>
+          <p class="idl-name" id="idl-res-name" tabindex="-1"></p>
+          <p class="label" id="idl-res-label"></p>
+          <p class="idl-word" id="idl-res-word"></p>
+          <p class="idl-body" id="idl-res-hint" hidden></p>
+          <p class="note">Blev imposteren fanget, men gættede ordet? Så vinder imposteren alligevel.</p>
+          <button type="button" class="btn" id="idl-new">Ny runde</button>
+          <button type="button" class="btn btn--ghost" id="idl-settings">Skift indstillinger</button>
+        </section>
+
+        <section class="idl-screen" id="idl-wall" hidden>
+          <p class="idl-title" id="idl-wall-title" tabindex="-1">Det var tre runder</p>
+          <p class="idl-body">Vil I prøve flere spil? Appen Antics har ti, og Imposter er gratis. Appen er ikke på dansk endnu, så dér spiller I på engelsk.</p>
+          <a class="btn" id="idl-get" href="/get/?c=lang-da">Hent Antics på engelsk</a>
+          <p class="note" id="idl-offer" hidden>Den gratis uge med Premium fra flyeren følger med, når du trykker på knappen.</p>
+          <div class="idl-qr">
+            <img src="/da/imposter-spil/qr.png" width="160" height="160" alt="QR-kode, der åbner Antics på telefonen" loading="lazy">
+            <p>Sidder du ved en computer? Scan koden med telefonens kamera.</p>
+          </div>
+          <button type="button" class="btn btn--ghost" id="idl-more">Spil tre runder til på dansk</button>
+        </section>
+
+      </div>
+      <p class="tool-note">Ordene er skrevet på dansk til denne side. Appen Antics er ikke på dansk endnu.</p>
+      <nav class="ilang" aria-label="Sprog">
+        <a href="/imposter-game/" hreflang="en" lang="en">English</a>
+        <a href="/es/juego-del-impostor/" hreflang="es" lang="es-419">Español</a>
+        <a href="/pt/jogo-do-impostor/" hreflang="pt" lang="pt-BR">Português</a>
+        <a href="/de/imposter-spiel/" hreflang="de" lang="de">Deutsch</a>
+        <a href="/fr/jeu-imposteur/" hreflang="fr" lang="fr">Français</a>
+        <a href="/it/gioco-dell-impostore/" hreflang="it" lang="it">Italiano</a>
+        <a href="/nl/imposter-spel/" hreflang="nl" lang="nl">Nederlands</a>
+        <a href="/pl/gra-w-impostora/" hreflang="pl" lang="pl">Polski</a>
+        <a href="/cs/impostor-hra/" hreflang="cs" lang="cs">Čeština</a>
+        <a href="/sv/imposter-spel/" hreflang="sv" lang="sv">Svenska</a>
+        <a href="/ro/joc-impostor/" hreflang="ro" lang="ro">Română</a>
+        <span aria-current="page">Dansk</span>
+      </nav>
+    </div>
+
+    <div class="tool-body prose">
+      <section class="section tone-cyan" id="saadan-spiller-i">
+        <h2>Regler: sådan spiller I Imposter</h2>
+        <ol class="stack steps">
+          <li>Vælg, hvor mange I er, og hvilken kategori I vil spille. Lad ledetråden være slået til, hvis imposteren skal have lidt hjælp.</li>
+          <li>Send telefonen rundt. Hver spiller trykker, ser sin rolle og giver telefonen videre. Alle får det samme hemmelige ord, undtagen imposteren.</li>
+          <li>Tag en runde om bordet. Hver spiller siger én ting om ordet uden at sige selve ordet. Imposteren lader som ingenting.</li>
+          <li>Tæl til tre, og peg på den, I mistænker. Bliver imposteren fanget, må han eller hun gætte ordet én gang, og et rigtigt gæt vinder runden. Tryk på Afslør imposteren for at se, hvem det var.</li>
+        </ol>
+        <p class="copy">Kunsten er at sige lige tilpas meget. Er ordet Rugbrød, og du siger ”mørkt, med leverpostej på”, har du røbet det. Siger du bare ”det kan man spise”, begynder de andre at kigge skævt til dig.</p>
+        <p class="copy">Vil I spille på hver sin telefon? Det kan I også gøre gratis i browseren, men den udgave er <a class="inline" href="/j/?host=1" hreflang="en">på engelsk, både knapper og ord</a>.</p>
+      </section>
+
+      <section class="section tone-lime" id="ordliste">
+        <h2>Imposter-ord på dansk, med ledetråd</h2>
+        <p class="copy">Her er alle de 120 ord, som spillet her på siden vælger imellem. Spiller I på papir, bestemmer I selv, om imposteren skal have ledetråden. Lad være med at læse listen igennem først, hvis I vil spille på telefonen.</p>
+        <p class="copy">Gå direkte til: <a class="inline" href="#mad-og-drikke">Mad og drikke</a>, <a class="inline" href="#steder">Steder</a>, <a class="inline" href="#hverdagsting">Hverdagsting</a>, <a class="inline" href="#typisk-dansk">Typisk dansk</a>.</p>
+      </section>
+
+      <section class="section tone-cyan wl-cat" id="mad-og-drikke">
+        <h3>Mad og drikke</h3>
+        <p class="note">Et godt sted at starte: alle har en mening om mad.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Hemmeligt ord</th><th>Ledetråd til imposteren</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Rugbrød</td><td>Kerner</td></tr>
+              <tr><td>Frikadeller</td><td>Pande</td></tr>
+              <tr><td>Smørrebrød</td><td>Frokost</td></tr>
+              <tr><td>Stegt flæsk</td><td>Sprødt</td></tr>
+              <tr><td>Flødebolle</td><td>Fødselsdag</td></tr>
+              <tr><td>Koldskål</td><td>Sommer</td></tr>
+              <tr><td>Risengrød</td><td>Kanel</td></tr>
+              <tr><td>Æbleskiver</td><td>December</td></tr>
+              <tr><td>Brunsviger</td><td>Klistret</td></tr>
+              <tr><td>Hotdog</td><td>Sennep</td></tr>
+              <tr><td>Leverpostej</td><td>Madpakke</td></tr>
+              <tr><td>Remoulade</td><td>Gul</td></tr>
+              <tr><td>Lakrids</td><td>Sort</td></tr>
+              <tr><td>Pizza</td><td>Ost</td></tr>
+              <tr><td>Kaffe</td><td>Morgen</td></tr>
+              <tr><td>Havregryn</td><td>Mælk</td></tr>
+              <tr><td>Kartofler</td><td>Jord</td></tr>
+              <tr><td>Wienerbrød</td><td>Bager</td></tr>
+              <tr><td>Rødgrød med fløde</td><td>Bær</td></tr>
+              <tr><td>Tarteletter</td><td>Fyld</td></tr>
+              <tr><td>Hindbærsnitter</td><td>Glasur</td></tr>
+              <tr><td>Danskvand</td><td>Bobler</td></tr>
+              <tr><td>Varm kakao</td><td>Flødeskum</td></tr>
+              <tr><td>Fiskefilet</td><td>Citron</td></tr>
+              <tr><td>Lasagne</td><td>Ovn</td></tr>
+              <tr><td>Softice</td><td>Drys</td></tr>
+              <tr><td>Jordbær</td><td>Juni</td></tr>
+              <tr><td>Popcorn</td><td>Biograf</td></tr>
+              <tr><td>Agurk</td><td>Grøn</td></tr>
+              <tr><td>Pandekager</td><td>Sukker</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-orange wl-cat" id="steder">
+        <h3>Steder</h3>
+        <p class="note">Fortæl, hvad man laver der, hvad man hører, eller hvordan der lugter.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Hemmeligt ord</th><th>Ledetråd til imposteren</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Stranden</td><td>Sand</td></tr>
+              <tr><td>En svømmehal</td><td>Omklædning</td></tr>
+              <tr><td>Et sommerhus</td><td>Ferie</td></tr>
+              <tr><td>Tivoli</td><td>Kø</td></tr>
+              <tr><td>En campingplads</td><td>Naboer</td></tr>
+              <tr><td>Biblioteket</td><td>Stille</td></tr>
+              <tr><td>Tandlægen</td><td>Stol</td></tr>
+              <tr><td>En lufthavn</td><td>Kufferter</td></tr>
+              <tr><td>Et supermarked</td><td>Kurv</td></tr>
+              <tr><td>Genbrugspladsen</td><td>Sortering</td></tr>
+              <tr><td>Et loppemarked</td><td>Brugt</td></tr>
+              <tr><td>En bodega</td><td>Stamgæster</td></tr>
+              <tr><td>En pølsevogn</td><td>Luge</td></tr>
+              <tr><td>Frisøren</td><td>Spejl</td></tr>
+              <tr><td>En rundkørsel</td><td>Biler</td></tr>
+              <tr><td>Storebæltsbroen</td><td>Udsigt</td></tr>
+              <tr><td>Et tog</td><td>Billet</td></tr>
+              <tr><td>Fitnesscentret</td><td>Svedigt</td></tr>
+              <tr><td>Zoologisk have</td><td>Familier</td></tr>
+              <tr><td>Biografen</td><td>Mørkt</td></tr>
+              <tr><td>En byggeplads</td><td>Hjelm</td></tr>
+              <tr><td>Et venteværelse</td><td>Ugeblade</td></tr>
+              <tr><td>En færge</td><td>Blæst</td></tr>
+              <tr><td>En fodboldbane</td><td>Græs</td></tr>
+              <tr><td>En børnehave</td><td>Larm</td></tr>
+              <tr><td>En kolonihave</td><td>Hæk</td></tr>
+              <tr><td>En efterskole</td><td>Unge</td></tr>
+              <tr><td>En kirke</td><td>Klokker</td></tr>
+              <tr><td>En tankstation</td><td>Kaffe</td></tr>
+              <tr><td>En festival</td><td>Mudder</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-purple wl-cat" id="hverdagsting">
+        <h3>Hverdagsting</h3>
+        <p class="note">Ting, alle kender, men som er sværere at beskrive, end man tror.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Hemmeligt ord</th><th>Ledetråd til imposteren</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Cykelhjelm</td><td>Rem</td></tr>
+              <tr><td>Cykellås</td><td>Nøgle</td></tr>
+              <tr><td>Regnjakke</td><td>Hætte</td></tr>
+              <tr><td>Paraply</td><td>Vind</td></tr>
+              <tr><td>Støvsuger</td><td>Larm</td></tr>
+              <tr><td>Fjernbetjening</td><td>Knapper</td></tr>
+              <tr><td>Tandbørste</td><td>Badeværelse</td></tr>
+              <tr><td>Opvaskebørste</td><td>Skum</td></tr>
+              <tr><td>Dyne</td><td>Varm</td></tr>
+              <tr><td>Stearinlys</td><td>Flamme</td></tr>
+              <tr><td>Ostehøvl</td><td>Skiver</td></tr>
+              <tr><td>Termokande</td><td>Låg</td></tr>
+              <tr><td>Vækkeur</td><td>Tidligt</td></tr>
+              <tr><td>Høretelefoner</td><td>Musik</td></tr>
+              <tr><td>Oplader</td><td>Ledning</td></tr>
+              <tr><td>Saks</td><td>Skarp</td></tr>
+              <tr><td>Toiletpapir</td><td>Rulle</td></tr>
+              <tr><td>Madkasse</td><td>Skole</td></tr>
+              <tr><td>Postkasse</td><td>Reklamer</td></tr>
+              <tr><td>Gummistøvler</td><td>Vandtæt</td></tr>
+              <tr><td>Flyverdragt</td><td>Vinter</td></tr>
+              <tr><td>Vasketøjskurv</td><td>Sokker</td></tr>
+              <tr><td>Grill</td><td>Kul</td></tr>
+              <tr><td>Havestol</td><td>Terrasse</td></tr>
+              <tr><td>Solbriller</td><td>Sommer</td></tr>
+              <tr><td>Viskestykke</td><td>Køkken</td></tr>
+              <tr><td>Trillebør</td><td>Hjul</td></tr>
+              <tr><td>Elkedel</td><td>Damp</td></tr>
+              <tr><td>Røgalarm</td><td>Loft</td></tr>
+              <tr><td>Køleskabsmagnet</td><td>Souvenir</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-pink wl-cat" id="typisk-dansk">
+        <h3>Typisk dansk</h3>
+        <p class="note">Højtider, traditioner og hverdag i Danmark. Bedst, når alle ved bordet er vokset op med dem.</p>
+        <div class="table-wrap">
+          <table class="wl-table">
+            <thead>
+              <tr><th>Hemmeligt ord</th><th>Ledetråd til imposteren</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Fastelavn</td><td>Udklædning</td></tr>
+              <tr><td>Sankthans</td><td>Bål</td></tr>
+              <tr><td>Juletræ</td><td>Pynt</td></tr>
+              <tr><td>Nytårstalen</td><td>Fjernsyn</td></tr>
+              <tr><td>Konfirmation</td><td>Gaver</td></tr>
+              <tr><td>Polterabend</td><td>Bryllup</td></tr>
+              <tr><td>Blå mandag</td><td>Fri</td></tr>
+              <tr><td>MitID</td><td>Kode</td></tr>
+              <tr><td>Dannebrog</td><td>Fødselsdag</td></tr>
+              <tr><td>Hygge</td><td>Tæppe</td></tr>
+              <tr><td>Pant</td><td>Automat</td></tr>
+              <tr><td>Julefrokost</td><td>Kollegaer</td></tr>
+              <tr><td>Kagemand</td><td>Børn</td></tr>
+              <tr><td>Dankort</td><td>Betaling</td></tr>
+              <tr><td>Cykelsti</td><td>Trafik</td></tr>
+              <tr><td>Studenterhue</td><td>Hvid</td></tr>
+              <tr><td>Studentervogn</td><td>Musik</td></tr>
+              <tr><td>Pakkeleg</td><td>Terninger</td></tr>
+              <tr><td>Mandelgave</td><td>Skjult</td></tr>
+              <tr><td>Adventskrans</td><td>Søndag</td></tr>
+              <tr><td>Kalenderlys</td><td>Tal</td></tr>
+              <tr><td>Gækkebrev</td><td>Rim</td></tr>
+              <tr><td>Sølvbryllup</td><td>Jubilæum</td></tr>
+              <tr><td>Grundlovsdag</td><td>Taler</td></tr>
+              <tr><td>Fredagsbar</td><td>Studerende</td></tr>
+              <tr><td>Fællesspisning</td><td>Langborde</td></tr>
+              <tr><td>Grundejerforening</td><td>Regler</td></tr>
+              <tr><td>Håndbold</td><td>Mål</td></tr>
+              <tr><td>Julekalender</td><td>Låger</td></tr>
+              <tr><td>Rundstykker</td><td>Weekend</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section tone-pink wl-after" id="paa-papir">
+        <h2>Spil Imposter på papir</h2>
+        <p>I skal bare bruge papir, en kuglepen og listen ovenfor. Én af jer deler ud og sidder over i den runde.</p>
+        <ol class="stack steps">
+          <li>Den, der deler ud, vælger et ord fra listen og holder det for sig selv.</li>
+          <li>Skriv ordet på en seddel til hver spiller, men skriv Imposter på den ene. Skriv også ledetråden på, hvis imposteren skal have hjælp.</li>
+          <li>Fold sedlerne, bland dem, og lad alle trække én uden at vise den.</li>
+          <li>Tag en runde, hvor I siger én ting hver. Tæl så til tre, og peg, præcis som når I spiller på telefonen.</li>
+          <li>I næste runde er det personen til venstre, der deler ud.</li>
+        </ol>
+      </section>
+
+      <section class="section tone-orange" id="tre-spillere">
+        <h2>Imposter med tre spillere</h2>
+        <p>Med tre går det hurtigt, for de to, der kender ordet, skal bare finde hinanden. Sådan bliver det mere lige:</p>
+        <ol class="stack steps">
+          <li>Brug telefonen til at dele ud, så ingen skal sidde over.</li>
+          <li>Sig kun ét ord hver, tag kun én runde, og peg med det samme.</li>
+          <li>Slå ledetråden til, og hold styr på pointene. Imposteren får et point for ikke at blive fanget og et for at gætte ordet. De andre får et point hver, hvis de peger rigtigt. Først til fem vinder.</li>
+        </ol>
+      </section>
+
+      <section class="section faq tone-purple" id="spoergsmaal">
+        <h2>Spørgsmål om Imposter</h2>
+        <h3>Kan man spille Imposter på dansk med kun én telefon?</h3>
+        <p>Ja. Vælg antal spillere og kategori her på siden, og send telefonen rundt. Når alle har set deres rolle, lægger I telefonen på bordet og går i gang med at beskrive ordet.</p>
+        <h3>Hvor mange skal man være?</h3>
+        <p>Fra tre til tolv. Det fungerer som regel bedst med fire til otte.</p>
+        <h3>Hvad skal ledetråden bruges til?</h3>
+        <p>Imposteren får et ord, der har noget med det hemmelige ord at gøre, for eksempel Ost, når ordet er Pizza. Det er lige nok til at bluffe med. Slå ledetråden fra, hvis det skal være sværere.</p>
+        <h3>Hedder det imposter, impostor eller bedrageren?</h3>
+        <p>Det er det samme spil. Imposter og impostor er to engelske stavemåder, og på dansk betyder det bedrager. De fleste siger bare imposter.</p>
+        <h3>Findes appen Antics på dansk?</h3>
+        <p>Nej, ikke endnu. Spillet her på siden er på dansk, men det er appen ikke. På en dansk telefon åbner den på engelsk, og under indstillingerne kan man også vælge svensk, tysk, nederlandsk, fransk, spansk, portugisisk, italiensk, polsk eller tjekkisk.</p>
+        <h3>Koster det noget?</h3>
+        <p>Nej. Her spiller I gratis, uden reklamer og uden at oprette en konto. Imposter er også gratis i appen, men altså ikke på dansk.</p>
+      </section>
+
+      <div class="cta-block">
+        <img class="cta-icon" src="/img/icon-192.png" alt="" width="56" height="56" loading="lazy">
+        <h2>Ti festspil i én app, på engelsk</h2>
+        <p>Antics er ikke på dansk endnu. Har I det fint med at spille på engelsk, er Imposter gratis i appen, uden reklamer og uden konto.</p>
+        <a class="cta" href="/get/?c=lang-da">Hent Antics på engelsk</a>
+        <div class="cta-qr">
+          <img src="/da/imposter-spil/qr.png" width="120" height="120" alt="QR-kode, der åbner Antics på telefonen" loading="lazy">
+          <p>Sidder du ved en computer? Scan koden med telefonens kamera.</p>
+        </div>
+      </div>
+
+      <footer class="site-foot">
+        <a href="/" hreflang="en">Antics (på engelsk)</a> · <a href="/privacy.html" hreflang="en">Privatlivspolitik (på engelsk)</a><br>
+        Pas på hinanden.
+      </footer>
+    </div>
+  </main>
+  </div>
+
+  <aside class="installbar" aria-label="Hent appen">
+    <img src="/img/icon-192.png" alt="" width="40" height="40">
+    <p><strong>Antics</strong><span>Festspil</span></p>
+    <a class="btn btn--sm" href="/get/?c=lang-da">Hent på engelsk</a>
+  </aside>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "da",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kan man spille Imposter på dansk med kun én telefon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Vælg antal spillere og kategori her på siden, og send telefonen rundt. Når alle har set deres rolle, lægger I telefonen på bordet og går i gang med at beskrive ordet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvor mange skal man være?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fra tre til tolv. Det fungerer som regel bedst med fire til otte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvad skal ledetråden bruges til?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Imposteren får et ord, der har noget med det hemmelige ord at gøre, for eksempel Ost, når ordet er Pizza. Det er lige nok til at bluffe med. Slå ledetråden fra, hvis det skal være sværere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hedder det imposter, impostor eller bedrageren?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Det er det samme spil. Imposter og impostor er to engelske stavemåder, og på dansk betyder det bedrager. De fleste siger bare imposter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Findes appen Antics på dansk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej, ikke endnu. Spillet her på siden er på dansk, men det er appen ikke. På en dansk telefon åbner den på engelsk, og under indstillingerne kan man også vælge svensk, tysk, nederlandsk, fransk, spansk, portugisisk, italiensk, polsk eller tjekkisk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Koster det noget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Her spiller I gratis, uden reklamer og uden at oprette en konto. Imposter er også gratis i appen, men altså ikke på dansk."
+      }
+    }
+  ]
+}
+</script>
+<!-- Same code as /imposter-game/dealer.js with the Danish copy, inline because the shared file has no da entry (as /sv/imposter-spel/ does). Once it has one, replace this script with the shared src. -->
+<script>
+(function () {
+  'use strict';
+
+  var MIN_PLAYERS = 3;          // the app's MIN_PLAYERS
+  var MAX_PLAYERS = 12;         // the app's MAX_PLAYERS
+  var ROUNDS_PER_BLOCK = 3;     // the wall comes after the third finished round
+  var WORDS_URL = '/da/imposter-spil/words.json';
+
+  var COPY = {
+    deal: function (n) { return 'Start runden (' + n + ' spillere)'; },
+    player: function (n) { return 'Spiller ' + n; },
+    round: function (n) { return 'Runde ' + n; },
+    category: function (name) { return 'Kategori: ' + name; },
+    yourWord: 'Dit hemmelige ord',
+    youreAt: 'Det hemmelige sted',
+    wordBody: 'Beskriv ordet uden at sige det højt. Imposteren lytter med.',
+    placeBody: 'Beskriv stedet uden at afsløre det. Imposteren lytter med.',
+    impTitle: 'Du er IMPOSTEREN',
+    impBodyWord: 'Alle de andre kender ordet. Spil med, og bliv ikke afsløret.',
+    impBodyPlace: 'Alle de andre kender stedet. Spil med, og bliv ikke afsløret.',
+    hintTitle: 'Din ledetråd',
+    next: 'Giv telefonen videre',
+    allSeen: 'Alle har set deres rolle',
+    talkWord: 'Tag en runde, hvor I på skift beskriver ordet uden at sige det. Når I har hørt nok, tæller I til tre og peger på den, I mistænker.',
+    talkPlace: 'Tag en runde, hvor I på skift beskriver stedet uden at sige, hvad det er. Når I har hørt nok, tæller I til tre og peger på den, I mistænker.',
+    starts: function (p) { return p + ' begynder'; },
+    wasWord: 'Ordet var',
+    wasPlace: 'Stedet var',
+    hintWas: function (h) { return 'Imposteren havde kun denne ledetråd: ”' + h + '”.'; },
+    loadFail: 'Ordene kunne ikke hentes. Tjek din forbindelse, og genindlæs siden.'
+  };
+  var COPY_INTL = { da: COPY };
+
+  function $(id) { return document.getElementById(id); }
+  var root = $('idl');
+  if (!root) return;
+
+  var LANG = root.getAttribute('data-lang');
+  if (!COPY_INTL.hasOwnProperty(LANG)) LANG = 'en';
+  else COPY = COPY_INTL[LANG];
+  var wordsAttr = root.getAttribute('data-words') || '';
+  if (/^\/[a-z0-9\/-]+\.json$/.test(wordsAttr)) WORDS_URL = wordsAttr;
+  var codeAttr = root.getAttribute('data-code') || '';
+  var DEFAULT_CODE = /^[a-z0-9-]{1,32}$/.test(codeAttr) ? codeAttr : 'lang-da';
+
+  var promo = { code: null, offer: null };
+  try {
+    var q = location.search.toLowerCase();
+    var mc = /[?&]c=([a-z0-9-]{1,32})(&|$)/.exec(q);
+    var mo = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
+    if (mc) promo.code = mc[1];
+    if (mo) promo.offer = mo[1].toUpperCase();
+    if (promo.code || promo.offer) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
+    else { var saved = sessionStorage.getItem('anticsPlayPromo'); if (saved) promo = JSON.parse(saved) || promo; }
+  } catch (e) {}
+  (function applyPromo() {
+    var code = /^[a-z0-9-]{1,32}$/.test(promo.code || '') ? promo.code : null;
+    var offer = /^[A-Z0-9]{1,20}$/.test(promo.offer || '') ? promo.offer : null;
+    promo.code = code; promo.offer = offer;
+    $('idl-get').href = '/get/?c=' + (code || DEFAULT_CODE) + (offer ? '&o=' + offer : '');
+    if (offer && /iphone|ipad|ipod/i.test(navigator.userAgent)) $('idl-offer').hidden = false;
+  })();
+
+  var PLAY_SID = 'web-' + Math.random().toString(36).slice(2, 10);
+  function beacon(name, props) {
+    if (!/(^|\.)anticsapp\.com$/.test(location.hostname)) return;
+    try {
+      fetch('https://amioohsgipjzagmclwle.supabase.co/functions/v1/ingest-events', {
+        method: 'POST',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json', 'x-antics-key': '3ee624f1eea2a9e2b1f6aa66955369e4a4942134f46ac504' },
+        body: JSON.stringify({ events: [{ name: name, props: props, ts: new Date().toISOString(), sessionId: PLAY_SID, appVersion: 'site', platform: 'web' }] })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  var decks = null;
+  var loading = null;
+  function isText(s) { return typeof s === 'string' && s.length > 0 && s.length <= 80; }
+  function load() {
+    if (decks) return Promise.resolve(decks);
+    if (loading) return loading;
+    loading = fetch(WORDS_URL, { credentials: 'omit' })
+      .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (data) {
+        var out = [];
+        (data && data.decks || []).forEach(function (d) {
+          if (!d || !isText(d.id) || !isText(d.name) || !Array.isArray(d.words)) return;
+          var words = d.words.filter(function (w) {
+            return Array.isArray(w) && isText(w[0]) && (w[1] === '' || isText(w[1]));
+          });
+          if (words.length) out.push({ id: d.id, name: d.name, kind: d.kind === 'place' ? 'place' : 'word', words: words, queue: null });
+        });
+        if (!out.length) throw new Error('no words');
+        decks = out;
+        return decks;
+      })
+      .catch(function (e) { loading = null; throw e; });
+    return loading;
+  }
+  load().catch(function () {});   // start early; a failure is retried on Deal
+
+  function shuffle(n) {
+    var a = [];
+    for (var i = 0; i < n; i++) a.push(i);
+    for (var j = a.length - 1; j > 0; j--) {
+      var k = Math.floor(Math.random() * (j + 1));
+      var t = a[j]; a[j] = a[k]; a[k] = t;
+    }
+    return a;
+  }
+  function rand(n) { return Math.floor(Math.random() * n); }
+
+  function left(deck) { return deck.queue ? deck.queue.length : deck.words.length; }
+  function drawFrom(deck) {
+    if (!deck.queue || !deck.queue.length) deck.queue = shuffle(deck.words.length);
+    return deck.words[deck.queue.pop()];
+  }
+  function pickDeck(id) {
+    if (id !== 'mix') {
+      for (var i = 0; i < decks.length; i++) if (decks[i].id === id) return decks[i];
+    }
+    var total = 0;
+    decks.forEach(function (d) { total += left(d); });
+    if (total === 0) {
+      decks.forEach(function (d) { d.queue = null; });
+      decks.forEach(function (d) { total += left(d); });
+    }
+    var roll = Math.random() * total;
+    for (var j = 0; j < decks.length; j++) {
+      roll -= left(decks[j]);
+      if (roll < 0) return decks[j];
+    }
+    return decks[decks.length - 1];
+  }
+
+  var state = {
+    players: 5,              // the app's default
+    deckId: 'mix',
+    hintOn: true,            // the app's default
+    roundNo: 0,              // rounds dealt this visit
+    blockOpen: false,        // a block of three has started and not hit the wall
+    blockRounds: 0,          // finished rounds in the open block
+    round: null,             // { deck, word, hint, imposter, starter }
+    turn: 0
+  };
+
+  var screens = ['setup', 'pass', 'secret', 'talk', 'result', 'wall'];
+  var shownAt = 0;
+  var SETTLE_MS = 450;
+  function settled() { return Date.now() - shownAt >= SETTLE_MS; }
+  // The page takes no taps until a new screen settles, so the second tap of a
+  // double tap cannot land on a link and leave mid-round (as in dealer.js).
+  document.addEventListener('click', function (e) {
+    if (settled()) return;
+    e.preventDefault();
+    e.stopPropagation();
+  }, true);
+  function visibleBottom() {
+    var bar = document.querySelector('.installbar');
+    if (bar && !bar.classList.contains('is-tucked') && bar.getBoundingClientRect().height > 0) {
+      return Math.min(bar.getBoundingClientRect().top - 8, window.innerHeight);
+    }
+    return window.innerHeight;
+  }
+
+  (function tuckBar() {
+    var bar = document.querySelector('.installbar');
+    if (!bar || !('IntersectionObserver' in window)) return;
+    function tuck(on, still) {
+      var list = (bar.getAttribute('data-tuck') || '').split(' ').filter(Boolean);
+      var i = list.indexOf('imposter');
+      if (on && i < 0) list.push('imposter');
+      if (!on && i > -1) list.splice(i, 1);
+      if (list.length) bar.setAttribute('data-tuck', list.join(' '));
+      else bar.removeAttribute('data-tuck');
+      if (bar.classList.contains('is-tucked') === list.length > 0) return;
+      if (still) bar.style.transition = 'none';
+      bar.classList.toggle('is-tucked', list.length > 0);
+      if (still) { void bar.offsetWidth; bar.style.transition = ''; }
+    }
+    var r = root.getBoundingClientRect();
+    var seen = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
+    if (r.height > 0 && seen / r.height >= 0.4) tuck(true, true);
+    new IntersectionObserver(function (entries) {
+      var e = entries[entries.length - 1];
+      tuck(e.isIntersecting && e.intersectionRatio >= 0.399);
+    }, { threshold: [0, 0.4, 1] }).observe(root);
+  })();
+
+  function fitBig(el) {
+    el.style.fontSize = '';
+    if (!el.clientWidth) return;
+    var size = parseFloat(getComputedStyle(el).fontSize);
+    var floor = 16;
+    while (size > floor && splitsAWord(el)) {
+      size -= 2;
+      el.style.fontSize = size + 'px';
+    }
+  }
+  function splitsAWord(el) {
+    el.classList.add('is-fitting');
+    var over = el.scrollWidth > el.clientWidth;
+    el.classList.remove('is-fitting');
+    if (over) return true;
+    var t = el.firstChild;
+    if (!t || t.nodeType !== 3) return false;
+    var range = document.createRange(), top = null, prev = '';
+    for (var i = 0; i < t.length; i++) {
+      var ch = t.data.charAt(i);
+      range.setStart(t, i);
+      range.setEnd(t, i + 1);
+      var box = range.getClientRects()[0];
+      if (box) {
+        if (top !== null && box.top - top > box.height / 2 && !/[\s-]/.test(prev) && !/\s/.test(ch)) return true;
+        if (!/\s/.test(ch)) top = box.top;
+      }
+      prev = ch;
+    }
+    return false;
+  }
+  function show(name, focusId) {
+    shownAt = Date.now();
+    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== name); });
+    var r = root.getBoundingClientRect();
+    var bottom = visibleBottom();
+    var off = r.top < 0 || r.top > window.innerHeight * 0.6;
+    if (name !== 'setup') off = off || r.top > bottom * 0.25 || r.bottom > bottom;
+    if (off) {
+      try { root.scrollIntoView({ block: 'start' }); } catch (e) { root.scrollIntoView(true); }
+    }
+    if (focusId) { try { $(focusId).focus({ preventScroll: true }); } catch (e) {} }
+  }
+
+  function renderCount() {
+    $('idl-count').textContent = String(state.players);
+    $('idl-minus').disabled = state.players <= MIN_PLAYERS;
+    $('idl-plus').disabled = state.players >= MAX_PLAYERS;
+    $('idl-deal').textContent = COPY.deal(state.players);
+  }
+  $('idl-minus').addEventListener('click', function () {
+    state.players = Math.max(MIN_PLAYERS, state.players - 1); renderCount();
+  });
+  $('idl-plus').addEventListener('click', function () {
+    state.players = Math.min(MAX_PLAYERS, state.players + 1); renderCount();
+  });
+  Array.prototype.forEach.call(root.querySelectorAll('input[name="idl-deck"]'), function (r) {
+    r.addEventListener('change', function () { if (r.checked) state.deckId = r.value; });
+    if (r.checked) state.deckId = r.value;   // a restored form keeps its choice
+  });
+  var hintBox = $('idl-hint');
+  state.hintOn = hintBox.checked;
+  hintBox.addEventListener('change', function () { state.hintOn = hintBox.checked; });
+  renderCount();
+
+  function startBlock() {
+    state.blockOpen = true;
+    state.blockRounds = 0;
+    beacon('play_started', {
+      game: 'imposter', names: 'no', code: promo.code || 'none',
+      players: state.players, deck: state.deckId, hint: state.hintOn ? 'on' : 'off', lang: LANG
+    });
+  }
+
+  var dealBtn = $('idl-deal');
+  var errEl = $('idl-err');
+  dealBtn.addEventListener('click', function () {
+    errEl.hidden = true;
+    dealBtn.disabled = true;
+    load().then(function () {
+      dealBtn.disabled = false;
+      nextRound();
+    }, function () {
+      dealBtn.disabled = false;
+      errEl.textContent = COPY.loadFail;
+      errEl.hidden = false;
+    });
+  });
+
+  function dealRound() {
+    var deck = pickDeck(state.deckId);
+    var pair = drawFrom(deck);
+    state.round = {
+      deck: deck,
+      word: pair[0],
+      hint: state.hintOn ? (pair[1] || '') : '',
+      imposter: rand(state.players),
+      starter: rand(state.players)
+    };
+    state.roundNo++;
+    state.turn = 0;
+    $('idl-round').textContent = COPY.round(state.roundNo);
+    showPass();
+  }
+
+  function showPass() {
+    $('idl-pass-name').textContent = COPY.player(state.turn + 1);
+    show('pass', 'idl-pass-name');
+  }
+
+  function line(cls, text) {
+    var p = document.createElement('p');
+    p.className = cls;
+    p.textContent = text;
+    return p;
+  }
+
+  function fillCard(card, r, imp) {
+    while (card.firstChild) card.removeChild(card.firstChild);
+    var place = r.deck.kind === 'place';
+    card.appendChild(line('label', COPY.category(r.deck.name)));
+    if (imp) {
+      card.appendChild(line('idl-imp', COPY.impTitle));
+      card.appendChild(line('idl-body', place ? COPY.impBodyPlace : COPY.impBodyWord));
+      if (r.hint) {
+        card.appendChild(line('label', COPY.hintTitle));
+        card.appendChild(line('idl-word idl-hint', r.hint));
+      }
+    } else {
+      card.appendChild(line('label', place ? COPY.youreAt : COPY.yourWord));
+      card.appendChild(line('idl-word', r.word));
+      card.appendChild(line('idl-body', place ? COPY.placeBody : COPY.wordBody));
+    }
+    Array.prototype.forEach.call(card.querySelectorAll('.idl-imp, .idl-word'), fitBig);
+  }
+
+  $('idl-peek').addEventListener('click', function () {
+    if (!settled()) return;
+    var r = state.round;
+    var card = $('idl-card');
+    card.className = 'idl-card';
+    card.style.minHeight = '';
+    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== 'secret'); });
+    var tallest = 0;
+    fillCard(card, r, true);
+    tallest = Math.max(tallest, card.offsetHeight);
+    fillCard(card, r, false);
+    tallest = Math.max(tallest, card.offsetHeight);
+    fillCard(card, r, state.turn === r.imposter);
+    if (tallest) card.style.minHeight = tallest + 'px';
+    $('idl-next').textContent = state.turn + 1 < state.players ? COPY.next : COPY.allSeen;
+    card.classList.add('is-revealed');
+    show('secret', 'idl-card');
+  });
+
+  $('idl-next').addEventListener('click', function () {
+    if (!settled()) return;
+    var card = $('idl-card');
+    while (card.firstChild) card.removeChild(card.firstChild);
+    card.classList.remove('is-revealed');
+    card.style.minHeight = '';
+    if (state.turn + 1 < state.players) {
+      state.turn++;
+      showPass();
+      return;
+    }
+    var r = state.round;
+    $('idl-talk-body').textContent = r.deck.kind === 'place' ? COPY.talkPlace : COPY.talkWord;
+    $('idl-starter').textContent = COPY.starts(COPY.player(r.starter + 1));
+    show('talk', 'idl-talk-title');
+  });
+
+  $('idl-reveal').addEventListener('click', function () {
+    if (!settled()) return;
+    var r = state.round;
+    state.blockRounds++;
+    $('idl-res-name').textContent = COPY.player(r.imposter + 1);
+    $('idl-res-label').textContent = r.deck.kind === 'place' ? COPY.wasPlace : COPY.wasWord;
+    $('idl-res-word').textContent = r.word;
+    var hintEl = $('idl-res-hint');
+    hintEl.hidden = !r.hint;
+    hintEl.textContent = r.hint ? COPY.hintWas(r.hint) : '';
+    show('result', 'idl-res-name');
+    fitBig($('idl-res-word'));
+    turnOver($('idl-res-name'), 0);
+    turnOver($('idl-res-word'), 120);
+  });
+
+  function turnOver(el, delay) {
+    if (!el || typeof el.animate !== 'function') return;
+    try {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      el.animate(
+        [{ transform: 'perspective(900px) rotateY(-90deg)', opacity: 0 }, { transform: 'none', opacity: 1 }],
+        { duration: 300, delay: delay, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)', fill: 'backwards' }
+      );
+    } catch (e) {}
+  }
+
+  function nextRound() {
+    if (!settled()) return;
+    if (state.blockOpen && state.blockRounds >= ROUNDS_PER_BLOCK) {
+      state.blockOpen = false;
+      beacon('play_wall_reached', { game: 'imposter', cards: state.blockRounds, code: promo.code || 'none', reason: 'complete', lang: LANG });
+      show('wall', 'idl-wall-title');
+      return;
+    }
+    if (!state.blockOpen) startBlock();
+    dealRound();
+  }
+
+  $('idl-new').addEventListener('click', nextRound);
+
+  $('idl-settings').addEventListener('click', function () {
+    if (!settled()) return;
+    renderCount();
+    show('setup', null);
+  });
+
+  $('idl-more').addEventListener('click', nextRound);   // the block is closed, so this opens a new one
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
