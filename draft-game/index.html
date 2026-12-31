@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <!-- TEST PAGE (31 Dec 2026): noindex and out of the sitemap until Guy has seen
+       it. The game's title is ONE constant, TITLE in /draft-game/game.js; it is
+       written into every [data-title] here, so the static text never names it. -->
+  <meta name="robots" content="noindex">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>Outbid your mates: a free one-phone game | Antics</title>
+  <meta name="description" content="You've got 20 pretend coins. Outbid your mates. Best team wins. A free game for 3 to 6 on one phone, no sign-up.">
+  <link rel="canonical" href="https://anticsapp.com/draft-game/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:title" content="20 pretend coins. Outbid your mates.">
+  <meta property="og:description" content="A free game for 3 to 6 on one phone. Best team wins.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/draft-game/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/draft-game/game.css">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body class="tone-orange">
+<a class="skip" href="#main">Skip to content</a>
+<div class="page dg-page">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics: the party games app</a></nav>
+  <main id="main" tabindex="-1">
+    <p class="visually-hidden" id="dg-live" aria-live="polite"></p>
+
+    <!-- 1: names and category -->
+    <section id="dg-setup">
+      <h1 data-title tabindex="-1">&nbsp;</h1>
+      <p class="lead">You each get 20 pretend coins. Outbid your mates for 3 things. Best team wins.</p>
+      <noscript><p class="note">This game needs JavaScript switched on.</p></noscript>
+
+      <label class="dg-h" for="dg-name">Who&rsquo;s playing?</label>
+      <form class="dg-entry" id="dg-entry" autocomplete="off">
+        <input id="dg-name" type="text" maxlength="20" placeholder="Type a name" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="dg-err dg-safe">
+        <button type="submit" class="btn btn--ghost">Add</button>
+      </form>
+      <p class="dg-err" id="dg-err" role="alert"></p>
+      <ul class="dg-chips" id="dg-chips" aria-label="Players"></ul>
+      <p class="note" id="dg-safe">3 to 6 of you, on one phone. Names stay on this phone.</p>
+
+      <h2 class="dg-h" id="dg-cats-h">Pick a category to start</h2>
+      <div class="dg-cats" id="dg-cats" role="group" aria-labelledby="dg-cats-h"></div>
+      <div id="dg-loadfail" hidden>
+        <p class="dg-err">Couldn&rsquo;t load the categories. Check your signal.</p>
+        <button type="button" class="btn btn--ghost" id="dg-reload">Try again</button>
+      </div>
+
+      <h2 class="dg-h">How it works</h2>
+      <ol class="stack">
+        <li>Whoever holds the phone reads the item out. Everyone shouts bids, holder included.</li>
+        <li>Highest bid gets the item, and the phone.</li>
+        <li>Everyone ends up with 3 items. Run out of coins and you get what nobody wanted.</li>
+        <li>At the end, everyone points at the best team. Not your own.</li>
+      </ol>
+      <p class="note dg-pretend">The coins are pretend. You can&rsquo;t buy them, and all you can win is the argument.</p>
+    </section>
+
+    <!-- 2: the auction, one item -->
+    <section id="dg-bid" class="dg-play" hidden>
+      <div class="dg-bar"><p class="dg-step" id="dg-step"></p><button type="button" class="dg-pill" data-quit>Stop</button></div>
+      <div class="dg-card">
+        <p class="dg-label" id="dg-cat"></p>
+        <h2 class="dg-item" id="dg-item" tabindex="-1"></h2>
+        <p class="dg-goal" id="dg-goal"></p>
+      </div>
+      <p class="dg-now"><strong id="dg-now"></strong> <span id="dg-now-say"></span></p>
+      <div class="dg-people" id="dg-people" role="group" aria-label="Tap whoever is winning"></div>
+      <div class="dg-foot">
+        <button type="button" class="btn" id="dg-sold"></button>
+        <button type="button" class="dg-pill" data-undo>Undo</button>
+      </div>
+    </section>
+
+    <!-- 3: who got it, and who gets the phone. Also "gets the rest free" -->
+    <section id="dg-sold-to" class="dg-play" hidden>
+      <div class="dg-bar"><p class="dg-step" id="dg-sold-step"></p><button type="button" class="dg-pill" data-quit>Stop</button></div>
+      <div class="dg-card dg-card--sold">
+        <p class="dg-label" id="dg-sold-label"></p>
+        <h2 class="dg-item" id="dg-sold-who" tabindex="-1"></h2>
+        <ul class="dg-got" id="dg-got"></ul>
+        <p class="dg-why" id="dg-why"></p>
+        <p class="dg-pass" id="dg-pass"></p>
+      </div>
+      <div class="dg-foot">
+        <button type="button" class="btn" id="dg-next"></button>
+        <button type="button" class="dg-pill" data-undo>Undo</button>
+      </div>
+    </section>
+
+    <!-- 4: all the teams, tap the winner -->
+    <section id="dg-judge" hidden>
+      <p class="dg-label" id="dg-judge-cat"></p>
+      <h2 class="dg-item" id="dg-ask" tabindex="-1"></h2>
+      <p class="dg-say">On three, everyone points at a team. Not your own. Then tap the winner.</p>
+      <div class="dg-teams" id="dg-teams" role="group" aria-label="Tap the winning team"></div>
+      <p class="note">A draw? Point again, just between those teams.</p>
+      <div class="dg-foot dg-foot--loose"><button type="button" class="dg-pill" data-undo>Undo</button></div>
+    </section>
+
+    <!-- 5: the result -->
+    <section id="dg-done" hidden>
+      <div class="dg-card">
+        <p class="dg-label" id="dg-done-cat"></p>
+        <h2 class="dg-item dg-won" id="dg-won" tabindex="-1"></h2>
+        <ul class="dg-got" id="dg-won-team"></ul>
+      </div>
+      <button type="button" class="btn dg-wide" id="dg-share">Send it to the group</button>
+      <p class="note" id="dg-share-say" role="status"></p>
+      <textarea class="dg-copy" id="dg-copy" readonly rows="8" aria-label="Your result, to copy" hidden></textarea>
+      <button type="button" class="btn btn--ghost dg-wide" id="dg-again">Play again</button>
+      <div class="dg-app">
+        <h2 class="dg-h">Got the rest of the night to fill?</h2>
+        <p class="note">Antics is a free app full of party games. No ads, no sign-up.</p>
+        <a class="btn btn--ghost dg-wide" data-get href="/get/?c=draft-game">Get Antics free</a>
+      </div>
+      <div class="dg-foot dg-foot--loose"><button type="button" class="dg-pill" data-undo>Wrong team? Undo</button></div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <a href="/">Antics: the party games app</a> · <a href="/privacy.html">Privacy</a> · <a data-get href="/get/?c=draft-game">Get it free</a>
+  </footer>
+</div>
+
+<dialog class="dg-dialog" id="dg-stop" aria-labelledby="dg-stop-h">
+  <h2 class="dg-h" id="dg-stop-h">Stop this game?</h2>
+  <p class="note">The teams so far will be lost.</p>
+  <button type="button" class="btn dg-wide" id="dg-keep">Keep playing</button>
+  <button type="button" class="btn btn--ghost dg-wide" id="dg-quit">Stop and start again</button>
+</dialog>
+
+<script src="/draft-game/rules.js"></script>
+<script src="/draft-game/game.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

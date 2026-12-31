@@ -1,0 +1,137 @@
+/* /draft-game/ only. Colours, type and buttons come from /css/site.css.
+   Sizes are rem so the whole screen follows the reader's text size. */
+[hidden] { display: none !important; }
+.dg-page { max-width: 600px; }
+.dg-page .btn { padding-block: 0.6em; line-height: 1.2; min-width: 0; overflow-wrap: anywhere; touch-action: manipulation; }
+.dg-page h2 { margin: 0; }
+.dg-page :is(h1, h2)[tabindex="-1"]:focus { outline: none; }
+.dg-h, .dg-page h2.dg-h {
+  display: block; margin: var(--space-l) 0 var(--space-xs); color: var(--text-0);
+  font-family: var(--font-display); font-weight: 800; font-size: var(--step-2); line-height: 1.1;
+}
+.dg-err { color: var(--orange); font-weight: 700; line-height: 1.4; }
+.dg-err:not(:empty) { margin-top: var(--space-2xs); }
+.dg-wide { width: 100%; margin-top: var(--space-xs); }
+
+.dg-entry { display: flex; flex-wrap: wrap; gap: 10px; }
+.dg-entry input {
+  flex: 1 1 9rem; min-width: 0; min-height: 52px; padding: 0.5em 0.9em; font: inherit; font-size: max(16px, 1.0625rem);
+  color: var(--text-0); background: var(--surface-2); border: 1px solid var(--line-control); border-radius: var(--r-control);
+}
+.dg-entry input::placeholder { color: var(--text-3); }
+.dg-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: var(--space-xs) 0; }
+.dg-chips:empty { display: none; }
+.dg-chips li { max-width: 100%; }
+.dg-chips button {
+  display: inline-flex; align-items: center; gap: 0.6em; max-width: 100%; min-height: var(--tap-min); padding: 0.35em 1em;
+  color: var(--text-0); background: var(--surface-3); border: 1px solid var(--line-strong); border-radius: 22px;
+  font: inherit; font-weight: 700; line-height: 1.2; text-align: left; cursor: pointer; overflow-wrap: anywhere;
+}
+.dg-chips span { color: var(--text-2); }
+.dg-cats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.25rem), 1fr)); gap: 10px; }
+.dg-cats button {
+  min-width: 0; min-height: 64px; padding: 0.6em 0.8em; text-align: left; cursor: pointer; touch-action: manipulation; overflow-wrap: anywhere;
+  color: var(--on-tone); background: var(--tone); border: 0; border-radius: var(--r-control);
+  font-family: var(--font-display); font-weight: 800; font-size: 1.125rem; line-height: 1.15;
+}
+.dg-pretend { margin-top: var(--space-s); }
+
+/* In a game the page is only the game */
+body.is-playing :is(.crumb, .site-foot, .skip) { display: none; }
+body.is-playing .dg-page { padding-block: 12px; }
+.dg-play { display: flex; flex-direction: column; gap: 12px; min-height: calc(100vh - 24px); min-height: calc(100svh - 24px); }
+.dg-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.dg-step { font-size: var(--step--1); font-weight: 700; color: var(--text-2); }
+.dg-pill {
+  flex: 0 1 auto; max-width: 100%; min-height: var(--tap-min); padding: 0.3em 1.1em; color: var(--text-1); background: transparent; cursor: pointer;
+  border: 1px solid var(--line-control); border-radius: var(--r-chip); font: inherit; font-size: var(--step--1); font-weight: 700;
+  touch-action: manipulation;
+}
+.dg-pill:disabled { opacity: 0.4; cursor: default; }
+.dg-card {
+  display: flex; flex-direction: column; justify-content: center; gap: var(--space-xs); flex: 1 1 auto;
+  min-height: 8.5rem; padding: 1.25rem; background: var(--surface-1); border: 1px solid var(--line);
+  border-radius: var(--r-card); box-shadow: var(--deck-edge); margin-bottom: 8px;
+}
+.dg-label { color: var(--tone); font-size: var(--step--1); font-weight: 800; line-height: 1.3; }
+.dg-page h2.dg-item { font-size: clamp(1.75rem, 9.4vw, 2.75rem); line-height: 1.08; overflow-wrap: anywhere; }
+#dg-judge h2.dg-item { margin-top: var(--space-2xs); font-size: clamp(1.625rem, 7.4vw, 2.5rem); }
+.dg-goal { color: var(--text-2); font-size: var(--step--1); line-height: 1.35; }
+.dg-page h2.dg-won { color: var(--lime); }
+.dg-now { min-height: 2.9em; line-height: 1.35; color: var(--text-1); overflow-wrap: anywhere; }
+.dg-now strong { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.375rem; line-height: 1.15; }
+
+.dg-people { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.25rem), 1fr)); gap: 10px; }
+.dg-people button {
+  display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 0; min-height: 64px; padding: 0.5em 0.8em;
+  text-align: left; color: var(--text-0); background: var(--surface-3); border: 2px solid var(--line-strong); border-radius: var(--r-control);
+  font: inherit; line-height: 1.2; cursor: pointer; overflow-wrap: anywhere; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.dg-people b { font-size: 1.0625rem; font-weight: 800; }
+.dg-people small { font-size: var(--step--1); color: var(--text-1); }
+.dg-people button:active { background: var(--surface-2); }
+.dg-people button:disabled { background: transparent; border-color: var(--line); cursor: default; }
+.dg-people button:disabled :is(b, small) { color: var(--text-3); }
+.dg-people button.is-top { background: var(--lime); border-color: var(--lime); }
+.dg-people button.is-top :is(b, small) { color: var(--on-tone); }
+
+.dg-foot {
+  position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom, 0px));
+  background: var(--bg);
+}
+/* One line whatever the name, so the bar never covers the players */
+.dg-foot .btn { display: block; flex: 1 1 10rem; min-height: 60px; padding-inline: 0.8em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* Three or five players: the odd one out fills its row */
+@media (max-width: 480px) {
+  :is(.dg-people, .dg-teams) button:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+/* Tall phones: the item is read out from arm's length, so use the room */
+@media (min-height: 740px) {
+  .dg-play h2.dg-item { font-size: clamp(1.75rem, 12vw, 3.5rem); }
+}
+/* Short screens, which is most phones once the browser has taken its bars.
+   The question at the end is shown with the first item only. */
+@media (max-height: 680px) {
+  #dg-bid:not(.is-first) .dg-goal { display: none; }
+  body.is-playing .dg-page { padding-block: 6px; }
+  .dg-play { min-height: calc(100vh - 12px); min-height: calc(100svh - 12px); }
+  #dg-bid h2.dg-item { font-size: clamp(1.75rem, 11vw, 2.75rem); }
+  #dg-bid.is-many h2.dg-item { font-size: clamp(1.5rem, 8vw, 2.25rem); }
+  .dg-play { gap: 8px; }
+  .dg-play .dg-card { min-height: 5.5rem; padding: 0.75rem 1rem; gap: 0.35rem; margin-bottom: 4px; }
+  .dg-people { gap: 8px; }
+  .dg-people button { min-height: 56px; padding-block: 0.3em; }
+  .dg-play .dg-foot { padding: 4px 0 calc(4px + env(safe-area-inset-bottom, 0px)); }
+  .dg-foot .btn { min-height: 52px; }
+}
+.dg-foot--loose { position: static; margin-top: var(--space-s); }
+
+.dg-got { list-style: none; display: grid; gap: 6px; color: var(--text-0); font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+.dg-got small { color: var(--text-2); font-size: var(--step--1); font-weight: 400; }
+.dg-why { color: var(--text-1); line-height: 1.4; overflow-wrap: anywhere; }
+.dg-pass { margin-top: var(--space-xs); padding-top: var(--space-s); border-top: 1px solid var(--line-strong); color: var(--tone); font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; line-height: 1.15; overflow-wrap: anywhere; }
+.dg-pass:empty { display: none; }
+#dg-safe { margin-top: var(--space-2xs); }
+.dg-say { margin: var(--space-xs) 0 var(--space-s); line-height: 1.45; }
+
+.dg-teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.25rem), 1fr)); gap: 10px; margin-bottom: var(--space-s); }
+.dg-teams button {
+  display: flex; flex-direction: column; gap: 0.5em; min-width: 0; padding: 0.8em; text-align: left; cursor: pointer; touch-action: manipulation;
+  color: var(--text-0); background: var(--surface-2); border: 1px solid var(--line-control); border-radius: var(--r-control);
+  font: inherit; font-size: 0.9375rem; line-height: 1.3; overflow-wrap: anywhere;
+}
+.dg-teams b { font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; line-height: 1.1; color: var(--tone); }
+.dg-teams span + span { padding-top: 0.5em; border-top: 1px solid var(--line-strong); }
+.dg-teams button:hover { background: var(--surface-3); }
+
+#dg-done .dg-card { margin-bottom: var(--space-m); }
+.dg-copy { width: 100%; margin-top: var(--space-2xs); padding: 12px; font: inherit; font-size: 16px; line-height: 1.4; color: var(--text-0); background: var(--surface-2); border: 1px solid var(--line-control); border-radius: var(--r-control); }
+.dg-app { margin-top: var(--space-l); padding-top: 1px; border-top: 1px solid var(--line); }
+
+.dg-dialog {
+  width: min(26rem, calc(100% - 32px)); max-height: calc(100% - 32px); overflow: auto; margin: auto; padding: 1.25rem;
+  color: var(--text-1); background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: var(--r-card);
+}
+.dg-dialog h2.dg-h { margin: 0 0 var(--space-2xs); font-size: var(--step-2); }
+.dg-dialog .btn { padding-block: 0.6em; line-height: 1.2; }
+.dg-dialog::backdrop { background: rgba(9, 6, 26, 0.75); }
