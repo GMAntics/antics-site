@@ -22,7 +22,8 @@ body.bl-on.bl-aa { --b-scale: 1.35; }
 body.bl-on .brand { color: var(--b-dim); }
 body.bl-on .error { color: var(--b-hot); font-size: calc(18px * var(--b-scale)); }
 
-#screen-blag { text-align: left; }
+/* A name is one unbroken word: it wraps on every line, never off the side. */
+#screen-blag { text-align: left; overflow-wrap: break-word; }
 #screen-blag button { min-height: 48px; }
 #screen-blag .ghost, .bl-sheet .ghost { background: var(--b-surface2); color: var(--b-fg); }
 #screen-blag .link, .bl-sheet .link { color: var(--b-dim); font-size: calc(18px * var(--b-scale)); min-height: 48px; }
