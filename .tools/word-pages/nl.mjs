@@ -25,7 +25,7 @@ export default {
   tocLabel: 'Op deze pagina',
   tocAfter: [['zonder-telefoon', 'Zonder telefoon'], ['met-3-spelers', 'Met 3 spelers']],
   wordsH2: 'De woorden en de hint voor de imposter',
-  wordsP: 'Elk woord op deze pagina staat in de app Antics in het Nederlands, met dezelfde hints. In de app heet het spel Bedrieger. De hint is wat de imposter ziet in plaats van het woord: iets wat in de buurt komt, zonder het antwoord weg te geven. De makkelijke hint ligt voor de hand; de moeilijke gaat meer over het moment of de sfeer, dus de imposter moet meer bluffen. Is de moeilijke hint leeg, dan geeft de app de makkelijke. Op papier bepalen jullie zelf welke hint de imposter krijgt, of helemaal geen.',
+  wordsP: 'Elk woord op deze pagina staat in de app Antics in het Nederlands, met dezelfde hints. De kerstwoorden staan er alleen van 1 december tot en met 1 januari in. In de app heet het spel Bedrieger. De hint is wat de imposter ziet in plaats van het woord: iets wat in de buurt komt, zonder het antwoord weg te geven. De makkelijke hint ligt voor de hand; de moeilijke gaat meer over het moment of de sfeer, dus de imposter moet meer bluffen. Is de moeilijke hint leeg, dan geeft de app de makkelijke. Op papier bepalen jullie zelf welke hint de imposter krijgt, of helemaal geen.',
   printTip: 'Printen: kies op je computer Afdrukken (Ctrl+P, of Cmd+P op een Mac). Elke categorie komt op een eigen pagina.',
   thWord: 'Geheim woord', thHint: 'Hint voor de imposter',
   paperId: 'zonder-telefoon',

@@ -24,7 +24,7 @@ export default {
   tocLabel: 'Nesta página',
   tocAfter: [['sem-celular', 'Sem celular'], ['com-3-pessoas', 'Com 3 pessoas']],
   wordsH2: 'As palavras e a dica do impostor',
-  wordsP: 'Cada palavra desta página aparece no app Antics em português do Brasil, com as mesmas dicas. A dica é o que o impostor vê no lugar da palavra: algo que chega perto sem entregar a resposta. A fácil é algo que salta aos olhos; a difícil fala do momento ou do clima, então o impostor precisa improvisar mais. Se a difícil estiver em branco, o app dá a fácil. No papel, vocês decidem qual ele recebe, ou se não recebe nenhuma.',
+  wordsP: 'Cada palavra desta página aparece no app Antics em português do Brasil, com as mesmas dicas. As de Natal só aparecem de 1º de dezembro a 1º de janeiro. A dica é o que o impostor vê no lugar da palavra: algo que chega perto sem entregar a resposta. A fácil é algo que salta aos olhos; a difícil fala do momento ou do clima, então o impostor precisa improvisar mais. Se a difícil estiver em branco, o app dá a fácil. No papel, vocês decidem qual ele recebe, ou se não recebe nenhuma.',
   printTip: 'Para imprimir: no computador, use Imprimir (Ctrl+P, ou Cmd+P no Mac). Cada categoria sai em uma folha própria.',
   thWord: 'Palavra secreta', thHint: 'Dica do impostor',
   paperId: 'sem-celular',

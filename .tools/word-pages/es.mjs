@@ -24,7 +24,7 @@ export default {
   tocLabel: 'En esta página',
   tocAfter: [['sin-celular', 'Sin celular'], ['de-a-3', 'De a 3']],
   wordsH2: 'Las palabras y la pista del impostor',
-  wordsP: 'Cada palabra de esta página sale en la app Antics en español latinoamericano, con las mismas pistas. La pista es lo que ve el impostor en lugar de la palabra: algo que lo acerca sin regalarle la respuesta. La fácil es algo que salta a la vista; la difícil habla del momento o del ambiente, así que el impostor tiene que improvisar más. Si la difícil está en blanco, la app le da la fácil. En papel, ustedes deciden cuál le dan, o si no le dan ninguna.',
+  wordsP: 'Cada palabra de esta página sale en la app Antics en español latinoamericano, con las mismas pistas. Las de Navidad solo aparecen del 1 de diciembre al 1 de enero. La pista es lo que ve el impostor en lugar de la palabra: algo que lo acerca sin regalarle la respuesta. La fácil es algo que salta a la vista; la difícil habla del momento o del ambiente, así que el impostor tiene que improvisar más. Si la difícil está en blanco, la app le da la fácil. En papel, ustedes deciden cuál le dan, o si no le dan ninguna.',
   printTip: 'Para imprimir: en la computadora, usen Imprimir (Ctrl+P, o Cmd+P en Mac). Cada categoría sale en su propia hoja.',
   thWord: 'Palabra secreta', thHint: 'Pista del impostor',
   paperId: 'sin-celular',

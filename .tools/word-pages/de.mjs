@@ -26,7 +26,7 @@ export default {
   tocLabel: 'Auf dieser Seite',
   tocAfter: [['ohne-handy', 'Ohne Handy'], ['zu-dritt', 'Zu dritt']],
   wordsH2: 'Die Wörter und der Tipp für den Imposter',
-  wordsP: 'Jedes Wort auf dieser Seite kommt in der App Antics auf Deutsch vor, mit denselben Tipps. In der App heißt der Tipp Imposter-Hinweis: Der Imposter sieht ihn statt des Wortes, und er hilft ihm, ohne die Lösung zu verraten. Der leichte Tipp liegt auf der Hand, der schwere dreht sich eher um den Moment oder die Stimmung, also muss der Imposter mehr bluffen. Ist der schwere Tipp leer, gibt die App den leichten. Auf Papier entscheidet ihr selbst, welchen Tipp der Imposter bekommt, oder ob er gar keinen bekommt.',
+  wordsP: 'Jedes Wort auf dieser Seite kommt in der App Antics auf Deutsch vor, mit denselben Tipps. Die Weihnachtswörter gibt es dort nur vom 1. Dezember bis zum 1. Januar. In der App heißt der Tipp Imposter-Hinweis: Der Imposter sieht ihn statt des Wortes, und er hilft ihm, ohne die Lösung zu verraten. Der leichte Tipp liegt auf der Hand, der schwere dreht sich eher um den Moment oder die Stimmung, also muss der Imposter mehr bluffen. Ist der schwere Tipp leer, gibt die App den leichten. Auf Papier entscheidet ihr selbst, welchen Tipp der Imposter bekommt, oder ob er gar keinen bekommt.',
   printTip: 'Zum Ausdrucken: am Computer auf Drucken gehen (Strg+P, am Mac Cmd+P). Jede Kategorie kommt auf ein eigenes Blatt.',
   thWord: 'Geheimes Wort', thHint: 'Tipp für den Imposter',
   paperId: 'ohne-handy',

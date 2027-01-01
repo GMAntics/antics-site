@@ -24,7 +24,7 @@ export default {
   tocLabel: 'In questa pagina',
   tocAfter: [['senza-telefono', 'Senza telefono'], ['in-tre', 'In tre']],
   wordsH2: 'Le parole e l\'indizio dell\'impostore',
-  wordsP: 'Ogni parola di questa pagina c\'è anche nell\'app Antics in italiano, con gli stessi indizi. L\'indizio è quello che vede l\'impostore al posto della parola: qualcosa che lo avvicina senza regalargli la risposta. Quello facile salta all\'occhio; quello difficile parla più del momento o dell\'atmosfera, quindi l\'impostore deve bluffare di più. Se quello difficile è vuoto, l\'app dà quello facile. Su carta, decidete voi quale dargli, o se non dargliene nessuno.',
+  wordsP: 'Ogni parola di questa pagina c\'è anche nell\'app Antics in italiano, con gli stessi indizi. Quelle di Natale ci sono solo dal 1° dicembre al 1° gennaio. L\'indizio è quello che vede l\'impostore al posto della parola: qualcosa che lo avvicina senza regalargli la risposta. Quello facile salta all\'occhio; quello difficile parla più del momento o dell\'atmosfera, quindi l\'impostore deve bluffare di più. Se quello difficile è vuoto, l\'app dà quello facile. Su carta, decidete voi quale dargli, o se non dargliene nessuno.',
   printTip: 'Per stampare: al computer, usate Stampa (Ctrl+P, o Cmd+P su Mac). Ogni categoria esce su un foglio a parte.',
   thWord: 'Parola segreta', thHint: 'Indizio dell\'impostore',
   paperId: 'senza-telefono',
