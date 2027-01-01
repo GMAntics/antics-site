@@ -86,7 +86,8 @@
 
       var ua = navigator.userAgent;
       var android = /android/i.test(ua);
-      var ios = !android && /iphone|ipad|ipod/i.test(ua);
+      // Safari on a current iPad calls itself a Mac; only the touch points tell.
+      var ios = !android && (/iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1));
 
       var iosBtn = document.getElementById('ios');
       var playBtn = document.getElementById('android');

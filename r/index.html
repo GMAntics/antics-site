@@ -90,7 +90,8 @@
         .then(function (data) {
           if (data && typeof data.url === 'string') {
             var ua = navigator.userAgent;
-            var ios = /iphone|ipad|ipod/i.test(ua);
+            // Safari on a current iPad calls itself a Mac; only the touch points tell.
+            var ios = /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
             var android = /android/i.test(ua);
             var isRedeem = data.url.indexOf('apps.apple.com/redeem') !== -1;
             var dest;
@@ -109,7 +110,9 @@
             } else if (isRedeem) {
               dest = '/get/?c=' + (android ? 'referral-android' : 'referral-desktop');
               beacon(android ? 'apple-android' : 'apple-desktop');
-              status.textContent = android ? 'Opening Google Play…' : 'Nearly there. Tap below:';
+              status.textContent = android ? 'Opening Google Play…' : 'Open this link on your iPhone to claim the free week.';
+              // A laptop cannot claim it, but it can say the free week is there.
+              if (!android) document.querySelector('.tag').textContent = 'A mate sent you a free week of Premium 🎁';
             } else {
               dest = '/get/?c=site-referral-fallback';
               beacon('fallback');
