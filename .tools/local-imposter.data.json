@@ -291,7 +291,7 @@
     "words": [
       { "w": "Guinness", "kind": "famous in Ireland" },
       { "w": "Leprechaun", "kind": "famous in Ireland" },
-      { "w": "Shamrock", "kind": "famous in Ireland" },
+      { "w": "Pub with live music", "kind": "famous in Ireland" },
       { "w": "St Patrick's Day", "kind": "famous in Ireland" },
       { "w": "Irish dancing", "kind": "famous in Ireland" },
       { "w": "Cliffs of Moher", "kind": "famous in Ireland" },
@@ -363,7 +363,6 @@
     "short": "Ljubljana",
     "words": [
       { "w": "Lake Bled", "kind": "famous place" },
-      { "w": "Postojna Cave", "kind": "famous place" },
       { "w": "The Alps", "kind": "famous place" },
       { "w": "Light switch", "kind": "in the hostel" },
       { "w": "Alarm clock", "kind": "in the hostel" },
@@ -505,7 +504,6 @@
     "words": [
       { "w": "Port wine cellar", "kind": "famous place" },
       { "w": "Pastel de nata (custard tart)", "kind": "food" },
-      { "w": "Camino de Santiago", "kind": "adventure" },
       { "w": "Light switch", "kind": "in the hostel" },
       { "w": "Alarm clock", "kind": "in the hostel" },
       { "w": "Plastic bag", "kind": "in the hostel" },
