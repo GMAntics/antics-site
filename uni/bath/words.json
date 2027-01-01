@@ -22,14 +22,6 @@
      "Student life"
     ],
     [
-     "DuckSoc",
-     "Student life"
-    ],
-    [
-     "Duck Norris",
-     "Student life"
-    ],
-    [
      "The Plug",
      "Night out"
     ],
@@ -50,10 +42,6 @@
      "Night out"
     ],
     [
-     "The Waddling Duck",
-     "Night out"
-    ],
-    [
      "Snowball",
      "Student life"
     ],
@@ -67,10 +55,6 @@
     ],
     [
      "Varsity",
-     "Student life"
-    ],
-    [
-     "Cardiff Met",
      "Student life"
     ],
     [
@@ -91,14 +75,6 @@
     ],
     [
      "Chancellors’ Building",
-     "Campus"
-    ],
-    [
-     "10 East",
-     "Campus"
-    ],
-    [
-     "Wessex House",
      "Campus"
     ],
     [
@@ -159,10 +135,6 @@
     ],
     [
      "Oldfield Park",
-     "Around town"
-    ],
-    [
-     "Sham Castle",
      "Around town"
     ],
     [
@@ -240,6 +212,38 @@
     [
      "Christmas Market",
      "Around town"
+    ],
+    [
+     "Sham Castle",
+     "Around town"
+    ],
+    [
+     "Bath Abbey",
+     "Around town"
+    ],
+    [
+     "SouthGate",
+     "Around town"
+    ],
+    [
+     "Fresh",
+     "Food and drink"
+    ],
+    [
+     "Happy Hour",
+     "Night out"
+    ],
+    [
+     "Skint Mondays",
+     "Night out"
+    ],
+    [
+     "Freshers’ Week",
+     "Student life"
+    ],
+    [
+     "The Boater",
+     "Night out"
     ]
    ]
   }

@@ -26,14 +26,6 @@
      "Campus"
     ],
     [
-     "Sloane Robinson",
-     "Campus"
-    ],
-    [
-     "Hawthorns Soup",
-     "Food and drink"
-    ],
-    [
      "Royal Fort Gardens",
      "Campus"
     ],
@@ -43,10 +35,6 @@
     ],
     [
      "Woodland Road",
-     "Campus"
-    ],
-    [
-     "Botanic Garden",
      "Campus"
     ],
     [
@@ -79,10 +67,6 @@
     ],
     [
      "North Village",
-     "Campus"
-    ],
-    [
-     "Coombe Dingle",
      "Campus"
     ],
     [
@@ -139,10 +123,6 @@
     ],
     [
      "Channings",
-     "Night out"
-    ],
-    [
-     "The Cori Tap",
      "Night out"
     ],
     [
@@ -206,20 +186,12 @@
      "Food and drink"
     ],
     [
-     "Rubicon Too",
-     "Food and drink"
-    ],
-    [
      "Pizzarova",
      "Food and drink"
     ],
     [
      "Big Sainsbury’s",
      "Around town"
-    ],
-    [
-     "Winestock",
-     "Big event"
     ],
     [
      "Balloon Fiesta",
@@ -240,6 +212,34 @@
     [
      "Gromit",
      "Local legend"
+    ],
+    [
+     "Beacon House",
+     "Campus"
+    ],
+    [
+     "Daisy’s",
+     "Night out"
+    ],
+    [
+     "College Green",
+     "Around town"
+    ],
+    [
+     "Thatchers",
+     "Food and drink"
+    ],
+    [
+     "Christmas Market",
+     "Big event"
+    ],
+    [
+     "Temple Meads",
+     "Around town"
+    ],
+    [
+     "Tyndall Avenue",
+     "Campus"
     ]
    ]
   }

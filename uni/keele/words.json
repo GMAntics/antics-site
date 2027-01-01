@@ -38,15 +38,7 @@
      "Food and drink"
     ],
     [
-     "The Clubhouse",
-     "Night out"
-    ],
-    [
      "Chapters",
-     "Food and drink"
-    ],
-    [
-     "Campus Greggs",
      "Food and drink"
     ],
     [
@@ -98,10 +90,6 @@
      "Campus"
     ],
     [
-     "Sports Centre",
-     "Campus"
-    ],
-    [
      "The Marriott",
      "Campus"
     ],
@@ -138,27 +126,11 @@
      "Student life"
     ],
     [
-     "Concourse",
-     "Student life"
-    ],
-    [
      "The KLE",
      "Campus"
     ],
     [
-     "Varsity",
-     "Student life"
-    ],
-    [
-     "Staffs Uni",
-     "Student life"
-    ],
-    [
      "Keele Village",
-     "Around town"
-    ],
-    [
-     "Silverdale",
      "Around town"
     ],
     [
@@ -174,28 +146,8 @@
      "Around town"
     ],
     [
-     "Sugarmill",
-     "Night out"
-    ],
-    [
-     "New Vic Theatre",
-     "Around town"
-    ],
-    [
-     "Waterworld",
-     "Around town"
-    ],
-    [
-     "Monkey Forest",
-     "Day trip"
-    ],
-    [
      "Alton Towers",
      "Day trip"
-    ],
-    [
-     "Potteries Museum",
-     "Around town"
     ],
     [
      "Staffordshire Oatcakes",
@@ -211,6 +163,22 @@
     ],
     [
      "Keele Services",
+     "Around town"
+    ],
+    [
+     "Trentham Gardens",
+     "Day trip"
+    ],
+    [
+     "Freshers’ Week",
+     "Student life"
+    ],
+    [
+     "The Chapel",
+     "Campus"
+    ],
+    [
+     "The Potteries Centre",
      "Around town"
     ]
    ]
