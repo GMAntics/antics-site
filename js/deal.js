@@ -20,7 +20,16 @@
 
    3. THE LAPTOP CARD AND THE RAIL (review W1): from 1280x740 the bar also
       tucks ("rail") while an "On this page" link sits under its corner, and
-      so does the phone bar on a screen 600px tall or less (review DQA-1). */
+      so does the phone bar on a screen 600px tall or less (review DQA-1).
+
+   4. NO GAME CONTROL UNDER THE BAR (1 Jan 2027): on any screen and at any
+      text size the bar tucks ("tool") while a game's own button or field is
+      where the bar would be. This is the backstop behind every owner above,
+      whose 40 percent rule a very tall or barely started tool can miss.
+
+   5. THE HEADLINE AT LARGE TEXT: a run kept on one line wraps after all
+      when it is wider than the column, and a headline with a word wider than
+      the column is set smaller, so the word is not split. */
 (function () {
   'use strict';
   if (!('IntersectionObserver' in window)) return;
@@ -65,9 +74,34 @@
     each(cards, function (el) { if (shown(el) <= 0) deal.observe(el); });
   }
 
+  // 5. The headline (the nowrap span .tools/h1-nbsp.mjs writes). 8px of grace:
+  //    at 320px "Never Have I Ever:" runs 3px into the gutter on purpose.
+  //    Measured at once, and again when the display face has loaded.
+  var headlines = function () {
+    each(document.querySelectorAll('h1 span[style*="nowrap"]'), function (el) {
+      if (el.offsetWidth > el.parentNode.clientWidth + 8) el.style.whiteSpace = 'normal';
+    });
+    each(document.querySelectorAll('h1'), function (el) {
+      var size = function () { return parseFloat(window.getComputedStyle(el).fontSize); };
+      el.style.fontSize = '';
+      el.style.overflowWrap = 'normal';
+      // Up to three goes: the face sets a little wider when smaller.
+      for (var i = 0, over; i < 3 && el.clientWidth; i++) {
+        over = el.scrollWidth / el.clientWidth;
+        if (over <= (i ? 1 : 1.02)) break;
+        var want = size() * 0.98 / over;
+        el.style.fontSize = '20px';                   // a phone that enlarges text enlarges this too
+        el.style.fontSize = want * 20 / size() + 'px';
+      }
+      el.style.overflowWrap = '';
+    });
+  };
+  headlines();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(headlines);
+
   // 2. The install bar
   var bar = document.querySelector('.installbar');
-  var spots = document.querySelectorAll('.cta-block, .wl-draw');
+  var spots = document.querySelectorAll('.cta-block, .wl-draw, #name3-tool');
   if (bar && spots.length) {
     var inView = [];
     var watch = new IntersectionObserver(function (entries) {
@@ -98,29 +132,44 @@
   //    the row has scrolled clear of it. Taller phones never meet it at load.
   var railLinks = document.querySelectorAll('.toc a');
   var wide = window.matchMedia && window.matchMedia('(min-width: 1280px) and (min-height: 740px), (max-width: 559px) and (max-height: 600px)');
-  if (bar && railLinks.length && wide) {
-    var railQueued = false;
-    var railCheck = function (still) {
-      railQueued = false;
-      var hit = false, w = bar.offsetWidth, h = bar.offsetHeight;
-      if (wide.matches && w && h) {
-        var cs = window.getComputedStyle(bar), root = document.documentElement;
-        var bottom = root.clientHeight - parseFloat(cs.bottom), top = bottom - h - 8;
-        var right = root.clientWidth - parseFloat(cs.right), left = right - w - 8;
-        for (var i = 0; i < railLinks.length && !hit; i++) {
-          var r = railLinks[i].getBoundingClientRect();
-          hit = r.height > 0 && r.bottom > top && r.top < bottom && r.right > left && r.left < right;
+  // 4. The same test for the games: every button and field in a tool's panel,
+  //    asked for afresh each time because the tools redraw themselves.
+  var TOOLS = '.tool, .tool-wrap, .agen, .idl, .picker';
+  var tools = document.querySelectorAll(TOOLS);
+  var CONTROLS = TOOLS.split(', ').map(function (t) {
+    return ['button', 'input', 'select', 'textarea', 'summary', '.agen-btn'].map(function (c) { return t + ' ' + c; }).join(', ');
+  }).join(', ');
+  var onRail = bar && wide && railLinks.length > 0;
+  if (bar && (onRail || tools.length)) {
+    var queued = false;
+    var check = function (still) {
+      queued = false;
+      var w = bar.offsetWidth, h = bar.offsetHeight;
+      var cs = window.getComputedStyle(bar), root = document.documentElement;
+      var bottom = root.clientHeight - parseFloat(cs.bottom), top = bottom - h - 8;
+      var left = bar.offsetLeft - 8, right = bar.offsetLeft + w;
+      var under = function (list) {
+        if (!w || !h) return false;
+        for (var i = 0; i < list.length; i++) {
+          var r = list[i].getBoundingClientRect();
+          if (r.height > 0 && r.bottom > top && r.top < bottom && r.right > left && r.left < right) return true;
         }
-      }
-      tuck(bar, 'rail', hit, still);
+        return false;
+      };
+      if (onRail) tuck(bar, 'rail', wide.matches && under(railLinks), still);
+      if (tools.length) tuck(bar, 'tool', under(document.querySelectorAll(CONTROLS)), still);
     };
-    var railQueue = function () {
-      if (railQueued) return;
-      railQueued = true;
-      window.requestAnimationFrame(function () { railCheck(false); });
+    var queue = function () {
+      if (queued) return;
+      queued = true;
+      window.requestAnimationFrame(function () { check(false); });
     };
-    railCheck(true);
-    window.addEventListener('scroll', railQueue, { passive: true });
-    window.addEventListener('resize', railQueue);
+    check(true);
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    if (tools.length && 'ResizeObserver' in window) {   // a card or a step that changed the tool's height
+      var grown = new ResizeObserver(queue);
+      each(tools, function (el) { grown.observe(el); });
+    }
   }
 })();

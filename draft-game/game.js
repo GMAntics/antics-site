@@ -83,6 +83,20 @@
     if (was) $(name).querySelector('h1, h2').focus({ preventScroll: true });
   }
 
+  // Large text or a short screen: when one item does not fit, the auction first drops
+  // the two small lines on the card, then sets tighter, and if it still does not fit its fixed bar lets go, so the bar never hides
+  // the names. Worked out per item, and only ever tighter within one, so nothing jumps
+  // back under a finger.
+  var fitted = '', fitWide = 0;
+  function fit() {
+    if ($('bid').hidden) { fitted = ''; return; }
+    var c = $('bid').classList, root = document.documentElement;
+    if (fitted !== shown || fitWide !== window.innerWidth) c.remove('is-snug', 'is-tight', 'is-loose');
+    fitted = shown; fitWide = window.innerWidth;
+    ['is-snug', 'is-tight', 'is-loose'].forEach(function (k) { if (root.scrollHeight > window.innerHeight + 1) c.add(k); });
+  }
+  window.addEventListener('resize', fit);
+
   function render() {
     if (!st.set) { drawSetup(); show('setup', ''); return; }
     var s = state, p = s.phase;
@@ -99,6 +113,7 @@
     else drawDone(s);
     all('[data-undo]').forEach(function (b) { b.disabled = !st.moves.length; });
     show({ bid: 'bid', sold: 'sold-to', rest: 'sold-to', judge: 'judge', done: 'done' }[p], p + s.at);
+    fit();
   }
   // The button in the same spot changes job between screens, so a double tap on
   // "Sold" must not also press "Next item". Bids are never held up.
