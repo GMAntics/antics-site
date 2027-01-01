@@ -1,0 +1,211 @@
+{
+ "decks": [
+  {
+   "id": "uni-portsmouth",
+   "name": "Portsmouth",
+   "kind": "word",
+   "words": [
+    [
+     "University Library",
+     "Campus"
+    ],
+    [
+     "Portland Building",
+     "Campus"
+    ],
+    [
+     "Richmond Building",
+     "Campus"
+    ],
+    [
+     "Ravelin Sports Centre",
+     "Campus"
+    ],
+    [
+     "Ravelin Park",
+     "Campus"
+    ],
+    [
+     "Rees Hall",
+     "Campus"
+    ],
+    [
+     "Trafalgar Hall",
+     "Campus"
+    ],
+    [
+     "Catherine House",
+     "Campus"
+    ],
+    [
+     "Greetham Street Hall",
+     "Campus"
+    ],
+    [
+     "The Astoria",
+     "Night out"
+    ],
+    [
+     "Tokyo Joe’s",
+     "Night out"
+    ],
+    [
+     "Ohlala Saturdays",
+     "Night out"
+    ],
+    [
+     "Dirty Disco",
+     "Night out"
+    ],
+    [
+     "The Wedgewood Rooms",
+     "Night out"
+    ],
+    [
+     "Guildhall Walk",
+     "Night out"
+    ],
+    [
+     "Pie & Vinyl",
+     "Food and drink"
+    ],
+    [
+     "The Hub",
+     "Food and drink"
+    ],
+    [
+     "Library Cafe",
+     "Food and drink"
+    ],
+    [
+     "Southsea Beach Cafe",
+     "Food and drink"
+    ],
+    [
+     "Albert Road",
+     "Around town"
+    ],
+    [
+     "Palmerston Road",
+     "Around town"
+    ],
+    [
+     "Commercial Road",
+     "Around town"
+    ],
+    [
+     "Cascades",
+     "Around town"
+    ],
+    [
+     "Gunwharf Quays",
+     "Around town"
+    ],
+    [
+     "Spinnaker Tower",
+     "Around town"
+    ],
+    [
+     "Portsmouth Guildhall",
+     "Around town"
+    ],
+    [
+     "Victoria Park",
+     "Around town"
+    ],
+    [
+     "Southsea Common",
+     "Around town"
+    ],
+    [
+     "Southsea Beach",
+     "Around town"
+    ],
+    [
+     "South Parade Pier",
+     "Around town"
+    ],
+    [
+     "Clarence Pier",
+     "Around town"
+    ],
+    [
+     "Canoe Lake",
+     "Around town"
+    ],
+    [
+     "Southsea Castle",
+     "Around town"
+    ],
+    [
+     "Historic Dockyard",
+     "Around town"
+    ],
+    [
+     "Fratton",
+     "Around town"
+    ],
+    [
+     "The hovercraft",
+     "Transport"
+    ],
+    [
+     "Gosport ferry",
+     "Transport"
+    ],
+    [
+     "Portsmouth and Southsea station",
+     "Transport"
+    ],
+    [
+     "The Hard Interchange",
+     "Transport"
+    ],
+    [
+     "University bus",
+     "Transport"
+    ],
+    [
+     "Freshers’ Fayre",
+     "Campus"
+    ],
+    [
+     "Summer Ball",
+     "Night out"
+    ],
+    [
+     "Victorious Festival",
+     "Around town"
+    ],
+    [
+     "Fratton Park",
+     "Sport"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "Great South Run",
+     "Sport"
+    ],
+    [
+     "Pompey",
+     "Sport"
+    ],
+    [
+     "Ken’s Kebabs",
+     "Food and drink"
+    ],
+    [
+     "The Terrace Cafe",
+     "Food and drink"
+    ],
+    [
+     "Guildhall Square",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "decks": [
+  {
+   "id": "uni-london-south-bank",
+   "name": "London South Bank",
+   "kind": "word",
+   "words": [
+    [
+     "The Hub",
+     "Campus"
+    ],
+    [
+     "Perry Library",
+     "Campus"
+    ],
+    [
+     "The Student Centre",
+     "Campus"
+    ],
+    [
+     "Keyworth Centre",
+     "Campus"
+    ],
+    [
+     "K2",
+     "Campus"
+    ],
+    [
+     "Borough Road",
+     "Campus"
+    ],
+    [
+     "David Bomberg House",
+     "Campus"
+    ],
+    [
+     "McLaren House",
+     "Campus"
+    ],
+    [
+     "Silent study room",
+     "Campus"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "Moodle",
+     "Student life"
+    ],
+    [
+     "Borrowing a laptop",
+     "Student life"
+    ],
+    [
+     "Group study rooms",
+     "Student life"
+    ],
+    [
+     "Course reps",
+     "Student life"
+    ],
+    [
+     "Commuting from home",
+     "Student life"
+    ],
+    [
+     "LSBU Active",
+     "Sport"
+    ],
+    [
+     "Just Play",
+     "Sport"
+    ],
+    [
+     "Table tennis in the Hub",
+     "Sport"
+    ],
+    [
+     "Cheerleading",
+     "Sport"
+    ],
+    [
+     "BUCS",
+     "Sport"
+    ],
+    [
+     "Ministry of Sound",
+     "Night out"
+    ],
+    [
+     "Monday pub quiz",
+     "Night out"
+    ],
+    [
+     "Karaoke in halls",
+     "Night out"
+    ],
+    [
+     "The Refectory",
+     "Food and drink"
+    ],
+    [
+     "Borough Market",
+     "Food and drink"
+    ],
+    [
+     "Elephant Park",
+     "Around town"
+    ],
+    [
+     "Sayer Street",
+     "Around town"
+    ],
+    [
+     "The elephant statue",
+     "Around town"
+    ],
+    [
+     "The big silver box",
+     "Around town"
+    ],
+    [
+     "Strata tower",
+     "Around town"
+    ],
+    [
+     "East Street Market",
+     "Around town"
+    ],
+    [
+     "Walworth Road",
+     "Around town"
+    ],
+    [
+     "Southbank Centre",
+     "Around town"
+    ],
+    [
+     "The Shard",
+     "Around town"
+    ],
+    [
+     "Bakerloo line",
+     "Transport"
+    ],
+    [
+     "Northern line",
+     "Transport"
+    ],
+    [
+     "Lifts at the tube",
+     "Transport"
+    ],
+    [
+     "Santander bikes",
+     "Transport"
+    ],
+    [
+     "Night bus",
+     "Transport"
+    ],
+    [
+     "Elephant Exchange",
+     "Food and drink"
+    ],
+    [
+     "£1 breakfast",
+     "Food and drink"
+    ],
+    [
+     "Nando’s",
+     "Food and drink"
+    ],
+    [
+     "BFI IMAX",
+     "Night out"
+    ],
+    [
+     "Imperial War Museum",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

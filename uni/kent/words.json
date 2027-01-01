@@ -1,0 +1,215 @@
+{
+ "decks": [
+  {
+   "id": "uni-kent",
+   "name": "Kent",
+   "kind": "word",
+   "words": [
+    [
+     "Templeman Library",
+     "Campus"
+    ],
+    [
+     "The Plaza",
+     "Campus"
+    ],
+    [
+     "Keynes Pond",
+     "Campus"
+    ],
+    [
+     "Eliot",
+     "Campus"
+    ],
+    [
+     "Rutherford",
+     "Campus"
+    ],
+    [
+     "Keynes",
+     "Campus"
+    ],
+    [
+     "Darwin",
+     "Campus"
+    ],
+    [
+     "Turing",
+     "Campus"
+    ],
+    [
+     "Woolf",
+     "Campus"
+    ],
+    [
+     "Park Wood",
+     "Campus"
+    ],
+    [
+     "Tyler Court",
+     "Campus"
+    ],
+    [
+     "The Gulbenkian",
+     "Campus"
+    ],
+    [
+     "The Sports Centre",
+     "Campus"
+    ],
+    [
+     "The Venue",
+     "Night out"
+    ],
+    [
+     "Vensday",
+     "Night out"
+    ],
+    [
+     "Woody’s",
+     "Night out"
+    ],
+    [
+     "K Bar",
+     "Night out"
+    ],
+    [
+     "Tokyo Tea Rooms",
+     "Night out"
+    ],
+    [
+     "Indie Rock Night",
+     "Student life"
+    ],
+    [
+     "The Lady Luck",
+     "Night out"
+    ],
+    [
+     "The Seven Stars",
+     "Night out"
+    ],
+    [
+     "The West Gate Inn",
+     "Night out"
+    ],
+    [
+     "Mungo’s",
+     "Food and drink"
+    ],
+    [
+     "Hut 8",
+     "Food and drink"
+    ],
+    [
+     "Campus Coffee",
+     "Food and drink"
+    ],
+    [
+     "Park Wood Co-op",
+     "Food and drink"
+    ],
+    [
+     "Canterbury Cathedral",
+     "Around town"
+    ],
+    [
+     "Westgate Towers",
+     "Around town"
+    ],
+    [
+     "Westgate Gardens",
+     "Around town"
+    ],
+    [
+     "Dane John Gardens",
+     "Around town"
+    ],
+    [
+     "The Beaney",
+     "Around town"
+    ],
+    [
+     "The Marlowe Theatre",
+     "Around town"
+    ],
+    [
+     "Punting on the Stour",
+     "Around town"
+    ],
+    [
+     "St Dunstan’s",
+     "Around town"
+    ],
+    [
+     "Hales Place",
+     "Around town"
+    ],
+    [
+     "The Uni2 bus",
+     "Transport"
+    ],
+    [
+     "UniRider",
+     "Transport"
+    ],
+    [
+     "Canterbury West",
+     "Transport"
+    ],
+    [
+     "Canterbury East",
+     "Transport"
+    ],
+    [
+     "Walking up the hill",
+     "Student life"
+    ],
+    [
+     "Campus rabbits",
+     "Student life"
+    ],
+    [
+     "Varsity",
+     "Student life"
+    ],
+    [
+     "Christ Church",
+     "Student life"
+    ],
+    [
+     "Late night in the library",
+     "Student life"
+    ],
+    [
+     "Whitstable",
+     "Day trip"
+    ],
+    [
+     "Herne Bay",
+     "Day trip"
+    ],
+    [
+     "Margate",
+     "Day trip"
+    ],
+    [
+     "White Cliffs of Dover",
+     "Day trip"
+    ],
+    [
+     "Club Chemistry",
+     "Night out"
+    ],
+    [
+     "Oysters",
+     "Food and drink"
+    ],
+    [
+     "Whitefriars",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

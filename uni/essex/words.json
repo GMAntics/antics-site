@@ -1,0 +1,211 @@
+{
+ "decks": [
+  {
+   "id": "uni-essex",
+   "name": "Essex",
+   "kind": "word",
+   "words": [
+    [
+     "The Squares",
+     "Campus"
+    ],
+    [
+     "The Albert Sloman",
+     "Campus"
+    ],
+    [
+     "The paternoster",
+     "Campus"
+    ],
+    [
+     "The Silberrad",
+     "Campus"
+    ],
+    [
+     "The lakes",
+     "Campus"
+    ],
+    [
+     "The LTB",
+     "Campus"
+    ],
+    [
+     "Lakeside Theatre",
+     "Campus"
+    ],
+    [
+     "The Store",
+     "Campus"
+    ],
+    [
+     "Wivenhoe House",
+     "Campus"
+    ],
+    [
+     "North Towers",
+     "Halls"
+    ],
+    [
+     "South Towers",
+     "Halls"
+    ],
+    [
+     "South Courts",
+     "Halls"
+    ],
+    [
+     "The Meadows",
+     "Halls"
+    ],
+    [
+     "The Copse",
+     "Halls"
+    ],
+    [
+     "The Pastures",
+     "Halls"
+    ],
+    [
+     "The Quays",
+     "Halls"
+    ],
+    [
+     "Sub Zero",
+     "Night out"
+    ],
+    [
+     "SU Bar",
+     "Night out"
+    ],
+    [
+     "Top Bar",
+     "Night out"
+    ],
+    [
+     "FED",
+     "Night out"
+    ],
+    [
+     "Trilogy",
+     "Night out"
+    ],
+    [
+     "Buffalo Joe’s",
+     "Food and drink"
+    ],
+    [
+     "Crumbs",
+     "Food and drink"
+    ],
+    [
+     "Fusion",
+     "Food and drink"
+    ],
+    [
+     "Zest",
+     "Food and drink"
+    ],
+    [
+     "Pizza U",
+     "Food and drink"
+    ],
+    [
+     "The Greenhouse",
+     "Food and drink"
+    ],
+    [
+     "The Thursday market",
+     "Food and drink"
+    ],
+    [
+     "The street food huts",
+     "Campus"
+    ],
+    [
+     "Freshers Fair",
+     "Student life"
+    ],
+    [
+     "Meal deal",
+     "Student life"
+    ],
+    [
+     "Karaoke",
+     "Student life"
+    ],
+    [
+     "Essex hoodie",
+     "Student life"
+    ],
+    [
+     "Essex Blades",
+     "Sport"
+    ],
+    [
+     "Essex Rebels",
+     "Sport"
+    ],
+    [
+     "The climbing wall",
+     "Sport"
+    ],
+    [
+     "Disc golf",
+     "Sport"
+    ],
+    [
+     "Essex Sport Arena",
+     "Campus"
+    ],
+    [
+     "Colchester Castle",
+     "Around town"
+    ],
+    [
+     "Castle Park",
+     "Around town"
+    ],
+    [
+     "Wivenhoe",
+     "Around town"
+    ],
+    [
+     "The Wivenhoe Trail",
+     "Around town"
+    ],
+    [
+     "Colchester Zoo",
+     "Around town"
+    ],
+    [
+     "The Hythe",
+     "Around town"
+    ],
+    [
+     "The SU night bus",
+     "Transport"
+    ],
+    [
+     "The SU shuttle bus",
+     "Transport"
+    ],
+    [
+     "North Station",
+     "Transport"
+    ],
+    [
+     "Dott e-bikes",
+     "Transport"
+    ],
+    [
+     "Milk It",
+     "Night out"
+    ],
+    [
+     "SU Fireworks",
+     "Student life"
+    ]
+   ]
+  }
+ ]
+}

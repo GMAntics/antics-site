@@ -1,0 +1,195 @@
+{
+ "decks": [
+  {
+   "id": "uni-hull",
+   "name": "Hull",
+   "kind": "word",
+   "words": [
+    [
+     "Brynmor Jones Library",
+     "Campus"
+    ],
+    [
+     "The library observatory",
+     "Campus"
+    ],
+    [
+     "Student Central",
+     "Campus"
+    ],
+    [
+     "Westfield Court",
+     "Campus"
+    ],
+    [
+     "Taylor Court",
+     "Campus"
+    ],
+    [
+     "Middleton Hall",
+     "Campus"
+    ],
+    [
+     "Allam Sport Centre",
+     "Campus"
+    ],
+    [
+     "Asylum",
+     "Night out"
+    ],
+    [
+     "Tower",
+     "Night out"
+    ],
+    [
+     "Sanc",
+     "Night out"
+    ],
+    [
+     "The Welly",
+     "Night out"
+    ],
+    [
+     "Molly Mangan’s",
+     "Night out"
+    ],
+    [
+     "The New Adelphi Club",
+     "Night out"
+    ],
+    [
+     "Polar Bear",
+     "Night out"
+    ],
+    [
+     "Pave",
+     "Night out"
+    ],
+    [
+     "Chip spice",
+     "Food and drink"
+    ],
+    [
+     "Pattie",
+     "Food and drink"
+    ],
+    [
+     "Bread cake",
+     "Food and drink"
+    ],
+    [
+     "Trinity Market",
+     "Food and drink"
+    ],
+    [
+     "The campus Spar",
+     "Food and drink"
+    ],
+    [
+     "Newland Avenue",
+     "Around town"
+    ],
+    [
+     "Princes Avenue",
+     "Around town"
+    ],
+    [
+     "Cottingham Road",
+     "Around town"
+    ],
+    [
+     "Beverley Road",
+     "Around town"
+    ],
+    [
+     "Pearson Park",
+     "Around town"
+    ],
+    [
+     "Humber Street",
+     "Around town"
+    ],
+    [
+     "Hull Marina",
+     "Around town"
+    ],
+    [
+     "The Deep",
+     "Around town"
+    ],
+    [
+     "St Stephen’s",
+     "Around town"
+    ],
+    [
+     "Princes Quay",
+     "Around town"
+    ],
+    [
+     "Queen Victoria Square",
+     "Around town"
+    ],
+    [
+     "Cream phone boxes",
+     "Around town"
+    ],
+    [
+     "Land of Green Ginger",
+     "Around town"
+    ],
+    [
+     "Tenfoot",
+     "Around town"
+    ],
+    [
+     "Paragon Interchange",
+     "Transport"
+    ],
+    [
+     "The Rotterdam ferry",
+     "Transport"
+    ],
+    [
+     "Humber Bridge",
+     "Transport"
+    ],
+    [
+     "Hull Trains",
+     "Transport"
+    ],
+    [
+     "Hull City",
+     "Sport"
+    ],
+    [
+     "Hull KR",
+     "Sport"
+    ],
+    [
+     "Hull FC",
+     "Sport"
+    ],
+    [
+     "Hull Fair",
+     "Big event"
+    ],
+    [
+     "Freshers Fair",
+     "Big event"
+    ],
+    [
+     "Varsity",
+     "Big event"
+    ],
+    [
+     "Waterfront",
+     "Night out"
+    ],
+    [
+     "Bongo’s Bingo",
+     "Night out"
+    ]
+   ]
+  }
+ ]
+}

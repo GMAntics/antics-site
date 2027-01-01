@@ -1,0 +1,175 @@
+{
+ "decks": [
+  {
+   "id": "uni-teesside",
+   "name": "Teesside",
+   "kind": "word",
+   "words": [
+    [
+     "The Curve",
+     "Campus"
+    ],
+    [
+     "The Library",
+     "Campus"
+    ],
+    [
+     "Centuria",
+     "Campus"
+    ],
+    [
+     "The Tower",
+     "Campus"
+    ],
+    [
+     "The Terrace",
+     "Campus"
+    ],
+    [
+     "KES",
+     "Accommodation"
+    ],
+    [
+     "Cornell Quarter",
+     "Accommodation"
+    ],
+    [
+     "Woodlands",
+     "Accommodation"
+    ],
+    [
+     "Parkside",
+     "Accommodation"
+    ],
+    [
+     "Olympia",
+     "Sport"
+    ],
+    [
+     "The Riverside",
+     "Sport"
+    ],
+    [
+     "Up the Boro!",
+     "Sport"
+    ],
+    [
+     "Tees Barrage",
+     "Sport"
+    ],
+    [
+     "The Southfield",
+     "Night out"
+    ],
+    [
+     "The Dickens Inn",
+     "Night out"
+    ],
+    [
+     "The Swatters Carr",
+     "Night out"
+    ],
+    [
+     "Southfield Road",
+     "Night out"
+    ],
+    [
+     "STACK",
+     "Night out"
+    ],
+    [
+     "Baker Street",
+     "Night out"
+    ],
+    [
+     "Bongo’s Bingo",
+     "Night out"
+    ],
+    [
+     "Wednesday quiz",
+     "Student life"
+    ],
+    [
+     "Thursday karaoke",
+     "Student life"
+    ],
+    [
+     "The loaned iPad",
+     "Student life"
+    ],
+    [
+     "SU Shop meal deal",
+     "Student life"
+    ],
+    [
+     "Parmo",
+     "Food and drink"
+    ],
+    [
+     "Lemon top",
+     "Food and drink"
+    ],
+    [
+     "Manjaros",
+     "Food and drink"
+    ],
+    [
+     "STREAT",
+     "Food and drink"
+    ],
+    [
+     "Linthorpe Road",
+     "Around town"
+    ],
+    [
+     "Albert Park",
+     "Around town"
+    ],
+    [
+     "MIMA",
+     "Around town"
+    ],
+    [
+     "Transporter Bridge",
+     "Around town"
+    ],
+    [
+     "Teesside Park",
+     "Around town"
+    ],
+    [
+     "Roseberry Topping",
+     "Day trip"
+    ],
+    [
+     "Saltburn",
+     "Day trip"
+    ],
+    [
+     "Redcar",
+     "Day trip"
+    ],
+    [
+     "Whitby",
+     "Day trip"
+    ],
+    [
+     "Flares",
+     "Night out"
+    ],
+    [
+     "Garlic sauce",
+     "Food and drink"
+    ],
+    [
+     "Fish and chips",
+     "Food and drink"
+    ],
+    [
+     "Captain Cook Square",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

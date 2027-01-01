@@ -1,0 +1,195 @@
+{
+ "decks": [
+  {
+   "id": "uni-chester",
+   "name": "Chester",
+   "kind": "word",
+   "words": [
+    [
+     "Exton Park",
+     "Campus"
+    ],
+    [
+     "Seaborne Library",
+     "Campus"
+    ],
+    [
+     "Binks",
+     "Campus"
+    ],
+    [
+     "The Dining Rooms",
+     "Campus"
+    ],
+    [
+     "Stacked",
+     "Campus"
+    ],
+    [
+     "Students’ Union",
+     "Campus"
+    ],
+    [
+     "Queen’s Park",
+     "Campus"
+    ],
+    [
+     "Wheeler",
+     "Campus"
+    ],
+    [
+     "Sumner House",
+     "Campus"
+    ],
+    [
+     "Grosvenor House",
+     "Campus"
+    ],
+    [
+     "Rosies",
+     "Night out"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "Off The Wall",
+     "Night out"
+    ],
+    [
+     "The Bull & Stirrup",
+     "Night out"
+    ],
+    [
+     "Popcorn",
+     "Night out"
+    ],
+    [
+     "Telford’s Warehouse",
+     "Night out"
+    ],
+    [
+     "The Dublin Packet",
+     "Night out"
+    ],
+    [
+     "Chester Market",
+     "Food and drink"
+    ],
+    [
+     "Jaunty Goat",
+     "Food and drink"
+    ],
+    [
+     "The Flower Cup",
+     "Food and drink"
+    ],
+    [
+     "Spuds 4 U",
+     "Food and drink"
+    ],
+    [
+     "Chip’d",
+     "Food and drink"
+    ],
+    [
+     "Funky Cow",
+     "Food and drink"
+    ],
+    [
+     "The Rows",
+     "Around town"
+    ],
+    [
+     "The City Walls",
+     "Around town"
+    ],
+    [
+     "Eastgate Clock",
+     "Around town"
+    ],
+    [
+     "Storyhouse",
+     "Around town"
+    ],
+    [
+     "Chester Cathedral",
+     "Around town"
+    ],
+    [
+     "The Groves",
+     "Around town"
+    ],
+    [
+     "River Dee",
+     "Around town"
+    ],
+    [
+     "Grosvenor Park",
+     "Around town"
+    ],
+    [
+     "The Racecourse",
+     "Around town"
+    ],
+    [
+     "Garden Quarter",
+     "Around town"
+    ],
+    [
+     "Christmas Market",
+     "Around town"
+    ],
+    [
+     "Chester Zoo",
+     "Day trip"
+    ],
+    [
+     "Cheshire Oaks",
+     "Day trip"
+    ],
+    [
+     "Delamere Forest",
+     "Day trip"
+    ],
+    [
+     "Train to Liverpool",
+     "Day trip"
+    ],
+    [
+     "Varsity",
+     "Student life"
+    ],
+    [
+     "Freshers’ Week",
+     "Student life"
+    ],
+    [
+     "Freshers’ flu",
+     "Student life"
+    ],
+    [
+     "Graduation",
+     "Student life"
+    ],
+    [
+     "The Square Bottle",
+     "Night out"
+    ],
+    [
+     "Roman Amphitheatre",
+     "Around town"
+    ],
+    [
+     "Parkgate Road",
+     "Campus"
+    ],
+    [
+     "Slug & Lettuce",
+     "Night out"
+    ]
+   ]
+  }
+ ]
+}

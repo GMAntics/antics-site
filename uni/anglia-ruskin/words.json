@@ -1,0 +1,227 @@
+{
+ "decks": [
+  {
+   "id": "uni-anglia-ruskin",
+   "name": "ARU Cambridge",
+   "kind": "word",
+   "words": [
+    [
+     "Helmore Building",
+     "Campus"
+    ],
+    [
+     "Lord Ashcroft Building",
+     "Campus"
+    ],
+    [
+     "Mumford Theatre",
+     "Campus"
+    ],
+    [
+     "Ruskin Gallery",
+     "Campus"
+    ],
+    [
+     "Ruskin Green",
+     "Campus"
+    ],
+    [
+     "The Science Centre",
+     "Campus"
+    ],
+    [
+     "Silent study floor",
+     "Campus"
+    ],
+    [
+     "Peter Taylor House",
+     "Campus"
+    ],
+    [
+     "Swinhoe House",
+     "Campus"
+    ],
+    [
+     "MASH",
+     "Night out"
+    ],
+    [
+     "Vinyl",
+     "Night out"
+    ],
+    [
+     "Revs",
+     "Night out"
+    ],
+    [
+     "The Junction",
+     "Night out"
+    ],
+    [
+     "The Regal",
+     "Night out"
+    ],
+    [
+     "The Tram Depot",
+     "Night out"
+    ],
+    [
+     "The Eagle",
+     "Night out"
+    ],
+    [
+     "The Grain & Hop Store",
+     "Night out"
+    ],
+    [
+     "The Eatery",
+     "Food and drink"
+    ],
+    [
+     "Blend",
+     "Food and drink"
+    ],
+    [
+     "The Hatch",
+     "Food and drink"
+    ],
+    [
+     "Fitzbillies",
+     "Food and drink"
+    ],
+    [
+     "Jack’s Gelato",
+     "Food and drink"
+    ],
+    [
+     "Nanna Mexico",
+     "Food and drink"
+    ],
+    [
+     "Bread & Meat",
+     "Food and drink"
+    ],
+    [
+     "Mill Road",
+     "Around town"
+    ],
+    [
+     "Market Square",
+     "Around town"
+    ],
+    [
+     "Parker’s Piece",
+     "Around town"
+    ],
+    [
+     "Midsummer Common",
+     "Around town"
+    ],
+    [
+     "Punting",
+     "Around town"
+    ],
+    [
+     "River Cam",
+     "Around town"
+    ],
+    [
+     "King’s Parade",
+     "Around town"
+    ],
+    [
+     "Fitzwilliam Museum",
+     "Around town"
+    ],
+    [
+     "The Grafton",
+     "Around town"
+    ],
+    [
+     "Grand Arcade",
+     "Around town"
+    ],
+    [
+     "The Grasshopper Clock",
+     "Around town"
+    ],
+    [
+     "Arts Picturehouse",
+     "Around town"
+    ],
+    [
+     "Welcome Week",
+     "Student life"
+    ],
+    [
+     "Canvas",
+     "Student life"
+    ],
+    [
+     "Student ID card",
+     "Campus"
+    ],
+    [
+     "iCentre",
+     "Student life"
+    ],
+    [
+     "e:Vision",
+     "Student life"
+    ],
+    [
+     "Helmore Gym",
+     "Sport"
+    ],
+    [
+     "Cambridge United",
+     "Sport"
+    ],
+    [
+     "Rowing",
+     "Sport"
+    ],
+    [
+     "Cycling",
+     "Transport"
+    ],
+    [
+     "Park and Ride",
+     "Transport"
+    ],
+    [
+     "The Busway",
+     "Transport"
+    ],
+    [
+     "Train to London",
+     "Transport"
+    ],
+    [
+     "Drummer Street bus station",
+     "Transport"
+    ],
+    [
+     "Jesus Green",
+     "Around town"
+    ],
+    [
+     "The Tivoli",
+     "Night out"
+    ],
+    [
+     "Mathematical Bridge",
+     "Around town"
+    ],
+    [
+     "Chelsea bun",
+     "Food and drink"
+    ],
+    [
+     "Abbey Stadium",
+     "Sport"
+    ]
+   ]
+  }
+ ]
+}

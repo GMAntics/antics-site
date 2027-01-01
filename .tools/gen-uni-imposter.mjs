@@ -104,7 +104,7 @@ if (problems.length) { console.error('gen-uni-imposter: nothing written\n  ' + p
 
 // ---- helpers ---------------------------------------------------------------
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&rsquo;');
-const the = (name) => (/^(University|Universities|London School|Royal|Open University)\b/.test(name) ? 'the ' + name : name);
+const the = (name) => (/^(University(?! College)|Universities|London School|Royal(?! Holloway)|Open University)\b/.test(name) ? 'the ' + name : name);
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 function put(rel, body) {
   const file = join(OUT, rel);

@@ -1,0 +1,199 @@
+{
+ "decks": [
+  {
+   "id": "uni-winchester",
+   "name": "Winchester",
+   "kind": "word",
+   "words": [
+    [
+     "The Vault",
+     "Campus"
+    ],
+    [
+     "Martial Rose Library",
+     "Campus"
+    ],
+    [
+     "King Alfred Centre",
+     "Campus"
+    ],
+    [
+     "West Downs",
+     "Campus"
+    ],
+    [
+     "Burma Road",
+     "Campus"
+    ],
+    [
+     "Queen’s Road",
+     "Campus"
+    ],
+    [
+     "The Food Hall",
+     "Campus"
+    ],
+    [
+     "St Alphege",
+     "Campus"
+    ],
+    [
+     "BOP",
+     "Night out"
+    ],
+    [
+     "Alfie’s",
+     "Night out"
+    ],
+    [
+     "Helch",
+     "Night out"
+    ],
+    [
+     "The Railway Inn",
+     "Night out"
+    ],
+    [
+     "Cathedral silent disco",
+     "Night out"
+    ],
+    [
+     "St James Tavern",
+     "Night out"
+    ],
+    [
+     "Overdraft",
+     "Food and drink"
+    ],
+    [
+     "Taco Tuesday",
+     "Food and drink"
+    ],
+    [
+     "Josie’s",
+     "Food and drink"
+    ],
+    [
+     "Swoon Gelato",
+     "Food and drink"
+    ],
+    [
+     "Wetherspoons",
+     "Food and drink"
+    ],
+    [
+     "Campus Starbucks",
+     "Food and drink"
+    ],
+    [
+     "Winchester Cathedral",
+     "Around town"
+    ],
+    [
+     "The Round Table",
+     "Around town"
+    ],
+    [
+     "King Alfred’s statue",
+     "Around town"
+    ],
+    [
+     "The Buttercross",
+     "Around town"
+    ],
+    [
+     "St Catherine’s Hill",
+     "Around town"
+    ],
+    [
+     "St Giles Hill",
+     "Around town"
+    ],
+    [
+     "River Itchen",
+     "Around town"
+    ],
+    [
+     "The Arc",
+     "Around town"
+    ],
+    [
+     "Everyman Cinema",
+     "Around town"
+    ],
+    [
+     "Stanmore",
+     "Around town"
+    ],
+    [
+     "The street market",
+     "Around town"
+    ],
+    [
+     "Welcome Week",
+     "Student life"
+    ],
+    [
+     "Progress Week",
+     "Student life"
+    ],
+    [
+     "Yellow sticker bargains",
+     "Student life"
+    ],
+    [
+     "Charity shop outfits",
+     "Student life"
+    ],
+    [
+     "Bluestar bus",
+     "Transport"
+    ],
+    [
+     "Park and ride",
+     "Transport"
+    ],
+    [
+     "Train to Waterloo",
+     "Transport"
+    ],
+    [
+     "Boomtown",
+     "Big event"
+    ],
+    [
+     "The Christmas market",
+     "Big event"
+    ],
+    [
+     "Freshers Fayre",
+     "Big event"
+    ],
+    [
+     "Cathedral graduation",
+     "Big event"
+    ],
+    [
+     "SU karaoke",
+     "Night out"
+    ],
+    [
+     "Turtle Bay",
+     "Food and drink"
+    ],
+    [
+     "Nando’s",
+     "Food and drink"
+    ],
+    [
+     "The water meadows",
+     "Around town"
+    ],
+    [
+     "The Great Hall",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "decks": [
+  {
+   "id": "uni-ucl",
+   "name": "UCL",
+   "kind": "word",
+   "words": [
+    [
+     "The Portico",
+     "Campus"
+    ],
+    [
+     "Main Quad",
+     "Campus"
+    ],
+    [
+     "The Student Centre",
+     "Campus"
+    ],
+    [
+     "Main Library",
+     "Campus"
+    ],
+    [
+     "Senate House Library",
+     "Campus"
+    ],
+    [
+     "The IOE",
+     "Campus"
+    ],
+    [
+     "The Cruciform",
+     "Campus"
+    ],
+    [
+     "Bloomsbury Theatre",
+     "Campus"
+    ],
+    [
+     "UCL East",
+     "Campus"
+    ],
+    [
+     "Ramsay Hall",
+     "Student life"
+    ],
+    [
+     "Phineas",
+     "Night out"
+    ],
+    [
+     "Sports Night",
+     "Student life"
+    ],
+    [
+     "Scala",
+     "Night out"
+    ],
+    [
+     "Mully’s",
+     "Night out"
+    ],
+    [
+     "Karaoke",
+     "Night out"
+    ],
+    [
+     "Pub quiz",
+     "Night out"
+    ],
+    [
+     "Print Room Café",
+     "Food and drink"
+    ],
+    [
+     "Gordon’s Café",
+     "Food and drink"
+    ],
+    [
+     "Katsu curry",
+     "Food and drink"
+    ],
+    [
+     "Bloomsbury Shop",
+     "Food and drink"
+    ],
+    [
+     "Meal deal",
+     "Food and drink"
+    ],
+    [
+     "Drummond Street",
+     "Food and drink"
+    ],
+    [
+     "Gordon Square",
+     "Around town"
+    ],
+    [
+     "Gower Street",
+     "Around town"
+    ],
+    [
+     "Tottenham Court Road",
+     "Around town"
+    ],
+    [
+     "The British Museum",
+     "Around town"
+    ],
+    [
+     "The British Library",
+     "Around town"
+    ],
+    [
+     "Wellcome Collection",
+     "Around town"
+    ],
+    [
+     "Primrose Hill",
+     "Around town"
+    ],
+    [
+     "Camden Market",
+     "Around town"
+    ],
+    [
+     "Coal Drops Yard",
+     "Around town"
+    ],
+    [
+     "Euston station",
+     "Transport"
+    ],
+    [
+     "Euston Square",
+     "Transport"
+    ],
+    [
+     "Lime bikes",
+     "Transport"
+    ],
+    [
+     "Student Oyster",
+     "Transport"
+    ],
+    [
+     "London Varsity",
+     "Student life"
+    ],
+    [
+     "King’s",
+     "Student life"
+    ],
+    [
+     "TeamUCL Gym",
+     "Student life"
+    ],
+    [
+     "The Hanger",
+     "Student life"
+    ],
+    [
+     "Reading Week",
+     "Student life"
+    ],
+    [
+     "Moodle",
+     "Student life"
+    ],
+    [
+     "Freshers’ flu",
+     "Student life"
+    ],
+    [
+     "KOKO",
+     "Night out"
+    ],
+    [
+     "Ministry of Sound",
+     "Night out"
+    ],
+    [
+     "Farmers’ market",
+     "Food and drink"
+    ],
+    [
+     "Jeremy Bentham",
+     "Campus"
+    ],
+    [
+     "Russell Square",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

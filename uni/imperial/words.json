@@ -1,0 +1,179 @@
+{
+ "decks": [
+  {
+   "id": "uni-imperial",
+   "name": "Imperial",
+   "kind": "word",
+   "words": [
+    [
+     "Queen’s Tower",
+     "Campus"
+    ],
+    [
+     "Queen’s Lawn",
+     "Campus"
+    ],
+    [
+     "Beit Quad",
+     "Campus"
+    ],
+    [
+     "Abdus Salam Library",
+     "Campus"
+    ],
+    [
+     "Sherfield Building",
+     "Campus"
+    ],
+    [
+     "The JCR",
+     "Campus"
+    ],
+    [
+     "White City",
+     "Campus"
+    ],
+    [
+     "Eastside",
+     "Halls"
+    ],
+    [
+     "Southside",
+     "Halls"
+    ],
+    [
+     "Wilson House",
+     "Halls"
+    ],
+    [
+     "Woodward",
+     "Halls"
+    ],
+    [
+     "Kemp Porter",
+     "Halls"
+    ],
+    [
+     "La Cantina",
+     "Food and drink"
+    ],
+    [
+     "Rasa Kitchen",
+     "Food and drink"
+    ],
+    [
+     "Library Café",
+     "Food and drink"
+    ],
+    [
+     "Curly fries",
+     "Food and drink"
+    ],
+    [
+     "Pret",
+     "Food and drink"
+    ],
+    [
+     "FiveSixEight",
+     "Night out"
+    ],
+    [
+     "Metric",
+     "Night out"
+    ],
+    [
+     "The Union Bar",
+     "Night out"
+    ],
+    [
+     "Sports Night",
+     "Student life"
+    ],
+    [
+     "The Tuesday Quiz",
+     "Night out"
+    ],
+    [
+     "Heaven",
+     "Night out"
+    ],
+    [
+     "Royal Albert Hall",
+     "Around town"
+    ],
+    [
+     "Hyde Park",
+     "Around town"
+    ],
+    [
+     "Science Museum",
+     "Around town"
+    ],
+    [
+     "Natural History Museum",
+     "Around town"
+    ],
+    [
+     "The V&A",
+     "Around town"
+    ],
+    [
+     "Exhibition Road",
+     "Around town"
+    ],
+    [
+     "North Acton",
+     "Around town"
+    ],
+    [
+     "Felix",
+     "Student life"
+    ],
+    [
+     "Welcome Fair",
+     "Student life"
+    ],
+    [
+     "Problem sheets",
+     "Student life"
+    ],
+    [
+     "Lab reports",
+     "Student life"
+    ],
+    [
+     "Wednesday afternoons off",
+     "Student life"
+    ],
+    [
+     "Ethos",
+     "Campus"
+    ],
+    [
+     "Varsity",
+     "Student life"
+    ],
+    [
+     "South Ken station",
+     "Transport"
+    ],
+    [
+     "Piccadilly line",
+     "Transport"
+    ],
+    [
+     "Santander bikes",
+     "Transport"
+    ],
+    [
+     "Huxley Building",
+     "Campus"
+    ],
+    [
+     "ACC",
+     "Night out"
+    ]
+   ]
+  }
+ ]
+}

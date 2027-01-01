@@ -1,0 +1,183 @@
+{
+ "decks": [
+  {
+   "id": "uni-city-st-georges",
+   "name": "City St George's",
+   "kind": "word",
+   "words": [
+    [
+     "Northampton Square",
+     "Campus"
+    ],
+    [
+     "The Drysdale Building",
+     "Campus"
+    ],
+    [
+     "The Tait Building",
+     "Campus"
+    ],
+    [
+     "College Building",
+     "Campus"
+    ],
+    [
+     "The Walkway",
+     "Campus"
+    ],
+    [
+     "CityBar",
+     "Campus"
+    ],
+    [
+     "Hunter Wing",
+     "Campus"
+    ],
+    [
+     "The Games Room",
+     "Campus"
+    ],
+    [
+     "The library",
+     "Campus"
+    ],
+    [
+     "Bayes",
+     "Campus"
+    ],
+    [
+     "Horton Halls",
+     "Campus"
+    ],
+    [
+     "The Bridge Food Court",
+     "Campus"
+    ],
+    [
+     "Union Cafe",
+     "Food and drink"
+    ],
+    [
+     "Exmouth Market",
+     "Food and drink"
+    ],
+    [
+     "Whitecross Street Market",
+     "Food and drink"
+    ],
+    [
+     "Tooting curry houses",
+     "Food and drink"
+    ],
+    [
+     "Tooting Market",
+     "Food and drink"
+    ],
+    [
+     "The Dragon Bar",
+     "Night out"
+    ],
+    [
+     "Boat party",
+     "Night out"
+    ],
+    [
+     "Fabric",
+     "Night out"
+    ],
+    [
+     "O2 Academy Islington",
+     "Night out"
+    ],
+    [
+     "Infernos",
+     "Night out"
+    ],
+    [
+     "Upper Street",
+     "Around town"
+    ],
+    [
+     "Sadler’s Wells",
+     "Around town"
+    ],
+    [
+     "The Barbican",
+     "Around town"
+    ],
+    [
+     "Vue Islington",
+     "Around town"
+    ],
+    [
+     "Chapel Market",
+     "Around town"
+    ],
+    [
+     "Tooting Bec Lido",
+     "Around town"
+    ],
+    [
+     "Angel station escalators",
+     "Transport"
+    ],
+    [
+     "Northern line",
+     "Transport"
+    ],
+    [
+     "Tooting Broadway",
+     "Transport"
+    ],
+    [
+     "Farringdon",
+     "Transport"
+    ],
+    [
+     "The Wolfpack",
+     "Student life"
+    ],
+    [
+     "Mums and Dads",
+     "Student life"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "CitySport",
+     "Teams and fitness"
+    ],
+    [
+     "GetActive",
+     "Teams and fitness"
+    ],
+    [
+     "Varsity",
+     "Teams and fitness"
+    ],
+    [
+     "Ministry of Sound",
+     "Night out"
+    ],
+    [
+     "KOKO",
+     "Night out"
+    ],
+    [
+     "Shoreditch",
+     "Night out"
+    ],
+    [
+     "St George’s Hospital",
+     "Campus"
+    ],
+    [
+     "Union Shop",
+     "Campus"
+    ]
+   ]
+  }
+ ]
+}

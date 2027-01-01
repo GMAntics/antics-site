@@ -1,0 +1,187 @@
+{
+ "decks": [
+  {
+   "id": "uni-lincoln",
+   "name": "Lincoln",
+   "kind": "word",
+   "words": [
+    [
+     "Great Central Warehouse Library",
+     "Campus"
+    ],
+    [
+     "Minerva Building",
+     "Campus"
+    ],
+    [
+     "Isaac Newton Building",
+     "Campus"
+    ],
+    [
+     "Lincoln Arts Centre",
+     "Campus"
+    ],
+    [
+     "The Pier Cafe",
+     "Campus"
+    ],
+    [
+     "Cygnet Wharf",
+     "Student halls"
+    ],
+    [
+     "St Marks",
+     "Student halls"
+    ],
+    [
+     "Valentine Court",
+     "Student halls"
+    ],
+    [
+     "The Gateway",
+     "Student halls"
+    ],
+    [
+     "179 High Street",
+     "Student halls"
+    ],
+    [
+     "QUACK!",
+     "Night out"
+    ],
+    [
+     "The Engine Shed",
+     "Night out"
+    ],
+    [
+     "Towers",
+     "Night out"
+    ],
+    [
+     "Some Sort of Quiz",
+     "Night out"
+    ],
+    [
+     "Union Twosdays",
+     "Night out"
+    ],
+    [
+     "The Superbull",
+     "Night out"
+    ],
+    [
+     "Home",
+     "Night out"
+    ],
+    [
+     "Morrisons",
+     "Food and drink"
+    ],
+    [
+     "Tortilla",
+     "Food and drink"
+    ],
+    [
+     "Cosy Club",
+     "Food and drink"
+    ],
+    [
+     "Lincolnshire sausages",
+     "Food and drink"
+    ],
+    [
+     "Steep Hill",
+     "Around town"
+    ],
+    [
+     "Lincoln Cathedral",
+     "Around town"
+    ],
+    [
+     "Lincoln Castle",
+     "Around town"
+    ],
+    [
+     "Brayford Pool",
+     "Around town"
+    ],
+    [
+     "The Brayford swans",
+     "Around town"
+    ],
+    [
+     "The Bailgate",
+     "Around town"
+    ],
+    [
+     "Cornhill Quarter",
+     "Around town"
+    ],
+    [
+     "The Lincoln Imp",
+     "Around town"
+    ],
+    [
+     "Uphill and downhill",
+     "Around town"
+    ],
+    [
+     "High Street level crossing",
+     "Transport"
+    ],
+    [
+     "Lincoln train station",
+     "Transport"
+    ],
+    [
+     "Lincoln bus station",
+     "Transport"
+    ],
+    [
+     "Handsome Cabs",
+     "Transport"
+    ],
+    [
+     "Freshers wristband",
+     "Student life"
+    ],
+    [
+     "Freshers Fair",
+     "Student life"
+    ],
+    [
+     "Student ID card",
+     "Campus"
+    ],
+    [
+     "UniHelp",
+     "Student life"
+    ],
+    [
+     "Lincoln City",
+     "Sport"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "The Sports Centre",
+     "Campus"
+    ],
+    [
+     "The Square Sail",
+     "Food and drink"
+    ],
+    [
+     "ProAmpac Stadium",
+     "Sport"
+    ],
+    [
+     "High Bridge",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

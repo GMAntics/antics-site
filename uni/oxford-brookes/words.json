@@ -1,0 +1,203 @@
+{
+ "decks": [
+  {
+   "id": "uni-oxford-brookes",
+   "name": "Oxford Brookes",
+   "kind": "word",
+   "words": [
+    [
+     "John Henry Brookes Building",
+     "Campus"
+    ],
+    [
+     "The Forum",
+     "Campus"
+    ],
+    [
+     "Headington Library",
+     "Campus"
+    ],
+    [
+     "Gipsy Lane",
+     "Campus"
+    ],
+    [
+     "Headington Hill",
+     "Campus"
+    ],
+    [
+     "The footbridge",
+     "Campus"
+    ],
+    [
+     "Students’ Union",
+     "Campus"
+    ],
+    [
+     "Clive Booth",
+     "Accommodation"
+    ],
+    [
+     "Cheney",
+     "Accommodation"
+    ],
+    [
+     "Warneford Hall",
+     "Accommodation"
+    ],
+    [
+     "Parade Green",
+     "Accommodation"
+    ],
+    [
+     "Fishies",
+     "Night out"
+    ],
+    [
+     "O2 Academy",
+     "Night out"
+    ],
+    [
+     "The Bullingdon",
+     "Night out"
+    ],
+    [
+     "The Bridge",
+     "Night out"
+    ],
+    [
+     "Plush",
+     "Night out"
+    ],
+    [
+     "The Four Candles",
+     "Night out"
+    ],
+    [
+     "G&D’s",
+     "Food and drink"
+    ],
+    [
+     "Café Coco",
+     "Food and drink"
+    ],
+    [
+     "Cowley Road Nando’s",
+     "Food and drink"
+    ],
+    [
+     "The Covered Market",
+     "Food and drink"
+    ],
+    [
+     "Ben’s Cookies",
+     "Food and drink"
+    ],
+    [
+     "Cowley Road",
+     "Around town"
+    ],
+    [
+     "The Headington Shark",
+     "Around town"
+    ],
+    [
+     "South Park",
+     "Around town"
+    ],
+    [
+     "Magdalen Bridge",
+     "Around town"
+    ],
+    [
+     "Westgate",
+     "Around town"
+    ],
+    [
+     "Punting",
+     "Around town"
+    ],
+    [
+     "The Rad Cam",
+     "Around town"
+    ],
+    [
+     "Ted’s Crazy Golf",
+     "Around town"
+    ],
+    [
+     "Gloucester Green",
+     "Around town"
+    ],
+    [
+     "The Oxford Tube",
+     "Transport"
+    ],
+    [
+     "CityZone bus pass",
+     "Transport"
+    ],
+    [
+     "The number 8 bus",
+     "Transport"
+    ],
+    [
+     "Park and Ride",
+     "Transport"
+    ],
+    [
+     "E-scooters",
+     "Transport"
+    ],
+    [
+     "Moodle",
+     "Student life"
+    ],
+    [
+     "Induction Week",
+     "Student life"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "Freshers’ flu",
+     "Student life"
+    ],
+    [
+     "Shared kitchen",
+     "Student life"
+    ],
+    [
+     "The fairy lights ban",
+     "Student life"
+    ],
+    [
+     "Circuit Laundry",
+     "Student life"
+    ],
+    [
+     "The climbing wall",
+     "Sport"
+    ],
+    [
+     "Brookes Rowing",
+     "Sport"
+    ],
+    [
+     "Free gym Wednesdays",
+     "Sport"
+    ],
+    [
+     "BUCS",
+     "Sport"
+    ],
+    [
+     "Second year house hunting",
+     "Accommodation"
+    ]
+   ]
+  }
+ ]
+}

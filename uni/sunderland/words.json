@@ -1,0 +1,215 @@
+{
+ "decks": [
+  {
+   "id": "uni-sunderland",
+   "name": "Sunderland",
+   "kind": "word",
+   "words": [
+    [
+     "St Peter’s Library",
+     "Campus"
+    ],
+    [
+     "CitySpace",
+     "Campus"
+    ],
+    [
+     "The Gateway",
+     "Campus"
+    ],
+    [
+     "Edinburgh Building",
+     "Campus"
+    ],
+    [
+     "Riverside Café",
+     "Campus"
+    ],
+    [
+     "Panns Bank",
+     "Campus"
+    ],
+    [
+     "Scotia Quay",
+     "Campus"
+    ],
+    [
+     "The Precinct",
+     "Campus"
+    ],
+    [
+     "STACK Seaburn",
+     "Night out"
+    ],
+    [
+     "Independent",
+     "Night out"
+    ],
+    [
+     "The Sesh",
+     "Night out"
+    ],
+    [
+     "Gatsby",
+     "Night out"
+    ],
+    [
+     "The Cooper Rose",
+     "Night out"
+    ],
+    [
+     "Sheepfolds Stables",
+     "Night out"
+    ],
+    [
+     "Sunderland Bowl",
+     "Night out"
+    ],
+    [
+     "Pink slice",
+     "Food and drink"
+    ],
+    [
+     "Stottie",
+     "Food and drink"
+    ],
+    [
+     "Pease pudding",
+     "Food and drink"
+    ],
+    [
+     "Fausto",
+     "Food and drink"
+    ],
+    [
+     "The Botanist",
+     "Food and drink"
+    ],
+    [
+     "Roker Beach",
+     "Around town"
+    ],
+    [
+     "Seaburn Beach",
+     "Around town"
+    ],
+    [
+     "Roker Pier",
+     "Around town"
+    ],
+    [
+     "Penshaw Monument",
+     "Around town"
+    ],
+    [
+     "Mowbray Park",
+     "Around town"
+    ],
+    [
+     "Keel Crossing",
+     "Around town"
+    ],
+    [
+     "Keel Square",
+     "Around town"
+    ],
+    [
+     "The Bridges",
+     "Around town"
+    ],
+    [
+     "Sunderland Empire",
+     "Around town"
+    ],
+    [
+     "The Fire Station",
+     "Around town"
+    ],
+    [
+     "Omniplex",
+     "Around town"
+    ],
+    [
+     "Culture House",
+     "Around town"
+    ],
+    [
+     "Wearmouth Bridge",
+     "Around town"
+    ],
+    [
+     "Stadium of Light",
+     "Sport"
+    ],
+    [
+     "Tyne Wear derby",
+     "Sport"
+    ],
+    [
+     "Wise Men Say",
+     "Sport"
+    ],
+    [
+     "Team Sunderland",
+     "Sport"
+    ],
+    [
+     "Silksworth ski slope",
+     "Sport"
+    ],
+    [
+     "The Metro",
+     "Transport"
+    ],
+    [
+     "Park Lane Interchange",
+     "Transport"
+    ],
+    [
+     "Freshers",
+     "Student life"
+    ],
+    [
+     "Varsity",
+     "Student life"
+    ],
+    [
+     "Pizza and Games Night",
+     "Student life"
+    ],
+    [
+     "Mackem",
+     "Local talk"
+    ],
+    [
+     "Alreet",
+     "Local talk"
+    ],
+    [
+     "Ha’way",
+     "Local talk"
+    ],
+    [
+     "Campus bus",
+     "Transport"
+    ],
+    [
+     "Port of Call",
+     "Night out"
+    ],
+    [
+     "Blue Pint",
+     "Food and drink"
+    ],
+    [
+     "Sunderland Station",
+     "Transport"
+    ],
+    [
+     "Campus card",
+     "Student life"
+    ]
+   ]
+  }
+ ]
+}

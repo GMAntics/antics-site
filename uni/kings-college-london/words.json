@@ -1,0 +1,179 @@
+{
+ "decks": [
+  {
+   "id": "uni-kings-college-london",
+   "name": "King's",
+   "kind": "word",
+   "words": [
+    [
+     "The Maughan",
+     "Campus"
+    ],
+    [
+     "Round Reading Room",
+     "Campus"
+    ],
+    [
+     "Bush House",
+     "Campus"
+    ],
+    [
+     "The Quad",
+     "Campus"
+    ],
+    [
+     "King’s Building",
+     "Campus"
+    ],
+    [
+     "Reggie the Lion",
+     "Campus"
+    ],
+    [
+     "Franklin-Wilkins",
+     "Campus"
+    ],
+    [
+     "Denmark Hill",
+     "Campus"
+    ],
+    [
+     "Great Dover Street",
+     "Student life"
+    ],
+    [
+     "Stamford Street",
+     "Student life"
+    ],
+    [
+     "The Vault",
+     "Night out"
+    ],
+    [
+     "Sports Night",
+     "Student life"
+    ],
+    [
+     "Ministry of Sound",
+     "Night out"
+    ],
+    [
+     "Milkshake",
+     "Night out"
+    ],
+    [
+     "Curly fries",
+     "Food and drink"
+    ],
+    [
+     "King’s Kitchen",
+     "Food and drink"
+    ],
+    [
+     "Chapters",
+     "Food and drink"
+    ],
+    [
+     "Borough Market",
+     "Food and drink"
+    ],
+    [
+     "Tesco meal deal",
+     "Food and drink"
+    ],
+    [
+     "Matcha",
+     "Food and drink"
+    ],
+    [
+     "Somerset House",
+     "Around town"
+    ],
+    [
+     "Somerset House ice rink",
+     "Around town"
+    ],
+    [
+     "Covent Garden",
+     "Around town"
+    ],
+    [
+     "Waterloo Bridge",
+     "Around town"
+    ],
+    [
+     "South Bank",
+     "Around town"
+    ],
+    [
+     "The Shard",
+     "Around town"
+    ],
+    [
+     "Lincoln’s Inn Fields",
+     "Around town"
+    ],
+    [
+     "KEATS",
+     "Student life"
+    ],
+    [
+     "Waiting for the lift",
+     "Student life"
+    ],
+    [
+     "Eduroam",
+     "Student life"
+    ],
+    [
+     "Your lanyard",
+     "Student life"
+    ],
+    [
+     "Reading week",
+     "Student life"
+    ],
+    [
+     "9am lecture",
+     "Student life"
+    ],
+    [
+     "UCL rivalry",
+     "Student life"
+    ],
+    [
+     "Varsity",
+     "Student life"
+    ],
+    [
+     "Temple station",
+     "Transport"
+    ],
+    [
+     "Lime bikes",
+     "Transport"
+    ],
+    [
+     "London Bridge station",
+     "Transport"
+    ],
+    [
+     "Strand to Waterloo sprint",
+     "Transport"
+    ],
+    [
+     "The Tube",
+     "Transport"
+    ],
+    [
+     "London Eye",
+     "Around town"
+    ],
+    [
+     "Spoons",
+     "Night out"
+    ]
+   ]
+  }
+ ]
+}

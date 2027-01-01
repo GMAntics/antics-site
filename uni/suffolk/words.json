@@ -1,0 +1,191 @@
+{
+ "decks": [
+  {
+   "id": "uni-suffolk",
+   "name": "Suffolk",
+   "kind": "word",
+   "words": [
+    [
+     "The Waterfront Building",
+     "Campus"
+    ],
+    [
+     "The Question Mark",
+     "Campus"
+    ],
+    [
+     "The Atrium",
+     "Campus"
+    ],
+    [
+     "The Hold",
+     "Campus"
+    ],
+    [
+     "Athena Hall",
+     "Campus"
+    ],
+    [
+     "The library",
+     "Campus"
+    ],
+    [
+     "The Student Centre",
+     "Campus"
+    ],
+    [
+     "The Arts Building",
+     "Campus"
+    ],
+    [
+     "The Health and Wellbeing Building",
+     "Campus"
+    ],
+    [
+     "Isaacs",
+     "Night out"
+    ],
+    [
+     "The Botanist",
+     "Night out"
+    ],
+    [
+     "Tipsy Trail",
+     "Night out"
+    ],
+    [
+     "Drag bingo",
+     "Night out"
+    ],
+    [
+     "Boom Battle Bar",
+     "Night out"
+    ],
+    [
+     "Marinero Lounge",
+     "Food and drink"
+    ],
+    [
+     "Nando’s",
+     "Food and drink"
+    ],
+    [
+     "Wagamama",
+     "Food and drink"
+    ],
+    [
+     "The marina",
+     "Around town"
+    ],
+    [
+     "Christchurch Park",
+     "Around town"
+    ],
+    [
+     "The Cornhill",
+     "Around town"
+    ],
+    [
+     "Cardinal Park",
+     "Around town"
+    ],
+    [
+     "The Buttermarket",
+     "Around town"
+    ],
+    [
+     "The Grandma statue",
+     "Around town"
+    ],
+    [
+     "The Regent",
+     "Around town"
+    ],
+    [
+     "Brightspace",
+     "Student life"
+    ],
+    [
+     "Student ID card",
+     "Campus"
+    ],
+    [
+     "Welcome Fayre",
+     "Student life"
+    ],
+    [
+     "Block and blend",
+     "Student life"
+    ],
+    [
+     "Portman Road",
+     "Sport"
+    ],
+    [
+     "The Tractor Boys",
+     "Sport"
+    ],
+    [
+     "Norwich City",
+     "Sport"
+    ],
+    [
+     "The East Anglian derby",
+     "Sport"
+    ],
+    [
+     "Crown Pools",
+     "Sport"
+    ],
+    [
+     "Ipswich station",
+     "Transport"
+    ],
+    [
+     "Train to London",
+     "Transport"
+    ],
+    [
+     "Ipswich Buses",
+     "Transport"
+    ],
+    [
+     "16-25 Railcard",
+     "Transport"
+    ],
+    [
+     "Felixstowe",
+     "Day trip"
+    ],
+    [
+     "Aldeburgh beach",
+     "Day trip"
+    ],
+    [
+     "Framlingham Castle",
+     "Day trip"
+    ],
+    [
+     "Coffee Cat",
+     "Food and drink"
+    ],
+    [
+     "Escape Club",
+     "Night out"
+    ],
+    [
+     "Superbowl UK",
+     "Night out"
+    ],
+    [
+     "Cineworld",
+     "Night out"
+    ],
+    [
+     "James Hehir",
+     "Campus"
+    ]
+   ]
+  }
+ ]
+}

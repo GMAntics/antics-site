@@ -1,0 +1,195 @@
+{
+ "decks": [
+  {
+   "id": "uni-soas",
+   "name": "SOAS",
+   "kind": "word",
+   "words": [
+    [
+     "The JCR",
+     "Campus"
+    ],
+    [
+     "SOAS Library",
+     "Campus"
+    ],
+    [
+     "Philips Building",
+     "Campus"
+    ],
+    [
+     "Paul Webley Wing",
+     "Campus"
+    ],
+    [
+     "Senate House",
+     "Campus"
+    ],
+    [
+     "SOAS Gallery",
+     "Campus"
+    ],
+    [
+     "Japanese Roof Garden",
+     "Campus"
+    ],
+    [
+     "The SU Shop",
+     "Campus"
+    ],
+    [
+     "Student Hub",
+     "Campus"
+    ],
+    [
+     "Wood Green Hall",
+     "Where people live"
+    ],
+    [
+     "International Hall",
+     "Where people live"
+    ],
+    [
+     "Garden Halls",
+     "Where people live"
+    ],
+    [
+     "The Coffee Pod",
+     "Food and drink"
+    ],
+    [
+     "World’s Kitchen",
+     "Food and drink"
+    ],
+    [
+     "The farmers’ market",
+     "Food and drink"
+    ],
+    [
+     "Jacket potato",
+     "Food and drink"
+    ],
+    [
+     "Meal deal",
+     "Food and drink"
+    ],
+    [
+     "SOAS Bar",
+     "Night out"
+    ],
+    [
+     "Quiz Night",
+     "Student life"
+    ],
+    [
+     "Tap Tuesday",
+     "Night out"
+    ],
+    [
+     "Sports Social",
+     "Night out"
+    ],
+    [
+     "Bloomsbury Lanes",
+     "Night out"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "The SOAS Spirit",
+     "Student life"
+    ],
+    [
+     "SOASian",
+     "Student life"
+    ],
+    [
+     "Year abroad",
+     "Student life"
+    ],
+    [
+     "SOAS tote bag",
+     "Student life"
+    ],
+    [
+     "Beekeeping Society",
+     "Student life"
+    ],
+    [
+     "Mahjong Society",
+     "Student life"
+    ],
+    [
+     "Women’s rugby",
+     "Sport"
+    ],
+    [
+     "Volleyball",
+     "Sport"
+    ],
+    [
+     "Cricket",
+     "Sport"
+    ],
+    [
+     "Beating UCL",
+     "Sport"
+    ],
+    [
+     "Russell Square",
+     "Around town"
+    ],
+    [
+     "Gordon Square",
+     "Around town"
+    ],
+    [
+     "British Museum",
+     "Around town"
+    ],
+    [
+     "British Library",
+     "Around town"
+    ],
+    [
+     "Brunswick Centre",
+     "Around town"
+    ],
+    [
+     "Piccadilly line",
+     "Transport"
+    ],
+    [
+     "Night Tube",
+     "Transport"
+    ],
+    [
+     "Lime bike",
+     "Transport"
+    ],
+    [
+     "Oyster card",
+     "Transport"
+    ],
+    [
+     "Citymapper",
+     "Transport"
+    ],
+    [
+     "Main Building",
+     "Campus"
+    ],
+    [
+     "Hare Krishna stall",
+     "Food and drink"
+    ],
+    [
+     "Commuting from home",
+     "Where people live"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "decks": [
+  {
+   "id": "uni-st-andrews",
+   "name": "St Andrews",
+   "kind": "word",
+   "words": [
+    [
+     "Main Library",
+     "Campus"
+    ],
+    [
+     "Sallies",
+     "Campus"
+    ],
+    [
+     "DRA",
+     "Campus"
+    ],
+    [
+     "ABH",
+     "Campus"
+    ],
+    [
+     "Andrew Melville Hall",
+     "Campus"
+    ],
+    [
+     "Sallies Quad",
+     "Campus"
+    ],
+    [
+     "The North Haugh",
+     "Campus"
+    ],
+    [
+     "Club 601",
+     "Night out"
+    ],
+    [
+     "The Bop",
+     "Night out"
+    ],
+    [
+     "Sinners",
+     "Night out"
+    ],
+    [
+     "Spoons",
+     "Night out"
+    ],
+    [
+     "Aikman’s",
+     "Night out"
+    ],
+    [
+     "The Rule",
+     "Night out"
+    ],
+    [
+     "The Whey Pat",
+     "Night out"
+    ],
+    [
+     "Molly Malone’s",
+     "Night out"
+    ],
+    [
+     "Jannettas",
+     "Food and drink"
+    ],
+    [
+     "Fudge doughnut",
+     "Food and drink"
+    ],
+    [
+     "The Cheesy Toast Shack",
+     "Food and drink"
+    ],
+    [
+     "Munch",
+     "Food and drink"
+    ],
+    [
+     "Tesco",
+     "Food and drink"
+    ],
+    [
+     "Rector’s Café",
+     "Food and drink"
+    ],
+    [
+     "West Sands",
+     "Around town"
+    ],
+    [
+     "East Sands",
+     "Around town"
+    ],
+    [
+     "Castle Sands",
+     "Around town"
+    ],
+    [
+     "St Andrews Castle",
+     "Around town"
+    ],
+    [
+     "Market Street",
+     "Around town"
+    ],
+    [
+     "The three streets",
+     "Around town"
+    ],
+    [
+     "Toppings",
+     "Around town"
+    ],
+    [
+     "The haar",
+     "Around town"
+    ],
+    [
+     "Seagulls",
+     "Around town"
+    ],
+    [
+     "Leuchars station",
+     "Transport"
+    ],
+    [
+     "Night bus",
+     "Transport"
+    ],
+    [
+     "The 99 bus",
+     "Transport"
+    ],
+    [
+     "Raisin Weekend",
+     "Student life"
+    ],
+    [
+     "Academic parents",
+     "Student life"
+    ],
+    [
+     "The foam fight",
+     "Student life"
+    ],
+    [
+     "Red gown",
+     "Student life"
+    ],
+    [
+     "Pier Walk",
+     "Student life"
+    ],
+    [
+     "May Dip",
+     "Student life"
+    ],
+    [
+     "The Bubble",
+     "Student life"
+    ],
+    [
+     "Welly Ball",
+     "Student life"
+    ],
+    [
+     "Ceilidh",
+     "Student life"
+    ],
+    [
+     "The Old Course",
+     "Sport"
+    ],
+    [
+     "Swilcan Bridge",
+     "Sport"
+    ],
+    [
+     "Saints Sport",
+     "Campus"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "The Old Vic",
+     "Night out"
+    ],
+    [
+     "The Central",
+     "Night out"
+    ],
+    [
+     "Fright Night",
+     "Student life"
+    ],
+    [
+     "The Tailend",
+     "Food and drink"
+    ],
+    [
+     "The PH cobbles",
+     "Student life"
+    ]
+   ]
+  }
+ ]
+}

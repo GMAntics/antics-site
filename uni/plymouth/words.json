@@ -1,0 +1,211 @@
+{
+ "decks": [
+  {
+   "id": "uni-plymouth",
+   "name": "Plymouth",
+   "kind": "word",
+   "words": [
+    [
+     "Roland Levinsky Building",
+     "Campus"
+    ],
+    [
+     "Charles Seale-Hayne Library",
+     "Campus"
+    ],
+    [
+     "Babbage Building",
+     "Campus"
+    ],
+    [
+     "Portland Square",
+     "Campus"
+    ],
+    [
+     "Drake’s Reservoir",
+     "Campus"
+    ],
+    [
+     "Student Village",
+     "Campus"
+    ],
+    [
+     "Francis Drake Hall",
+     "Campus"
+    ],
+    [
+     "SU Bar",
+     "Night out"
+    ],
+    [
+     "Jam House",
+     "Night out"
+    ],
+    [
+     "SU Nightclub",
+     "Student life"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "Cap’n Jaspers",
+     "Food and drink"
+    ],
+    [
+     "Loafers Deli",
+     "Food and drink"
+    ],
+    [
+     "Boston Tea Party",
+     "Food and drink"
+    ],
+    [
+     "Plymouth Market",
+     "Food and drink"
+    ],
+    [
+     "Plymouth Gin",
+     "Food and drink"
+    ],
+    [
+     "The Hoe",
+     "Around town"
+    ],
+    [
+     "Smeaton’s Tower",
+     "Around town"
+    ],
+    [
+     "Tinside Lido",
+     "Around town"
+    ],
+    [
+     "The Barbican",
+     "Around town"
+    ],
+    [
+     "Mayflower Steps",
+     "Around town"
+    ],
+    [
+     "Royal William Yard",
+     "Around town"
+    ],
+    [
+     "Mutley Plain",
+     "Around town"
+    ],
+    [
+     "Drake Circus",
+     "Around town"
+    ],
+    [
+     "The Barcode",
+     "Around town"
+    ],
+    [
+     "The Box",
+     "Around town"
+    ],
+    [
+     "Theatre Royal",
+     "Around town"
+    ],
+    [
+     "National Marine Aquarium",
+     "Around town"
+    ],
+    [
+     "Marjon",
+     "Student life"
+    ],
+    [
+     "Library all-nighter",
+     "Student life"
+    ],
+    [
+     "Happy hour",
+     "Student life"
+    ],
+    [
+     "Beryl Bikes",
+     "Transport"
+    ],
+    [
+     "Cremyll Ferry",
+     "Transport"
+    ],
+    [
+     "Torpoint Ferry",
+     "Transport"
+    ],
+    [
+     "Plymouth Citybus",
+     "Transport"
+    ],
+    [
+     "Dartmoor ponies",
+     "Day trip"
+    ],
+    [
+     "Wembury Beach",
+     "Day trip"
+    ],
+    [
+     "Cawsand",
+     "Day trip"
+    ],
+    [
+     "Mount Edgcumbe",
+     "Day trip"
+    ],
+    [
+     "Home Park",
+     "Sport"
+    ],
+    [
+     "Green Army",
+     "Sport"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "SU Gym",
+     "Sport"
+    ],
+    [
+     "SU Roof",
+     "Campus"
+    ],
+    [
+     "Seagulls",
+     "Around town"
+    ],
+    [
+     "Cornish pasty",
+     "Food and drink"
+    ],
+    [
+     "Cream tea",
+     "Food and drink"
+    ],
+    [
+     "The Roundabout",
+     "Night out"
+    ],
+    [
+     "Union Rooms",
+     "Night out"
+    ],
+    [
+     "Argyle",
+     "Sport"
+    ]
+   ]
+  }
+ ]
+}

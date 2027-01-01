@@ -1,0 +1,195 @@
+{
+ "decks": [
+  {
+   "id": "uni-exeter",
+   "name": "Exeter",
+   "kind": "word",
+   "words": [
+    [
+     "Forum Hill",
+     "Campus"
+    ],
+    [
+     "Cardiac Hill",
+     "Campus"
+    ],
+    [
+     "The Forum",
+     "Campus"
+    ],
+    [
+     "The Law Library",
+     "Campus"
+    ],
+    [
+     "The Great Hall",
+     "Campus"
+    ],
+    [
+     "Northcott Theatre",
+     "Campus"
+    ],
+    [
+     "St Luke’s",
+     "Campus"
+    ],
+    [
+     "Devonshire House",
+     "Campus"
+    ],
+    [
+     "Lafrowda",
+     "Accommodation"
+    ],
+    [
+     "Holland Hall",
+     "Accommodation"
+    ],
+    [
+     "Penny C",
+     "Accommodation"
+    ],
+    [
+     "East Park",
+     "Accommodation"
+    ],
+    [
+     "Birks",
+     "Accommodation"
+    ],
+    [
+     "TP",
+     "Night out"
+    ],
+    [
+     "Top Top",
+     "Night out"
+    ],
+    [
+     "Fever",
+     "Night out"
+    ],
+    [
+     "Cavern",
+     "Night out"
+    ],
+    [
+     "The Lemmy",
+     "Night out"
+    ],
+    [
+     "Impy",
+     "Night out"
+    ],
+    [
+     "The Ram",
+     "Night out"
+    ],
+    [
+     "The Vic",
+     "Night out"
+    ],
+    [
+     "Venom",
+     "Food and drink"
+    ],
+    [
+     "Cheesy chips",
+     "Food and drink"
+    ],
+    [
+     "Ram curly fries",
+     "Food and drink"
+    ],
+    [
+     "Forum Pret",
+     "Food and drink"
+    ],
+    [
+     "The Old Firehouse",
+     "Food and drink"
+    ],
+    [
+     "Boston Tea Party",
+     "Food and drink"
+    ],
+    [
+     "Cream tea",
+     "Food and drink"
+    ],
+    [
+     "Exeter Cathedral",
+     "Around town"
+    ],
+    [
+     "The Quay",
+     "Around town"
+    ],
+    [
+     "Double Locks",
+     "Around town"
+    ],
+    [
+     "Sidwell Street",
+     "Around town"
+    ],
+    [
+     "Princesshay",
+     "Around town"
+    ],
+    [
+     "Christmas market",
+     "Around town"
+    ],
+    [
+     "St David’s station",
+     "Around town"
+    ],
+    [
+     "Exmouth beach",
+     "Day trip"
+    ],
+    [
+     "Dartmoor",
+     "Day trip"
+    ],
+    [
+     "Newton Abbot races",
+     "Day trip"
+    ],
+    [
+     "Varsity",
+     "Teams and fitness"
+    ],
+    [
+     "The Sports Park",
+     "Teams and fitness"
+    ],
+    [
+     "Sandy Park",
+     "Teams and fitness"
+    ],
+    [
+     "EGB",
+     "Student life"
+    ],
+    [
+     "Overheard",
+     "Student life"
+    ],
+    [
+     "Stash",
+     "Student life"
+    ],
+    [
+     "Napoleon the cat",
+     "Student life"
+    ],
+    [
+     "Sports social",
+     "Night out"
+    ]
+   ]
+  }
+ ]
+}

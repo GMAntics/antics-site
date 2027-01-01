@@ -1,0 +1,191 @@
+{
+ "decks": [
+  {
+   "id": "uni-royal-agricultural",
+   "name": "RAU",
+   "kind": "word",
+   "words": [
+    [
+     "The Quad",
+     "Campus"
+    ],
+    [
+     "Boutflour Hall",
+     "Campus"
+    ],
+    [
+     "Bledisloe Court",
+     "Campus"
+    ],
+    [
+     "Coad Court",
+     "Campus"
+    ],
+    [
+     "West Lodge",
+     "Campus"
+    ],
+    [
+     "The Library",
+     "Campus"
+    ],
+    [
+     "Porters’ Lodge",
+     "Campus"
+    ],
+    [
+     "The launderette",
+     "Campus"
+    ],
+    [
+     "Stroud Road car park",
+     "Campus"
+    ],
+    [
+     "The Tithe",
+     "Night out"
+    ],
+    [
+     "Tithe Fridays",
+     "Night out"
+    ],
+    [
+     "May Ball",
+     "Night out"
+    ],
+    [
+     "Somewhere Else",
+     "Night out"
+    ],
+    [
+     "Pub crawl",
+     "Night out"
+    ],
+    [
+     "Pub quiz",
+     "Night out"
+    ],
+    [
+     "The Retreat Café",
+     "Food and drink"
+    ],
+    [
+     "Dining Hall",
+     "Food and drink"
+    ],
+    [
+     "Half board",
+     "Food and drink"
+    ],
+    [
+     "Tunnel House Inn",
+     "Food and drink"
+    ],
+    [
+     "The Fleece",
+     "Food and drink"
+    ],
+    [
+     "Coffee #1",
+     "Food and drink"
+    ],
+    [
+     "Market Place",
+     "Around town"
+    ],
+    [
+     "Friday market",
+     "Around town"
+    ],
+    [
+     "Cirencester Park",
+     "Around town"
+    ],
+    [
+     "Abbey Grounds",
+     "Around town"
+    ],
+    [
+     "Roman amphitheatre",
+     "Around town"
+    ],
+    [
+     "Corinium Museum",
+     "Around town"
+    ],
+    [
+     "The Lido",
+     "Around town"
+    ],
+    [
+     "Black Jack Street",
+     "Around town"
+    ],
+    [
+     "Barn Theatre",
+     "Around town"
+    ],
+    [
+     "RAG Week",
+     "Student life"
+    ],
+    [
+     "Tractor Pull",
+     "Student life"
+    ],
+    [
+     "Matriculation",
+     "Student life"
+    ],
+    [
+     "Welcome Week",
+     "Student life"
+    ],
+    [
+     "Wellies",
+     "Student life"
+    ],
+    [
+     "Polo",
+     "Sport"
+    ],
+    [
+     "Clay pigeon shooting",
+     "Sport"
+    ],
+    [
+     "Padel courts",
+     "Sport"
+    ],
+    [
+     "The gym",
+     "Sport"
+    ],
+    [
+     "Kemble station",
+     "Out of town"
+    ],
+    [
+     "Badminton Horse Trials",
+     "Out of town"
+    ],
+    [
+     "Cheltenham Festival",
+     "Out of town"
+    ],
+    [
+     "Cotswold Lakes",
+     "Out of town"
+    ],
+    [
+     "Winter Ball",
+     "Night out"
+    ],
+    [
+     "Rugby",
+     "Sport"
+    ]
+   ]
+  }
+ ]
+}

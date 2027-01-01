@@ -1,0 +1,207 @@
+{
+ "decks": [
+  {
+   "id": "uni-leeds-beckett",
+   "name": "Leeds Beckett",
+   "kind": "word",
+   "words": [
+    [
+     "Leslie Silver Building",
+     "Campus"
+    ],
+    [
+     "The Rose Bowl",
+     "Campus"
+    ],
+    [
+     "The Portland Building",
+     "Campus"
+    ],
+    [
+     "Broadcasting Place",
+     "Campus"
+    ],
+    [
+     "James Graham Building",
+     "Campus"
+    ],
+    [
+     "The Hive",
+     "Campus"
+    ],
+    [
+     "Carnegie Village",
+     "Halls"
+    ],
+    [
+     "Marsden House",
+     "Halls"
+    ],
+    [
+     "Mill Street",
+     "Halls"
+    ],
+    [
+     "Arena Village",
+     "Halls"
+    ],
+    [
+     "The Plaza",
+     "Halls"
+    ],
+    [
+     "Disco Spoons",
+     "Night out"
+    ],
+    [
+     "Mischief",
+     "Night out"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "The Warehouse",
+     "Night out"
+    ],
+    [
+     "Indie Thursdays",
+     "Night out"
+    ],
+    [
+     "O2 Academy",
+     "Night out"
+    ],
+    [
+     "The Otley Run",
+     "Night out"
+    ],
+    [
+     "Taps",
+     "Night out"
+    ],
+    [
+     "The Skyrack",
+     "Night out"
+    ],
+    [
+     "BOX",
+     "Night out"
+    ],
+    [
+     "Brudenell Social Club",
+     "Night out"
+    ],
+    [
+     "Call Lane",
+     "Night out"
+    ],
+    [
+     "Rudy’s",
+     "Food and drink"
+    ],
+    [
+     "Kirkgate Market",
+     "Food and drink"
+    ],
+    [
+     "Beckett Kitchen",
+     "Food and drink"
+    ],
+    [
+     "Breadcake",
+     "Food and drink"
+    ],
+    [
+     "The Corn Exchange",
+     "Around town"
+    ],
+    [
+     "Kirkstall Abbey",
+     "Around town"
+    ],
+    [
+     "Trinity Leeds",
+     "Around town"
+    ],
+    [
+     "Leeds Christmas Market",
+     "Around town"
+    ],
+    [
+     "Hyde Park",
+     "Around town"
+    ],
+    [
+     "Headingley",
+     "Around town"
+    ],
+    [
+     "Leeds City Museum",
+     "Around town"
+    ],
+    [
+     "The canal",
+     "Around town"
+    ],
+    [
+     "9am lectures",
+     "Student life"
+    ],
+    [
+     "Quarter zips",
+     "Student life"
+    ],
+    [
+     "MyBeckett",
+     "Student life"
+    ],
+    [
+     "Freshers’ fair",
+     "Student life"
+    ],
+    [
+     "Leeds Fest",
+     "Student life"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "Wearing purple",
+     "Sport"
+    ],
+    [
+     "Headingley Stadium",
+     "Sport"
+    ],
+    [
+     "Elland Road",
+     "Sport"
+    ],
+    [
+     "The free shuttle bus",
+     "Transport"
+    ],
+    [
+     "The 22 bus",
+     "Transport"
+    ],
+    [
+     "Leeds train station",
+     "Transport"
+    ],
+    [
+     "Chips and gravy",
+     "Food and drink"
+    ],
+    [
+     "Gaia Cafe",
+     "Campus"
+    ]
+   ]
+  }
+ ]
+}

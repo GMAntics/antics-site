@@ -1,0 +1,223 @@
+{
+ "decks": [
+  {
+   "id": "uni-birmingham",
+   "name": "Birmingham",
+   "kind": "word",
+   "words": [
+    [
+     "Old Joe",
+     "Campus"
+    ],
+    [
+     "The Green Heart",
+     "Campus"
+    ],
+    [
+     "The Main Library",
+     "Campus"
+    ],
+    [
+     "Aston Webb",
+     "Campus"
+    ],
+    [
+     "Muirhead Tower",
+     "Campus"
+    ],
+    [
+     "The Bramall",
+     "Campus"
+    ],
+    [
+     "The Guild",
+     "Campus"
+    ],
+    [
+     "University Centre",
+     "Campus"
+    ],
+    [
+     "The Vale lake",
+     "Campus"
+    ],
+    [
+     "The Vale hill",
+     "Campus"
+    ],
+    [
+     "The Vale",
+     "Accommodation"
+    ],
+    [
+     "Pritchatts Park",
+     "Accommodation"
+    ],
+    [
+     "Mason",
+     "Accommodation"
+    ],
+    [
+     "Chamberlain",
+     "Accommodation"
+    ],
+    [
+     "Shackleton",
+     "Accommodation"
+    ],
+    [
+     "Tennis Court",
+     "Accommodation"
+    ],
+    [
+     "Jarratt Hall",
+     "Accommodation"
+    ],
+    [
+     "Fab",
+     "Night out"
+    ],
+    [
+     "Sports Night",
+     "Student life"
+    ],
+    [
+     "Circo",
+     "Night out"
+    ],
+    [
+     "The Goose",
+     "Night out"
+    ],
+    [
+     "Snobs",
+     "Night out"
+    ],
+    [
+     "Rosie’s",
+     "Night out"
+    ],
+    [
+     "Barbara’s",
+     "Night out"
+    ],
+    [
+     "Broad Street",
+     "Night out"
+    ],
+    [
+     "Joe’s",
+     "Food and drink"
+    ],
+    [
+     "Selly Oak Aldi",
+     "Food and drink"
+    ],
+    [
+     "Costcutter on the Vale",
+     "Food and drink"
+    ],
+    [
+     "The Shack",
+     "Food and drink"
+    ],
+    [
+     "Yakinori",
+     "Food and drink"
+    ],
+    [
+     "Selly Oak",
+     "Around town"
+    ],
+    [
+     "Bristol Road",
+     "Around town"
+    ],
+    [
+     "Harborne",
+     "Around town"
+    ],
+    [
+     "Digbeth",
+     "Around town"
+    ],
+    [
+     "The Bullring",
+     "Around town"
+    ],
+    [
+     "The massive Primark",
+     "Around town"
+    ],
+    [
+     "Cannon Hill Park",
+     "Around town"
+    ],
+    [
+     "The canals",
+     "Around town"
+    ],
+    [
+     "The Christmas market",
+     "Around town"
+    ],
+    [
+     "Alright bab",
+     "Around town"
+    ],
+    [
+     "The X22",
+     "Transport"
+    ],
+    [
+     "University Station",
+     "Transport"
+    ],
+    [
+     "New Street Station",
+     "Transport"
+    ],
+    [
+     "The uni gym",
+     "Sport"
+    ],
+    [
+     "The 50 metre pool",
+     "Sport"
+    ],
+    [
+     "Freshers’ flu",
+     "Student life"
+    ],
+    [
+     "Nine AMs",
+     "Student life"
+    ],
+    [
+     "Pres",
+     "Student life"
+    ],
+    [
+     "The Circo queue",
+     "Student life"
+    ],
+    [
+     "The tram",
+     "Transport"
+    ],
+    [
+     "Villa Park",
+     "Sport"
+    ],
+    [
+     "The campus Co-op",
+     "Food and drink"
+    ],
+    [
+     "Ozzy the Bull",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

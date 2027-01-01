@@ -1,0 +1,203 @@
+{
+ "decks": [
+  {
+   "id": "uni-salford",
+   "name": "Salford",
+   "kind": "word",
+   "words": [
+    [
+     "Clifford Whitworth Library",
+     "Campus"
+    ],
+    [
+     "New Adelphi",
+     "Campus"
+    ],
+    [
+     "Maxwell Building",
+     "Campus"
+    ],
+    [
+     "The Salford sign",
+     "Campus"
+    ],
+    [
+     "University House",
+     "Campus"
+    ],
+    [
+     "Allerton Building",
+     "Campus"
+    ],
+    [
+     "Frederick Road",
+     "Campus"
+    ],
+    [
+     "MediaCity",
+     "Campus"
+    ],
+    [
+     "Peel Park Quarter",
+     "Campus"
+    ],
+    [
+     "Atmosphere",
+     "Night out"
+    ],
+    [
+     "The Big Quiz",
+     "Night out"
+    ],
+    [
+     "Factory 251",
+     "Night out"
+    ],
+    [
+     "42s",
+     "Night out"
+    ],
+    [
+     "Canal Street",
+     "Night out"
+    ],
+    [
+     "Junkyard Golf",
+     "Night out"
+    ],
+    [
+     "The Warehouse Project",
+     "Night out"
+    ],
+    [
+     "The Coffee Hut",
+     "Food and drink"
+    ],
+    [
+     "£1 coffee",
+     "Food and drink"
+    ],
+    [
+     "Maxwell Food Hall",
+     "Campus"
+    ],
+    [
+     "Kimiko",
+     "Food and drink"
+    ],
+    [
+     "The Old Fire Station",
+     "Food and drink"
+    ],
+    [
+     "Late night McDonald’s",
+     "Food and drink"
+    ],
+    [
+     "Kargo MKT",
+     "Food and drink"
+    ],
+    [
+     "Curry Mile",
+     "Food and drink"
+    ],
+    [
+     "Peel Park",
+     "Around town"
+    ],
+    [
+     "Salford Museum",
+     "Around town"
+    ],
+    [
+     "Chapel Street",
+     "Around town"
+    ],
+    [
+     "Salford Precinct",
+     "Around town"
+    ],
+    [
+     "Salford Quays",
+     "Around town"
+    ],
+    [
+     "The Lowry",
+     "Around town"
+    ],
+    [
+     "Northern Quarter",
+     "Around town"
+    ],
+    [
+     "Afflecks",
+     "Around town"
+    ],
+    [
+     "Trafford Centre",
+     "Around town"
+    ],
+    [
+     "Bolt Card",
+     "Student life"
+    ],
+    [
+     "Library statue selfie",
+     "Student life"
+    ],
+    [
+     "Library all-nighter",
+     "Student life"
+    ],
+    [
+     "Welcome Fair",
+     "Student life"
+    ],
+    [
+     "Manchester rain",
+     "Student life"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "The Sports Centre",
+     "Campus"
+    ],
+    [
+     "Peel parkrun",
+     "Sport"
+    ],
+    [
+     "Old Trafford",
+     "Sport"
+    ],
+    [
+     "The 50 bus",
+     "Transport"
+    ],
+    [
+     "Salford Crescent",
+     "Transport"
+    ],
+    [
+     "Salford Central",
+     "Transport"
+    ],
+    [
+     "Yellow trams",
+     "Transport"
+    ],
+    [
+     "Yellow hire bikes",
+     "Transport"
+    ],
+    [
+     "Chapman Building",
+     "Campus"
+    ]
+   ]
+  }
+ ]
+}

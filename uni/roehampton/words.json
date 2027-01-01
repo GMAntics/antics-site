@@ -1,0 +1,203 @@
+{
+ "decks": [
+  {
+   "id": "uni-roehampton",
+   "name": "Roehampton",
+   "kind": "word",
+   "words": [
+    [
+     "Digby Square",
+     "Campus"
+    ],
+    [
+     "Froebel Lawn",
+     "Campus"
+    ],
+    [
+     "Grove House",
+     "Campus"
+    ],
+    [
+     "Monte Hall",
+     "Campus"
+    ],
+    [
+     "The Library",
+     "Campus"
+    ],
+    [
+     "Nest",
+     "Campus"
+    ],
+    [
+     "The chicken coop",
+     "Campus"
+    ],
+    [
+     "Digby Shop",
+     "Campus"
+    ],
+    [
+     "Digby Stuart",
+     "Where people live"
+    ],
+    [
+     "Froebel",
+     "Where people live"
+    ],
+    [
+     "Southlands",
+     "Where people live"
+    ],
+    [
+     "Whitelands",
+     "Where people live"
+    ],
+    [
+     "Elm Grove",
+     "Where people live"
+    ],
+    [
+     "The Hive",
+     "Food and drink"
+    ],
+    [
+     "Bubble Bees",
+     "Food and drink"
+    ],
+    [
+     "Digby Diner",
+     "Food and drink"
+    ],
+    [
+     "Froebel Diner",
+     "Food and drink"
+    ],
+    [
+     "The Reef",
+     "Food and drink"
+    ],
+    [
+     "Campus Costa",
+     "Food and drink"
+    ],
+    [
+     "Piri-piri chicken",
+     "Food and drink"
+    ],
+    [
+     "The Union Bar",
+     "Night out"
+    ],
+    [
+     "Union Bar karaoke",
+     "Night out"
+    ],
+    [
+     "Circuit Wednesdays",
+     "Night out"
+    ],
+    [
+     "The King’s Head",
+     "Night out"
+    ],
+    [
+     "Freshers’ Boat Party",
+     "Night out"
+    ],
+    [
+     "Growhampton",
+     "Student life"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "College formals",
+     "Student life"
+    ],
+    [
+     "Crafternoon",
+     "Student life"
+    ],
+    [
+     "Free Wednesday afternoons",
+     "Student life"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "Esports Arena",
+     "Campus"
+    ],
+    [
+     "The campus gym",
+     "Sport"
+    ],
+    [
+     "The Boat Race",
+     "Sport"
+    ],
+    [
+     "The Wimbledon queue",
+     "Sport"
+    ],
+    [
+     "The 265",
+     "Transport"
+    ],
+    [
+     "Barnes station",
+     "Transport"
+    ],
+    [
+     "Lime bikes",
+     "Transport"
+    ],
+    [
+     "Richmond Park deer",
+     "Around town"
+    ],
+    [
+     "Putney High Street",
+     "Around town"
+    ],
+    [
+     "Putney Exchange",
+     "Around town"
+    ],
+    [
+     "Wimbledon Common",
+     "Around town"
+    ],
+    [
+     "Putney Bridge",
+     "Around town"
+    ],
+    [
+     "The 85",
+     "Transport"
+    ],
+    [
+     "Putney station",
+     "Transport"
+    ],
+    [
+     "The Lake",
+     "Campus"
+    ],
+    [
+     "Asda",
+     "Around town"
+    ],
+    [
+     "Kingston",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

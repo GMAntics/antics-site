@@ -1,0 +1,203 @@
+{
+ "decks": [
+  {
+   "id": "uni-nottingham-trent",
+   "name": "Nottingham Trent",
+   "kind": "word",
+   "words": [
+    [
+     "Boots Library",
+     "Campus"
+    ],
+    [
+     "The Newton Building",
+     "Campus"
+    ],
+    [
+     "The Arkwright Building",
+     "Campus"
+    ],
+    [
+     "The Level",
+     "Campus"
+    ],
+    [
+     "The Loft",
+     "Campus"
+    ],
+    [
+     "Clifton",
+     "Campus"
+    ],
+    [
+     "Brackenhurst",
+     "Campus"
+    ],
+    [
+     "Gill Street",
+     "Campus"
+    ],
+    [
+     "Byron",
+     "Campus"
+    ],
+    [
+     "Rock City",
+     "Night out"
+    ],
+    [
+     "Tuned",
+     "Night out"
+    ],
+    [
+     "Stealth",
+     "Night out"
+    ],
+    [
+     "Ocean",
+     "Night out"
+    ],
+    [
+     "Unit 13",
+     "Night out"
+    ],
+    [
+     "Dirty Mondays",
+     "Night out"
+    ],
+    [
+     "District",
+     "Night out"
+    ],
+    [
+     "Quids",
+     "Night out"
+    ],
+    [
+     "Bingo Bedlam",
+     "Night out"
+    ],
+    [
+     "Mushy peas and mint sauce",
+     "Food and drink"
+    ],
+    [
+     "Ye Olde Trip to Jerusalem",
+     "Food and drink"
+    ],
+    [
+     "The Arboretum",
+     "Around town"
+    ],
+    [
+     "Old Market Square",
+     "Around town"
+    ],
+    [
+     "The Left Lion",
+     "Around town"
+    ],
+    [
+     "Hockley",
+     "Around town"
+    ],
+    [
+     "Victoria Centre",
+     "Around town"
+    ],
+    [
+     "Wollaton Hall",
+     "Around town"
+    ],
+    [
+     "City of Caves",
+     "Around town"
+    ],
+    [
+     "Nottingham Castle",
+     "Around town"
+    ],
+    [
+     "Robin Hood",
+     "Around town"
+    ],
+    [
+     "The Cornerhouse",
+     "Around town"
+    ],
+    [
+     "Goose Fair",
+     "Around town"
+    ],
+    [
+     "Motorpoint Arena",
+     "Around town"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "Nottingham Forest",
+     "Sport"
+    ],
+    [
+     "Nottingham Panthers",
+     "Sport"
+    ],
+    [
+     "Trent Bridge",
+     "Sport"
+    ],
+    [
+     "The tram",
+     "Transport"
+    ],
+    [
+     "The number 4 bus",
+     "Transport"
+    ],
+    [
+     "Nottingham station",
+     "Transport"
+    ],
+    [
+     "Freshers Fair",
+     "Student life"
+    ],
+    [
+     "Freshers Pass",
+     "Student life"
+    ],
+    [
+     "LDOT",
+     "Student life"
+    ],
+    [
+     "Fancy dress",
+     "Student life"
+    ],
+    [
+     "Ey up me duck",
+     "Local talk"
+    ],
+    [
+     "Mardy",
+     "Local talk"
+    ],
+    [
+     "A cob",
+     "Local talk"
+    ],
+    [
+     "Rescue Rooms",
+     "Night out"
+    ],
+    [
+     "A crate of VK",
+     "Food and drink"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "decks": [
+  {
+   "id": "uni-lancaster",
+   "name": "Lancaster",
+   "kind": "word",
+   "words": [
+    [
+     "Alex Square",
+     "Campus"
+    ],
+    [
+     "The Spine",
+     "Campus"
+    ],
+    [
+     "Bowland Tower",
+     "Campus"
+    ],
+    [
+     "C Floor",
+     "Campus"
+    ],
+    [
+     "The library plant wall",
+     "Campus"
+    ],
+    [
+     "The Great Hall",
+     "Campus"
+    ],
+    [
+     "The Woodland Trail",
+     "Campus"
+    ],
+    [
+     "The Sports Centre",
+     "Campus"
+    ],
+    [
+     "The townhouses",
+     "Campus"
+    ],
+    [
+     "Sugar",
+     "Night out"
+    ],
+    [
+     "Gens",
+     "Night out"
+    ],
+    [
+     "Barkers",
+     "Night out"
+    ],
+    [
+     "The Mill",
+     "Night out"
+    ],
+    [
+     "Trevs",
+     "Night out"
+    ],
+    [
+     "The Northern Oak",
+     "Night out"
+    ],
+    [
+     "Pres",
+     "Night out"
+    ],
+    [
+     "Spoons",
+     "Night out"
+    ],
+    [
+     "Sultans",
+     "Food and drink"
+    ],
+    [
+     "The Greggs queue",
+     "Food and drink"
+    ],
+    [
+     "The Deli",
+     "Food and drink"
+    ],
+    [
+     "Coastal",
+     "Food and drink"
+    ],
+    [
+     "The Marketplace",
+     "Food and drink"
+    ],
+    [
+     "The campus Spar",
+     "Food and drink"
+    ],
+    [
+     "Yellow stickers",
+     "Food and drink"
+    ],
+    [
+     "Williamson Park",
+     "Around town"
+    ],
+    [
+     "Ashton Memorial",
+     "Around town"
+    ],
+    [
+     "Lancaster Castle",
+     "Around town"
+    ],
+    [
+     "The canal",
+     "Around town"
+    ],
+    [
+     "Dalton Square",
+     "Around town"
+    ],
+    [
+     "Morecambe beach",
+     "Around town"
+    ],
+    [
+     "The Underpass",
+     "Transport"
+    ],
+    [
+     "The 1A",
+     "Transport"
+    ],
+    [
+     "The 100",
+     "Transport"
+    ],
+    [
+     "The 42",
+     "Transport"
+    ],
+    [
+     "The free Sainsbury’s bus",
+     "Transport"
+    ],
+    [
+     "Roses",
+     "Student life"
+    ],
+    [
+     "Campus ducks",
+     "Student life"
+    ],
+    [
+     "The laundrette",
+     "Student life"
+    ],
+    [
+     "Library all-nighter",
+     "Student life"
+    ],
+    [
+     "Bailrigg FM",
+     "Student life"
+    ],
+    [
+     "The 9am lecture",
+     "Student life"
+    ],
+    [
+     "Grizedale Bar",
+     "Night out"
+    ],
+    [
+     "The Christmas markets",
+     "Student life"
+    ],
+    [
+     "The Farmers’ Market",
+     "Food and drink"
+    ]
+   ]
+  }
+ ]
+}

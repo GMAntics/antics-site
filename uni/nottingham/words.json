@@ -1,0 +1,203 @@
+{
+ "decks": [
+  {
+   "id": "uni-nottingham",
+   "name": "Nottingham",
+   "kind": "word",
+   "words": [
+    [
+     "Hallward Library",
+     "Campus"
+    ],
+    [
+     "George Green",
+     "Campus"
+    ],
+    [
+     "The Trent Building",
+     "Campus"
+    ],
+    [
+     "The Portland Building",
+     "Campus"
+    ],
+    [
+     "Jubilee",
+     "Campus"
+    ],
+    [
+     "Sutton Bonington",
+     "Campus"
+    ],
+    [
+     "Cripps",
+     "Campus"
+    ],
+    [
+     "Florence Boot",
+     "Campus"
+    ],
+    [
+     "Lenton and Wortley",
+     "Campus"
+    ],
+    [
+     "Broadgate Park",
+     "Campus"
+    ],
+    [
+     "Lakeside Arts",
+     "Campus"
+    ],
+    [
+     "The boating lake",
+     "Campus"
+    ],
+    [
+     "Crisis",
+     "Night out"
+    ],
+    [
+     "Rock City",
+     "Night out"
+    ],
+    [
+     "Ocean",
+     "Night out"
+    ],
+    [
+     "Tuned",
+     "Night out"
+    ],
+    [
+     "The Bodega",
+     "Night out"
+    ],
+    [
+     "Rescue Rooms",
+     "Night out"
+    ],
+    [
+     "The campus SPAR",
+     "Food and drink"
+    ],
+    [
+     "Portland Coffee",
+     "Food and drink"
+    ],
+    [
+     "A cob",
+     "Food and drink"
+    ],
+    [
+     "Cheesy chips",
+     "Food and drink"
+    ],
+    [
+     "Ye Olde Trip to Jerusalem",
+     "Food and drink"
+    ],
+    [
+     "Wollaton Park",
+     "Around town"
+    ],
+    [
+     "Goose Fair",
+     "Around town"
+    ],
+    [
+     "The Left Lion",
+     "Around town"
+    ],
+    [
+     "Old Market Square",
+     "Around town"
+    ],
+    [
+     "Nottingham Castle",
+     "Around town"
+    ],
+    [
+     "City of Caves",
+     "Around town"
+    ],
+    [
+     "The Savoy",
+     "Around town"
+    ],
+    [
+     "Lenton",
+     "Around town"
+    ],
+    [
+     "Beeston",
+     "Around town"
+    ],
+    [
+     "QMC",
+     "Around town"
+    ],
+    [
+     "Ay up",
+     "Local saying"
+    ],
+    [
+     "Mi duck",
+     "Local saying"
+    ],
+    [
+     "Nesh",
+     "Local saying"
+    ],
+    [
+     "The tram",
+     "Transport"
+    ],
+    [
+     "The Hopper bus",
+     "Transport"
+    ],
+    [
+     "The 34 bus",
+     "Transport"
+    ],
+    [
+     "David Ross Sports Village",
+     "Campus"
+    ],
+    [
+     "Nottingham Panthers",
+     "Sport"
+    ],
+    [
+     "Nottingham Forest",
+     "Sport"
+    ],
+    [
+     "Trent Bridge",
+     "Sport"
+    ],
+    [
+     "Nottingham Trent",
+     "Student life"
+    ],
+    [
+     "MealPass",
+     "Student life"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "Motorpoint Arena",
+     "Around town"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ]
+   ]
+  }
+ ]
+}

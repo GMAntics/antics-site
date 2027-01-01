@@ -1,0 +1,231 @@
+{
+ "decks": [
+  {
+   "id": "uni-southampton",
+   "name": "Southampton",
+   "kind": "word",
+   "words": [
+    [
+     "Highfield",
+     "Campus"
+    ],
+    [
+     "Hartley Library",
+     "Campus"
+    ],
+    [
+     "Redbrick",
+     "Campus"
+    ],
+    [
+     "The Interchange",
+     "Campus"
+    ],
+    [
+     "Building 42",
+     "Campus"
+    ],
+    [
+     "The Student Hub",
+     "Campus"
+    ],
+    [
+     "Avenue",
+     "Campus"
+    ],
+    [
+     "Glen Eyre",
+     "Halls"
+    ],
+    [
+     "Wessex Lane",
+     "Halls"
+    ],
+    [
+     "City Gateway",
+     "Halls"
+    ],
+    [
+     "Archers Road",
+     "Halls"
+    ],
+    [
+     "Jesters",
+     "Night out"
+    ],
+    [
+     "Jesticle",
+     "Night out"
+    ],
+    [
+     "Circuit",
+     "Night out"
+    ],
+    [
+     "Trilogy",
+     "Night out"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "The Edge",
+     "Night out"
+    ],
+    [
+     "Orange Rooms",
+     "Night out"
+    ],
+    [
+     "The Stag’s",
+     "Night out"
+    ],
+    [
+     "Stag’s Karaoke",
+     "Night out"
+    ],
+    [
+     "The Mitre",
+     "Night out"
+    ],
+    [
+     "The Gordon Arms",
+     "Night out"
+    ],
+    [
+     "The Bridge",
+     "Food and drink"
+    ],
+    [
+     "Redbrick Kitchen",
+     "Food and drink"
+    ],
+    [
+     "The Piazza",
+     "Food and drink"
+    ],
+    [
+     "Charcoal Grill",
+     "Food and drink"
+    ],
+    [
+     "Chicksy",
+     "Food and drink"
+    ],
+    [
+     "Sprinkles",
+     "Food and drink"
+    ],
+    [
+     "Trago Lounge",
+     "Food and drink"
+    ],
+    [
+     "Portswood Sainsbury’s",
+     "Food and drink"
+    ],
+    [
+     "Portswood",
+     "Around town"
+    ],
+    [
+     "The Common",
+     "Around town"
+    ],
+    [
+     "Westquay",
+     "Around town"
+    ],
+    [
+     "The Bargate",
+     "Around town"
+    ],
+    [
+     "Ocean Village",
+     "Around town"
+    ],
+    [
+     "Mayflower Theatre",
+     "Around town"
+    ],
+    [
+     "The Guildhall",
+     "Around town"
+    ],
+    [
+     "IKEA",
+     "Around town"
+    ],
+    [
+     "Cruise ships",
+     "Around town"
+    ],
+    [
+     "The New Forest",
+     "Around town"
+    ],
+    [
+     "Unilink",
+     "Transport"
+    ],
+    [
+     "The U1",
+     "Transport"
+    ],
+    [
+     "Bluestar",
+     "Transport"
+    ],
+    [
+     "The Safety Bus",
+     "Transport"
+    ],
+    [
+     "Isle of Wight ferry",
+     "Transport"
+    ],
+    [
+     "Jubilee",
+     "Sport"
+    ],
+    [
+     "Wide Lane",
+     "Sport"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "Portsmouth",
+     "Sport"
+    ],
+    [
+     "St Mary’s",
+     "Sport"
+    ],
+    [
+     "Quiz & Chips",
+     "Student life"
+    ],
+    [
+     "Wednesday socials",
+     "Student life"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "SUSU",
+     "Student life"
+    ],
+    [
+     "The Hobbit",
+     "Night out"
+    ]
+   ]
+  }
+ ]
+}

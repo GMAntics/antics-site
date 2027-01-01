@@ -1,0 +1,211 @@
+{
+ "decks": [
+  {
+   "id": "uni-sussex",
+   "name": "Sussex",
+   "kind": "word",
+   "words": [
+    [
+     "Library Square",
+     "Campus"
+    ],
+    [
+     "Falmer House",
+     "Campus"
+    ],
+    [
+     "Bramber House",
+     "Campus"
+    ],
+    [
+     "The Student Centre",
+     "Campus"
+    ],
+    [
+     "The Attenborough Centre",
+     "Campus"
+    ],
+    [
+     "The Jubilee Building",
+     "Campus"
+    ],
+    [
+     "East Slope",
+     "Halls"
+    ],
+    [
+     "West Slope",
+     "Halls"
+    ],
+    [
+     "Northfield",
+     "Halls"
+    ],
+    [
+     "Stanmer Court",
+     "Halls"
+    ],
+    [
+     "Lewes Court",
+     "Halls"
+    ],
+    [
+     "Brighthelm",
+     "Halls"
+    ],
+    [
+     "Swanborough",
+     "Halls"
+    ],
+    [
+     "Falmer Bar",
+     "Night out"
+    ],
+    [
+     "Revenge",
+     "Night out"
+    ],
+    [
+     "Chalk",
+     "Night out"
+    ],
+    [
+     "Patterns",
+     "Night out"
+    ],
+    [
+     "Concorde 2",
+     "Night out"
+    ],
+    [
+     "Eat Central",
+     "Food and drink"
+    ],
+    [
+     "IDS Bar",
+     "Food and drink"
+    ],
+    [
+     "Pearls Bubble Tea",
+     "Food and drink"
+    ],
+    [
+     "Falmer Market",
+     "Food and drink"
+    ],
+    [
+     "Campus Co-op",
+     "Food and drink"
+    ],
+    [
+     "Lewes Road Aldi",
+     "Food and drink"
+    ],
+    [
+     "The 25 bus",
+     "Transport"
+    ],
+    [
+     "The night bus",
+     "Transport"
+    ],
+    [
+     "Falmer Station",
+     "Transport"
+    ],
+    [
+     "The A27 underpass",
+     "Transport"
+    ],
+    [
+     "Beryl Bikes",
+     "Transport"
+    ],
+    [
+     "The Lanes",
+     "Around town"
+    ],
+    [
+     "North Laine",
+     "Around town"
+    ],
+    [
+     "Snoopers Paradise",
+     "Around town"
+    ],
+    [
+     "Palace Pier",
+     "Around town"
+    ],
+    [
+     "The West Pier",
+     "Around town"
+    ],
+    [
+     "The i360",
+     "Around town"
+    ],
+    [
+     "The Royal Pavilion",
+     "Around town"
+    ],
+    [
+     "Brighton beach",
+     "Around town"
+    ],
+    [
+     "Moulsecoomb",
+     "Around town"
+    ],
+    [
+     "Stanmer Park",
+     "Around town"
+    ],
+    [
+     "Devil’s Dyke",
+     "Day trip"
+    ],
+    [
+     "Seven Sisters",
+     "Day trip"
+    ],
+    [
+     "Lewes",
+     "Day trip"
+    ],
+    [
+     "Seagulls stealing lunch",
+     "Student life"
+    ],
+    [
+     "Freshers’ flu",
+     "Student life"
+    ],
+    [
+     "The Amex",
+     "Around town"
+    ],
+    [
+     "Varsity",
+     "Student life"
+    ],
+    [
+     "Epik Wednesdays",
+     "Night out"
+    ],
+    [
+     "Pryzm",
+     "Night out"
+    ],
+    [
+     "Tortilla",
+     "Food and drink"
+    ],
+    [
+     "Sea swimming",
+     "Student life"
+    ]
+   ]
+  }
+ ]
+}

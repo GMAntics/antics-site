@@ -1,0 +1,187 @@
+{
+ "decks": [
+  {
+   "id": "uni-kingston",
+   "name": "Kingston",
+   "kind": "word",
+   "words": [
+    [
+     "Town House",
+     "Campus"
+    ],
+    [
+     "Penrhyn Road",
+     "Campus"
+    ],
+    [
+     "Knights Park",
+     "Campus"
+    ],
+    [
+     "Kingston Hill",
+     "Campus"
+    ],
+    [
+     "Roehampton Vale",
+     "Campus"
+    ],
+    [
+     "Seething Wells",
+     "Halls"
+    ],
+    [
+     "Clayhill",
+     "Halls"
+    ],
+    [
+     "Middle Mill",
+     "Halls"
+    ],
+    [
+     "Chancellors",
+     "Halls"
+    ],
+    [
+     "Circuit",
+     "Night out"
+    ],
+    [
+     "The Kings Tun",
+     "Night out"
+    ],
+    [
+     "The Bishop",
+     "Night out"
+    ],
+    [
+     "The Druids Head",
+     "Night out"
+    ],
+    [
+     "Stein’s",
+     "Food and drink"
+    ],
+    [
+     "Kokoro",
+     "Food and drink"
+    ],
+    [
+     "Tortilla",
+     "Food and drink"
+    ],
+    [
+     "The Bentall Centre",
+     "Around town"
+    ],
+    [
+     "John Lewis",
+     "Around town"
+    ],
+    [
+     "Richmond Park deer",
+     "Around town"
+    ],
+    [
+     "Bushy Park",
+     "Around town"
+    ],
+    [
+     "Hampton Court Palace",
+     "Around town"
+    ],
+    [
+     "Kingston Bridge",
+     "Around town"
+    ],
+    [
+     "The falling phone boxes",
+     "Around town"
+    ],
+    [
+     "The Rose Theatre",
+     "Around town"
+    ],
+    [
+     "Banquet Records",
+     "Around town"
+    ],
+    [
+     "Tenpin",
+     "Around town"
+    ],
+    [
+     "The Christmas market",
+     "Around town"
+    ],
+    [
+     "Welcome Fair",
+     "Student life"
+    ],
+    [
+     "Finding a housemate",
+     "Student life"
+    ],
+    [
+     "Varsity",
+     "Student life"
+    ],
+    [
+     "The Kingston hoodie",
+     "Student life"
+    ],
+    [
+     "The intersite bus",
+     "Transport"
+    ],
+    [
+     "Surbiton station",
+     "Transport"
+    ],
+    [
+     "The 281",
+     "Transport"
+    ],
+    [
+     "The Superloop",
+     "Transport"
+    ],
+    [
+     "Student Oyster",
+     "Transport"
+    ],
+    [
+     "German Doner Kebab",
+     "Food and drink"
+    ],
+    [
+     "The swans on the Thames",
+     "Around town"
+    ],
+    [
+     "Popeyes",
+     "Food and drink"
+    ],
+    [
+     "The Market Place",
+     "Around town"
+    ],
+    [
+     "New Malden",
+     "Around town"
+    ],
+    [
+     "Kingston station",
+     "Transport"
+    ],
+    [
+     "Cromwell Road bus station",
+     "Transport"
+    ],
+    [
+     "The Curzon",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

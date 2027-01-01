@@ -1,0 +1,211 @@
+{
+ "decks": [
+  {
+   "id": "uni-liverpool-hope",
+   "name": "Liverpool Hope",
+   "kind": "word",
+   "words": [
+    [
+     "Hope Park",
+     "Campus"
+    ],
+    [
+     "Taggart Avenue",
+     "Campus"
+    ],
+    [
+     "The EDEN Building",
+     "Campus"
+    ],
+    [
+     "The Capstone Theatre",
+     "Campus"
+    ],
+    [
+     "Sheppard-Worlock Library",
+     "Campus"
+    ],
+    [
+     "Hope Park Sports",
+     "Campus"
+    ],
+    [
+     "Newman Hall",
+     "Campus"
+    ],
+    [
+     "Our Place",
+     "Food and drink"
+    ],
+    [
+     "Fresh Hope",
+     "Food and drink"
+    ],
+    [
+     "The campus Starbucks",
+     "Food and drink"
+    ],
+    [
+     "Nabzy’s",
+     "Food and drink"
+    ],
+    [
+     "Baltic Market",
+     "Food and drink"
+    ],
+    [
+     "Mowgli",
+     "Food and drink"
+    ],
+    [
+     "The Brookhouse",
+     "Night out"
+    ],
+    [
+     "Concert Square",
+     "Night out"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "Camp and Furnace",
+     "Night out"
+    ],
+    [
+     "The Cavern Club",
+     "Night out"
+    ],
+    [
+     "Lark Lane",
+     "Around town"
+    ],
+    [
+     "Sefton Park",
+     "Around town"
+    ],
+    [
+     "Calderstones Park",
+     "Around town"
+    ],
+    [
+     "Smithdown Road",
+     "Around town"
+    ],
+    [
+     "Penny Lane",
+     "Around town"
+    ],
+    [
+     "Bold Street",
+     "Around town"
+    ],
+    [
+     "Liverpool ONE",
+     "Around town"
+    ],
+    [
+     "Crosby Beach",
+     "Around town"
+    ],
+    [
+     "Childwall Fiveways",
+     "Around town"
+    ],
+    [
+     "The Baltic Triangle",
+     "Around town"
+    ],
+    [
+     "The shuttle bus",
+     "Transport"
+    ],
+    [
+     "The 86C",
+     "Transport"
+    ],
+    [
+     "Merseyrail",
+     "Transport"
+    ],
+    [
+     "Lime Street",
+     "Transport"
+    ],
+    [
+     "Reading week",
+     "Student life"
+    ],
+    [
+     "The laundrette",
+     "Student life"
+    ],
+    [
+     "Student ID card",
+     "Campus"
+    ],
+    [
+     "The 3G pitch",
+     "Sport"
+    ],
+    [
+     "The squash courts",
+     "Sport"
+    ],
+    [
+     "Anfield",
+     "Sport"
+    ],
+    [
+     "Hill Dickinson Stadium",
+     "Sport"
+    ],
+    [
+     "Boss",
+     "Local sayings"
+    ],
+    [
+     "Made up",
+     "Local sayings"
+    ],
+    [
+     "Bevvy",
+     "Local sayings"
+    ],
+    [
+     "G’wed",
+     "Local sayings"
+    ],
+    [
+     "Royal Albert Dock",
+     "Around town"
+    ],
+    [
+     "The Mersey ferry",
+     "Transport"
+    ],
+    [
+     "A bowl of scouse",
+     "Food and drink"
+    ],
+    [
+     "The £1 lunch",
+     "Food and drink"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "Superlambanana",
+     "Around town"
+    ],
+    [
+     "Bongo’s Bingo",
+     "Night out"
+    ]
+   ]
+  }
+ ]
+}

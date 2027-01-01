@@ -1,0 +1,179 @@
+{
+ "decks": [
+  {
+   "id": "uni-greenwich",
+   "name": "Greenwich",
+   "kind": "word",
+   "words": [
+    [
+     "Dreadnought",
+     "Campus"
+    ],
+    [
+     "Stockwell Street",
+     "Campus"
+    ],
+    [
+     "The Atrium",
+     "Campus"
+    ],
+    [
+     "Old Royal Naval College",
+     "Campus"
+    ],
+    [
+     "The Painted Hall",
+     "Campus"
+    ],
+    [
+     "Avery Hill",
+     "Campus"
+    ],
+    [
+     "Student Village",
+     "Campus"
+    ],
+    [
+     "Medway",
+     "Campus"
+    ],
+    [
+     "Lower Deck",
+     "Night out"
+    ],
+    [
+     "Wavey Wednesday",
+     "Night out"
+    ],
+    [
+     "Pub quiz",
+     "Night out"
+    ],
+    [
+     "Karaoke",
+     "Night out"
+    ],
+    [
+     "The Gate Clock",
+     "Night out"
+    ],
+    [
+     "The Gipsy Moth",
+     "Night out"
+    ],
+    [
+     "Trafalgar Tavern",
+     "Night out"
+    ],
+    [
+     "Up The Creek",
+     "Night out"
+    ],
+    [
+     "Greenwich Market",
+     "Food and drink"
+    ],
+    [
+     "Goddards",
+     "Food and drink"
+    ],
+    [
+     "The Galley Café",
+     "Food and drink"
+    ],
+    [
+     "Loaded fries",
+     "Food and drink"
+    ],
+    [
+     "Greenwich Park",
+     "Around town"
+    ],
+    [
+     "The Wolfe statue",
+     "Around town"
+    ],
+    [
+     "The Cutty Sark",
+     "Around town"
+    ],
+    [
+     "The foot tunnel",
+     "Around town"
+    ],
+    [
+     "National Maritime Museum",
+     "Around town"
+    ],
+    [
+     "Greenwich Picturehouse",
+     "Around town"
+    ],
+    [
+     "The O2",
+     "Around town"
+    ],
+    [
+     "IKEA",
+     "Around town"
+    ],
+    [
+     "The DLR",
+     "Transport"
+    ],
+    [
+     "The free uni bus",
+     "Transport"
+    ],
+    [
+     "Uber Boat",
+     "Transport"
+    ],
+    [
+     "The 286",
+     "Transport"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "Team Greenwich",
+     "Sport"
+    ],
+    [
+     "Taster session",
+     "Sport"
+    ],
+    [
+     "Welcome Fair",
+     "Student life"
+    ],
+    [
+     "Greenwich hoodie",
+     "Student life"
+    ],
+    [
+     "Moodle",
+     "Student life"
+    ],
+    [
+     "Film crews",
+     "Student life"
+    ],
+    [
+     "Nando’s",
+     "Food and drink"
+    ],
+    [
+     "Tourists",
+     "Student life"
+    ],
+    [
+     "Canary Wharf",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

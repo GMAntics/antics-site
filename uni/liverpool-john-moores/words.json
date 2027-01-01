@@ -1,0 +1,211 @@
+{
+ "decks": [
+  {
+   "id": "uni-liverpool-john-moores",
+   "name": "LJMU",
+   "kind": "word",
+   "words": [
+    [
+     "Student Life Building",
+     "Campus"
+    ],
+    [
+     "John Lennon Building",
+     "Campus"
+    ],
+    [
+     "Redmonds Building",
+     "Campus"
+    ],
+    [
+     "Byrom Street",
+     "Campus"
+    ],
+    [
+     "The uni gym",
+     "Campus"
+    ],
+    [
+     "Marybone",
+     "Halls"
+    ],
+    [
+     "Atlantic Point",
+     "Halls"
+    ],
+    [
+     "Grand Central",
+     "Halls"
+    ],
+    [
+     "Byrom Point",
+     "Halls"
+    ],
+    [
+     "Concert Square",
+     "Night out"
+    ],
+    [
+     "Seel Street",
+     "Night out"
+    ],
+    [
+     "Baa Bar",
+     "Night out"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "McCooley’s",
+     "Night out"
+    ],
+    [
+     "Heebie Jeebies",
+     "Night out"
+    ],
+    [
+     "Salt Dog Slims",
+     "Night out"
+    ],
+    [
+     "Bongo’s Bingo",
+     "Night out"
+    ],
+    [
+     "Golf Fang",
+     "Night out"
+    ],
+    [
+     "Baltic Market",
+     "Food and drink"
+    ],
+    [
+     "Mowgli",
+     "Food and drink"
+    ],
+    [
+     "Bold Street Coffee",
+     "Food and drink"
+    ],
+    [
+     "A bowl of scouse",
+     "Food and drink"
+    ],
+    [
+     "Bold Street",
+     "Around town"
+    ],
+    [
+     "The Bombed Out Church",
+     "Around town"
+    ],
+    [
+     "The Cavern Club",
+     "Around town"
+    ],
+    [
+     "Smithdown",
+     "Around town"
+    ],
+    [
+     "Sefton Park",
+     "Around town"
+    ],
+    [
+     "Lark Lane",
+     "Around town"
+    ],
+    [
+     "Liverpool ONE",
+     "Around town"
+    ],
+    [
+     "Royal Albert Dock",
+     "Around town"
+    ],
+    [
+     "The Liver Birds",
+     "Around town"
+    ],
+    [
+     "Superlambanana",
+     "Around town"
+    ],
+    [
+     "St George’s Hall",
+     "Around town"
+    ],
+    [
+     "The Christmas markets",
+     "Around town"
+    ],
+    [
+     "Freshers Fair",
+     "Student life"
+    ],
+    [
+     "Canvas",
+     "Student life"
+    ],
+    [
+     "House hunting for second year",
+     "Student life"
+    ],
+    [
+     "Gossiping in the library",
+     "Student life"
+    ],
+    [
+     "Anfield",
+     "Sport"
+    ],
+    [
+     "Hill Dickinson Stadium",
+     "Sport"
+    ],
+    [
+     "The Grand National",
+     "Sport"
+    ],
+    [
+     "Lime Street",
+     "Transport"
+    ],
+    [
+     "Merseyrail",
+     "Transport"
+    ],
+    [
+     "The Mersey ferry",
+     "Transport"
+    ],
+    [
+     "Queen Square bus station",
+     "Transport"
+    ],
+    [
+     "The Crosby Beach iron men",
+     "Day trip"
+    ],
+    [
+     "New Brighton",
+     "Day trip"
+    ],
+    [
+     "Chester Zoo",
+     "Day trip"
+    ],
+    [
+     "Electrik Warehouse",
+     "Night out"
+    ],
+    [
+     "Mathew Street",
+     "Around town"
+    ]
+   ]
+  }
+ ]
+}

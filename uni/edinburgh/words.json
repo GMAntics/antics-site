@@ -1,0 +1,207 @@
+{
+ "decks": [
+  {
+   "id": "uni-edinburgh",
+   "name": "Edinburgh",
+   "kind": "word",
+   "words": [
+    [
+     "Main Library",
+     "Campus"
+    ],
+    [
+     "Teviot",
+     "Campus"
+    ],
+    [
+     "Potterrow",
+     "Campus"
+    ],
+    [
+     "Bristo Square",
+     "Campus"
+    ],
+    [
+     "Appleton Tower",
+     "Campus"
+    ],
+    [
+     "Old College",
+     "Campus"
+    ],
+    [
+     "McEwan Hall",
+     "Campus"
+    ],
+    [
+     "King’s Buildings",
+     "Campus"
+    ],
+    [
+     "Pollock Halls",
+     "Campus"
+    ],
+    [
+     "Bedlam Theatre",
+     "Campus"
+    ],
+    [
+     "Library Bar",
+     "Night out"
+    ],
+    [
+     "Union Social",
+     "Night out"
+    ],
+    [
+     "Hive",
+     "Night out"
+    ],
+    [
+     "Why Not",
+     "Night out"
+    ],
+    [
+     "Sneaky Pete’s",
+     "Night out"
+    ],
+    [
+     "Subway Cowgate",
+     "Night out"
+    ],
+    [
+     "Stramash",
+     "Night out"
+    ],
+    [
+     "Three Sisters",
+     "Night out"
+    ],
+    [
+     "The Pear Tree",
+     "Night out"
+    ],
+    [
+     "Nile Valley",
+     "Food and drink"
+    ],
+    [
+     "Uplands Roast",
+     "Food and drink"
+    ],
+    [
+     "Civerinos",
+     "Food and drink"
+    ],
+    [
+     "Nicolson Street Lidl",
+     "Food and drink"
+    ],
+    [
+     "Salt and sauce",
+     "Food and drink"
+    ],
+    [
+     "Haggis",
+     "Food and drink"
+    ],
+    [
+     "The Meadows",
+     "Around town"
+    ],
+    [
+     "Arthur’s Seat",
+     "Around town"
+    ],
+    [
+     "Blackford Hill",
+     "Around town"
+    ],
+    [
+     "Calton Hill",
+     "Around town"
+    ],
+    [
+     "Portobello Beach",
+     "Around town"
+    ],
+    [
+     "Marchmont",
+     "Around town"
+    ],
+    [
+     "Stockbridge",
+     "Around town"
+    ],
+    [
+     "Victoria Street",
+     "Around town"
+    ],
+    [
+     "Cobbles",
+     "Around town"
+    ],
+    [
+     "Edinburgh Castle",
+     "Around town"
+    ],
+    [
+     "One o’clock gun",
+     "Around town"
+    ],
+    [
+     "Christmas market",
+     "Around town"
+    ],
+    [
+     "Ceilidh",
+     "Student life"
+    ],
+    [
+     "Freshers’ flu",
+     "Student life"
+    ],
+    [
+     "Burns Night",
+     "Student life"
+    ],
+    [
+     "Pleasance Gym",
+     "Sport"
+    ],
+    [
+     "Murrayfield",
+     "Sport"
+    ],
+    [
+     "Night bus",
+     "Transport"
+    ],
+    [
+     "Young Scot card",
+     "Transport"
+    ],
+    [
+     "Voi bikes",
+     "Transport"
+    ],
+    [
+     "Trams",
+     "Transport"
+    ],
+    [
+     "Mosque Kitchen",
+     "Food and drink"
+    ],
+    [
+     "Varsity",
+     "Sport"
+    ],
+    [
+     "George Square",
+     "Campus"
+    ]
+   ]
+  }
+ ]
+}
