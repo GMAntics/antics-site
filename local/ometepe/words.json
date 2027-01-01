@@ -2,164 +2,260 @@
  "decks": [
   {
    "id": "local-ometepe",
-   "name": "Ometepe",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
      "Two volcanoes",
-     "Sight"
-    ],
-    [
-     "Concepción",
-     "Sight"
-    ],
-    [
-     "Maderas",
-     "Sight"
-    ],
-    [
-     "Crater lake",
-     "Walk"
-    ],
-    [
-     "Muddy trail",
-     "Walk"
-    ],
-    [
-     "Ferry",
-     "Transport"
-    ],
-    [
-     "Scooter",
-     "Transport"
-    ],
-    [
-     "Quad bike",
-     "Transport"
-    ],
-    [
-     "Bicycle",
-     "Transport"
-    ],
-    [
-     "Chicken bus",
-     "Transport"
-    ],
-    [
-     "Ojo de Agua",
-     "Sight"
-    ],
-    [
-     "Punta Jesús María",
-     "Sight"
-    ],
-    [
-     "San Ramón waterfall",
-     "Walk"
-    ],
-    [
-     "Butterfly garden",
-     "Sight"
-    ],
-    [
-     "Santo Domingo beach",
-     "Sight"
-    ],
-    [
-     "Black sand beach",
-     "Sight"
-    ],
-    [
-     "Moyogalpa",
-     "Place"
+     "Famous place"
     ],
     [
      "Lake Nicaragua",
-     "Sight"
+     "Famous place"
     ],
     [
-     "Rock carvings",
-     "Sight"
+     "Volcano hike",
+     "Adventure"
     ],
     [
-     "Kayak",
-     "Activity"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Horse ride",
-     "Activity"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Sunset",
-     "Sight"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Howler monkey",
+     "Room key",
+     "In the hostel"
+    ],
+    [
+     "Smelly socks",
+     "In the hostel"
+    ],
+    [
+     "Dirty dishes",
+     "In the hostel"
+    ],
+    [
+     "Microwave",
+     "In the hostel"
+    ],
+    [
+     "Wet towel",
+     "In the hostel"
+    ],
+    [
+     "Guitar",
+     "In the hostel"
+    ],
+    [
+     "Playing cards",
+     "In the hostel"
+    ],
+    [
+     "Night bus",
+     "On the journey"
+    ],
+    [
+     "Airport security",
+     "On the journey"
+    ],
+    [
+     "Middle seat",
+     "On the journey"
+    ],
+    [
+     "Plane food",
+     "On the journey"
+    ],
+    [
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
      "Animal"
     ],
     [
-     "Cow on the road",
+     "Shark",
      "Animal"
     ],
     [
-     "Mango tree",
-     "Plant"
+     "Camel",
+     "Animal"
     ],
     [
-     "Plantain",
-     "Food"
+     "Penguin",
+     "Animal"
     ],
     [
-     "Passion fruit",
-     "Food"
+     "Mosquito",
+     "Animal"
     ],
     [
-     "Gallo pinto",
-     "Food"
+     "Dolphin",
+     "Animal"
     ],
     [
-     "Cacao",
-     "Food"
+     "Pyramids of Egypt",
+     "Famous place"
     ],
     [
-     "Coffee farm",
-     "Day trip"
+     "Great Wall of China",
+     "Famous place"
     ],
     [
-     "Top bunk",
-     "Hostel life"
+     "Statue of Liberty",
+     "Famous place"
     ],
     [
-     "Lost padlock",
-     "Hostel life"
+     "Mount Everest",
+     "Famous place"
     ],
     [
-     "Hammock",
-     "Hostel life"
+     "Venice",
+     "Famous place"
     ],
     [
-     "Mosquito net",
-     "Hostel life"
-    ],
-    [
-     "Cold shower",
-     "Hostel life"
-    ],
-    [
-     "Wi-Fi password",
-     "Hostel life"
-    ],
-    [
-     "Big backpack",
-     "Hostel life"
-    ],
-    [
-     "Flip-flops",
-     "Hostel life"
-    ],
-    [
-     "Head torch",
-     "Hostel life"
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }

@@ -2,164 +2,268 @@
  "decks": [
   {
    "id": "local-rotorua",
-   "name": "Rotorua",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
-     "Pōhutu Geyser",
-     "Sight"
+     "Geyser",
+     "Famous place"
     ],
     [
-     "Champagne Pool",
-     "Sight"
-    ],
-    [
-     "Mud pool",
-     "Sight"
-    ],
-    [
-     "Mud bath",
-     "Activity"
-    ],
-    [
-     "Hot pool",
-     "Activity"
-    ],
-    [
-     "Foot bath",
-     "Activity"
-    ],
-    [
-     "Steam",
-     "Sight"
-    ],
-    [
-     "Egg smell",
-     "City life"
-    ],
-    [
-     "Lake Rotorua",
-     "Sight"
-    ],
-    [
-     "Blue Lake",
-     "Day trip"
-    ],
-    [
-     "Redwood tree",
-     "Nature"
-    ],
-    [
-     "Luge",
-     "Activity"
-    ],
-    [
-     "Gondola",
-     "Transport"
-    ],
-    [
-     "Mountain bike",
-     "Activity"
-    ],
-    [
-     "White water rafting",
-     "Day trip"
-    ],
-    [
-     "Night market",
-     "Shopping"
+     "Hot springs",
+     "Famous place"
     ],
     [
      "Hobbiton",
-     "Day trip"
+     "Famous place"
     ],
     [
-     "Waitomo Caves",
-     "Day trip"
-    ],
-    [
-     "Glow worm",
-     "Animal"
+     "Glow worm cave",
+     "Famous place"
     ],
     [
      "Kiwi bird",
      "Animal"
     ],
     [
-     "Sheep",
-     "Animal"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Tractor ride",
-     "Transport"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Wood carving",
-     "Culture"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Kia ora",
-     "Culture"
+     "Room key",
+     "In the hostel"
     ],
     [
-     "Pavlova",
-     "Food"
+     "Smelly socks",
+     "In the hostel"
     ],
     [
-     "Meat pie",
-     "Food"
+     "Dirty dishes",
+     "In the hostel"
     ],
     [
-     "Flat white",
-     "Drink"
-    ],
-    [
-     "Silver fern",
-     "Nature"
-    ],
-    [
-     "Campervan",
-     "Transport"
-    ],
-    [
-     "Shared kitchen",
-     "Hostel life"
-    ],
-    [
-     "Top bunk",
-     "Hostel life"
-    ],
-    [
-     "Lost padlock",
-     "Hostel life"
-    ],
-    [
-     "Loud snoring",
-     "Hostel life"
+     "Microwave",
+     "In the hostel"
     ],
     [
      "Wet towel",
-     "Hostel life"
+     "In the hostel"
     ],
     [
-     "Shower queue",
-     "Hostel life"
+     "Guitar",
+     "In the hostel"
+    ],
+    [
+     "Playing cards",
+     "In the hostel"
     ],
     [
      "Night bus",
-     "Hostel life"
+     "On the journey"
     ],
     [
-     "Phone charger",
-     "Hostel life"
+     "Airport security",
+     "On the journey"
     ],
     [
-     "Wi-Fi password",
-     "Hostel life"
+     "Middle seat",
+     "On the journey"
     ],
     [
-     "Heavy backpack",
-     "Hostel life"
+     "Plane food",
+     "On the journey"
+    ],
+    [
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }

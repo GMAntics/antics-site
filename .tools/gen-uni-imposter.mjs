@@ -15,7 +15,11 @@
 //   --only <slug>   one university only
 //   --local         the ten TOWN pages for hostel guests instead, /local/<slug>/,
 //                   from .tools/local-imposter.data.json (see SET and T below).
-//                   Name the town only, never a hostel
+//                   Name the town only, never a hostel. Guests are tourists:
+//                   every town has the same 60 hostel and travel words, then
+//                   at most six world famous reasons people come there. Never
+//                   a street, bar, market or dish they learn about later, and
+//                   every kind is shared by at least six words on the page
 //   --sample        allow words that say "placeholder" (only with --out)
 //
 // Writes uni/<slug>/index.html, uni/<slug>/words.json and, with --pictures,
@@ -117,15 +121,16 @@ function copy(u) {
   const short = esc(u.short), name = esc(the(u.name));
   return LOCAL ? {
     from: '.tools/gen-uni-imposter.mjs --local from .tools/local-imposter.data.json',
-    desc: `One phone, one secret word, one imposter. A free game for travellers ${u.slug === 'ometepe' ? 'on' : 'in'} ${short}, with words from ${short} and from hostel life. Made by Antics.`,
+    desc: `One phone, one secret word, one imposter. A free game for travellers ${u.slug === 'ometepe' ? 'on' : 'in'} ${short}. The words are about hostels, travel and famous things. Made by Antics.`,
     made: 'Made by Antics, a party games app.',
-    lead: `A game for 3 or more people. You need one phone. Everyone sees the same secret word, but one person does not. Find that person. <a class="inline" href="#how-it-works">How to play</a>`,
+    lead: `A game for 3 or more people. You need one phone. Everyone sees the same secret word, but one person does not. Find that person. The words are about hostels, travel and famous things. <a class="inline" href="#how-it-works">How to play</a>`,
     peek: 'Everyone else, please look away.',
     caught: 'Did you find the imposter? The imposter gets one guess at the word. Then tap the button.',
     offer: 'Your free week of Premium is attached to that button.',
     share: 'Send this to your group',
-    missing: `Do you know more ${short} words?`,
+    missing: 'Do you have an idea for a new word?',
     tell: 'Tell us',
+    subject: `${u.short} Imposter: my idea for a new word`,
     steps: [
       'Choose how many people are playing. Pass the phone round. Each person looks at the phone alone.',
       'Everyone sees the same secret word. Only one person does not see it. That person is the imposter.',
@@ -145,6 +150,7 @@ function copy(u) {
     share: 'Send this to your flat',
     missing: `Missing a word every ${short} student knows?`,
     tell: 'What did we miss?',
+    subject: `${u.short} Imposter: what did we miss?`,
     steps: [
       'Set how many are playing, then pass the phone round. Everyone sees the same secret word, except the imposter.',
       'Go round the circle, one clue each, without saying the word. The imposter bluffs along.',
@@ -158,7 +164,7 @@ function page(u, picture) {
   const t = copy(u), title = `${esc(u.short)} Imposter`;
   const url = `https://anticsapp.com/${SET.dir}/${u.slug}/`;
   const tag = `${SET.dir}-${u.slug}`;
-  const mail = `mailto:${MAILBOX}?subject=${encodeURIComponent(`${u.short} Imposter: what did we miss?`)}`;
+  const mail = `mailto:${MAILBOX}?subject=${encodeURIComponent(t.subject)}`;
   return `<!DOCTYPE html>
 <!-- Written by ${t.from}. Edit those, not this file. -->
 <html lang="en-GB">
@@ -360,7 +366,8 @@ for (const u of unis) {
   const rel = `/img/og/${SET.dir}-${u.slug}.png`;
   const own = existsSync(join(OUT, rel));
   if (!own) console.warn(`${u.slug}: no picture of its own yet, using /img/og-card.png (run with --pictures)`);
-  put(`${SET.dir}/${u.slug}/words.json`, JSON.stringify({ decks: [{ id: `${SET.dir}-${u.slug}`, name: u.short, kind: 'word', words: u.words.map((x) => [x.w.replace(/'/g, '\u2019'), cap(x.kind)]) }] }, null, 1) + '\n');
+  // the name is on every card ("Category: Travel"), so a town must not claim its name there
+  put(`${SET.dir}/${u.slug}/words.json`, JSON.stringify({ decks: [{ id: `${SET.dir}-${u.slug}`, name: LOCAL ? 'Travel' : u.short, kind: 'word', words: u.words.map((x) => [x.w.replace(/'/g, '\u2019'), cap(x.kind)]) }] }, null, 1) + '\n');
   put(`${SET.dir}/${u.slug}/index.html`, page(u, own ? rel : '/img/og-card.png'));
 }
 if (!ONLY && existsSync(join(OUT, SET.dir))) {

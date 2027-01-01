@@ -2,168 +2,260 @@
  "decks": [
   {
    "id": "local-antigua",
-   "name": "Antigua",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
-     "Yellow arch",
-     "Sight"
-    ],
-    [
-     "Cobbled street",
-     "Sight"
-    ],
-    [
-     "Central Park",
-     "Sight"
-    ],
-    [
-     "Fountain",
-     "Sight"
-    ],
-    [
-     "Cathedral",
-     "Sight"
-    ],
-    [
-     "Old ruins",
-     "Sight"
-    ],
-    [
-     "Cerro de la Cruz",
-     "Sight"
-    ],
-    [
-     "Volcán de Agua",
-     "Sight"
-    ],
-    [
-     "Pacaya volcano",
-     "Day trip"
-    ],
-    [
-     "Roast marshmallows",
-     "Day trip"
+     "Volcano hike",
+     "Adventure"
     ],
     [
      "Lake Atitlán",
-     "Day trip"
+     "Famous place"
     ],
     [
-     "Coffee farm",
-     "Day trip"
+     "Maya pyramids",
+     "Famous place"
     ],
     [
-     "Macadamia nuts",
-     "Food"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Horse ride",
-     "Activity"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Chicken bus",
-     "Transport"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Tuk-tuk",
-     "Transport"
+     "Room key",
+     "In the hostel"
     ],
     [
-     "Shuttle bus",
-     "Transport"
+     "Smelly socks",
+     "In the hostel"
     ],
     [
-     "Spanish lesson",
-     "Activity"
+     "Dirty dishes",
+     "In the hostel"
     ],
     [
-     "Cooking class",
-     "Activity"
+     "Microwave",
+     "In the hostel"
     ],
     [
-     "Chocolate museum",
-     "Sight"
+     "Wet towel",
+     "In the hostel"
     ],
     [
-     "Central market",
-     "Shopping"
+     "Guitar",
+     "In the hostel"
     ],
     [
-     "Rooftop terrace",
-     "Sight"
-    ],
-    [
-     "Jade",
-     "Shopping"
-    ],
-    [
-     "Woven blanket",
-     "Shopping"
-    ],
-    [
-     "Tostada",
-     "Food"
-    ],
-    [
-     "Pupusa",
-     "Food"
-    ],
-    [
-     "Guacamole",
-     "Food"
-    ],
-    [
-     "Black beans",
-     "Food"
-    ],
-    [
-     "Corn on the cob",
-     "Food"
-    ],
-    [
-     "Churros",
-     "Food"
-    ],
-    [
-     "Top bunk",
-     "Hostel life"
-    ],
-    [
-     "Lost padlock",
-     "Hostel life"
+     "Playing cards",
+     "In the hostel"
     ],
     [
      "Night bus",
-     "Hostel life"
+     "On the journey"
     ],
     [
-     "Snoring",
-     "Hostel life"
+     "Airport security",
+     "On the journey"
     ],
     [
-     "Shared kitchen",
-     "Hostel life"
+     "Middle seat",
+     "On the journey"
     ],
     [
-     "Wi-Fi password",
-     "Hostel life"
+     "Plane food",
+     "On the journey"
     ],
     [
-     "Big backpack",
-     "Hostel life"
+     "Plane toilet",
+     "On the journey"
     ],
     [
-     "Phone charger",
-     "Hostel life"
+     "Sleeping at the airport",
+     "On the journey"
     ],
     [
-     "Check-out time",
-     "Hostel life"
+     "Crying baby",
+     "On the journey"
     ],
     [
-     "Earplugs",
-     "Hostel life"
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }

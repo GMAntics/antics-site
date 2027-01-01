@@ -2,156 +2,256 @@
  "decks": [
   {
    "id": "local-porto",
-   "name": "Porto",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
-     "Dom Luís I Bridge",
-     "Sight"
+     "Port wine cellar",
+     "Famous place"
     ],
     [
-     "Ribeira",
-     "Sight"
-    ],
-    [
-     "São Bento Station",
-     "Sight"
-    ],
-    [
-     "Blue tiles",
-     "Sight"
-    ],
-    [
-     "Livraria Lello",
-     "Sight"
-    ],
-    [
-     "Clérigos Tower",
-     "Sight"
-    ],
-    [
-     "Bolhão Market",
-     "Sight"
-    ],
-    [
-     "Dragon Stadium",
-     "Sight"
-    ],
-    [
-     "Crystal Palace Garden",
-     "Sight"
-    ],
-    [
-     "Wine cellar",
-     "Sight"
-    ],
-    [
-     "Cable car",
-     "Transport"
-    ],
-    [
-     "Old tram",
-     "Transport"
-    ],
-    [
-     "Porto Metro",
-     "Transport"
-    ],
-    [
-     "River cruise",
-     "Transport"
-    ],
-    [
-     "Douro River",
-     "Sight"
-    ],
-    [
-     "Matosinhos Beach",
-     "Day trip"
-    ],
-    [
-     "Surf lesson",
-     "Day trip"
-    ],
-    [
-     "Douro Valley",
-     "Day trip"
-    ],
-    [
-     "Aveiro",
-     "Day trip"
-    ],
-    [
-     "Francesinha",
+     "Pastel de nata (custard tart)",
      "Food"
     ],
     [
-     "Custard tart",
-     "Food"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Salted cod",
-     "Food"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Grilled sardines",
-     "Food"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Port wine",
-     "Food or drink"
+     "Room key",
+     "In the hostel"
     ],
     [
-     "Peacock",
-     "Animal"
+     "Smelly socks",
+     "In the hostel"
     ],
     [
-     "Seagull",
-     "Animal"
+     "Dirty dishes",
+     "In the hostel"
     ],
     [
-     "Steep hill",
-     "Getting around"
-    ],
-    [
-     "Rain jacket",
-     "Weather"
-    ],
-    [
-     "Top bunk",
-     "Hostel life"
-    ],
-    [
-     "Lost padlock",
-     "Hostel life"
-    ],
-    [
-     "Loud snoring",
-     "Hostel life"
+     "Microwave",
+     "In the hostel"
     ],
     [
      "Wet towel",
-     "Hostel life"
+     "In the hostel"
     ],
     [
-     "Shower queue",
-     "Hostel life"
+     "Guitar",
+     "In the hostel"
+    ],
+    [
+     "Playing cards",
+     "In the hostel"
     ],
     [
      "Night bus",
-     "Hostel life"
+     "On the journey"
     ],
     [
-     "Phone charger",
-     "Hostel life"
+     "Airport security",
+     "On the journey"
     ],
     [
-     "Wi-Fi password",
-     "Hostel life"
+     "Middle seat",
+     "On the journey"
     ],
     [
-     "Heavy backpack",
-     "Hostel life"
+     "Plane food",
+     "On the journey"
+    ],
+    [
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }

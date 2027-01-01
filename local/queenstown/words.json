@@ -2,180 +2,268 @@
  "decks": [
   {
    "id": "local-queenstown",
-   "name": "Queenstown",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
-     "Bungy jump",
-     "Activity"
-    ],
-    [
-     "Gondola",
-     "Transport"
-    ],
-    [
-     "Luge",
-     "Activity"
-    ],
-    [
-     "Jet boat",
-     "Activity"
-    ],
-    [
-     "Steamship",
-     "Transport"
-    ],
-    [
-     "Fergburger",
-     "Food"
-    ],
-    [
-     "Meat pie",
-     "Food"
-    ],
-    [
-     "Lake Wakatipu",
-     "Sight"
-    ],
-    [
-     "Queenstown Gardens",
-     "Sight"
-    ],
-    [
-     "Frisbee golf",
-     "Activity"
-    ],
-    [
-     "Queenstown Beach",
-     "Sight"
-    ],
-    [
-     "Queenstown Hill",
-     "Activity"
-    ],
-    [
-     "The Remarkables",
-     "Sight"
-    ],
-    [
-     "Snowboard",
-     "Activity"
-    ],
-    [
-     "Milford Sound",
-     "Day trip"
-    ],
-    [
-     "Arrowtown",
-     "Day trip"
-    ],
-    [
-     "Wanaka",
-     "Day trip"
-    ],
-    [
-     "Hot pools",
-     "Activity"
+     "Bungee jumping",
+     "Adventure"
     ],
     [
      "Skydiving",
-     "Activity"
+     "Adventure"
     ],
     [
-     "Paragliding",
-     "Activity"
+     "Skiing",
+     "Adventure"
     ],
     [
-     "Zip line",
-     "Activity"
+     "Jet boat",
+     "Adventure"
     ],
     [
-     "Canyon swing",
-     "Activity"
+     "Milford Sound",
+     "Famous place"
     ],
     [
-     "Mountain bike",
-     "Activity"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Kiwi bird",
-     "Animal"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Sheep",
-     "Animal"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Sandfly",
-     "Animal"
+     "Room key",
+     "In the hostel"
     ],
     [
-     "Gold mining",
-     "History"
+     "Smelly socks",
+     "In the hostel"
     ],
     [
-     "Lord of the Rings",
-     "Day trip"
+     "Dirty dishes",
+     "In the hostel"
     ],
     [
-     "Campervan",
-     "Transport"
-    ],
-    [
-     "Pavlova",
-     "Food"
-    ],
-    [
-     "Flat white",
-     "Drink"
-    ],
-    [
-     "Saturday market",
-     "Shopping"
-    ],
-    [
-     "Top bunk",
-     "Hostel life"
-    ],
-    [
-     "Lost padlock",
-     "Hostel life"
-    ],
-    [
-     "Night bus",
-     "Hostel life"
-    ],
-    [
-     "Snoring",
-     "Hostel life"
-    ],
-    [
-     "Shared kitchen",
-     "Hostel life"
-    ],
-    [
-     "Wi-Fi password",
-     "Hostel life"
-    ],
-    [
-     "Big backpack",
-     "Hostel life"
+     "Microwave",
+     "In the hostel"
     ],
     [
      "Wet towel",
-     "Hostel life"
+     "In the hostel"
     ],
     [
-     "Check-out time",
-     "Hostel life"
+     "Guitar",
+     "In the hostel"
     ],
     [
-     "Earplugs",
-     "Hostel life"
+     "Playing cards",
+     "In the hostel"
     ],
     [
-     "Name on food",
-     "Hostel life"
+     "Night bus",
+     "On the journey"
+    ],
+    [
+     "Airport security",
+     "On the journey"
+    ],
+    [
+     "Middle seat",
+     "On the journey"
+    ],
+    [
+     "Plane food",
+     "On the journey"
+    ],
+    [
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }

@@ -2,172 +2,272 @@
  "decks": [
   {
    "id": "local-quito",
-   "name": "Quito",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
      "Equator line",
-     "Day trip"
+     "Famous place"
     ],
     [
-     "Basilica",
-     "Sight"
+     "Galápagos Islands",
+     "Famous place"
     ],
     [
-     "Plaza Grande",
-     "Sight"
+     "Amazon rainforest",
+     "Famous place"
     ],
     [
-     "Old Town",
-     "Sight"
+     "Andes mountains",
+     "Famous place"
     ],
     [
-     "Cable car",
-     "Transport"
-    ],
-    [
-     "Quito metro",
-     "Transport"
-    ],
-    [
-     "Taxi",
-     "Transport"
-    ],
-    [
-     "Botanical garden",
-     "Sight"
-    ],
-    [
-     "Cotopaxi",
-     "Day trip"
-    ],
-    [
-     "Quilotoa lake",
-     "Day trip"
-    ],
-    [
-     "Otavalo market",
-     "Day trip"
-    ],
-    [
-     "Hot springs",
-     "Day trip"
-    ],
-    [
-     "Pichincha volcano",
-     "Day trip"
-    ],
-    [
-     "Waterfall",
-     "Day trip"
-    ],
-    [
-     "Zip line",
-     "Day trip"
-    ],
-    [
-     "Hummingbird",
+     "Giant tortoise",
      "Animal"
     ],
     [
-     "Llama",
-     "Animal"
+     "Volcano hike",
+     "Adventure"
     ],
     [
-     "Condor",
-     "Animal"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Alpaca blanket",
-     "Shopping"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Poncho",
-     "Shopping"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Potato soup",
-     "Food"
+     "Room key",
+     "In the hostel"
     ],
     [
-     "Empanada",
-     "Food"
+     "Smelly socks",
+     "In the hostel"
     ],
     [
-     "Ceviche",
-     "Food"
+     "Dirty dishes",
+     "In the hostel"
     ],
     [
-     "Plantain",
-     "Food"
-    ],
-    [
-     "Popcorn",
-     "Food"
-    ],
-    [
-     "Roast pork",
-     "Food"
-    ],
-    [
-     "Hot chocolate",
-     "Drink"
-    ],
-    [
-     "Chocolate bar",
-     "Food"
-    ],
-    [
-     "High altitude",
-     "City life"
-    ],
-    [
-     "Umbrella",
-     "Weather"
-    ],
-    [
-     "Top bunk",
-     "Hostel life"
-    ],
-    [
-     "Lost padlock",
-     "Hostel life"
-    ],
-    [
-     "Night bus",
-     "Hostel life"
-    ],
-    [
-     "Snoring",
-     "Hostel life"
-    ],
-    [
-     "Shared kitchen",
-     "Hostel life"
-    ],
-    [
-     "Wi-Fi password",
-     "Hostel life"
-    ],
-    [
-     "Big backpack",
-     "Hostel life"
+     "Microwave",
+     "In the hostel"
     ],
     [
      "Wet towel",
-     "Hostel life"
+     "In the hostel"
     ],
     [
-     "Check-out time",
-     "Hostel life"
+     "Guitar",
+     "In the hostel"
     ],
     [
-     "Walking tour",
-     "Hostel life"
+     "Playing cards",
+     "In the hostel"
     ],
     [
-     "Board game",
-     "Hostel life"
+     "Night bus",
+     "On the journey"
+    ],
+    [
+     "Airport security",
+     "On the journey"
+    ],
+    [
+     "Middle seat",
+     "On the journey"
+    ],
+    [
+     "Plane food",
+     "On the journey"
+    ],
+    [
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }
