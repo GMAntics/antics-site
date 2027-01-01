@@ -29,7 +29,53 @@
 
    5. THE HEADLINE AT LARGE TEXT: a run kept on one line wraps after all
       when it is wider than the column, and a headline with a word wider than
-      the column is set smaller, so the word is not split. */
+      the column is set smaller, so the word is not split.
+
+   6. THE PROMOTER'S CODE (1 Jan 2027): a visitor who brought a code, or a
+      free week's offer, keeps it on every download link of the page. */
+
+// 6. A visit that arrives as ?c=<code>&o=<OFFER> (the same params, the same
+//    sanitising and the same sessionStorage key as /play/ and
+//    /imposter-game/) gets that code and offer on every link that carries a
+//    ?c= tag to /get/, /play/ or a game page here, and on a bare store link.
+//    With no code nothing is touched: each link keeps its own tag. OWN is the
+//    site's own tags (docs/campaign-tags.md): one link here leading to another
+//    page is not a code somebody brought. Same list in /get/index.html.
+(function () {
+  'use strict';
+  var OWN = /^(site|seo|web|app|embed|get|uni|local|lang|ny|draft-game|bet-you-say-it)(-|$)/;
+  var KEY = 'anticsPlayPromo', code = null, offer = null;
+  function read(p) {
+    code = p && /^[a-z0-9-]{1,32}$/.test(p.code || '') && !OWN.test(p.code) ? p.code : null;
+    offer = p && /^[A-Z0-9]{1,20}$/.test(p.offer || '') ? p.offer : null;
+  }
+  try {
+    var q = location.search.toLowerCase();
+    var mc = /[?&]c=([a-z0-9-]{1,32})(&|$)/.exec(q), mo = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
+    var came = { code: mc ? mc[1] : null, offer: mo ? mo[1].toUpperCase() : null };
+    read(came);
+    if (code || offer) sessionStorage.setItem(KEY, JSON.stringify(came));
+    else read(JSON.parse(sessionStorage.getItem(KEY)));
+  } catch (e) {}
+  if (!code && !offer) return;
+  var TAGGED = /^((?:https:\/\/anticsapp\.com)?\/(?:[a-z0-9\/-]*)\?c=)([a-z0-9-]+)(?:&o=[a-z0-9]+)?(#.*)?$/i;
+  var STORE = /^https:\/\/(apps\.apple\.com\/app\/id6787743558|play\.google\.com\/store\/apps\/details\?id=com\.anticsapp\.antics)$/;
+  function carry() {
+    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+      var was = a.getAttribute('href'), m = TAGGED.exec(was), now = was;
+      if (m) now = m[1] + (code || m[2]) + (offer ? '&o=' + offer : '') + (m[3] || '');
+      else if (STORE.test(was)) now = '/get/?' + [code && 'c=' + code, offer && 'o=' + offer].filter(Boolean).join('&');
+      if (now !== was) a.setAttribute('href', now);
+    });
+  }
+  carry();
+  // Again once the card players have drawn theirs, and as a link is pressed,
+  // for one a game drew later still.
+  document.addEventListener('DOMContentLoaded', carry);
+  document.addEventListener('pointerdown', carry, true);
+  document.addEventListener('click', carry, true);
+})();
+
 (function () {
   'use strict';
   if (!('IntersectionObserver' in window)) return;

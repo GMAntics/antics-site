@@ -3355,7 +3355,7 @@
     // The ?b= stamp (Best answer, 19 Nov 2026): this page and its Blag files
     // change together, so a browser holding an older cached copy of a file
     // fetches the one that matches this page.
-    var BLAG_FILES = { css: '/j/blag-v1.css?b=best7c', i18n: '/j/blag-i18n-v1.js?b=best7b', js: '/j/blag-v1.js?b=best7c' };
+    var BLAG_FILES = { css: '/j/blag-v1.css?b=best7c', i18n: '/j/blag-i18n-v1.js?b=best7b', js: '/j/blag-v1.js?b=best7d' };
     var blagUi = null, blagLoad = 'idle', blagWaiting = [];
     var BLAG_LOAD_MS = 15000, blagTries = 0;
     function loadBlag(then) {
@@ -3407,6 +3407,7 @@
             }, take: function (r) { return take(r); }, tr: tr, fmt: fmt, track: track,
             show: show, current: function () { return current; }, lang: LANG,
             isTv: function () { return TV; }, view: function () { return TV ? screenView : view; },
+            getHref: function (tag) { return '/get/?c=' + (promo.code || tag) + (promo.offer ? '&o=' + promo.offer : ''); },
             leave: leave, share: function (btn) { shareFrom(btn); }, drawQr: drawQr, blagJoinUrl: blagJoinUrl,
             errorText: function (code) { return ERRORS[code] || tr('err_generic'); }
           });
