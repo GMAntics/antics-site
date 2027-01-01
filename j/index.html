@@ -118,6 +118,10 @@
       .more:is(:lang(en), :lang(de), :lang(fr), :lang(it), :lang(nl)) [data-t="moreGames"] { --side: max(0px, (100% - var(--first)) / 2); text-wrap: wrap; text-indent: var(--side); }
       .more:is(:lang(en), :lang(de), :lang(fr), :lang(it), :lang(nl)) [data-t="moreGames"]::before { content: ""; float: right; width: var(--side); height: 1px; }
     }
+    @media (max-width: 390px) {
+      .more:lang(de) [data-t="moreGames"] { --side: max(0px, (100% - var(--first)) / 2); text-wrap: wrap; text-indent: var(--side); }
+      .more:lang(de) [data-t="moreGames"]::before { content: ""; float: right; width: var(--side); height: 1px; }
+    }
     .more a.door-btn { margin-top: 12px; }
     #reveal-wait.first { color: var(--body); font-size: 16px; }
     /* The front door: the code shown as the form's code box shows it, then
