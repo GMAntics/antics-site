@@ -1,12 +1,13 @@
 // 1 Jan 2027: load /js/tap-guard.js (one card per tap) on every page that has a card tool: a /js/generator.js player, a
-// Swedish dealer, a forfeit or charades tool, a word list's draw button. Idempotent: a second run prints "0 changed".
+// Swedish dealer, a forfeit or charades tool, a word list's draw button, a Name 3 clock. Idempotent: a second run prints "0 changed".
 // The tag goes on its own line straight after the /js/deal.js one, which every such page has (deal-js-tag.mjs).
-// The Name 3 pages, the card tables (Kings Cup, The Four Kings) and the team generator keep their own rules and are left alone.
+// The card tables (Kings Cup, The Four Kings) and the team generator keep their own rules and are left alone.
+// /play/ has no /js/deal.js, so its tag is written in the page by hand.
 import { apply } from './lib.mjs';
 const TAG = '<script src="/js/tap-guard.js" defer></script>';
 const DEAL = /^([ \t]*)<script src="\/js\/deal\.js[^"]*" defer><\/script>[ \t]*\r?\n/m;
-const HAS = /src="\/js\/generator\.js|class="[^"]*\bagen-next\b|class="wl-draw"|src="\/sv\/[a-z-]+\/dealer\.js/;
-const OWN = /data-game="name3"|id="antics-teams"|^(four-kings-online|\w+\/kings-cup-[a-z]+)\//;
+const HAS = /src="\/js\/generator\.js|class="[^"]*\bagen-next\b|class="wl-draw"|data-game="name3"|src="\/sv\/[a-z-]+\/dealer\.js/;
+const OWN = /id="antics-teams"|^(four-kings-online|\w+\/kings-cup-[a-z]+)\//;
 const res = apply('tap-guard-tag', (rel, s) => {
   if (!HAS.test(s) || OWN.test(rel + s)) return null;
   if (s.includes(TAG)) return s;

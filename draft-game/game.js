@@ -145,23 +145,29 @@
     $('entry').hidden = st.names.length >= R.MAX;
   }
   function oops(text) { $('err').textContent = text; }
-  // Takes one name, or a pasted list with commas. True if the box ends up empty.
+  // At most 20 characters, cut between whole ones so an emoji never breaks.
+  function clip(s) {
+    var c = window.Intl && Intl.Segmenter ? Array.from(new Intl.Segmenter().segment(s), function (x) { return x.segment; }) : Array.from(s);
+    return c.slice(0, 20).join('').trim();
+  }
+  // Takes one name, or a pasted list with commas. True if everyone got in.
   function addNames() {
-    var box = $('name'), left = [], why = '';
+    var box = $('name'), left = [], over = [], why = '';
     box.value.split(/[\n,]/).forEach(function (raw) {
-      var n = raw.replace(/\s+/g, ' ').trim().slice(0, 20).trim();
+      var n = clip(raw.replace(/\s+/g, ' ').trim());
       if (!n) return;
-      if (st.names.length >= R.MAX) { why = 'Six is the most. Take someone out to add ' + n + '.'; return; }
+      if (st.names.length >= R.MAX) { over.push(n); return; }
       if (st.names.some(function (o) { return o.toLowerCase() === n.toLowerCase(); })) {
         left.push(n); why = 'There’s already a ' + n + '. Give one of them a nickname.'; return;
       }
       st.names.push(n);
     });
+    if (over.length) why = 'Six is the most. Take someone out to add ' + over.join(', ') + '.';
     box.value = left.join(', ');
     oops(why);
     save();
     drawSetup();
-    return !left.length;
+    return !left.length && !over.length;
   }
   $('entry').addEventListener('submit', function (e) { e.preventDefault(); addNames(); $('name').focus(); });
 

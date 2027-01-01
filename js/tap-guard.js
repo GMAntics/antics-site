@@ -1,6 +1,7 @@
 /* /js/tap-guard.js (1 Jan 2027). One card per tap. Loaded with defer on every
    page that has a card tool: a /js/generator.js player, a Swedish dealer, a
-   forfeit or charades tool, a word list's draw button. Vanilla, no dependency,
+   forfeit or charades tool, a word list's draw button, a Name 3 clock, and on
+   /play/. Vanilla, no dependency,
    nothing stored, nothing sent.
 
    A card button changes the card at once, and a shorter or longer card moves
@@ -12,7 +13,9 @@
 (function () {
   'use strict';
   var WAIT = 400, NEAR = 40;   // ms, px
-  var BUTTONS = '.agen-next, .agen-copy, .agen-mode, .ch-reset, .wl-draw button';
+  var BUTTONS = '.agen-next, .agen-copy, .agen-mode, .ch-reset, .wl-draw button' +
+    ', #name3-clock, #name3-next, #name3-yes, #name3-no' +
+    ', .pick-btn[data-game], #start-round-btn, #back-to-picker-btn, #card-hit, #controls button, #end-early-btn, #play-again-btn';
   var at = -WAIT, x = 0, y = 0;
   // On window, in the capture phase: before any handler on the page.
   window.addEventListener('click', function (e) {

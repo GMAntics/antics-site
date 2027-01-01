@@ -468,6 +468,7 @@
   </main>
 
   <script src="/play/cards.js"></script>
+  <script src="/js/tap-guard.js" defer></script>
   <script>
   (function () {
     'use strict';
@@ -657,22 +658,30 @@
       document.documentElement.setAttribute('data-game', key);
       document.getElementById('chosen-emoji').textContent = g.emoji;
       document.getElementById('chosen-game-name').textContent = name;
-      document.getElementById('players-input').value = state.players.join('\n');
       show('players');
     }
 
     // --- screen 2: players ------------------------------------------------
     document.getElementById('back-to-picker-btn').addEventListener('click', function () { show('intro'); });
+    // The names box survives a refresh, for this tab only (sessionStorage).
+    var namesBox = document.getElementById('players-input');
+    function keepNames() { try { sessionStorage.setItem('anticsPlayNames', namesBox.value); } catch (e) {} }
+    try { namesBox.value = sessionStorage.getItem('anticsPlayNames') || ''; } catch (e) {}
+    namesBox.addEventListener('input', keepNames);
     document.getElementById('start-round-btn').addEventListener('click', function () {
-      var raw = document.getElementById('players-input').value;
+      var raw = namesBox.value;
       var names = raw.split(/[\n,]/).map(function (s) { return s.trim(); }).filter(Boolean);
-      // De-dupe, keep order, cap at 12 (the app's own player-name ceiling).
-      var seen = {}, clean = [];
-      names.forEach(function (n) {
-        var key = n.toLowerCase();
-        if (!seen[key] && clean.length < 12) { seen[key] = true; clean.push(n); }
+      // Keep order, cap at 12 (the app's own player-name ceiling). Two people
+      // with one name both play: the second shows as "Sam (2)".
+      var typed = names.map(function (n) { return n.toLowerCase(); }), used = [];
+      state.players = names.slice(0, 12).map(function (n) {
+        var i = 1, t = n;
+        while (used.indexOf(t.toLowerCase()) > -1 || (i > 1 && typed.indexOf(t.toLowerCase()) > -1)) t = n + ' (' + (++i) + ')';
+        used.push(t.toLowerCase());
+        return t;
       });
-      state.players = clean;
+      namesBox.value = state.players.join('\n');
+      keepNames();
       startRound();
     });
 
@@ -806,6 +815,7 @@
       state.count++;
       setProgress();
       resetCardBox();
+      forfeitLine.hidden = true;   // the last card's forfeit goes with it
 
       if (state.gameKey === 'wouldYouRather') {
         cardLabel.hidden = false; cardLabel.textContent = LABELS.wouldYouRather;
