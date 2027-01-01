@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <!-- TEST PAGE (1 Jan 2027): noindex, not linked and out of the sitemap until Guy
+       has seen it and real people have played it. The title is ONE constant, TITLE
+       in /bet-you-say-it/game.js, written into every [data-title] here. -->
+  <meta name="robots" content="noindex">
+  <meta name="apple-itunes-app" content="app-id=6787743558">
+  <title>What do you always say? A free one-phone game | Antics</title>
+  <meta name="description" content="Your friends each bet on a word you always say. Then they try to get it out of you. A free game for 3 to 10 on one phone, no sign-up.">
+  <link rel="canonical" href="https://anticsapp.com/bet-you-say-it/">
+  <meta property="og:site_name" content="Antics">
+  <meta property="og:title" content="What would your friends bet you always say?">
+  <meta property="og:description" content="They each bet on a word. Then they try to get it out of you. Free, for 3 to 10 on one phone.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anticsapp.com/bet-you-say-it/">
+  <meta property="og:image" content="https://anticsapp.com/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://anticsapp.com/img/og-card.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0E0A1F">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/bet-you-say-it/game.css?v=1">
+  <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body class="tone-cyan">
+<a class="skip" href="#main">Skip to content</a>
+<div class="page by-page">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">Antics: the party games app</a></nav>
+  <main id="main" tabindex="-1">
+    <p class="visually-hidden" id="by-live-say" aria-live="polite"></p>
+
+    <!-- 1: what it is -->
+    <section id="by-start">
+      <h1 data-title tabindex="-1">&nbsp;</h1>
+      <p class="lead">Your friends each bet on a word you always say. Then they try to get it out of you.</p>
+      <div class="by-eg">
+        <div class="by-demo" id="by-demo" hidden>
+          <div aria-hidden="true">
+            <p class="dm-cap"></p>
+            <div class="dm-stage">
+              <p class="dm-ask"></p>
+              <svg class="dm-face" viewBox="0 0 120 120" width="120" height="120">
+                <circle cx="60" cy="64" r="38" fill="#FFD9B0"/>
+                <path d="M23 56C20 24 40 12 62 13s42 14 35 44l-8-17c-20 2-37-3-47-12-3 13-9 18-19 28z" fill="#9D6BFF"/>
+                <circle cx="47" cy="62" r="4.5" fill="#0E0A1F"/><circle cx="74" cy="62" r="4.5" fill="#0E0A1F"/>
+                <path class="dm-brow" d="M39 52q8-5 15-1M67 51q8-4 15 1" fill="none" stroke="#0E0A1F" stroke-width="3" stroke-linecap="round"/>
+                <ellipse class="dm-mouth" cx="60" cy="82" rx="11" ry="3" fill="#0E0A1F"/>
+              </svg>
+              <div class="dm-phone"><span></span><span></span><span></span></div>
+              <p class="dm-says"></p>
+            </div>
+          </div>
+          <button type="button" class="dm-pause">Pause</button>
+        </div>
+        <ol id="by-steps">
+          <li>One person is the <b>Talker</b>. Everybody else secretly bets on a word the Talker always says.</li>
+          <li>The Talker holds the phone under their chin, screen facing the room. <b>No peeking.</b></li>
+          <li>Ask them anything for 45 seconds. They have to answer.</li>
+          <li>If they say a word, <b>tap it</b>. Whoever bet on it gets a point.</li>
+          <li>Then they read the words, and get 15 seconds to defend themselves. Every word counts again.</li>
+        </ol>
+      </div>
+      <noscript><p class="note">This game needs JavaScript switched on.</p></noscript>
+      <button type="button" class="btn by-wide" id="by-play">Play</button>
+      <p class="note by-tight">3 to 10 people. One phone. Best with people who know each other.</p>
+      <details class="by-more" id="by-rules">
+        <summary>The small print, for arguments</summary>
+        <ul>
+          <li>Gym and gyms both count. Mum and mum&rsquo;s both count. Mother does not count for mum.</li>
+          <li>For a phrase, the main part is enough.</li>
+          <li>You can&rsquo;t say a word on the screen yourself. If you do and the Talker repeats it, it doesn&rsquo;t count.</li>
+          <li>If the Talker goes quiet or dodges, shout &ldquo;Answer!&rdquo;</li>
+          <li>Reading the words out never counts. Saying &ldquo;I never say literally&rdquo; afterwards does.</li>
+          <li>Still arguing? Hands up. Most hands wins.</li>
+          <li>The Talker gets one point for going up. Nobody gets points for dodging.</li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- 2: names. Also where somebody joins or leaves half way -->
+    <section id="by-names" hidden>
+      <h2 class="by-big" id="by-names-h" tabindex="-1"></h2>
+      <p class="by-say" id="by-names-say"></p>
+      <form class="by-entry" id="by-entry" autocomplete="off">
+        <input id="by-name" type="text" maxlength="14" placeholder="Type a name" aria-label="Name" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="by-name-err">
+        <button type="submit" class="btn btn--ghost">Add</button>
+      </form>
+      <p class="by-err" id="by-name-err" role="alert"></p>
+      <ul class="by-chips" id="by-chips" aria-label="Players"></ul>
+      <p class="note">Names stay on this phone.</p>
+      <div class="by-foot"><button type="button" class="btn" id="by-ready"></button></div>
+    </section>
+
+    <!-- 3: who talks -->
+    <section id="by-chair" class="by-full" hidden>
+      <div class="by-bar"><p class="by-step">Picking the Talker</p><button type="button" class="by-pill" data-quit>Stop</button></div>
+      <h2 class="by-big" id="by-chair-h" tabindex="-1"></h2>
+      <p class="by-say" id="by-chair-say"></p>
+      <div class="by-people" id="by-people"></div>
+    </section>
+
+    <!-- 4: pass the phone. Never shows a bet -->
+    <section id="by-pass" class="by-full" hidden>
+      <div class="by-bar"><p class="by-step" id="by-pass-step"></p><button type="button" class="by-pill" data-quit>Stop</button></div>
+      <div class="by-card">
+        <p class="by-label" id="by-pass-on"></p>
+        <h2 class="by-big" id="by-pass-to" tabindex="-1"></h2>
+        <p class="by-say" id="by-pass-say"></p>
+      </div>
+      <div class="by-foot"><button type="button" class="btn" id="by-im"></button></div>
+    </section>
+
+    <!-- 5: one bet, or two with three players -->
+    <section id="by-bet" class="by-full" hidden>
+      <div class="by-bar"><p class="by-step" id="by-bet-step"></p><button type="button" class="by-pill" data-quit>Stop</button></div>
+      <h2 class="by-big" id="by-bet-h" tabindex="-1"></h2>
+      <p class="by-say">A phrase, a word, a name they never shut up about.</p>
+      <form id="by-bet-form" autocomplete="off">
+        <div id="by-boxes"></div>
+        <p class="by-err" id="by-bet-err" role="alert"></p>
+        <div class="by-ideas-head"><p>Stuck? Tap one.</p><button type="button" class="by-pill" id="by-more">More</button></div>
+        <div class="by-ideas" id="by-ideas"></div>
+        <div class="by-foot"><button type="submit" class="btn" id="by-bet-go"></button></div>
+      </form>
+    </section>
+
+    <!-- 6: hand it over. Never shows a bet -->
+    <section id="by-hand" class="by-full" hidden>
+      <div class="by-bar"><p class="by-step">Bets are in</p><button type="button" class="by-pill" data-quit>Stop</button></div>
+      <div class="by-card">
+        <h2 class="by-big" id="by-hand-h" tabindex="-1"></h2>
+        <ul class="by-do">
+          <li id="by-hand-1"></li>
+          <li id="by-hand-2"></li>
+          <li>Filming? Stand about a metre away. Get their face and the phone in.</li>
+        </ul>
+      </div>
+      <div class="by-foot"><button type="button" class="btn" id="by-go">Ready</button></div>
+      <p class="note by-center" id="by-go-say"></p>
+    </section>
+
+    <!-- 7, 8 and 10: everything the room reads from under a chin -->
+    <section id="by-board" class="by-board" hidden>
+      <div class="by-strip"><b id="by-clock"></b><p id="by-strip"></p><button type="button" class="by-pill" id="by-pause" aria-label="Pause">II</button></div>
+      <div class="by-words" id="by-words"></div>
+      <p class="by-made">anticsapp.com</p>
+      <div class="by-over" id="by-over" hidden><p></p><strong></strong></div>
+    </section>
+
+    <!-- paused: hides the words until a friend taps -->
+    <section id="by-paused" class="by-full" hidden>
+      <div class="by-card">
+        <h2 class="by-big" tabindex="-1">Paused.</h2>
+        <p class="by-say" id="by-paused-say"></p>
+      </div>
+      <div class="by-foot"><button type="button" class="btn" id="by-carry">Carry on</button><button type="button" class="by-pill" data-quit>Stop</button></div>
+    </section>
+
+    <!-- 9: read them out -->
+    <section id="by-read" class="by-full" hidden>
+      <div class="by-bar"><p class="by-step" id="by-read-step"></p><button type="button" class="by-pill" data-quit>Stop</button></div>
+      <div class="by-card">
+        <h2 class="by-label" id="by-read-h" tabindex="-1">They think you always say:</h2>
+        <ul class="by-list" id="by-read-list"></ul>
+      </div>
+      <p class="by-say"><b>Read them out loud. Then tell them they&rsquo;re wrong.</b> You get 15 seconds and every word counts again. Yes, even &ldquo;I never say that one&rdquo; with the word in it.</p>
+      <div class="by-foot"><button type="button" class="btn" id="by-chin">Under your chin again</button></div>
+    </section>
+
+    <!-- 11: the result -->
+    <section id="by-result" hidden>
+      <h2 class="by-big by-won" id="by-head" tabindex="-1"></h2>
+      <ul class="by-list by-list--small" id="by-result-list"></ul>
+      <button type="button" class="by-link" id="by-missed">Missed one? Fix it</button>
+      <h3 class="by-h">Scores</h3>
+      <ol class="by-scores" id="by-scores"></ol>
+      <button type="button" class="btn btn--ghost by-wide by-gap" id="by-send">Send it to the group</button>
+      <p class="note by-tight" id="by-film"></p>
+      <div class="by-two"><button type="button" class="by-pill" id="by-change">Somebody joining or leaving</button><button type="button" class="by-pill" id="by-end">Finish</button></div>
+      <div class="by-foot by-gap"><button type="button" class="btn" id="by-again">Go again</button></div>
+    </section>
+
+    <!-- 12: the picture, only with the Talker's yes -->
+    <section id="by-share" hidden>
+      <h2 class="by-big" id="by-share-h" tabindex="-1"></h2>
+      <p class="by-say" id="by-share-who"></p>
+      <img class="by-pic" id="by-pic" alt="" width="1080" height="1350">
+      <button type="button" class="btn by-wide" id="by-yes">Yes, send it</button>
+      <button type="button" class="btn btn--ghost by-wide" id="by-no">No, keep it here</button>
+      <p class="note by-tight" id="by-share-say" role="status"></p>
+      <textarea class="by-copy" id="by-copy" readonly rows="7" aria-label="Your result, to copy" hidden></textarea>
+    </section>
+
+    <!-- 14: the end -->
+    <section id="by-done" hidden>
+      <h2 class="by-big by-won" id="by-champ" tabindex="-1"></h2>
+      <ol class="by-scores" id="by-final"></ol>
+      <button type="button" class="btn by-wide" id="by-replay">Play again</button>
+      <button type="button" class="btn btn--ghost by-wide" id="by-others">Change who&rsquo;s playing</button>
+      <div class="by-app">
+        <h2 class="by-h">Want more games like this?</h2>
+        <p class="note">Antics is a free app full of party games. No ads, no sign-up.</p>
+        <a class="btn btn--ghost by-wide" data-get href="/get/?c=bet-you-say-it">Get Antics free</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <a href="/">Antics: the party games app</a> · <a href="/privacy.html">Privacy</a> · <a data-get href="/get/?c=bet-you-say-it">Get it free</a>
+  </footer>
+</div>
+
+<dialog class="by-dialog" id="by-stop" aria-labelledby="by-stop-h">
+  <h2 class="by-h" id="by-stop-h">Stop this game?</h2>
+  <p class="note">The scores will be lost. The names stay.</p>
+  <button type="button" class="btn by-wide" id="by-keep">Keep playing</button>
+  <button type="button" class="btn btn--ghost by-wide" id="by-quit">Stop the game</button>
+</dialog>
+
+<dialog class="by-dialog" id="by-fix" aria-labelledby="by-fix-h">
+  <h2 class="by-h" id="by-fix-h">Missed one?</h2>
+  <p class="note">How many times did they get caught? Twice is the most.</p>
+  <ul class="by-fixes" id="by-fixes"></ul>
+  <button type="button" class="btn by-wide" id="by-fixed">Done</button>
+</dialog>
+
+<script src="/bet-you-say-it/rules.js?v=1"></script>
+<script src="/bet-you-say-it/game.js?v=1"></script>
+<script src="/bet-you-say-it/demo.js?v=1"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
