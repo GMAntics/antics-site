@@ -2,164 +2,272 @@
  "decks": [
   {
    "id": "local-dublin",
-   "name": "Dublin",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
-     "Temple Bar",
-     "Sight"
-    ],
-    [
-     "Ha’penny Bridge",
-     "Sight"
-    ],
-    [
-     "The Spire",
-     "Sight"
-    ],
-    [
-     "Molly Malone",
-     "Sight"
-    ],
-    [
-     "Guinness Storehouse",
-     "Sight"
-    ],
-    [
-     "Trinity College",
-     "Sight"
-    ],
-    [
-     "Book of Kells",
-     "Sight"
-    ],
-    [
-     "Croke Park",
-     "Sight"
-    ],
-    [
-     "Phoenix Park",
-     "Sight"
-    ],
-    [
-     "Dublin Zoo",
-     "Sight"
-    ],
-    [
-     "St Stephen’s Green",
-     "Sight"
-    ],
-    [
-     "River Liffey",
-     "Sight"
-    ],
-    [
-     "Coloured front doors",
-     "Sight"
-    ],
-    [
-     "Grafton Street",
-     "Sight"
-    ],
-    [
-     "O’Connell Street",
-     "Part of the city"
-    ],
-    [
-     "Cliffs of Moher",
-     "Day trip"
-    ],
-    [
-     "Giant’s Causeway",
-     "Day trip"
-    ],
-    [
-     "Wild deer",
-     "Animal"
-    ],
-    [
-     "Seals",
-     "Animal"
-    ],
-    [
-     "Seagull",
-     "Animal"
-    ],
-    [
-     "Irish stew",
-     "Food"
-    ],
-    [
-     "Soda bread",
-     "Food"
-    ],
-    [
-     "Fish and chips",
-     "Food"
-    ],
-    [
-     "Irish breakfast",
-     "Food"
-    ],
-    [
-     "Double-decker bus",
-     "Transport"
-    ],
-    [
-     "Rain jacket",
-     "Weather"
+     "Guinness",
+     "Famous in Ireland"
     ],
     [
      "Leprechaun",
-     "Symbol"
+     "Famous in Ireland"
     ],
     [
      "Shamrock",
-     "Symbol"
+     "Famous in Ireland"
     ],
     [
-     "Irish harp",
-     "Symbol"
+     "St Patrick’s Day",
+     "Famous in Ireland"
     ],
     [
      "Irish dancing",
-     "Night out"
+     "Famous in Ireland"
     ],
     [
-     "Vikings",
-     "History"
+     "Cliffs of Moher",
+     "Famous in Ireland"
     ],
     [
-     "Shared kitchen",
-     "Hostel life"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Top bunk",
-     "Hostel life"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Lost padlock",
-     "Hostel life"
+     "Plastic bag",
+     "In the hostel"
+    ],
+    [
+     "Room key",
+     "In the hostel"
+    ],
+    [
+     "Smelly socks",
+     "In the hostel"
+    ],
+    [
+     "Dirty dishes",
+     "In the hostel"
+    ],
+    [
+     "Microwave",
+     "In the hostel"
+    ],
+    [
+     "Wet towel",
+     "In the hostel"
+    ],
+    [
+     "Guitar",
+     "In the hostel"
+    ],
+    [
+     "Playing cards",
+     "In the hostel"
     ],
     [
      "Night bus",
-     "Hostel life"
+     "On the journey"
     ],
     [
-     "Snoring",
-     "Hostel life"
+     "Airport security",
+     "On the journey"
     ],
     [
-     "Phone charger",
-     "Hostel life"
+     "Middle seat",
+     "On the journey"
     ],
     [
-     "Big backpack",
-     "Hostel life"
+     "Plane food",
+     "On the journey"
     ],
     [
-     "Wi-Fi password",
-     "Hostel life"
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }

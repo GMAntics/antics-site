@@ -2,164 +2,264 @@
  "decks": [
   {
    "id": "local-budapest",
-   "name": "Budapest",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
-     "Széchenyi Baths",
-     "Sight"
+     "Thermal baths",
+     "Famous place"
     ],
     [
-     "Chain Bridge",
-     "Sight"
+     "River Danube",
+     "Famous place"
     ],
     [
-     "Stone lions",
-     "Sight"
-    ],
-    [
-     "Liberty Bridge",
-     "Sight"
-    ],
-    [
-     "Margaret Island",
-     "Sight"
-    ],
-    [
-     "Parliament",
-     "Sight"
-    ],
-    [
-     "Fisherman’s Bastion",
-     "Sight"
-    ],
-    [
-     "Buda Castle",
-     "Sight"
-    ],
-    [
-     "Gellért Hill",
-     "Sight"
-    ],
-    [
-     "Heroes’ Square",
-     "Sight"
-    ],
-    [
-     "City Park",
-     "Sight"
-    ],
-    [
-     "Great Market Hall",
-     "Sight"
-    ],
-    [
-     "Ruin bar",
-     "Sight"
-    ],
-    [
-     "New York Café",
-     "Sight"
-    ],
-    [
-     "Opera House",
-     "Sight"
-    ],
-    [
-     "Ferris wheel",
-     "Sight"
-    ],
-    [
-     "Pinball Museum",
-     "Sight"
-    ],
-    [
-     "Budapest Zoo",
-     "Sight"
-    ],
-    [
-     "The Danube",
-     "Sight"
-    ],
-    [
-     "Boat party",
-     "Night out"
-    ],
-    [
-     "Castle funicular",
-     "Transport"
-    ],
-    [
-     "Chairlift",
-     "Transport"
-    ],
-    [
-     "Tram 2",
-     "Transport"
-    ],
-    [
-     "Yellow metro",
-     "Transport"
-    ],
-    [
-     "Airport bus",
-     "Transport"
+     "Parliament building",
+     "Famous place"
     ],
     [
      "Goulash",
      "Food"
     ],
     [
-     "Lángos",
-     "Food"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Chimney cake",
-     "Food"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Paprika",
-     "Food"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Rubik’s Cube",
-     "Shopping"
+     "Room key",
+     "In the hostel"
     ],
     [
-     "Lost key card",
-     "Hostel life"
+     "Smelly socks",
+     "In the hostel"
     ],
     [
-     "Shared kitchen",
-     "Hostel life"
+     "Dirty dishes",
+     "In the hostel"
     ],
     [
-     "Top bunk",
-     "Hostel life"
-    ],
-    [
-     "Night bus",
-     "Hostel life"
-    ],
-    [
-     "Snoring",
-     "Hostel life"
-    ],
-    [
-     "Earplugs",
-     "Hostel life"
+     "Microwave",
+     "In the hostel"
     ],
     [
      "Wet towel",
-     "Hostel life"
+     "In the hostel"
     ],
     [
-     "Phone charger",
-     "Hostel life"
+     "Guitar",
+     "In the hostel"
     ],
     [
-     "Check-out time",
-     "Hostel life"
+     "Playing cards",
+     "In the hostel"
+    ],
+    [
+     "Night bus",
+     "On the journey"
+    ],
+    [
+     "Airport security",
+     "On the journey"
+    ],
+    [
+     "Middle seat",
+     "On the journey"
+    ],
+    [
+     "Plane food",
+     "On the journey"
+    ],
+    [
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }

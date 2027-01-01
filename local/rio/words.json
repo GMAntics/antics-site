@@ -2,184 +2,272 @@
  "decks": [
   {
    "id": "local-rio",
-   "name": "Rio",
+   "name": "Travel",
    "kind": "word",
    "words": [
     [
      "Christ the Redeemer",
-     "Sight"
-    ],
-    [
-     "Corcovado train",
-     "Transport"
-    ],
-    [
-     "Sugarloaf Mountain",
-     "Sight"
-    ],
-    [
-     "Cable car",
-     "Transport"
+     "Famous in Brazil"
     ],
     [
      "Copacabana Beach",
-     "Sight"
+     "Famous in Brazil"
     ],
     [
-     "Wavy pavement",
-     "Sight"
-    ],
-    [
-     "Ipanema Beach",
-     "Sight"
-    ],
-    [
-     "Selarón Steps",
-     "Sight"
-    ],
-    [
-     "Lapa Arches",
-     "Sight"
-    ],
-    [
-     "Santa Teresa tram",
-     "Transport"
+     "Sugarloaf Mountain",
+     "Famous in Brazil"
     ],
     [
      "Maracanã Stadium",
-     "Sight"
-    ],
-    [
-     "Botanical Garden",
-     "Sight"
-    ],
-    [
-     "Museum of Tomorrow",
-     "Sight"
-    ],
-    [
-     "Ferris wheel",
-     "Sight"
-    ],
-    [
-     "Tijuca Forest",
-     "Day trip"
-    ],
-    [
-     "Waterfall",
-     "Day trip"
-    ],
-    [
-     "Sambadrome",
-     "Sight"
-    ],
-    [
-     "Metro",
-     "Transport"
-    ],
-    [
-     "Ilha Grande",
-     "Day trip"
-    ],
-    [
-     "Açaí",
-     "Food"
-    ],
-    [
-     "Feijoada",
-     "Food"
-    ],
-    [
-     "Pão de queijo",
-     "Food"
-    ],
-    [
-     "Coconut water",
-     "Food or drink"
-    ],
-    [
-     "Caipirinha",
-     "Food or drink"
-    ],
-    [
-     "Flip-flops",
-     "Sunny day"
-    ],
-    [
-     "Beach umbrella",
-     "Sunny day"
-    ],
-    [
-     "Sunscreen",
-     "Sunny day"
-    ],
-    [
-     "Beach football",
-     "Sunny day"
-    ],
-    [
-     "Samba",
-     "Party"
+     "Famous in Brazil"
     ],
     [
      "Carnival",
-     "Party"
+     "Famous in Brazil"
     ],
     [
-     "New Year fireworks",
-     "Party"
+     "Samba",
+     "Famous in Brazil"
     ],
     [
-     "Capybara",
-     "Animal"
+     "Light switch",
+     "In the hostel"
     ],
     [
-     "Small monkey",
-     "Animal"
+     "Alarm clock",
+     "In the hostel"
     ],
     [
-     "Locker key",
-     "Hostel life"
+     "Plastic bag",
+     "In the hostel"
     ],
     [
-     "Air conditioning",
-     "Hostel life"
+     "Room key",
+     "In the hostel"
     ],
     [
-     "Top bunk",
-     "Hostel life"
+     "Smelly socks",
+     "In the hostel"
     ],
     [
-     "Lost padlock",
-     "Hostel life"
+     "Dirty dishes",
+     "In the hostel"
     ],
     [
-     "Loud snoring",
-     "Hostel life"
+     "Microwave",
+     "In the hostel"
     ],
     [
-     "Sandy towel",
-     "Hostel life"
+     "Wet towel",
+     "In the hostel"
     ],
     [
-     "Shower queue",
-     "Hostel life"
+     "Guitar",
+     "In the hostel"
+    ],
+    [
+     "Playing cards",
+     "In the hostel"
     ],
     [
      "Night bus",
-     "Hostel life"
+     "On the journey"
     ],
     [
-     "Phone charger",
-     "Hostel life"
+     "Airport security",
+     "On the journey"
     ],
     [
-     "Wi-Fi password",
-     "Hostel life"
+     "Middle seat",
+     "On the journey"
     ],
     [
-     "Heavy backpack",
-     "Hostel life"
+     "Plane food",
+     "On the journey"
+    ],
+    [
+     "Plane toilet",
+     "On the journey"
+    ],
+    [
+     "Sleeping at the airport",
+     "On the journey"
+    ],
+    [
+     "Crying baby",
+     "On the journey"
+    ],
+    [
+     "Power bank",
+     "In your backpack"
+    ],
+    [
+     "Neck pillow",
+     "In your backpack"
+    ],
+    [
+     "Headphones",
+     "In your backpack"
+    ],
+    [
+     "Flip flops",
+     "In your backpack"
+    ],
+    [
+     "Rain jacket",
+     "In your backpack"
+    ],
+    [
+     "Foreign coins",
+     "In your backpack"
+    ],
+    [
+     "Dead phone battery",
+     "Travel problem"
+    ],
+    [
+     "No Wi-Fi",
+     "Travel problem"
+    ],
+    [
+     "Wrong bus",
+     "Travel problem"
+    ],
+    [
+     "Bag too heavy",
+     "Travel problem"
+    ],
+    [
+     "No cash",
+     "Travel problem"
+    ],
+    [
+     "Sunburn",
+     "Travel problem"
+    ],
+    [
+     "Wet shoes",
+     "Travel problem"
+    ],
+    [
+     "Taxi driver",
+     "People you meet"
+    ],
+    [
+     "Flight attendant",
+     "People you meet"
+    ],
+    [
+     "Couple in love",
+     "People you meet"
+    ],
+    [
+     "Influencer",
+     "People you meet"
+    ],
+    [
+     "Street musician",
+     "People you meet"
+    ],
+    [
+     "Someone from your country",
+     "People you meet"
+    ],
+    [
+     "Sunrise hike",
+     "Adventure"
+    ],
+    [
+     "Road trip",
+     "Adventure"
+    ],
+    [
+     "Surf lesson",
+     "Adventure"
+    ],
+    [
+     "Scuba diving",
+     "Adventure"
+    ],
+    [
+     "Camping",
+     "Adventure"
+    ],
+    [
+     "Hot air balloon",
+     "Adventure"
+    ],
+    [
+     "Ice cream",
+     "Food"
+    ],
+    [
+     "Spaghetti",
+     "Food"
+    ],
+    [
+     "Pancakes",
+     "Food"
+    ],
+    [
+     "Croissant",
+     "Food"
+    ],
+    [
+     "Sushi",
+     "Food"
+    ],
+    [
+     "Tacos",
+     "Food"
+    ],
+    [
+     "Monkey",
+     "Animal"
+    ],
+    [
+     "Shark",
+     "Animal"
+    ],
+    [
+     "Camel",
+     "Animal"
+    ],
+    [
+     "Penguin",
+     "Animal"
+    ],
+    [
+     "Mosquito",
+     "Animal"
+    ],
+    [
+     "Dolphin",
+     "Animal"
+    ],
+    [
+     "Pyramids of Egypt",
+     "Famous place"
+    ],
+    [
+     "Great Wall of China",
+     "Famous place"
+    ],
+    [
+     "Statue of Liberty",
+     "Famous place"
+    ],
+    [
+     "Mount Everest",
+     "Famous place"
+    ],
+    [
+     "Venice",
+     "Famous place"
+    ],
+    [
+     "Big Ben",
+     "Famous place"
     ]
    ]
   }
