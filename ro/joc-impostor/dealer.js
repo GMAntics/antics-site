@@ -362,6 +362,10 @@
           if (words.length) out.push({ id: d.id, name: d.name, kind: d.kind === 'place' ? 'place' : 'word', words: words, queue: null });
         });
         if (!out.length) throw new Error('no words');
+        out.forEach(function (d) {
+          var q = kept && kept.left && kept.left[d.id];
+          if (Array.isArray(q) && q.every(function (i) { return whole(i, 0, d.words.length - 1); })) d.queue = q;
+        });
         decks = out;
         return decks;
       })
@@ -539,6 +543,10 @@
   function show(name, focusId) {
     shownAt = Date.now();
     screens.forEach(function (s) { $('idl-' + s).hidden = (s !== name); });
+    bringIn(name);
+    if (focusId) { try { $(focusId).focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function bringIn(name) {
     var r = root.getBoundingClientRect();
     var bottom = visibleBottom();
     var off = r.top < 0 || r.top > window.innerHeight * 0.6;
@@ -546,7 +554,6 @@
     if (off) {
       try { root.scrollIntoView({ block: 'start' }); } catch (e) { root.scrollIntoView(true); }
     }
-    if (focusId) { try { $(focusId).focus({ preventScroll: true }); } catch (e) {} }
   }
 
   // --- a refresh (1 Jan 2027) --------------------------------------------------
@@ -556,11 +563,18 @@
   // card is turned over or the imposter is revealed, so a refresh never shows a
   // role, and nobody can look at a card, refresh and leave no trace.
   var KEEP = 'antics-imposter ' + location.pathname;
+  // The words still to come, by number, so a refresh does not repeat a word.
+  function wordsLeft() {
+    if (!decks) return (kept && kept.left) || {};
+    var out = {};
+    decks.forEach(function (d) { if (d.queue) out[d.id] = d.queue; });
+    return out;
+  }
   function keep(at) {
     var r = state.round;
     try {
       sessionStorage.setItem(KEEP, JSON.stringify({
-        players: state.players, deck: state.deckId, hint: state.hintOn,
+        players: state.players, deck: state.deckId, hint: state.hintOn, left: wordsLeft(),
         round: at ? {
           at: at, turn: state.turn, no: state.roundNo, done: state.blockRounds,
           name: r.deck.name, kind: r.deck.kind, word: r.word, hint: r.hint, imposter: r.imposter, starter: r.starter
@@ -714,16 +728,10 @@
     Array.prototype.forEach.call(card.querySelectorAll('.idl-imp, .idl-word'), fitBig);
   }
 
-  $('idl-peek').addEventListener('click', function () {
-    if (!settled()) return;
-    keep();   // before the card turns: see "a refresh" above
+  function layCard() {
     var r = state.round;
     var card = $('idl-card');
-    card.className = 'idl-card';
     card.style.minHeight = '';
-    // Lay both versions out on the (not yet painted) secret screen, keep the
-    // taller height, then deal this player's own card.
-    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== 'secret'); });
     var tallest = 0;
     fillCard(card, r, true);
     tallest = Math.max(tallest, card.offsetHeight);
@@ -731,6 +739,25 @@
     tallest = Math.max(tallest, card.offsetHeight);
     fillCard(card, r, state.turn === r.imposter);
     if (tallest) card.style.minHeight = tallest + 'px';
+  }
+  // A turned phone: the open card is laid out again for the new width.
+  var wide = document.documentElement.clientWidth;
+  window.addEventListener('resize', function () {
+    if (document.documentElement.clientWidth === wide) return;
+    wide = document.documentElement.clientWidth;
+    if (!$('idl-secret').hidden) { layCard(); bringIn('secret'); }
+    else if (!$('idl-result').hidden) fitBig($('idl-res-word'));
+  });
+
+  $('idl-peek').addEventListener('click', function () {
+    if (!settled()) return;
+    keep();   // before the card turns: see "a refresh" above
+    var card = $('idl-card');
+    card.className = 'idl-card';
+    // Lay both versions out on the (not yet painted) secret screen, keep the
+    // taller height, then deal this player's own card.
+    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== 'secret'); });
+    layCard();
     $('idl-next').textContent = state.turn + 1 < state.players ? COPY.next : COPY.allSeen;
     // The card turns over as it is shown (the idl-flip motion, off under
     // reduced motion)

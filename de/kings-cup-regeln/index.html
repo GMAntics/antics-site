@@ -638,6 +638,10 @@
       el.classList.add('is-fitting');
       while (size > 14 && el.scrollWidth > el.clientWidth) { size -= 1; el.style.fontSize = size + 'px'; }
       el.classList.remove('is-fitting');
+      // Text the phone has made larger: the words still start below the corner mark.
+      var mark = $('fk-tl'), face = $('fk-face');
+      face.style.paddingTop = face.style.paddingBottom =
+        mark.offsetHeight > 20 ? mark.offsetTop + mark.offsetHeight + 6 + 'px' : '';
     }
     window.addEventListener('resize', fitTitle);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTitle);
