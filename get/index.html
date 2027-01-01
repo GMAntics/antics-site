@@ -572,14 +572,19 @@
       // Still on screen after 4 s and not back from the store: the store hop
       // may have failed (some in-app browsers block it), so say what to do
       // next. In English, name the app in full: another app is called Antics.
-      if (android || ios) setTimeout(function () {
+      // A phone that froze the page wakes with this overdue, just as it tries
+      // the store for the first time: wait again, or it says so too soon.
+      var helpDue = t0 + 4000;
+      function storeHelp() {
         if (cameBack || document.visibilityState !== 'visible') return;
+        if (Date.now() - helpDue > 500) { helpDue = Date.now() + 3100; setTimeout(storeHelp, 3100); return; }
         if (LANG !== 'en') { status.textContent = say(android ? 'tapAnd' : 'stuckIos', ''); return; }
         status.textContent = android
           ? 'Google Play did not open? Tap the button below.'
           : offer ? 'App Store did not open? Tap the button, or open this page in Safari.'
           : 'App Store did not open? Tap the button, open this page in Safari, or search the App Store for Antics: Party Games & Dares.';
-      }, 4000);
+      }
+      if (android || ios) setTimeout(storeHelp, 4000);
       if (android && !PLAY_LIVE) {
         // No redirect: the Play listing is not public yet, and sending an
         // Android phone to Apple's store installs nothing.

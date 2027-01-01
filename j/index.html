@@ -3261,7 +3261,7 @@
     // The ?b= stamp (Best answer, 19 Nov 2026): this page and its Blag files
     // change together, so a browser holding an older cached copy of a file
     // fetches the one that matches this page.
-    var BLAG_FILES = { css: '/j/blag-v1.css?b=best7c', i18n: '/j/blag-i18n-v1.js?b=best7b', js: '/j/blag-v1.js?b=best7b' };
+    var BLAG_FILES = { css: '/j/blag-v1.css?b=best7c', i18n: '/j/blag-i18n-v1.js?b=best7b', js: '/j/blag-v1.js?b=best7c' };
     var blagUi = null, blagLoad = 'idle', blagWaiting = [];
     var BLAG_LOAD_MS = 15000, blagTries = 0;
     function loadBlag(then) {
@@ -3303,7 +3303,14 @@
           if (blagUi) return;
           if (!window.AnticsBlag || !window.ANTICS_BLAG_I18N) return fail();
           window.AnticsBlag.init({
-            $: $, api: api, mine: mine, take: function (r) { return take(r); }, tr: tr, fmt: fmt, track: track,
+            // Every Blag call gives up after 10 s, so no button waits for ever.
+            $: $, mine: mine, api: function (route, body) {
+              return api(route, body, 10000).then(function (r) {
+                // The time limit's own answer carries no stale mark (see askHostSeat).
+                if (body.token !== session.token) r.stale = true;
+                return r;
+              });
+            }, take: function (r) { return take(r); }, tr: tr, fmt: fmt, track: track,
             show: show, current: function () { return current; }, lang: LANG,
             isTv: function () { return TV; }, view: function () { return TV ? screenView : view; },
             leave: leave, share: function (btn) { shareFrom(btn); }, drawQr: drawQr, blagJoinUrl: blagJoinUrl,
@@ -3830,8 +3837,9 @@
       // slot is kept: the server still holds it until the host frees it.
       if (tv.token) { disconnect(); tv = { code: null, token: null }; screenView = null; }
       $('btn-tv-watch').disabled = true;
+      var wait = Math.max(10000, watchBackoff); // a dead request is dropped and tried again
       var kept = keptTvToken(code);
-      var first = kept ? api('screen', { code: code, screenToken: kept }) : Promise.resolve(null);
+      var first = kept ? api('screen', { code: code, screenToken: kept }, wait) : Promise.resolve(null);
       first.then(function (s) {
         if (s && s.ok && s.data.screen && !knownKind(s.data.screen)) { $('btn-tv-watch').disabled = false; unknownKind(null, s.data.screen); return; }
         if (s && s.ok && s.data.screen) {
@@ -3854,7 +3862,7 @@
           }
         }
         var key = watchKeyFor(code);
-        api('watch', key ? { code: code, watchKey: key } : { code: code }).then(function (r) {
+        api('watch', key ? { code: code, watchKey: key } : { code: code }, wait).then(function (r) {
           $('btn-tv-watch').disabled = false;
           if (r.ok && r.data.screen && !knownKind(r.data.screen)) { unknownKind(null, r.data.screen); return; }
           if (r.ok && r.data.screen && r.data.screenToken) {
@@ -4190,10 +4198,22 @@
       start();
       // The host page reopened: back into the room hosted from this browser, if
       // it is still open. The form is already up, and stays up if it is not.
-      // Create is held meanwhile (ten seconds at most), so no second room
-      // starts while the first one is on its way back.
+      // Create is held meanwhile, so no second room starts while the first one
+      // is on its way back. As in resumeSeat, only the server saying the room
+      // is gone ends the wait; no answer says so and asks again.
       var hosted = wantsHost && !prefilled ? keptHostSeat() : null;
-      if (hosted) busy($('btn-create'), askHostSeat(hosted)).then(function (r) { if (r.ok && r.data.room) take(r); });
+      var hostBack = function (tries) {
+        busy($('btn-create'), askHostSeat(hosted)).then(function (r) {
+          if (r.ok && r.data.room) { take(r); return; }
+          if (r.stale) return;
+          var again = r.status === 0 || r.status === 429 || r.status >= 500;
+          $('host-error').textContent = again ? RETRYING : '';
+          if (!again) return;
+          $('btn-create').disabled = true;
+          setTimeout(function () { hostBack(tries + 1); }, Math.max([1000, 2000, 4000][Math.min(tries, 2)], holdUntil - Date.now()));
+        });
+      };
+      if (hosted) hostBack(0);
     }
   })();
   </script>

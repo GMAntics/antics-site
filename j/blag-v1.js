@@ -670,12 +670,24 @@
     });
     return n;
   }
+  /** A call refused or given up on says why. Given up on, but the room has
+   *  since moved on or shows it arrived: nothing to say. */
+  function sayWhy(r, was, body) {
+    if (r.stale || !r.data || !r.data.error) return;
+    var v = ctx.view(), me = v && v.blag && v.blag.me || {};
+    if (r.status === 0 && v && v.blag && (stepKeyOf(v) !== was
+      || (body && body.target && (me.vote === body.target || me.tap === body.target))
+      || (v.status === 'writing' && typeof me.text === 'string' && !S.editing))) return;
+    D.error.textContent = errorLine(r.data.error);
+  }
   function post(route, body) {
     // A refused Start or Another lap says why until the next tap or the lap
     // begins (the app's startError, second simulator pass P1): the tap clears it.
     if (route === 'start') D.error.textContent = '';
+    var was = stepKeyOf(ctx.view());
     return ctx.api(route, ctx.mine(stamped(route, body))).then(function (r) {
-      if (!ctx.take(r) && r.data && r.data.error) D.error.textContent = errorLine(r.data.error);
+      if (ctx.take(r)) D.error.textContent = '';
+      else sayWhy(r, was, body);
       if (route === 'vote') { markLate(r); draw(false); }
       return r;
     });
@@ -1629,15 +1641,15 @@
     D.send.disabled = n === 0 || S.busy;
     if (v && v.status === 'writing') saveDraft(v, c);
   }
-  function answered(r) {
+  function answered(r, was) {
     if (r.ok) {
       S.editing = false;
       if (r.data.notice) S.notice = r.data.notice;
       clearDraft();
       D.input.blur();
     }
-    if (!ctx.take(r) && r.data && r.data.error) D.error.textContent = errorLine(r.data.error);
-    else D.error.textContent = '';
+    D.error.textContent = '';
+    if (!ctx.take(r)) sayWhy(r, was);
     markLate(r);
     draw(true);
   }
@@ -1646,9 +1658,10 @@
     S.busy = true;
     btn.disabled = true;
     var free = function () { S.busy = false; btn.disabled = false; };
+    var was = stepKeyOf(ctx.view());
     ctx.api('answer', ctx.mine(stamped('answer', body))).then(function (r) {
       free();
-      answered(r);
+      answered(r, was);
       onType();
     }, function () { free(); syncSend(); });
   }
