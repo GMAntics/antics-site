@@ -66,6 +66,7 @@
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/bricolage-800-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/js/deal.js" defer></script>
+  <script src="/js/tap-guard.js" defer></script>
   <style>
     /* The site's laptop hero places #antics-gen by id; this is the same spot */
     @media (min-width: 1024px) { .hero > .tool > #name3-tool { grid-column: 2; grid-row: 1 / span 3; } }
@@ -141,7 +142,7 @@
             <button class="n3-chip" type="button" aria-pressed="false" data-pick="pro-dospele">Pro dospělé</button>
           </div>
           <label class="n3-label" for="name3-names">Jména hráčů, oddělená čárkou</label>
-          <input class="n3-names" id="name3-names" type="text" autocomplete="off" maxlength="200" placeholder="Petra, Honza, Klára">
+          <input class="n3-names" id="name3-names" type="text" autocomplete="off" placeholder="Petra, Honza, Klára">
           <p class="n3-help">Napište aspoň dvě a stránka bude počítat body a přidá otázky o vaší partě. Jména zůstanou jen tady v prohlížeči.</p>
           <p class="n3-label" id="n3-l2">Čas</p>
           <div class="n3-chips" role="group" aria-labelledby="n3-l2">
@@ -598,11 +599,21 @@
   each('[data-sec]', function (b) {
     b.addEventListener('click', function () { seconds = +b.getAttribute('data-sec'); press('[data-sec]', b); if (over) reset(); show(); });
   });
+  // A very long name ends in an ellipsis, cut between whole characters so an emoji never breaks
+  function clip(s) {
+    var c = window.Intl && Intl.Segmenter ? Array.from(new Intl.Segmenter().segment(s), function (x) { return x.segment; }) : Array.from(s);
+    return c.length > 40 ? c.slice(0, 39).join('') + '\u2026' : s;
+  }
   namesEl.addEventListener('change', function () {
     var had = {};
     players.forEach(function (p) { had['$' + p.name] = p.points; });
-    var names = namesEl.value.split(',').map(function (s) { return s.trim().slice(0, 20); }).filter(Boolean);
-    names = names.filter(function (s, i) { return names.indexOf(s) === i; });
+    var typed = namesEl.value.split(',').map(function (s) { return clip(s.trim()); }).filter(Boolean), names = [];
+    // Two people with one name both get turns: the second shows as "Anna (2)"
+    typed.forEach(function (s) {
+      var n = 1, t = s;
+      while (names.indexOf(t) > -1 || (n > 1 && typed.indexOf(t) > -1)) t = s + ' (' + (++n) + ')';
+      names.push(t);
+    });
     players = names.map(function (s) { return { name: s, points: over ? 0 : had['$' + s] || 0 }; });
     over = false; turn = 0; deal(); scores(); show();
   });

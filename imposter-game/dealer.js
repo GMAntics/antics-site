@@ -343,6 +343,10 @@
           if (words.length) out.push({ id: d.id, name: d.name, kind: d.kind === 'place' ? 'place' : 'word', words: words, queue: null });
         });
         if (!out.length) throw new Error('no words');
+        out.forEach(function (d) {
+          var q = kept && kept.left && kept.left[d.id];
+          if (Array.isArray(q) && q.every(function (i) { return whole(i, 0, d.words.length - 1); })) d.queue = q;
+        });
         decks = out;
         return decks;
       })
@@ -521,6 +525,10 @@
   function show(name, focusId) {
     shownAt = Date.now();
     screens.forEach(function (s) { $('idl-' + s).hidden = (s !== name); });
+    bringIn(name);
+    if (focusId) { try { $(focusId).focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function bringIn(name) {
     var r = root.getBoundingClientRect();
     var bottom = visibleBottom();
     var off = r.top < 0 || r.top > window.innerHeight * 0.6;
@@ -528,7 +536,65 @@
     if (off) {
       try { root.scrollIntoView({ block: 'start' }); } catch (e) { root.scrollIntoView(true); }
     }
-    if (focusId) { try { $(focusId).focus({ preventScroll: true }); } catch (e) {} }
+  }
+
+  // --- a refresh (1 Jan 2027) --------------------------------------------------
+  // Players, category and hint are kept for this tab only (sessionStorage), and
+  // so is a round whose cards are all face down: a refresh carries on at "pass
+  // the phone to Player N" or at the talking. The round is let go the moment a
+  // card is turned over or the imposter is revealed, so a refresh never shows a
+  // role, and nobody can look at a card, refresh and leave no trace.
+  var KEEP = 'antics-imposter ' + location.pathname;
+  // The words still to come, by number, so a refresh does not repeat a word.
+  function wordsLeft() {
+    if (!decks) return (kept && kept.left) || {};
+    var out = {};
+    decks.forEach(function (d) { if (d.queue) out[d.id] = d.queue; });
+    return out;
+  }
+  function keep(at) {
+    var r = state.round;
+    try {
+      sessionStorage.setItem(KEEP, JSON.stringify({
+        players: state.players, deck: state.deckId, hint: state.hintOn, left: wordsLeft(),
+        round: at ? {
+          at: at, turn: state.turn, no: state.roundNo, done: state.blockRounds,
+          name: r.deck.name, kind: r.deck.kind, word: r.word, hint: r.hint, imposter: r.imposter, starter: r.starter
+        } : null
+      }));
+    } catch (e) {}
+  }
+  var kept = null;
+  try { kept = JSON.parse(sessionStorage.getItem(KEEP)); } catch (e) {}
+  function whole(n, min, max) { return typeof n === 'number' && n % 1 === 0 && n >= min && n <= max; }
+  if (kept && whole(kept.players, MIN_PLAYERS, MAX_PLAYERS)) {
+    state.players = kept.players;
+    $('idl-hint').checked = kept.hint !== false;
+    Array.prototype.forEach.call(root.querySelectorAll('input[name="idl-deck"]'), function (r) {
+      if (r.value === kept.deck) r.checked = true;
+    });
+  } else kept = null;
+  // Only a true refresh carries a round on. A copied tab starts at the settings,
+  // so it cannot be used to look through the cards.
+  function refreshed() {
+    try { return performance.getEntriesByType('navigation')[0].type === 'reload'; } catch (e) { return false; }
+  }
+  function carryOn() {
+    var r = kept && kept.round;
+    if (!r) return;
+    if (!refreshed() || !isText(r.word) || !isText(r.name) || !(r.hint === '' || isText(r.hint)) ||
+        !whole(r.imposter, 0, state.players - 1) || !whole(r.starter, 0, state.players - 1) ||
+        !whole(r.turn, 0, state.players - 1) || !whole(r.no, 1, 1e6) || !whole(r.done, 0, ROUNDS_PER_BLOCK)) { keep(); return; }
+    state.round = {
+      deck: { name: r.name, kind: r.kind === 'place' ? 'place' : 'word' },
+      word: r.word, hint: r.hint, imposter: r.imposter, starter: r.starter
+    };
+    state.roundNo = r.no;
+    state.turn = r.turn;
+    state.blockOpen = true;
+    state.blockRounds = r.done;
+    $('idl-round').textContent = COPY.round(state.roundNo);
+    if (r.at === 'talk') showTalk(); else showPass();
   }
 
   // --- setup -----------------------------------------------------------------
@@ -539,18 +605,18 @@
     $('idl-deal').textContent = COPY.deal(state.players);
   }
   $('idl-minus').addEventListener('click', function () {
-    state.players = Math.max(MIN_PLAYERS, state.players - 1); renderCount();
+    state.players = Math.max(MIN_PLAYERS, state.players - 1); renderCount(); keep();
   });
   $('idl-plus').addEventListener('click', function () {
-    state.players = Math.min(MAX_PLAYERS, state.players + 1); renderCount();
+    state.players = Math.min(MAX_PLAYERS, state.players + 1); renderCount(); keep();
   });
   Array.prototype.forEach.call(root.querySelectorAll('input[name="idl-deck"]'), function (r) {
-    r.addEventListener('change', function () { if (r.checked) state.deckId = r.value; });
+    r.addEventListener('change', function () { if (r.checked) { state.deckId = r.value; keep(); } });
     if (r.checked) state.deckId = r.value;   // a restored form keeps its choice
   });
   var hintBox = $('idl-hint');
   state.hintOn = hintBox.checked;
-  hintBox.addEventListener('change', function () { state.hintOn = hintBox.checked; });
+  hintBox.addEventListener('change', function () { state.hintOn = hintBox.checked; keep(); });
   renderCount();
 
   function startBlock() {
@@ -564,7 +630,7 @@
 
   var dealBtn = $('idl-deal');
   var errEl = $('idl-err');
-  dealBtn.addEventListener('click', function () {
+  function deal() {
     errEl.hidden = true;
     dealBtn.disabled = true;
     load().then(function () {
@@ -572,10 +638,12 @@
       nextRound();
     }, function () {
       dealBtn.disabled = false;
+      if ($('idl-setup').hidden) show('setup', null);
       errEl.textContent = COPY.loadFail;
       errEl.hidden = false;
     });
-  });
+  }
+  dealBtn.addEventListener('click', deal);
 
   // --- a round ----------------------------------------------------------------
   function dealRound() {
@@ -599,6 +667,15 @@
   function showPass() {
     $('idl-pass-name').textContent = COPY.player(state.turn + 1);
     show('pass', 'idl-pass-name');
+    keep('pass');
+  }
+
+  function showTalk() {
+    var r = state.round;
+    $('idl-talk-body').textContent = r.deck.kind === 'place' ? COPY.talkPlace : COPY.talkWord;
+    $('idl-starter').textContent = COPY.starts(COPY.player(r.starter + 1));
+    show('talk', 'idl-talk-title');
+    keep('talk');
   }
 
   function line(cls, text) {
@@ -633,15 +710,10 @@
     Array.prototype.forEach.call(card.querySelectorAll('.idl-imp, .idl-word'), fitBig);
   }
 
-  $('idl-peek').addEventListener('click', function () {
-    if (!settled()) return;
+  function layCard() {
     var r = state.round;
     var card = $('idl-card');
-    card.className = 'idl-card';
     card.style.minHeight = '';
-    // Lay both versions out on the (not yet painted) secret screen, keep the
-    // taller height, then deal this player's own card.
-    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== 'secret'); });
     var tallest = 0;
     fillCard(card, r, true);
     tallest = Math.max(tallest, card.offsetHeight);
@@ -649,6 +721,25 @@
     tallest = Math.max(tallest, card.offsetHeight);
     fillCard(card, r, state.turn === r.imposter);
     if (tallest) card.style.minHeight = tallest + 'px';
+  }
+  // A turned phone: the open card is laid out again for the new width.
+  var wide = document.documentElement.clientWidth;
+  window.addEventListener('resize', function () {
+    if (document.documentElement.clientWidth === wide) return;
+    wide = document.documentElement.clientWidth;
+    if (!$('idl-secret').hidden) { layCard(); bringIn('secret'); }
+    else if (!$('idl-result').hidden) fitBig($('idl-res-word'));
+  });
+
+  $('idl-peek').addEventListener('click', function () {
+    if (!settled()) return;
+    keep();   // before the card turns: see "a refresh" above
+    var card = $('idl-card');
+    card.className = 'idl-card';
+    // Lay both versions out on the (not yet painted) secret screen, keep the
+    // taller height, then deal this player's own card.
+    screens.forEach(function (s) { $('idl-' + s).hidden = (s !== 'secret'); });
+    layCard();
     $('idl-next').textContent = state.turn + 1 < state.players ? COPY.next : COPY.allSeen;
     // The card turns over as it is shown (the idl-flip motion, off under
     // reduced motion)
@@ -669,14 +760,12 @@
       showPass();
       return;
     }
-    var r = state.round;
-    $('idl-talk-body').textContent = r.deck.kind === 'place' ? COPY.talkPlace : COPY.talkWord;
-    $('idl-starter').textContent = COPY.starts(COPY.player(r.starter + 1));
-    show('talk', 'idl-talk-title');
+    showTalk();
   });
 
   $('idl-reveal').addEventListener('click', function () {
     if (!settled()) return;
+    keep();
     var r = state.round;
     state.blockRounds++;
     $('idl-res-name').textContent = COPY.player(r.imposter + 1);
@@ -723,7 +812,8 @@
     dealRound();
   }
 
-  $('idl-new').addEventListener('click', nextRound);
+  // After a refresh the words may still be on their way.
+  $('idl-new').addEventListener('click', function () { if (decks) nextRound(); else if (settled()) deal(); });
 
   $('idl-settings').addEventListener('click', function () {
     if (!settled()) return;
@@ -732,9 +822,9 @@
   });
 
   // Back, then forward again: the browser can bring the page back exactly as
-  // it was left. On the pages with no wall a role card left open is wiped and
-  // the same player is asked to tap again, so nobody else is met by the word.
-  if (!HAS_WALL) window.addEventListener('pageshow', function (e) {
+  // it was left. A role card left open is wiped and the same player is asked
+  // to tap again, so nobody else is met by the word.
+  window.addEventListener('pageshow', function (e) {
     if (!e.persisted || $('idl-secret').hidden) return;
     var card = $('idl-card');
     while (card.firstChild) card.removeChild(card.firstChild);
@@ -742,4 +832,6 @@
   });
 
   if (HAS_WALL) $('idl-more').addEventListener('click', nextRound);   // the block is closed, so this opens a new one
+
+  carryOn();
 })();

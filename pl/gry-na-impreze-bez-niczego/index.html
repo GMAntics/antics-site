@@ -61,6 +61,7 @@
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/bricolage-800-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/js/deal.js" defer></script>
+  <script src="/js/tap-guard.js" defer></script>
   <style>
     .agen [hidden], .agen[hidden] { display: none; }
     .agen .agen-modes[hidden], .agen .agen-controls[hidden] { display: none; }
@@ -443,8 +444,8 @@
 (function () {
   function each(l, f) { Array.prototype.forEach.call(l, f); }
   // Deals every item once, in random order, before any repeats
-  function deck() {
-    var left = [], key = null, last = null;
+  function deck(last) {
+    var left = [], key = null;
     return function (items, k) {
       if (k !== key || !left.length) {
         left = items.slice(); key = k;
@@ -459,8 +460,9 @@
   var box = document.getElementById('antics-gen');
   var rows = Array.prototype.slice.call(document.querySelectorAll('#gry tr[data-g]'));
   if (box && rows.length) {
-    var want = { g: 'a', z: '1' }, next = deck();
     var name = box.querySelector('.agen-q'), kicker = box.querySelector('.agen-k');
+    // The game already showing counts as dealt
+    var want = { g: 'a', z: '1' }, next = deck(rows.filter(function (r) { return r.querySelector('a').textContent === name.textContent; })[0]);
     var link = box.querySelector('.pick-more a');
     var pick = function () {
       var row = next(rows.filter(function (r) {
