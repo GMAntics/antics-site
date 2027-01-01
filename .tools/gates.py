@@ -33,7 +33,8 @@ CAPTION = {'drinking-games/index.html': 'Drinking games at a glance'}
 GOOGLE = {'https://fonts.googleapis.com', 'https://fonts.gstatic.com',
           'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap'}
 ADDED_OK = {'#main', '/fonts/bricolage-800-latin.woff2', '/fonts/bricolage-800-latin-ext.woff2',
-            '/js/deal.js'}   # integrator, 7 Nov 2026: .tools/deal-js-tag.mjs
+            '/js/deal.js',   # integrator, 7 Nov 2026: .tools/deal-js-tag.mjs
+            '/js/tap-guard.js'}   # 1 Jan 2027: .tools/tap-guard-tag.mjs
 # Polish round 2, DQA-3 (7 Nov 2026): .tools/head-font.mjs keeps the latin-ext preload only where the first phone
 # screen needs it, so it may leave a page that had it.
 REMOVED_OK = {'/fonts/bricolage-800-latin-ext.woff2'}

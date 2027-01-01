@@ -185,6 +185,7 @@
     .ch-list li { break-inside: avoid; padding: 6px 0; line-height: 1.35; }
   </style>
   <script src="/js/deal.js" defer></script>
+  <script src="/js/tap-guard.js" defer></script>
   <script>if(/[?&]embed=1/.test(location.search))document.documentElement.style.background='#0E0A1F',document.addEventListener('DOMContentLoaded',function(){document.body.classList.add('embed');});</script>
 </head>
 <body class="has-installbar">
@@ -372,7 +373,8 @@
   </aside>
   <script>
   /* Charades. The words are read from the lists on this page, so a word is
-     added or removed in one place only. No storage, no network. */
+     added or removed in one place only. No network.
+     A refresh keeps the scores, for this tab only (sessionStorage). */
   (function () {
     'use strict';
     var $ = function (id) { return document.getElementById(id); };
@@ -452,6 +454,31 @@
         el.querySelector('b').textContent = scores[t];
         el.classList.toggle('is-up', t === team);
       });
+      keep();
+    }
+    // Scores, teams and both picks last as long as this tab, so a refresh keeps
+    // the game. Never the word, and nothing mid-turn: that turn starts again.
+    var KEEP = 'antics-charades ' + location.pathname;
+    function keep() {
+      if (state === 'play') return;
+      try {
+        sessionStorage.setItem(KEEP, JSON.stringify({ mode: mode, hid: state === 'hidden', scores: scores, team: state === 'over' ? 1 - team : team,
+          deck: deckSel.value, len: lenSel.value, at: location.search }));
+      } catch (e) {}
+    }
+    function restore() {
+      var was = null;
+      try { was = JSON.parse(sessionStorage.getItem(KEEP)); } catch (e) {}
+      if (!was || !was.scores) return;
+      scores = [+was.scores[0] || 0, +was.scores[1] || 0];
+      team = was.team ? 1 : 0;
+      // The address wins when it has changed, as on a "play this deck" link.
+      if (was.at === location.search) {
+        mode = was.mode === 'teams' ? 'teams' : 'words';
+        if (Object.prototype.hasOwnProperty.call(decks, was.deck)) deckSel.value = was.deck;
+      } else if (was.mode === 'teams') mode = 'teams';
+      state = mode === 'teams' ? 'ready' : was.hid ? 'hidden' : 'word';
+      if (/^(30|60|90)$/.test(was.len)) lenSel.value = was.len;
     }
 
     function beep() {
@@ -506,7 +533,7 @@
       else if (state === 'play') draw();
       else if (state === 'over') { turn++; scores[team]++; }
       show(); dealIn();
-      if (state === 'over') main.focus();
+      if (state === 'over') main.focus({ preventScroll: true });   // the page must not move under the finger
     });
     Array.prototype.forEach.call(modeBtns, function (b) {
       b.addEventListener('click', function () {
@@ -519,17 +546,31 @@
       });
     });
     deckSel.addEventListener('change', function () {
-      pile = [];
+      pile = []; keep();
       if (mode === 'words') { draw(); show(); dealIn(); }
     });
+    lenSel.addEventListener('change', keep);
     $('ch-reset').addEventListener('click', function () {
+      if (Date.now() < lock) return;
       scores = [0, 0]; team = 0; turn = 0; state = 'ready'; live.textContent = 'Poängen är nollställda.'; show();
     });
 
     var want = /[?&]deck=([a-z]+)/.exec(location.search);
     if (want && Object.prototype.hasOwnProperty.call(decks, want[1])) deckSel.value = want[1];
     else deckSel.value = 'mixed';
+    restore();
     draw(); show(); dealIn();
+
+    // Turning the phone mid-turn: bring the word and its buttons back on screen.
+    var wide = window.innerWidth;
+    window.addEventListener('resize', function () {
+      if (window.innerWidth === wide) return;   // only the browser's own bar moved
+      wide = window.innerWidth;
+      if (state !== 'play') return;
+      setTimeout(function () {
+        if (card.getBoundingClientRect().top < 0 || main.getBoundingClientRect().bottom > window.innerHeight) card.scrollIntoView({ block: 'start', behavior: 'instant' });
+      }, 100);
+    });
 
     // The install bar tucks while the tool is on screen: the same data-tuck
     // contract as /js/deal.js and /js/generator.js, with our own word in it.

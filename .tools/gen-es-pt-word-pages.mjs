@@ -560,7 +560,7 @@ const DRAW_SCRIPT = `<script>
   }
   if (!rows.length) return;
   var out = box.querySelector('.wl-draw-out');
-  var last = -1;
+  var left = [], last = null;
   function line(label, text) {
     var p = document.createElement('p');
     if (label) { var b = document.createElement('strong'); b.textContent = label + ': '; p.appendChild(b); }
@@ -568,10 +568,11 @@ const DRAW_SCRIPT = `<script>
     return p;
   }
   box.querySelector('button').addEventListener('click', function () {
-    var i;
-    do { i = Math.floor(Math.random() * rows.length); } while (rows.length > 1 && i === last);
-    last = i;
-    var w = rows[i];
+    // Every word comes up once before any repeats.
+    var i, fresh = !left.length;
+    if (fresh) left = rows.slice();
+    do { i = Math.floor(Math.random() * left.length); } while (fresh && left.length > 1 && left[i] === last);
+    var w = last = left.splice(i, 1)[0];
     while (out.firstChild) out.removeChild(out.firstChild);
     var top = document.createElement('p');
     var big = document.createElement('strong');

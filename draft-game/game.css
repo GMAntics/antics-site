@@ -105,6 +105,20 @@ body.is-playing .dg-page { padding-block: 12px; }
   .dg-foot .btn { min-height: 52px; }
 }
 .dg-foot--loose { position: static; margin-top: var(--space-s); }
+/* An item that does not fit the screen (large text): see fit() in game.js */
+#dg-bid.is-tight { gap: 6px; }
+#dg-bid.is-snug :is(.dg-label, .dg-goal) { display: none; }
+#dg-bid.is-tight .dg-card { min-height: 0; padding: 0.4rem 0.75rem; margin-bottom: 4px; }
+#dg-bid.is-tight h2.dg-item { font-size: 1.25rem; }
+#dg-bid.is-tight .dg-now { min-height: 0; font-size: 0.875rem; line-height: 1.2; }
+#dg-bid.is-tight .dg-now strong { font-size: 1rem; }
+#dg-bid.is-tight .dg-people { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+#dg-bid.is-tight .dg-people button { min-height: var(--tap-min); padding: 0.2em 0.5em; line-height: 1.1; }
+#dg-bid.is-tight .dg-people b { font-size: 1rem; }
+#dg-bid.is-tight .dg-people small { font-size: 0.75rem; }
+#dg-bid.is-tight .dg-foot { gap: 6px; }
+#dg-bid.is-tight .dg-foot .btn { flex-basis: 8rem; min-height: var(--tap); font-size: 0.9375rem; padding: 0.3em 0.4em; line-height: 1.1; white-space: normal; }
+#dg-bid.is-loose .dg-foot { position: static; }
 
 .dg-got { list-style: none; display: grid; gap: 6px; color: var(--text-0); font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
 .dg-got small { color: var(--text-2); font-size: var(--step--1); font-weight: 400; }

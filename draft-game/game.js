@@ -83,6 +83,20 @@
     if (was) $(name).querySelector('h1, h2').focus({ preventScroll: true });
   }
 
+  // Large text or a short screen: when one item does not fit, the auction first drops
+  // the two small lines on the card, then sets tighter, and if it still does not fit its fixed bar lets go, so the bar never hides
+  // the names. Worked out per item, and only ever tighter within one, so nothing jumps
+  // back under a finger.
+  var fitted = '', fitWide = 0;
+  function fit() {
+    if ($('bid').hidden) { fitted = ''; return; }
+    var c = $('bid').classList, root = document.documentElement;
+    if (fitted !== shown || fitWide !== window.innerWidth) c.remove('is-snug', 'is-tight', 'is-loose');
+    fitted = shown; fitWide = window.innerWidth;
+    ['is-snug', 'is-tight', 'is-loose'].forEach(function (k) { if (root.scrollHeight > window.innerHeight + 1) c.add(k); });
+  }
+  window.addEventListener('resize', fit);
+
   function render() {
     if (!st.set) { drawSetup(); show('setup', ''); return; }
     var s = state, p = s.phase;
@@ -99,6 +113,7 @@
     else drawDone(s);
     all('[data-undo]').forEach(function (b) { b.disabled = !st.moves.length; });
     show({ bid: 'bid', sold: 'sold-to', rest: 'sold-to', judge: 'judge', done: 'done' }[p], p + s.at);
+    fit();
   }
   // The button in the same spot changes job between screens, so a double tap on
   // "Sold" must not also press "Next item". Bids are never held up.
@@ -145,23 +160,29 @@
     $('entry').hidden = st.names.length >= R.MAX;
   }
   function oops(text) { $('err').textContent = text; }
-  // Takes one name, or a pasted list with commas. True if the box ends up empty.
+  // At most 20 characters, cut between whole ones so an emoji never breaks.
+  function clip(s) {
+    var c = window.Intl && Intl.Segmenter ? Array.from(new Intl.Segmenter().segment(s), function (x) { return x.segment; }) : Array.from(s);
+    return c.slice(0, 20).join('').trim();
+  }
+  // Takes one name, or a pasted list with commas. True if everyone got in.
   function addNames() {
-    var box = $('name'), left = [], why = '';
+    var box = $('name'), left = [], over = [], why = '';
     box.value.split(/[\n,]/).forEach(function (raw) {
-      var n = raw.replace(/\s+/g, ' ').trim().slice(0, 20).trim();
+      var n = clip(raw.replace(/\s+/g, ' ').trim());
       if (!n) return;
-      if (st.names.length >= R.MAX) { why = 'Six is the most. Take someone out to add ' + n + '.'; return; }
+      if (st.names.length >= R.MAX) { over.push(n); return; }
       if (st.names.some(function (o) { return o.toLowerCase() === n.toLowerCase(); })) {
         left.push(n); why = 'There’s already a ' + n + '. Give one of them a nickname.'; return;
       }
       st.names.push(n);
     });
+    if (over.length) why = 'Six is the most. Take someone out to add ' + over.join(', ') + '.';
     box.value = left.join(', ');
     oops(why);
     save();
     drawSetup();
-    return !left.length;
+    return !left.length && !over.length;
   }
   $('entry').addEventListener('submit', function (e) { e.preventDefault(); addNames(); $('name').focus(); });
 

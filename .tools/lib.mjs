@@ -1,7 +1,7 @@
 // Shared helpers for the PAGES builder's idempotent scripts (7 Nov 2026).
 // Every script: reads each page, computes the new text, writes ONLY if it differs, prints a count. Re-running changes nothing.
-import fs from 'node:fs'; import path from 'node:path';
-export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Pages the PAGES builder never touches (brief): the home page, /play/, /j/, plus tooling and git.
 const SKIP_DIRS = new Set(['.git', '.tools', 'node_modules', 'play', 'j']);
 export function pages({ includeSkipped = false } = {}) {

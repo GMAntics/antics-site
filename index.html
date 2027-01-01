@@ -62,6 +62,10 @@
         "acceptedAnswer": { "@type": "Answer", "text": "Free to download. Imposter, The Four Kings and, for now, Blag are free (two Imposter decks unlock free when you follow Antics on Instagram or TikTok), and every other game except Spicy comes with free cards. Premium unlocks the full decks and Spicy: a weekly subscription (the first week is free for new subscribers on iPhone), a monthly subscription, or a one-off Forever purchase. Prices are shown in the app. One of you pays. The whole room plays." } },
       { "@type": "Question", "name": "Can everyone play Imposter on their own phone?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes, and it's free. One of you starts a room at anticsapp.com/j/?host=1, and 3 to 12 players join with the code in their own browser. No download, no sign-up." } },
+      { "@type": "Question", "name": "Does everyone need the app?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No: most games need one phone with the app, passed round. For Imposter on your own phones, 3 to 12 players join in the browser with no download, and you can start the room there too. Blag takes 3 to 10 players with a phone each, and only the host needs the app." } },
+      { "@type": "Question", "name": "Does Antics work offline?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes, for eight games on one phone, once you've opened the app with a connection: Antics mode, The Four Kings, Never Have I Ever, Truth or Dare, Most Likely To, Would You Rather, Name 3 and Imposter. We checked those in aeroplane mode on an Android phone, and haven’t tried Spicy yet. Blag and Imposter on your own phones need a connection." } },
       { "@type": "Question", "name": "Who is Antics for?",
         "acceptedAnswer": { "@type": "Answer", "text": "Adult groups. Rated 18+ on the App Store. No ads, no accounts, no sign-up. Plays in ten languages: English, Spanish (Latin America and Spain), Portuguese (Brazil and Portugal), German, French, Italian, Dutch, Polish, Czech and Swedish." } },
       { "@type": "Question", "name": "Who makes Antics?",
@@ -350,8 +354,8 @@ h1{font-size:clamp(3rem,min(7.4vw,13svh),12rem)}
 .swipe{display:block}
 }
 .xmas-band{--tone:var(--lime)}
-.season-links{list-style:none;display:grid;gap:var(--space-2xs);margin-top:var(--space-m)}
-.season-links a{position:relative;display:flex;align-items:center;gap:var(--space-s);min-height:72px;padding:var(--space-s) 56px var(--space-s) var(--space-m);background:var(--surface-2);border:1px solid var(--line);border-radius:20px;box-shadow:var(--deck-edge);color:var(--text-0);font-family:var(--font-display);font-weight:800;font-size:var(--step-1);line-height:1.2;text-decoration:none}
+.season-links{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-2xs);margin-top:var(--space-m)}
+.season-links a{position:relative;display:flex;align-items:center;gap:var(--space-s);min-height:72px;padding:var(--space-s) 56px var(--space-s) var(--space-m);background:var(--surface-2);border:1px solid var(--line);border-radius:20px;box-shadow:var(--deck-edge);color:var(--text-0);font-family:var(--font-display);font-weight:800;font-size:var(--step-1);line-height:1.2;text-decoration:none;overflow-wrap:anywhere}
 .season-links a:hover{background:var(--surface-3);color:var(--text-0)}
 .season-links .ico{flex:none;font-size:28px;line-height:1;margin:0}
 .season-links a::after{content:"\2197";content:"\2197" / "";position:absolute;top:50%;translate:0 -50%;right:var(--space-s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,0.07);font-family:var(--font-body);font-size:14px}
@@ -367,11 +371,11 @@ h1{font-size:clamp(3rem,min(7.4vw,13svh),12rem)}
 .fact .ico{display:block;font-size:32px;line-height:1;margin-bottom:10px}
 @media (min-width: 768px){.facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-l)}
 }
-.index{display:grid;gap:var(--space-xl)}
+.index{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-xl)}
 .index h2{font-size:var(--step-2);margin-bottom:var(--space-xs)}
 .link-list{list-style:none;border-top:1px solid var(--line)}
 .link-list li{border-bottom:1px solid var(--line)}
-.link-list a{display:flex;align-items:center;gap:var(--space-xs);min-height:52px;padding:var(--space-xs) var(--space-2xs) var(--space-xs) 0;color:var(--text-1);font-size:var(--step-0);font-weight:600;line-height:var(--leading-snug);text-decoration:none}
+.link-list a{display:flex;align-items:center;gap:var(--space-xs);min-height:52px;padding:var(--space-xs) var(--space-2xs) var(--space-xs) 0;color:var(--text-1);font-size:var(--step-0);font-weight:600;line-height:var(--leading-snug);text-decoration:none;overflow-wrap:anywhere}
 .link-list a::after{content:"\2197";content:"\2197" / "";flex:none;display:grid;place-items:center;width:30px;height:30px;margin-left:auto;border-radius:50%;background:rgba(255,255,255,0.07);color:var(--text-0);font-size:14px;font-weight:800;transition:background 0.15s ease,color 0.15s ease}
 .ico{margin-right:0.3em}
 .link-list .ico{margin:0;width:1.4em;flex:none;text-align:center}
@@ -400,7 +404,7 @@ h1{font-size:clamp(3rem,min(7.4vw,13svh),12rem)}
 .faq>div{break-inside:avoid}
 }
 .foot{padding-block:var(--space-xl)}
-.foot .wrap{display:grid;gap:var(--space-xl)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-xl)}
 .signup{padding:var(--space-l) var(--space-m) var(--space-m);max-width:40rem;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--deck-edge)}
 .signup strong{display:block;margin-bottom:6px;font-family:var(--font-display);font-weight:800;font-size:var(--step-2);line-height:1.05}
 .signup form{position:relative;display:flex;flex-wrap:wrap;gap:var(--space-2xs);margin-top:var(--space-m);align-items:flex-end}
@@ -408,7 +412,7 @@ h1{font-size:clamp(3rem,min(7.4vw,13svh),12rem)}
 .signup input[type="email"]{min-height:52px;padding:0 16px;border-radius:var(--r-control);border:1px solid #7C72A8;background:var(--bg);color:var(--text-0);font:400 16px/1.2 var(--font-body)}
 #signup input::placeholder{color:#9C92C7}
 .signup .hp{position:absolute;left:-5000px}
-.signup button{flex:0 0 auto}
+.signup button{flex:0 1 auto;max-width:100%;line-height:1.2}
 #signup-done{margin-top:12px;font-weight:700;color:var(--text-0)}
 .socials{display:flex;flex-wrap:wrap;gap:var(--space-2xs)}
 .socials a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:var(--r-chip);background:var(--surface-2);color:var(--text-0);font-weight:700;text-decoration:none}
@@ -674,6 +678,14 @@ h1{font-size:clamp(3rem,min(7.4vw,13svh),12rem)}
           <div>
             <h3>Can everyone play Imposter on their own phone?</h3>
             <p>Yes, and it's free. One of you starts a room at <a href="/j/?host=1">anticsapp.com/j/?host=1</a>, and 3 to 12 players join with the code in their own browser. No download, no sign-up.</p>
+          </div>
+          <div>
+            <h3>Does everyone need the app?</h3>
+            <p>No: most games need one phone with the app, passed round. For Imposter on your own phones, 3 to 12 players join in the browser with no download, and you can start the room there too. Blag takes 3 to 10 players with a phone each, and only the host needs the app.</p>
+          </div>
+          <div>
+            <h3>Does Antics work offline?</h3>
+            <p>Yes, for eight games on one phone, once you've opened the app with a connection: Antics mode, The Four Kings, Never Have I Ever, Truth or Dare, Most Likely To, Would You Rather, Name 3 and Imposter. We checked those in aeroplane mode on an Android phone, and haven’t tried Spicy yet. Blag and Imposter on your own phones need a connection.</p>
           </div>
           <div>
             <h3>Who is it for?</h3>

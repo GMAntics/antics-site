@@ -416,6 +416,7 @@ h1 { overflow-wrap: anywhere; }
 /* Hero with a tool: header and generator side by side on wide screens */
 .hero {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);   /* never wider than the phone */
   gap: var(--space-l);
   margin-bottom: var(--space-xl);
 }
@@ -535,7 +536,8 @@ p.copy {
   line-height: 1.4;
   color: var(--text-3);
 }
-.page-head > .label:has(a) a { white-space: nowrap; }
+/* inline-block, so a name too long for the column (large text) wraps inside it */
+.page-head > .label:has(a) a { display: inline-block; max-width: 100%; }
 
 
 /* --------------------------------------------------------------------------
@@ -564,6 +566,9 @@ p.copy {
 .btn:hover, .cta:hover { color: #FFFFFF; filter: brightness(0.9); }
 .btn:active, .cta:active { transform: scale(0.98); }
 .btn--sm { min-height: var(--tap); padding: 0 var(--space-s); font-size: var(--step--1); }
+/* Buttons the pages ask to keep on one line: one line while it fits the row,
+   then the words wrap rather than push the page sideways (large text) */
+.btn[style*="nowrap"] { white-space: normal !important; min-width: fit-content; text-align: center; line-height: 1.2; }
 /* Colour is rationed: the pink fill is the one thing to do on a screen.
    Everything else is an outline, with an edge that reads at 3:1 or more. */
 .btn--ghost {
@@ -1030,6 +1035,7 @@ ol.stack > li { padding-left: 56px; }
   font-weight: 600;
   line-height: var(--leading-snug);
   text-decoration: none;
+  overflow-wrap: anywhere;       /* one very long word never pushes the arrow off the screen */
 }
 .link-list a::after {
   content: "\2197";
@@ -1194,7 +1200,7 @@ tbody tr:nth-child(even) td { background: var(--row-alt); }
     backdrop-filter: blur(14px);
   }
 }
-.installbar img { width: 40px; height: 40px; border-radius: 10px; flex: none; }
+.installbar img { width: 40px; height: 40px; border-radius: 10px; flex: 0 1 auto; min-width: 0; object-fit: contain; }
 .installbar p {
   flex: 1;
   min-width: 0;
@@ -1206,7 +1212,13 @@ tbody tr:nth-child(even) td { background: var(--row-alt); }
 }
 .installbar p strong { font-family: var(--font-display); font-weight: 800; font-size: 16px; }
 .installbar p span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.installbar .btn { flex: none; }
+/* At large text the button takes two lines and the name stays whole, so the
+   bar never runs off the screen. The line under the name asks for no width
+   of its own (0, stretched to 100%), so it is cut short first; the icon
+   gives way last, and only when the button's longest word needs the room. */
+.installbar p { min-width: min-content; }
+.installbar p span { width: 0; min-width: 100%; }
+.installbar .btn { flex: 0 999 auto; line-height: 1.2; text-align: center; }
 /* "The party games app" was clipped to "The party games ..." at 375px */
 @media (max-width: 400px) {
   .installbar { gap: 10px; }
@@ -1313,6 +1325,7 @@ body.has-installbar { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0p
 /* Deck switch: a full-width segmented control */
 .agen .agen-modes {
   display: flex;
+  flex-wrap: wrap;               /* only when the labels cannot share a row */
   width: 100%;
   margin: 0 0 var(--space-s);
   padding: 4px;
@@ -1373,6 +1386,8 @@ body.has-installbar { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0p
   letter-spacing: -0.01em;
   color: var(--text-0);
   text-wrap: balance;
+  max-width: 100%;
+  overflow-wrap: anywhere;       /* a word longer than the card breaks (large text) */
 }
 .agen .agen-q.agen-q-empty {
   font-family: var(--font-body);
@@ -1383,14 +1398,16 @@ body.has-installbar { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0p
   color: var(--text-2);
 }
 
-/* Thumb-sized controls */
+/* Thumb-sized controls, side by side; two labels too long for one row (large
+   text) go on two rows. The big share keeps the first button taking the room
+   in a shared row, and lets the second fill a row of its own. */
 .agen .agen-controls {
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: var(--space-2xs);
   margin: var(--space-s) 0 var(--space-2xs);
 }
 .agen .agen-next {
-  flex: 1;
+  flex: 9999 1 0%;
   min-height: 56px;
   padding: 0 var(--space-m);
   border-radius: var(--r-control);
@@ -1398,7 +1415,9 @@ body.has-installbar { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0p
   font-size: var(--step-0);
   font-weight: 800;
 }
+.agen.sk .agen-next { min-width: min-content; }   /* two words, never split */
 .agen .agen-copy {
+  flex: 1 1 auto;
   min-height: 56px;
   padding: 0 var(--space-m);
   border-radius: var(--r-control);
@@ -1409,6 +1428,9 @@ body.has-installbar { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0p
   font-weight: 700;
 }
 .agen .agen-copy:hover { background: var(--surface-3); }
+/* 320px phones: a little less side padding keeps these two tools' buttons on
+   one row at normal text */
+@media (max-width: 339px) { :is(#name3-tool, .ch) .agen-copy { padding-inline: var(--space-2xs); } }
 /* Before the first draw the script hides Copy; let Draw take the full row */
 .agen .agen-copy[style*="hidden"] { display: none; }
 .agen .agen-next:focus-visible,

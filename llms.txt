@@ -11,6 +11,7 @@
 - Age: rated 18+ on the App Store and made for adult groups.
 - Drinking: never required. Nothing in it depends on drinking; where a game needs a consequence it is a forfeit, so drinkers and non-drinkers play the same game.
 - No ads, no accounts, no sign-up.
+- Offline: eight games work offline on one phone, once the app has been opened with a connection: Antics mode, The Four Kings, Never Have I Ever, Truth or Dare, Most Likely To, Would You Rather, Name 3 and Imposter. Checked in aeroplane mode on an Android phone on 1 January 2027; iPhone and Spicy were not part of that check. Blag and Imposter on your own phones need a connection.
 - Languages: plays in ten languages: English, Spanish (Latin America and Spain), Portuguese (Brazil and Portugal), German, French, Italian, Dutch, Polish, Czech and Swedish.
 - Not to be confused with: Antics is a party game app. It is not an AI video, avatar or events app, and not connected to playantics.com or antics.gg.
 - Made by: Guy Matthews, a solo founder in London, published by Antics App Ltd. Contact: support@anticsapp.com.
@@ -315,7 +316,7 @@ question games, a charades word generator and an app comparison.
 - [About Antics](https://anticsapp.com/about/)
 - [Antics press kit](https://anticsapp.com/press/): fast facts, logo files, the party data findings and charts, and the press contact.
 - [Apps like Picolo (2026): Antics compared](https://anticsapp.com/picolo-alternative/): Antics next to Picolo on what is in each app, paying, platforms and updates, from Picolo's UK store listings (checked 29 October and again 14 December 2026), plus a table of eight other apps like Picolo (Boomit, Cheers, Exposed, PartyPal, Splash, The Drinking Game: Party Time!, Tipsy and TOZ) from their UK store listings on 14 December 2026. Written by Antics, and says so.
-- [Best party game apps (2026), compared by the makers of Antics](https://anticsapp.com/best-party-game-apps/): ten party game apps on price, platforms and how you play, from the UK App Store and Google Play listings on 5 October 2026. Written by Antics, and says so.
+- [Best party game apps (2027), compared by the makers of Antics](https://anticsapp.com/best-party-game-apps/): picks by setup (one phone, a phone each, a TV), then twelve party game apps on price, platforms and how you play. App Store listings read on 1 January 2027, Google Play listings on 5 October 2026. Written by Antics, and says so.
 - [Best party game apps for adults, compared by the makers of Antics](https://anticsapp.com/best-party-game-apps-for-adults/): Antics and nine other party game apps (Boomit, Cheers, Evil Apples, Exposed, PartyPal, Picolo, Psych!, Tipsy and Wavelength) on which adult group each suits, how you play, paying and platforms, from the UK App Store and Google Play listings on 14 December 2026. Written by Antics, and says so.
 - [Games like Jackbox, without the TV](https://anticsapp.com/games-like-jackbox-no-tv/): party games in the Jackbox style that need no TV or shared screen, from the makers' own pages and store listings on 23 December 2026. Written by Antics, and says so.
 - [Games like Psych!](https://anticsapp.com/games-like-psych/): games that play like Psych!, for made-up answers and questions about your friends, from the makers' own pages and store listings on 23 December 2026. Written by Antics, and says so.

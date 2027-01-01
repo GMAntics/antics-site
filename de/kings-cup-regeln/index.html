@@ -73,7 +73,7 @@
       align-items: center;
       justify-content: center;
       min-height: 100%;
-      padding: 30px 20px;
+      padding: 36px 20px;   /* the words start below the corner marks */
       border-radius: 20px;
       text-align: center;
     }
@@ -118,6 +118,12 @@
       line-height: 1.1;
       text-wrap: balance;
     }
+    /* The title wraps and shrinks inside the card (fitTitle() below). Two
+       classes, so the page's own .prose p width and margins do not win. */
+    .fk-face .fk-title { margin-bottom: 12px; }
+    .fk-face .fk-rule, .fk-face .fk-forfeit { margin-bottom: 0; }
+    .fk-face .fk-title { max-width: 100%; overflow-wrap: break-word; hyphens: manual; }
+    .fk-face .fk-title.is-fitting { overflow-wrap: normal; }
     .fk-rule { margin: 0; color: #3A3355; font-size: 1rem; line-height: 1.45; text-wrap: pretty; }
     .fk-forfeit { margin: 14px 0 0; color: #5B35C9; font-size: 0.875rem; font-style: italic; line-height: 1.4; text-wrap: pretty; }
     .fk-status { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
@@ -139,12 +145,14 @@
     }
     @media (max-width: 559px) {
       .fk-card { width: min(270px, 100%, 40vh); }
-      .fk-back, .fk-face { padding: 28px 16px; }
+      .fk-back, .fk-face { padding: 34px 16px; }
     }
     /* Short phones (an iPhone SE): a smaller drawn card, so "Next card" stays
        on the screen after every draw (PLAN A22, 7 Nov 2026) */
     @media (max-width: 559px) and (max-height: 700px) {
       .fk-card { width: min(270px, 100%, 34vh); }
+      .fk-face .fk-title { margin-bottom: 8px; }
+      .fk-forfeit { margin-top: 8px; }
     }
     /* A phone held sideways: the app locks to portrait, the page cannot. A
        wide, short card instead of a tall thin strip under the install bar. */
@@ -470,7 +478,52 @@
     // --- the table -------------------------------------------------------------
     var state = { deck: [], drawn: 0, kings: 0, started: false, over: false, fOrder: [], fIdx: -1 };
     var shownAt = 0;
-    var SETTLE_MS = 400;   // a quick double tap never skips a card
+    var SETTLE_MS = 450;   // a quick double tap never skips a card
+    // Nor does its second tap land on whatever has just moved under the finger
+    // (1 Jan 2027): after every new card or screen the page takes no taps for
+    // that moment. Key presses (detail 0) are never held back here.
+    document.addEventListener('click', function (e) {
+      if (!e.detail || Date.now() - shownAt >= SETTLE_MS) return;
+      e.preventDefault();
+      e.stopPropagation();
+    }, true);
+
+    // A REFRESH KEEPS THE DECK (1 Jan 2027), for this tab only
+    // (sessionStorage): the order, how far in, the card on the table and the
+    // forfeit ideas still to come. Cards and ideas are kept by number.
+    var KEEP = 'antics-four-kings ' + location.pathname;
+    var ALL = buildDeck(DATA.ranks, DATA.suits);
+    function keep(idea) {
+      try {
+        if (!state.drawn || state.over) { sessionStorage.removeItem(KEEP); return; }
+        sessionStorage.setItem(KEEP, JSON.stringify({
+          deck: state.deck.map(function (c) { return ALL.indexOf(c); }), drawn: state.drawn,
+          ideas: state.fOrder.map(function (f) { return FORFEITS.indexOf(f); }), fIdx: state.fIdx, idea: !!idea
+        }));
+      } catch (e) {}
+    }
+    // True when n of the numbers 0 to n-1 are all there, each once.
+    function isOrder(a, n) {
+      var seen = {};
+      return Array.isArray(a) && a.length === n && a.every(function (x) {
+        if (typeof x !== 'number' || x % 1 !== 0 || x < 0 || x >= n || seen[x]) return false;
+        return (seen[x] = true);
+      });
+    }
+    function restore() {
+      var was = null;
+      try { was = JSON.parse(sessionStorage.getItem(KEEP)); } catch (e) {}
+      if (!was || !isOrder(was.deck, ALL.length) || !(was.drawn % 1 === 0 && was.drawn > 0 && was.drawn <= ALL.length)) return;
+      state.deck = was.deck.map(function (i) { return ALL[i]; });
+      state.drawn = was.drawn;
+      state.kings = state.deck.slice(0, was.drawn).filter(function (c) { return c.rank === 'K'; }).length;
+      state.started = true;
+      if (isOrder(was.ideas, FORFEITS.length) && was.fIdx % 1 === 0 && was.fIdx >= 0 && was.fIdx < FORFEITS.length) {
+        state.fOrder = was.ideas.map(function (i) { return FORFEITS[i]; });
+        state.fIdx = was.fIdx;
+      }
+      showCard(state.deck[state.drawn - 1], (was.idea && state.fOrder[state.fIdx]) || '');
+    }
 
     function nextForfeit() {
       if (!FORFEITS.length) return '';
@@ -543,7 +596,7 @@
     }
 
     function newGame() {
-      state.deck = shuffle(buildDeck(DATA.ranks, DATA.suits));
+      state.deck = shuffle(ALL);
       state.drawn = 0; state.kings = 0; state.started = false; state.over = false;
       $('fk-face').hidden = true;
       $('fk-back').hidden = false;
@@ -565,7 +618,35 @@
       state.drawn++;
       if (card.rank === 'K') state.kings++;
       shownAt = Date.now();
+      var idea = FORFEIT_RANKS[card.rank] ? nextForfeit() : '';
+      showCard(card, idea);
+      keep(idea);
+      $('fk-face').classList.remove('is-new');
+      void $('fk-face').offsetWidth;   // restart the flip
+      $('fk-face').classList.add('is-new');
+      if (card.rank === 'K') { try { if (navigator.vibrate) navigator.vibrate(60); } catch (e) {} }
+      keepInView();
+    }
 
+    // A long title steps down in size until its longest word fits the card,
+    // as fitBig() does in /imposter-game/dealer.js.
+    function fitTitle() {
+      var el = $('fk-title');
+      el.style.fontSize = '';
+      if (!el.clientWidth) return;
+      var size = parseFloat(getComputedStyle(el).fontSize);
+      el.classList.add('is-fitting');
+      while (size > 14 && el.scrollWidth > el.clientWidth) { size -= 1; el.style.fontSize = size + 'px'; }
+      el.classList.remove('is-fitting');
+      // Text the phone has made larger: the words still start below the corner mark.
+      var mark = $('fk-tl'), face = $('fk-face');
+      face.style.paddingTop = face.style.paddingBottom =
+        mark.offsetHeight > 20 ? mark.offsetTop + mark.offsetHeight + 6 + 'px' : '';
+    }
+    window.addEventListener('resize', fitTitle);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTitle);
+
+    function showCard(card, idea) {
       var face = $('fk-face');
       var corner = card.rank + card.suit;
       var tone = isRed(card) ? 'fk-corner fk-red' : 'fk-corner fk-black';
@@ -574,25 +655,22 @@
       var title = displayTitle(card, state.kings);
       $('fk-title').textContent = title;
       $('fk-rule').textContent = card.party;
-      var idea = FORFEIT_RANKS[card.rank] ? nextForfeit() : '';
       $('fk-forfeit').hidden = !idea;
       $('fk-forfeit').textContent = idea ? forfeitIdea(idea) : '';
       face.classList.toggle('is-finale', card.rank === 'K' && state.kings >= 4);
-      face.classList.remove('is-new');
-      void face.offsetWidth;   // restart the flip
-      face.classList.add('is-new');
       $('fk-back').hidden = true;
       face.hidden = false;
+      fitTitle();
       $('fk-live').textContent = cardName(card) + '. ' + title + '. ' + card.party + (idea ? ' ' + forfeitIdea(idea) : '');
       $('fk-draw').textContent = state.drawn >= state.deck.length ? 'Spiel beenden' : 'Nächste Karte';
       $('fk-restart').hidden = false;
       renderCounts();
-      if (card.rank === 'K') { try { if (navigator.vibrate) navigator.vibrate(60); } catch (e) {} }
-      keepInView();
     }
 
     function finish() {
       state.over = true;
+      shownAt = Date.now();
+      keep();
       beacon('play_wall_reached', { game: 'fourKings', cards: state.drawn, code: promo.code || 'none', reason: 'complete', lang: 'de' });
       showScreen('end');
       keepInView();
@@ -601,18 +679,21 @@
 
     $('fk-card').addEventListener('click', draw);
     $('fk-draw').addEventListener('click', draw);
+    // A fresh deck from a button: the second tap of a double tap draws nothing.
+    function startAgain() { newGame(); keep(); shownAt = Date.now(); }
     $('fk-restart').addEventListener('click', function () {
       if (state.drawn > 0 && !window.confirm('Neu mischen und von vorn anfangen?')) return;
-      newGame();
+      startAgain();
       $('fk-draw').focus();
     });
     $('fk-again').addEventListener('click', function () {
-      newGame();
+      startAgain();
       keepInView();
       $('fk-draw').focus();
     });
 
     newGame();
+    restore();
   })();
   </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
