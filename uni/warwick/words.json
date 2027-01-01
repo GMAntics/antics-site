@@ -50,10 +50,6 @@
      "Night out"
     ],
     [
-     "Moo",
-     "Night out"
-    ],
-    [
      "Kelsey’s",
      "Night out"
     ],
@@ -67,18 +63,6 @@
     ],
     [
      "Leam Spoons",
-     "Night out"
-    ],
-    [
-     "Old Library",
-     "Night out"
-    ],
-    [
-     "Fizzy Moon",
-     "Night out"
-    ],
-    [
-     "Bedford Street Bar",
      "Night out"
     ],
     [
@@ -119,10 +103,6 @@
     ],
     [
      "WBS",
-     "Campus"
-    ],
-    [
-     "Learning Grid",
      "Campus"
     ],
     [
@@ -202,10 +182,6 @@
      "Around town"
     ],
     [
-     "Jephson Gardens",
-     "Around town"
-    ],
-    [
      "Leamington",
      "Around town"
     ],
@@ -215,10 +191,6 @@
     ],
     [
      "Kenilworth",
-     "Around town"
-    ],
-    [
-     "Earlsdon",
      "Around town"
     ],
     [
@@ -232,6 +204,30 @@
     [
      "Warwick Castle",
      "Around town"
+    ],
+    [
+     "Foam Party",
+     "Night out"
+    ],
+    [
+     "Pub quiz",
+     "Night out"
+    ],
+    [
+     "Karaoke",
+     "Night out"
+    ],
+    [
+     "Pret",
+     "Food and drink"
+    ],
+    [
+     "Campus Co-op",
+     "Food and drink"
+    ],
+    [
+     "Street market",
+     "Food and drink"
     ]
    ]
   }

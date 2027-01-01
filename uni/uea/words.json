@@ -14,19 +14,11 @@
      "Night out"
     ],
     [
-     "Damn Good",
-     "Night out"
-    ],
-    [
      "Sports Night",
      "In the union"
     ],
     [
      "Y2K",
-     "Night out"
-    ],
-    [
-     "Red Bar",
      "Night out"
     ],
     [
@@ -74,10 +66,6 @@
      "Campus"
     ],
     [
-     "Sainsbury Centre",
-     "Campus"
-    ],
-    [
      "24-Hour Library",
      "Campus"
     ],
@@ -87,14 +75,6 @@
     ],
     [
      "Julian Study Centre",
-     "Campus"
-    ],
-    [
-     "Enterprise Centre",
-     "Campus"
-    ],
-    [
-     "Congregation Hall",
      "Campus"
     ],
     [
@@ -118,10 +98,6 @@
      "Campus"
     ],
     [
-     "Colman House",
-     "Campus"
-    ],
-    [
      "Constable Terrace",
      "Campus"
     ],
@@ -134,19 +110,11 @@
      "Campus"
     ],
     [
-     "Derby Day",
-     "Student life"
-    ],
-    [
      "Essex Uni",
      "Student life"
     ],
     [
      "Concrete",
-     "Student life"
-    ],
-    [
-     "Livewire",
      "Student life"
     ],
     [
@@ -190,20 +158,8 @@
      "Night out"
     ],
     [
-     "Queen of Iceni",
-     "Night out"
-    ],
-    [
-     "The Fat Cat",
-     "Night out"
-    ],
-    [
      "Norwich Market",
      "Around town"
-    ],
-    [
-     "Grosvenor Fish Bar",
-     "Food and drink"
     ],
     [
      "Elm Hill",
@@ -232,6 +188,46 @@
     [
      "Cromer",
      "Day trip"
+    ],
+    [
+     "The Shop",
+     "Campus"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "Pub Quiz",
+     "In the union"
+    ],
+    [
+     "BOX",
+     "Food and drink"
+    ],
+    [
+     "Halloween at the LCR",
+     "Night out"
+    ],
+    [
+     "Karaoke",
+     "In the union"
+    ],
+    [
+     "Ziggy’s",
+     "Food and drink"
+    ],
+    [
+     "Norwich Cathedral",
+     "Around town"
+    ],
+    [
+     "Colman’s Mustard",
+     "Local legend"
+    ],
+    [
+     "Welcome Fair",
+     "Student life"
     ]
    ]
   }

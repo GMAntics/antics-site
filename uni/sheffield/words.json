@@ -26,10 +26,6 @@
      "Campus"
     ],
     [
-     "The Hicks Building",
-     "Campus"
-    ],
-    [
      "The Wave",
      "Campus"
     ],
@@ -86,10 +82,6 @@
      "Night out"
     ],
     [
-     "Shindie",
-     "Night out"
-    ],
-    [
      "West Street",
      "Night out"
     ],
@@ -110,23 +102,11 @@
      "Night out"
     ],
     [
-     "Electric Studios",
-     "Night out"
-    ],
-    [
      "Hazy Club",
      "Night out"
     ],
     [
-     "Notty House",
-     "Food and drink"
-    ],
-    [
      "Francis Newton",
-     "Night out"
-    ],
-    [
-     "University Arms",
      "Night out"
     ],
     [
@@ -151,10 +131,6 @@
     ],
     [
      "Broomhill",
-     "Around town"
-    ],
-    [
-     "Conduit Road",
      "Around town"
     ],
     [
@@ -183,10 +159,6 @@
     ],
     [
      "Botanical Gardens",
-     "Around town"
-    ],
-    [
-     "Bole Hills",
      "Around town"
     ],
     [
@@ -236,6 +208,30 @@
     [
      "Arctic Monkeys",
      "Local legend"
+    ],
+    [
+     "Winter Garden",
+     "Around town"
+    ],
+    [
+     "Popworld",
+     "Night out"
+    ],
+    [
+     "Freshers’ Fair",
+     "Student life"
+    ],
+    [
+     "Bramall Lane",
+     "Around town"
+    ],
+    [
+     "The Concourse",
+     "Campus"
+    ],
+    [
+     "Firth Court",
+     "Campus"
     ]
    ]
   }

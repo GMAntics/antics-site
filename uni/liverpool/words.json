@@ -58,10 +58,6 @@
      "Campus"
     ],
     [
-     "Philharmonic Court",
-     "Campus"
-    ],
-    [
      "Tesco on Brownlow Hill",
      "Food and drink"
     ],
@@ -75,14 +71,6 @@
     ],
     [
      "The Raz",
-     "Night out"
-    ],
-    [
-     "Fat Frog",
-     "Night out"
-    ],
-    [
-     "Raz Bomb",
      "Night out"
     ],
     [
@@ -136,14 +124,6 @@
     [
      "Lark Lane",
      "Around town"
-    ],
-    [
-     "Lunko",
-     "Food and drink"
-    ],
-    [
-     "Gourmet Grill",
-     "Food and drink"
     ],
     [
      "Nabzy’s",
@@ -228,6 +208,26 @@
     [
      "Bongo’s Bingo",
      "Student life"
+    ],
+    [
+     "Rudy’s",
+     "Food and drink"
+    ],
+    [
+     "Liverpool ONE",
+     "Around town"
+    ],
+    [
+     "Liverpool Christmas Market",
+     "Big event"
+    ],
+    [
+     "Anfield",
+     "Around town"
+    ],
+    [
+     "Electrik Warehouse",
+     "Night out"
     ]
    ]
   }

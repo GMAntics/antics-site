@@ -34,10 +34,6 @@
      "Campus"
     ],
     [
-     "The Assembly Rooms",
-     "Campus"
-    ],
-    [
      "Castle",
      "Campus"
     ],
@@ -98,15 +94,7 @@
      "Night out"
     ],
     [
-     "Ozzy’s",
-     "Night out"
-    ],
-    [
      "The Bishops’ Mill",
-     "Night out"
-    ],
-    [
-     "The Boat Club",
      "Night out"
     ],
     [
@@ -143,10 +131,6 @@
     ],
     [
      "Vennels",
-     "Food and drink"
-    ],
-    [
-     "Chapters",
      "Food and drink"
     ],
     [
@@ -230,8 +214,24 @@
      "Student life"
     ],
     [
-     "Doxbridge",
+     "Klute",
+     "Night out"
+    ],
+    [
+     "Loft",
+     "Night out"
+    ],
+    [
+     "Riverview Kitchen",
+     "Food and drink"
+    ],
+    [
+     "Freshers’ Week",
      "Student life"
+    ],
+    [
+     "Kingsgate Bridge",
+     "Around town"
     ]
    ]
   }

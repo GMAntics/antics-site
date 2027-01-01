@@ -50,10 +50,6 @@
      "Campus"
     ],
     [
-     "Manor Bank",
-     "Campus"
-    ],
-    [
      "Bar Blanc",
      "Night out"
     ],
@@ -110,24 +106,12 @@
      "Night out"
     ],
     [
-     "Howlers ball pit",
-     "Night out"
-    ],
-    [
-     "The Dog & Parrot",
-     "Night out"
-    ],
-    [
      "The Five Swans",
      "Night out"
     ],
     [
      "The Bigg Market",
      "Night out"
-    ],
-    [
-     "Bigg Market Chippy",
-     "Food and drink"
     ],
     [
      "Jesmond Waitrose",
@@ -228,6 +212,22 @@
     [
      "Sam Fender",
      "Local legend"
+    ],
+    [
+     "Newcastle Brown Ale",
+     "Food and drink"
+    ],
+    [
+     "Pumphreys",
+     "Night out"
+    ],
+    [
+     "King’s Gate",
+     "Campus"
+    ],
+    [
+     "Skint Thursdays",
+     "Night out"
     ]
    ]
   }
