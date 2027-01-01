@@ -98,6 +98,14 @@
     .gone-get { margin-top: 28px; text-align: center; }
     .gone-get a { color: var(--white); font-weight: 900; display: inline-block; }
     .wall a.cta { display: block; background: var(--white); color: #17112f; font-weight: 900; border-radius: 16px; padding: 15px; text-decoration: none; margin-top: 12px; }
+    /* The guest's first-reveal app block (1 Jan 2027). See placeAsk(). */
+    /* No margin above: the empty error line over it is the gap. */
+    .more h2 { font-size: 20px; font-weight: 900; line-height: 1.25; overflow-wrap: anywhere; }
+    .more h2 span { display: block; text-wrap: balance; }
+    .more p { color: var(--body); font-size: 15px; margin-top: 8px; text-wrap: balance; }
+    .more p.small { color: var(--dim); font-size: 13px; }
+    .more a.door-btn { margin-top: 12px; }
+    #reveal-wait.first { color: var(--body); font-size: 16px; }
     /* The front door: the code shown as the form's code box shows it, then
        the pink primary (an <a>, so it takes the button metrics here) and the
        same-size ghost button under it. Stacked, full width. */
@@ -352,6 +360,14 @@
       <div class="panel" id="reveal-room" hidden>
         <h2 id="reveal-count"></h2>
         <ul class="players" id="reveal-players"></ul>
+      </div>
+      <!-- A GUEST'S FIRST REVEAL IN THIS TAB (1 Jan 2027): the app ask, in
+           place of #wall. Every other reveal draws #wall. See placeAsk(). -->
+      <div class="more" id="more" hidden>
+        <h2><span data-t="moreLiked">Liked that?</span> <span data-t="moreTitle">There are nine more games in the app.</span></h2>
+        <p data-t="moreGames">Truth or Dare, Never Have I Ever and more.</p>
+        <a class="primary door-btn" id="more-get" href="/get/?c=web-room" data-t="wallCta">Get the Antics app</a>
+        <p class="small" data-t="moreSmall">Free to download. iPhone and Android.</p>
       </div>
       <p class="roomline" id="reveal-code"></p>
       <button id="btn-share-reveal" class="ghost" data-t="share">Share the join link</button>
@@ -728,6 +744,10 @@
         wallBody: "Liked that? The Antics app has Imposter and more party games for the same group.",
         wallCta: "Get the Antics app",
         wallSmall: "iPhone and Android.",
+        moreLiked: "Liked that?",
+        moreTitle: "There are nine more games in the app.",
+        moreGames: "Truth or Dare, Never Have I Ever and more.",
+        moreSmall: "Free to download. iPhone and Android.",
         goneGetLead: "That was Imposter, by Antics.",
         goneGetLink: "More party games: get Antics",
         doorTitle: "How do you want to play?",
@@ -890,6 +910,10 @@
         wallBody: "¿Te gustó? La app de Antics tiene Impostor y más juegos de fiesta para el mismo grupo.",
         wallCta: "Descarga la app de Antics",
         wallSmall: "iPhone y Android.",
+        moreLiked: "¿Te gustó?",
+        moreTitle: "Hay nueve juegos más en la app.",
+        moreGames: "Verdad o Reto, Yo Nunca y más.",
+        moreSmall: "Descarga gratis. iPhone y Android.",
         goneGetLead: "Eso fue Impostor, de Antics.",
         goneGetLink: "Más juegos de fiesta: consigue Antics",
         doorTitle: "¿Cómo quieres jugar?",
@@ -1052,6 +1076,10 @@
         wallBody: "¿Te ha gustado? La app de Antics tiene Impostor y más juegos de fiesta para el mismo grupo.",
         wallCta: "Descarga la app de Antics",
         wallSmall: "iPhone y Android.",
+        moreLiked: "¿Te ha gustado?",
+        moreTitle: "Hay nueve juegos más en la app.",
+        moreGames: "Verdad o Reto, Yo Nunca y más.",
+        moreSmall: "Descarga gratis. iPhone y Android.",
         goneGetLead: "Eso ha sido Impostor, de Antics.",
         goneGetLink: "Más juegos de fiesta: descarga Antics",
         doorTitle: "¿Cómo quieres jugar?",
@@ -1214,6 +1242,10 @@
         wallBody: "Curtiu? O app Antics tem Impostor e mais jogos de festa para a mesma galera.",
         wallCta: "Baixe o app Antics",
         wallSmall: "iPhone e Android.",
+        moreLiked: "Curtiu?",
+        moreTitle: "Tem mais nove jogos no app.",
+        moreGames: "Verdade ou Desafio, Eu Nunca e mais.",
+        moreSmall: "Grátis para baixar. iPhone e Android.",
         goneGetLead: "Isso foi Impostor, do Antics.",
         goneGetLink: "Mais jogos de festa: baixe o Antics",
         doorTitle: "Como você quer jogar?",
@@ -1376,6 +1408,10 @@
         wallBody: "Gostaste? A app Antics tem o Impostor e mais jogos de festa para o mesmo grupo.",
         wallCta: "Descarrega a app Antics",
         wallSmall: "iPhone e Android.",
+        moreLiked: "Gostaste?",
+        moreTitle: "Há mais nove jogos na app.",
+        moreGames: "Verdade ou Desafio, Eu Nunca e mais.",
+        moreSmall: "Grátis para descarregar. iPhone e Android.",
         goneGetLead: "Isto foi o Impostor, do Antics.",
         goneGetLink: "Mais jogos de festa: descarrega o Antics",
         doorTitle: "Como queres jogar?",
@@ -1538,6 +1574,10 @@
         wallBody: "Hat’s Spaß gemacht? Die Antics-App hat Imposter und noch mehr Partyspiele für dieselbe Gruppe.",
         wallCta: "Hol dir die Antics-App",
         wallSmall: "iPhone und Android.",
+        moreLiked: "Hat’s Spaß gemacht?",
+        moreTitle: "In der App gibt’s noch neun Spiele.",
+        moreGames: "Wahrheit oder Pflicht, Ich hab noch nie und mehr.",
+        moreSmall: "Kostenloser Download. iPhone und Android.",
         goneGetLead: "Das war Imposter, von Antics.",
         goneGetLink: "Mehr Partyspiele: hol dir Antics",
         doorTitle: "Wie willst du spielen?",
@@ -1700,6 +1740,10 @@
         wallBody: "Ça t’a plu ? L’appli Antics a Imposteur et d’autres jeux de soirée pour le même groupe.",
         wallCta: "Télécharge l’appli Antics",
         wallSmall: "iPhone et Android.",
+        moreLiked: "Ça t’a plu ?",
+        moreTitle: "Il y a neuf autres jeux dans l’appli.",
+        moreGames: "Action ou Vérité, Je n’ai jamais et plus encore.",
+        moreSmall: "Téléchargement gratuit. iPhone et Android.",
         goneGetLead: "C’était Imposteur, par Antics.",
         goneGetLink: "Plus de jeux de soirée : télécharge Antics",
         doorTitle: "Comment veux-tu jouer ?",
@@ -1862,6 +1906,10 @@
         wallBody: "Ti è piaciuto? L’app Antics ha Impostore e altri giochi da festa per lo stesso gruppo.",
         wallCta: "Scarica l’app Antics",
         wallSmall: "iPhone e Android.",
+        moreLiked: "Ti è piaciuto?",
+        moreTitle: "Nell’app ci sono altri nove giochi.",
+        moreGames: "Obbligo o verità, Non ho mai e altri ancora.",
+        moreSmall: "Download gratuito. iPhone e Android.",
         goneGetLead: "Questo era Impostore, di Antics.",
         goneGetLink: "Altri giochi da festa: scarica Antics",
         doorTitle: "Come vuoi giocare?",
@@ -2024,6 +2072,10 @@
         wallBody: "Vond je het leuk? De Antics-app heeft Bedrieger en meer partyspellen voor dezelfde groep.",
         wallCta: "Download de Antics-app",
         wallSmall: "iPhone en Android.",
+        moreLiked: "Vond je het leuk?",
+        moreTitle: "In de app staan nog negen spellen.",
+        moreGames: "Waarheid of durven, Ik heb nog nooit en meer.",
+        moreSmall: "Gratis te downloaden. iPhone en Android.",
         goneGetLead: "Dat was Bedrieger, van Antics.",
         goneGetLink: "Meer partyspellen: download Antics",
         doorTitle: "Hoe wil je spelen?",
@@ -2186,6 +2238,10 @@
         wallBody: "Podobało się? Aplikacja Antics ma Impostora i więcej gier imprezowych dla tej samej ekipy.",
         wallCta: "Pobierz aplikację Antics",
         wallSmall: "iPhone i Android.",
+        moreLiked: "Podobało się?",
+        moreTitle: "W aplikacji jest jeszcze dziewięć gier.",
+        moreGames: "Prawda czy Wyzwanie, Nigdy Przenigdy i inne.",
+        moreSmall: "Do pobrania za darmo. iPhone i Android.",
         goneGetLead: "To był Impostor od Antics.",
         goneGetLink: "Więcej gier imprezowych: pobierz Antics",
         doorTitle: "Jak chcesz grać?",
@@ -2348,6 +2404,10 @@
         wallBody: "Bavilo tě to? Aplikace Antics má Podvodníka a další párty hry pro stejnou partu.",
         wallCta: "Stáhni si aplikaci Antics",
         wallSmall: "iPhone a Android.",
+        moreLiked: "Bavilo tě to?",
+        moreTitle: "V aplikaci je dalších devět her.",
+        moreGames: "Pravda nebo úkol, Já nikdy a další.",
+        moreSmall: "Stažení zdarma. iPhone a Android.",
         goneGetLead: "Tohle byl Podvodník od Antics.",
         goneGetLink: "Další párty hry: stáhni si Antics",
         doorTitle: "Jak chceš hrát?",
@@ -2510,6 +2570,10 @@
         wallBody: "Gillade du det? Antics-appen har Imposter och fler partyspel för samma gäng.",
         wallCta: "Skaffa Antics-appen",
         wallSmall: "iPhone och Android.",
+        moreLiked: "Gillade du det?",
+        moreTitle: "Det finns nio spel till i appen.",
+        moreGames: "Sanning eller konsekvens, Jag har aldrig och fler.",
+        moreSmall: "Gratis att ladda ner. iPhone och Android.",
         goneGetLead: "Det där var Imposter, från Antics.",
         goneGetLink: "Fler partyspel: skaffa Antics",
         doorTitle: "Hur vill du spela?",
@@ -2647,6 +2711,7 @@
     } catch (e) {}
     $('wall-get').href = '/get/?c=' + (promo.code || 'web-room') + (promo.offer ? '&o=' + promo.offer : '');
     $('gone-get-link').href = $('wall-get').href;
+    $('more-get').href = $('wall-get').href;
     // The front door's store link: same /get/ hop and promoter passthrough as
     // the wall, its own tag (web-door; /get/ files it under utm_medium 'web'
     // and Apple's ct=). /get/ sends an iPhone to the App Store and an Android
@@ -2707,6 +2772,34 @@
       try { var had = sessionStorage.getItem(IMP_REVEAL_KEY); if (had && had !== code && !revealed) sessionStorage.removeItem(IMP_REVEAL_KEY); } catch (e) {}
     }
     if (ARRIVAL === 'app_fallback') $('wall').hidden = true;
+    // THE FIRST REVEAL (1 Jan 2027). A guest's first reveal in this tab shows
+    // #more above the share link instead of #wall at the foot; the host, and
+    // every later reveal, get #wall as before. The key keeps which reveal was
+    // first, so a refresh draws it again; a host's first reveal uses it up. A
+    // web=1 arrival gets neither. Its rows carry ask 'nine_more'; #wall's
+    // carry no ask.
+    var ASK_KEY = 'anticsFirstAsk';
+    var askFor = null; // fallback when sessionStorage is unavailable
+    var askShownAt = 0;
+    function placeAsk() {
+      if (ARRIVAL === 'app_fallback') return;
+      var here = view.code + ':' + view.round;
+      try { askFor = sessionStorage.getItem(ASK_KEY) || askFor; } catch (e) {}
+      if (!askFor) {
+        askFor = view.you.isHost ? 'host' : here;
+        try { sessionStorage.setItem(ASK_KEY, askFor); } catch (e) {}
+      }
+      var first = askFor === here && !view.you.isHost;
+      if (first && $('more').hidden) askShownAt = Date.now();
+      $('more').hidden = !first;
+      $('wall').hidden = first;
+      $('reveal-wait').className = first ? 'small first' : 'small';
+    }
+    function revealAsk(round) {
+      var props = { round_n: round, kind: 'imposter', surface: 'reveal' };
+      if (!$('more').hidden) props.ask = 'nine_more';
+      return props;
+    }
     // The ended line's impression (delta A-104): once per room per page load,
     // and only when the line is actually drawn.
     var goneShownFor = null;
@@ -3015,6 +3108,7 @@
         try { sessionStorage.removeItem('anticsBlagFoot'); } catch (e) {}
       }
       var n = view.players.length;
+      if (view.status === 'revealed') placeAsk();
       if (view.status !== lastStatus || view.round !== lastRoundDrawn) {
         // A new deal or a new phase: the card starts closed, every time.
         if (view.status === 'dealt' && view.round !== lastRoundDrawn) { cardOpen = false; cardDealtAt = Date.now(); $('btn-reveal').disabled = false; }
@@ -3027,7 +3121,7 @@
           limitedN = 0;
           // The reveal block's impression (delta A-104): it is drawn on every
           // reveal except for a web=1 tab, which never sees it.
-          if (!$('wall').hidden) track('room_install_shown', { round_n: view.round, kind: 'imposter', surface: 'reveal' });
+          if (ARRIVAL !== 'app_fallback') track('room_install_shown', revealAsk(view.round));
         }
         lastStatus = view.status;
         lastRoundDrawn = view.round;
@@ -3771,7 +3865,13 @@
       // the room is disconnected; anyone with the code can put one back.
       busy(this, api('kick', mine({ screens: true }))).then(function (r) { take(r); });
     });
-    $('wall-get').addEventListener('click', function () { track('room_install_tapped', { round_n: view ? view.round : 0, kind: 'imposter', surface: 'reveal' }); });
+    $('wall-get').addEventListener('click', function () { track('room_install_tapped', revealAsk(view ? view.round : 0)); });
+    $('more-get').addEventListener('click', function (e) {
+      // The reveal lands on its own, maybe under a finger on its way to the
+      // card: that tap must not take a guest out of the room.
+      if (Date.now() - askShownAt < SCORE_SETTLE_MS) { e.preventDefault(); return; }
+      track('room_install_tapped', revealAsk(view ? view.round : 0));
+    });
     $('gone-get-link').addEventListener('click', function () { track('room_install_tapped', { round_n: 0, kind: 'imposter', surface: 'gone' }); });
     $('in-code').addEventListener('input', function () { this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 4); });
     ['in-name', 'in-code'].forEach(function (id) { $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') $('btn-join').click(); }); });
