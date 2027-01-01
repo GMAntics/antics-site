@@ -65,6 +65,9 @@ body.is-playing .by-page { padding-block: 12px; }
   min-height: 8.5rem; padding: 1.25rem; background: var(--surface-1); border: 1px solid var(--line);
   border-radius: var(--r-card); box-shadow: var(--deck-edge); margin-bottom: 8px;
 }
+.by-card .by-link { align-self: flex-start; text-align: left; }
+/* Held under a chin: two resting thumbs and a friend's finger must not start a zoom */
+#by-hand, #by-hand .btn, #by-paused, #by-paused .btn { touch-action: pan-y; }
 .by-do li::marker { color: var(--tone); }
 .by-foot {
   position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
@@ -101,6 +104,7 @@ body.is-board { overflow: hidden; background: #000; }
 .by-strip b.is-low { color: var(--orange); }
 .by-strip p { flex: 1 1 auto; min-width: 0; color: #fff; font-weight: 700; font-size: 1.0625rem; line-height: 1.2; }
 .by-strip .by-pill { min-width: var(--tap-min); padding: 0; letter-spacing: 0.1em; }
+.by-strip #by-undo { flex: 1 1 auto; min-width: 0; padding: 0.3em 0.5em; letter-spacing: 0; color: #fff; border-color: #fff; line-height: 1.15; }
 .by-words { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 6px; }
 .by-words > * {
   flex: 1 1 0; min-height: 0; min-width: 0; display: flex; align-items: center; justify-content: center; margin: 0; padding: 0; overflow: hidden;
@@ -165,6 +169,15 @@ body.is-board { overflow: hidden; background: #000; }
   .by-full h2.by-big { font-size: clamp(1.5rem, 7.6vw, 2.25rem); }
   .by-foot .btn { min-height: 52px; }
   .by-people button { min-height: 56px; }
+}
+
+/* The smallest phones: four words to read out need to fit */
+@media (max-height: 600px) {
+  #by-read .by-card { padding: 0.75rem; gap: 8px; }
+  #by-read .by-list { gap: 6px; }
+  #by-read .by-list li { padding: 0.35em 0.8em; }
+  #by-read .by-list b { font-size: 1.25rem; }
+  #by-read .by-list small { line-height: 1.3; }
 }
 
 /* The moving example (demo.js) */

@@ -19,7 +19,7 @@
 
   var R = window.BetRules, KEY = 'anticsBetYouSayIt', TAG = 'bet-you-say-it';
   var SHARE_URL = 'https://anticsapp.com/bet-you-say-it/?c=' + TAG + '-share';
-  var UNDO_FROM = 600, UNDO_TO = 3000;   // two friends often hit the same word at once
+  var UNDO_FROM = 1000, UNDO_TO = 6000;   // ms after a catch: Undo shows once the flash has gone
   function $(id) { return document.getElementById('by-' + id); }
   function all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
   function el(tag, text, cls) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
@@ -107,6 +107,21 @@
   // not press the next one too.
   function tap(id, fn) { $(id).addEventListener('click', function () { if (Date.now() - turned > 350) fn(); }); }
 
+  // The same for buttons a friend presses while the Talker's thumbs are already on
+  // the glass: that finger is a second touch, and a second touch never makes a click.
+  function friendTap(id, fn) {
+    var e = $(id), downs = {};
+    function run() { if (Date.now() - turned > 350) fn(); }
+    e.addEventListener('pointerdown', function (ev) { downs[ev.pointerId] = { x: ev.clientX, y: ev.clientY }; });
+    e.addEventListener('pointercancel', function (ev) { delete downs[ev.pointerId]; });
+    e.addEventListener('pointerup', function (ev) {
+      var d = downs[ev.pointerId];
+      delete downs[ev.pointerId];
+      if (d && ev.pointerType === 'touch' && Math.abs(ev.clientX - d.x) + Math.abs(ev.clientY - d.y) < 40) run();
+    });
+    e.addEventListener('click', run);
+  }
+
   // --- the back button ----------------------------------------------------------------
   // One spare history entry sits under the game. Going back uses it up: a live clock
   // pauses with the words hidden, and a game asks before it is thrown away.
@@ -124,7 +139,8 @@
     if (!st.playing) { st.phase = 'start'; save(); render(); return; }
     guard();
     if (st.phase === 'share') go('result');
-    else if (st.phase === 'names') go('chair');
+    else if (st.phase === 'names') { if (enough()) go('chair'); }
+    else if (st.phase === 'pass' && !st.at) repick();
     else if (timed() && !st.paused) pause();
     else askStop();
   });
@@ -164,6 +180,7 @@
     $('names-say').textContent = st.playing ? 'Add whoever’s turned up. They start level with the lowest score. Somebody leaving? Tap their name.'
       : 'Go round in the order you’re sitting.';
     $('ready').textContent = st.playing ? 'Back to the game' : 'That’s everyone';
+    $('enough').hidden = !st.playing || !st.players.length;
     var box = $('chips');
     box.textContent = '';
     st.players.forEach(function (p) {
@@ -206,9 +223,15 @@
   $('entry').addEventListener('submit', function (e) { e.preventDefault(); addNames(); $('name').focus(); });
   tap('ready', function () {
     if (!addNames()) { $('name').focus(); return; }      // a typed name nobody pressed Add on still plays
-    if (st.players.length < R.MIN) { oops(st.playing ? 'You need at least 3 to keep playing.' : 'You need at least 3.'); $('name').focus(); return; }
+    if (!enough()) { $('name').focus(); return; }
     if (!st.playing) newGame(); else go('chair');
   });
+  function enough() {
+    if (st.players.length >= R.MIN) return true;
+    oops(st.playing ? 'You need at least 3 to keep playing.' : 'You need at least 3.');
+    return false;
+  }
+  tap('enough', function () { go('done'); });
   function newGame() {
     st.players.forEach(function (p) { p.pts = 0; p.turns = 0; });
     st.playing = true; st.sent = false; st.last = st.talker = 0; st.bets = [];
@@ -220,7 +243,7 @@
   function drawChair() {
     var last = player(st.last), box = $('people');
     $('chair-h').textContent = last ? last.name + ', who’s next?' : 'Who’s brave?';
-    $('chair-say').textContent = last ? 'Pick somebody. They’re allowed to say no.' : 'Somebody has to go first. You get a point just for doing it.';
+    $('chair-say').textContent = last ? 'Pick somebody. They’re allowed to say no.' : 'One of you answers questions. The rest bet on what you’ll say. You get a point just for doing it.';
     box.textContent = '';
     st.players.forEach(function (p) {
       if (p === last) return;
@@ -248,8 +271,13 @@
     $('pass-to').textContent = 'Pass the phone to ' + names(t.ids) + '.';
     $('pass-say').textContent = (st.at ? '' : talker() + ', stay there. Everybody else, keep this screen away from them. ')
       + (many ? 'You’re a team. Whisper, then agree on one word.' : '');
+    $('swap').hidden = st.at > 0;
+    $('swap').textContent = 'Not ' + talker() + '? Pick somebody else';
     $('im').textContent = many ? 'That’s us' : 'I’m ' + nameOf(t.ids[0]);
   }
+  // Wrong name tapped, or they said no. Only before the first bet is in.
+  function repick() { st.talker = 0; st.teams = []; go('chair'); }
+  tap('swap', repick);
   tap('im', function () { ideaAt = Math.floor(Math.random() * R.IDEAS.length); go('bet'); });
 
   var ideaAt = 0;
@@ -258,6 +286,7 @@
     var t = st.teams[st.at], holder = $('boxes');
     step('bet-step');
     $('bet-h').textContent = 'What does ' + talker() + ' always say?';
+    $('bet-say').textContent = 'A phrase, a word, a name they never shut up about. You score if they say it this turn.';
     $('bet-go').textContent = t.words > 1 ? 'Bet on both' : 'Bet on it';
     $('bet-err').textContent = '';
     holder.textContent = '';
@@ -269,7 +298,11 @@
       b.setAttribute('aria-describedby', 'by-bet-err');
       b.setAttribute('autocomplete', 'off'); b.setAttribute('autocorrect', 'off'); b.setAttribute('autocapitalize', 'off');
       b.spellcheck = false;
-      b.setAttribute('enterkeyhint', 'done');
+      b.setAttribute('enterkeyhint', i < t.words - 1 ? 'next' : 'done');
+      if (i < t.words - 1) b.addEventListener('keydown', function (e) {   // on to the second box, not a telling off
+        if (e.key !== 'Enter' || e.isComposing || !this.value.trim()) return;
+        e.preventDefault(); this.nextSibling.focus();
+      });
       holder.appendChild(b);
     }
     drawIdeas();
@@ -318,11 +351,12 @@
   // --- 6: hand it over --------------------------------------------------------------------------
   function drawHand() {
     $('hand-h').textContent = 'Give the phone to ' + talker() + '.';
-    $('hand-1').textContent = talker() + ', hold it just under your chin, screen facing everyone. Fingers on the edges. No peeking.';
-    $('hand-2').textContent = 'One of you sit next to ' + talker() + '. When they say a word on the screen, tap it.';
+    $('hand-1').textContent = talker() + ', hold it under your chin, screen facing everyone. Fingers on the edges. No peeking.';
+    $('hand-2').textContent = 'Everybody else, ask questions to get the words out of them. Don’t say one yourself.';
+    $('hand-3').textContent = 'Whoever’s nearest taps a word when ' + talker() + ' says it.';
     $('go-say').textContent = 'A friend taps this once the phone is up.';
   }
-  tap('go', function () {
+  friendTap('go', function () {
     wake();
     st.q = R.pick(R.QUESTIONS.length, st.asked, Math.random);
     st.rescued = [];
@@ -338,10 +372,10 @@
     beat = Date.now();
     go(phase);
   }
-  var hits = {}, hint = 0, over = 0;
+  var caught = null, hint = 0, over = 0;
   function drawBoard() {
     var box = $('words'), live = st.phase === 'talk' || st.phase === 'defend';
-    hits = {};
+    caught = null;
     hint = st.phase === 'talk' && st.left > 44000 ? Date.now() + 4000 : 0;
     $('over').hidden = true;
     box.textContent = '';
@@ -372,6 +406,9 @@
     var say = st.phase === 'ask' ? 'Somebody ask:' : st.phase === 'up' ? talker() + ', phone back under your chin.'
       : Date.now() < hint ? 'Tap a word when they say it.' : st.strip;
     if ($('strip').textContent !== say) $('strip').textContent = say;
+    var ago = caught ? Date.now() - caught.at : 0, undo = ago > UNDO_FROM && ago < UNDO_TO;
+    $('undo').hidden = !undo;
+    $('strip').hidden = undo;
     if (st.phase === 'up') {
       var big = $('words').querySelector('span');
       if (big && big.textContent !== String(Math.max(1, s))) big.textContent = Math.max(1, s);
@@ -400,22 +437,28 @@
   }
   function hit(i) {
     if (st.phase !== 'talk' && st.phase !== 'defend') return;
-    var b = st.bets[i], now = Date.now();
-    if (b.lit) {
-      if (!hits[i] || now - hits[i] < UNDO_FROM || now - hits[i] > UNDO_TO) return;
-      b.lit = false; b.n--; delete hits[i];
-      $('over').hidden = true;
-      $('live-say').textContent = b.w + ', undone.';
-    } else {
-      b.lit = true; b.n++; hits[i] = now;
-      ding();
-      flash(b.w, 'GOT YOU', 1000);
-      $('live-say').textContent = b.w + ', got you.';
-    }
+    var b = st.bets[i];
+    // Already caught: friends often tap the same word twice, or a beat apart, and
+    // that must never cost anybody the point. Undo is its own button.
+    if (b.lit) return;
+    b.lit = true; b.n++; caught = { i: i, at: Date.now() };
+    ding();
+    flash(b.w, 'GOT YOU', 1000);
+    $('live-say').textContent = b.w + ', got you.';
+    drawClock();
     save();
     drawLit();
     if (st.bets.every(function (x) { return x.lit; })) ended('', 'Every single one.');
   }
+  friendTap('undo', function () {
+    var b = caught && st.bets[caught.i];
+    if (!b || !b.lit || !timed()) return;
+    b.lit = false; b.n--; caught = null;
+    $('live-say').textContent = b.w + ', undone.';
+    save();
+    drawLit();
+    drawClock();
+  });
   // Fills the screen but lets taps through, so a second word is never missed.
   function flash(small, big, ms) {
     var o = $('over');
@@ -463,12 +506,12 @@
   }, 100);
 
   function pause() { if (!timed() || st.paused) return; st.paused = true; save(); render(); }
-  tap('pause', pause);
+  friendTap('pause', pause);
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) pause();
     else awake(st.playing && st.phase !== 'done');
   });
-  tap('carry', function () {
+  friendTap('carry', function () {
     wake();
     st.paused = false;
     if (st.phase === 'ask' || st.phase === 'up') st.left = R.SECS[st.phase] * 1000;
@@ -623,7 +666,7 @@
     $('champ').textContent = w.names.length > 1 ? R.list(w.names) + ' share it with ' + w.pts + '.' : w.names[0] + ' wins with ' + w.pts + '.';
     scores($('final'), {});
   }
-  tap('replay', newGame);
+  tap('replay', function () { if (st.players.length < R.MIN) { st.playing = false; go('names'); enough(); } else newGame(); });
   tap('others', function () { st.playing = false; oops(''); go('names'); });
 
   // --- stopping half way ----------------------------------------------------------------------------------------

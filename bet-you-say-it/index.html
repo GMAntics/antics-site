@@ -29,7 +29,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0E0A1F">
   <link rel="stylesheet" href="/css/site.css">
-  <link rel="stylesheet" href="/bet-you-say-it/game.css?v=1">
+  <link rel="stylesheet" href="/bet-you-say-it/game.css?v=2">
   <link rel="preload" href="/fonts/bricolage-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body class="tone-cyan">
@@ -65,7 +65,7 @@
         <ol id="by-steps">
           <li>One person is the <b>Talker</b>. Everybody else secretly bets on a word the Talker always says.</li>
           <li>The Talker holds the phone under their chin, screen facing the room. <b>No peeking.</b></li>
-          <li>Ask them anything for 45 seconds. They have to answer.</li>
+          <li>Ask them anything for 45 seconds. They have to answer. You can&rsquo;t say the words yourself.</li>
           <li>If they say a word, <b>tap it</b>. Whoever bet on it gets a point.</li>
           <li>Then they read the words, and get 15 seconds to defend themselves. Every word counts again.</li>
         </ol>
@@ -92,12 +92,13 @@
       <h2 class="by-big" id="by-names-h" tabindex="-1"></h2>
       <p class="by-say" id="by-names-say"></p>
       <form class="by-entry" id="by-entry" autocomplete="off">
-        <input id="by-name" type="text" maxlength="14" placeholder="Type a name" aria-label="Name" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="by-name-err">
+        <input id="by-name" type="text" maxlength="200" placeholder="Type a name" aria-label="Name" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="by-name-err">
         <button type="submit" class="btn btn--ghost">Add</button>
       </form>
       <p class="by-err" id="by-name-err" role="alert"></p>
       <ul class="by-chips" id="by-chips" aria-label="Players"></ul>
       <p class="note">Names stay on this phone.</p>
+      <button type="button" class="by-link" id="by-enough" hidden>Finish and see the scores</button>
       <div class="by-foot"><button type="button" class="btn" id="by-ready"></button></div>
     </section>
 
@@ -116,6 +117,7 @@
         <p class="by-label" id="by-pass-on"></p>
         <h2 class="by-big" id="by-pass-to" tabindex="-1"></h2>
         <p class="by-say" id="by-pass-say"></p>
+        <button type="button" class="by-link" id="by-swap"></button>
       </div>
       <div class="by-foot"><button type="button" class="btn" id="by-im"></button></div>
     </section>
@@ -124,7 +126,7 @@
     <section id="by-bet" class="by-full" hidden>
       <div class="by-bar"><p class="by-step" id="by-bet-step"></p><button type="button" class="by-pill" data-quit>Stop</button></div>
       <h2 class="by-big" id="by-bet-h" tabindex="-1"></h2>
-      <p class="by-say">A phrase, a word, a name they never shut up about.</p>
+      <p class="by-say" id="by-bet-say"></p>
       <form id="by-bet-form" autocomplete="off">
         <div id="by-boxes"></div>
         <p class="by-err" id="by-bet-err" role="alert"></p>
@@ -142,16 +144,17 @@
         <ul class="by-do">
           <li id="by-hand-1"></li>
           <li id="by-hand-2"></li>
-          <li>Filming? Stand about a metre away. Get their face and the phone in.</li>
+          <li id="by-hand-3"></li>
+          <li>Filming? Stand a metre away. Get their face and the phone in.</li>
         </ul>
       </div>
-      <div class="by-foot"><button type="button" class="btn" id="by-go">Ready</button></div>
+      <div class="by-foot"><button type="button" class="btn" id="by-go">Phone&rsquo;s up, start</button></div>
       <p class="note by-center" id="by-go-say"></p>
     </section>
 
     <!-- 7, 8 and 10: everything the room reads from under a chin -->
     <section id="by-board" class="by-board" hidden>
-      <div class="by-strip"><b id="by-clock"></b><p id="by-strip"></p><button type="button" class="by-pill" id="by-pause" aria-label="Pause">II</button></div>
+      <div class="by-strip"><b id="by-clock"></b><p id="by-strip"></p><button type="button" class="by-pill" id="by-undo" hidden>Wrong one? Undo</button><button type="button" class="by-pill" id="by-pause" aria-label="Pause">II</button></div>
       <div class="by-words" id="by-words"></div>
       <p class="by-made">anticsapp.com</p>
       <div class="by-over" id="by-over" hidden><p></p><strong></strong></div>
@@ -169,11 +172,11 @@
     <!-- 9: read them out -->
     <section id="by-read" class="by-full" hidden>
       <div class="by-bar"><p class="by-step" id="by-read-step"></p><button type="button" class="by-pill" data-quit>Stop</button></div>
+      <p class="by-say"><b>Read them out loud. Then tell them they&rsquo;re wrong.</b> You get 15 seconds and every word counts again, even in &ldquo;I never say that one&rdquo;.</p>
       <div class="by-card">
         <h2 class="by-label" id="by-read-h" tabindex="-1">They think you always say:</h2>
         <ul class="by-list" id="by-read-list"></ul>
       </div>
-      <p class="by-say"><b>Read them out loud. Then tell them they&rsquo;re wrong.</b> You get 15 seconds and every word counts again. Yes, even &ldquo;I never say that one&rdquo; with the word in it.</p>
       <div class="by-foot"><button type="button" class="btn" id="by-chin">Under your chin again</button></div>
     </section>
 
@@ -181,13 +184,13 @@
     <section id="by-result" hidden>
       <h2 class="by-big by-won" id="by-head" tabindex="-1"></h2>
       <ul class="by-list by-list--small" id="by-result-list"></ul>
-      <button type="button" class="by-link" id="by-missed">Missed one? Fix it</button>
+      <button type="button" class="by-link" id="by-missed">Missed one, or tapped wrong? Fix it</button>
       <h3 class="by-h">Scores</h3>
       <ol class="by-scores" id="by-scores"></ol>
       <button type="button" class="btn btn--ghost by-wide by-gap" id="by-send">Send it to the group</button>
       <p class="note by-tight" id="by-film"></p>
       <div class="by-two"><button type="button" class="by-pill" id="by-change">Somebody joining or leaving</button><button type="button" class="by-pill" id="by-end">Finish</button></div>
-      <div class="by-foot by-gap"><button type="button" class="btn" id="by-again">Go again</button></div>
+      <div class="by-foot by-gap"><button type="button" class="btn" id="by-again">Next person&rsquo;s turn</button></div>
     </section>
 
     <!-- 12: the picture, only with the Talker's yes -->
@@ -228,15 +231,15 @@
 </dialog>
 
 <dialog class="by-dialog" id="by-fix" aria-labelledby="by-fix-h">
-  <h2 class="by-h" id="by-fix-h">Missed one?</h2>
+  <h2 class="by-h" id="by-fix-h">Fix the taps</h2>
   <p class="note">How many times did they get caught? Twice is the most.</p>
   <ul class="by-fixes" id="by-fixes"></ul>
   <button type="button" class="btn by-wide" id="by-fixed">Done</button>
 </dialog>
 
-<script src="/bet-you-say-it/rules.js?v=1"></script>
-<script src="/bet-you-say-it/game.js?v=1"></script>
-<script src="/bet-you-say-it/demo.js?v=1"></script>
+<script src="/bet-you-say-it/rules.js?v=2"></script>
+<script src="/bet-you-say-it/game.js?v=2"></script>
+<script src="/bet-you-say-it/demo.js?v=2"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "66eb3dccc88d447ba345b48a8d5e2bb3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
