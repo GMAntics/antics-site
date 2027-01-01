@@ -1,0 +1,27 @@
+/* /js/tap-guard.js (1 Jan 2027). One card per tap. Loaded with defer on every
+   page that has a card tool: a /js/generator.js player, a Swedish dealer, a
+   forfeit or charades tool, a word list's draw button. Vanilla, no dependency,
+   nothing stored, nothing sent.
+
+   A card button changes the card at once, and a shorter or longer card moves
+   everything under it. So the second tap of a double tap used to skip a card
+   nobody had read, or land on a link that had just moved under the finger and
+   leave the page. After a tap on a card button, another tap on the same spot
+   within WAIT ms is dropped, whatever is under it now. A tap anywhere else
+   counts as usual, and so does every keyboard or script press (detail 0). */
+(function () {
+  'use strict';
+  var WAIT = 400, NEAR = 40;   // ms, px
+  var BUTTONS = '.agen-next, .agen-copy, .agen-mode, .ch-reset, .wl-draw button';
+  var at = -WAIT, x = 0, y = 0;
+  // On window, in the capture phase: before any handler on the page.
+  window.addEventListener('click', function (e) {
+    if (!e.detail) return;
+    if (e.timeStamp - at < WAIT && Math.abs(e.clientX - x) < NEAR && Math.abs(e.clientY - y) < NEAR) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      return;
+    }
+    if (e.target.closest && e.target.closest(BUTTONS)) { at = e.timeStamp; x = e.clientX; y = e.clientY; }
+  }, true);
+})();
