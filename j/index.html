@@ -104,6 +104,20 @@
     .more h2 span { display: block; text-wrap: balance; }
     .more p { color: var(--body); font-size: 15px; margin-top: 8px; text-wrap: balance; }
     .more p.small { color: var(--dim); font-size: 13px; }
+    /* On a small phone the two game names take a line each (1 Jan 2027). Left
+       to itself the line broke inside the second name ("Truth or Dare, Never /
+       Have I Ever"). --first is a width between the first name alone and the
+       first name plus the next word; the float and the indent hold line one to
+       it, and it stays centred. The other languages break well already. */
+    .more:lang(en) { --first: 7.5em; }
+    .more:lang(de) { --first: 10.3em; }
+    .more:lang(fr) { --first: 7.9em; }
+    .more:lang(it) { --first: 8.3em; }
+    .more:lang(nl) { --first: 9.4em; }
+    @media (max-width: 374px) {
+      .more:is(:lang(en), :lang(de), :lang(fr), :lang(it), :lang(nl)) [data-t="moreGames"] { --side: max(0px, (100% - var(--first)) / 2); text-wrap: wrap; text-indent: var(--side); }
+      .more:is(:lang(en), :lang(de), :lang(fr), :lang(it), :lang(nl)) [data-t="moreGames"]::before { content: ""; float: right; width: var(--side); height: 1px; }
+    }
     .more a.door-btn { margin-top: 12px; }
     #reveal-wait.first { color: var(--body); font-size: 16px; }
     /* The front door: the code shown as the form's code box shows it, then
