@@ -1680,7 +1680,8 @@
     foot = el('p', 'bl-foot');
     var a = el('a', null, w('footLink'));
     // /get reads ?c= only (it reaches the App Store ct and Play's install referrer).
-    a.href = '/get/?c=web-blag';
+    // A promoter's code the visitor brought takes its place, as on /j/'s own links.
+    a.href = ctx.getHref ? ctx.getHref('web-blag') : '/get/?c=web-blag';
     a.addEventListener('click', function () {
       var v = ctx.view();
       ctx.track('room_install_tapped', { round_n: footRound(), kind: 'blag', surface: 'end_screen', where: footWhere() });

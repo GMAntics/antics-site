@@ -72,6 +72,20 @@ Every link the site itself publishes already carries its own tag, so a
 `get-site-*` row in App Store Connect means a page shipped an untagged
 `/get/` link: find it and give it a `site-` tag.
 
+### A code a visitor brought
+
+A visit that arrives on any page as `?c=<code>&o=<OFFER>` keeps both for the
+tab (sessionStorage `anticsPlayPromo`), and every download link on the page,
+the install bar included, then carries them in place of its own tag, as do the
+links to `/play/` and the game pages that have a `?c=`. `/js/deal.js` part 6
+does it (1 Jan 2027); `/play/`, `/j/`, `/draft-game/`, `/bet-you-say-it/` and
+the town and university pages do it in their own scripts. A tag with one of the
+site's own prefixes (`site-`, `seo-`, `web-`, `app-`, `embed-`, `uni-`,
+`local-`, `lang-`, `ny-`) is not a brought code and is never carried on by
+deal.js: give a new kind of site tag one of these prefixes, or add it to `OWN`
+in `/js/deal.js` and `/get/index.html`. The printed QR images on laptop
+screens keep the page's own tag.
+
 ### Redirect pages
 
 Every page whose script calls `location.replace` (the promoter, bio and
