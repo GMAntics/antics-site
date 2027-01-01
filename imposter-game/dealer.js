@@ -291,8 +291,14 @@
     var mo = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
     if (mc) promo.code = mc[1];
     if (mo) promo.offer = mo[1].toUpperCase();
-    if (promo.code || promo.offer) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
-    else { var saved = sessionStorage.getItem('anticsPlayPromo'); if (saved) promo = JSON.parse(saved) || promo; }
+    // One of the site's own tags is not a code somebody brought (OWN: /js/deal.js,
+    // part 6), so it never replaces a brought code or offer kept earlier.
+    var OWN = /^(site|seo|web|app|embed|get|uni|local|lang|ny|draft-game|bet-you-say-it)(-|$)/;
+    var saved = JSON.parse(sessionStorage.getItem('anticsPlayPromo'));
+    var brought = saved && (saved.offer || (saved.code && !OWN.test(saved.code)));
+    var mine = promo.code && !promo.offer && OWN.test(promo.code);
+    if ((promo.code || promo.offer) && !(mine && brought)) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
+    else if (saved) promo = saved;
   } catch (e) {}
   (function applyPromo() {
     var code = /^[a-z0-9-]{1,32}$/.test(promo.code || '') ? promo.code : null;

@@ -290,7 +290,7 @@ ${t.steps.map((x) => `          <li>${x}</li>`).join('\n')}
     </div>
   </main>
   </div>
-  <script src="/imposter-game/dealer.js?v=20270101"></script>
+  <script src="/imposter-game/dealer.js?v=20270102"></script>
   <script>
   // "${t.share}": the phone's share sheet, or the plain link
   // (copied where the browser allows it) when there is no share sheet.

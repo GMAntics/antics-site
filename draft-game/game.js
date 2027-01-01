@@ -34,8 +34,14 @@
     shared = !!mc && mc[1].indexOf(TAG) === 0;
     if (mc && !shared) promo.code = mc[1];
     if (mo) promo.offer = mo[1].toUpperCase();
-    if (promo.code || promo.offer) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
-    else { var kept = sessionStorage.getItem('anticsPlayPromo'); if (kept) promo = JSON.parse(kept) || promo; }
+    // One of the site's own tags is not a code somebody brought (OWN: /js/deal.js,
+    // part 6), so it never replaces a brought code or offer kept earlier.
+    var OWN = /^(site|seo|web|app|embed|get|uni|local|lang|ny|draft-game|bet-you-say-it)(-|$)/;
+    var kept = JSON.parse(sessionStorage.getItem('anticsPlayPromo'));
+    var brought = kept && (kept.offer || (kept.code && !OWN.test(kept.code)));
+    var mine = promo.code && !promo.offer && OWN.test(promo.code);
+    if ((promo.code || promo.offer) && !(mine && brought)) sessionStorage.setItem('anticsPlayPromo', JSON.stringify(promo));
+    else if (kept) promo = kept;
   } catch (e) {}
   all('[data-get]').forEach(function (a) {
     a.href = '/get/?c=' + (promo.code || TAG) + (promo.offer ? '&o=' + promo.offer : '');

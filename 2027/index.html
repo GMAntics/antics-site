@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Our 2027 predictions: do yours</title><meta name="robots" content="noindex">
-<script>location.replace('/new-year-predictions/?c=ny-picture');</script>
+<script>
+  // A ?c= code and an &o= offer go along (read as /js/deal.js part 6 reads them); with no code the visit is ny-picture.
+  var q = location.search.toLowerCase(), c = /[?&]c=([a-z0-9-]{1,32})(&|$)/.exec(q), o = /[?&]o=([a-z0-9]{1,20})(&|$)/.exec(q);
+  location.replace('/new-year-predictions/?c=' + (c ? c[1] : 'ny-picture') + (o ? '&o=' + o[1].toUpperCase() : ''));
+  </script>
   <!-- The short address drawn on every "Our 2027 predictions" picture. Keep it up: the pictures point here all year. -->
   <meta name="description" content="Ten questions, one phone, everyone points. Then send the picture to the group.">
   <meta property="og:site_name" content="Antics">

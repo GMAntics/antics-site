@@ -83,7 +83,8 @@ the town and university pages do it in their own scripts. A tag with one of the
 site's own prefixes (`site-`, `seo-`, `web-`, `app-`, `embed-`, `uni-`,
 `local-`, `lang-`, `ny-`) is not a brought code and is never carried on by
 deal.js: give a new kind of site tag one of these prefixes, or add it to `OWN`
-in `/js/deal.js` and `/get/index.html`. The printed QR images on laptop
+in `/js/deal.js`, `/get/index.html`, `/play/index.html`,
+`/imposter-game/dealer.js`, `/draft-game/game.js` and `/party-data/tag.js`. The printed QR images on laptop
 screens keep the page's own tag.
 
 ### Redirect pages
