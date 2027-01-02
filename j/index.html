@@ -1014,7 +1014,7 @@
         imposterTwo: "Sois dos impostores. Disimulad y descubrid el secreto.",
         yourHint: "Tu pista: {0}",
         crewPlace: "Este es el lugar secreto. Aquí no todos lo saben.",
-        crewWord: "Esta es la palabra secreta. No todos aquí la saben.",
+        crewWord: "Esta es la palabra secreta. Aquí no todos la saben.",
         nextOne: "Entras en la siguiente",
         nextOneBody: "Has llegado después de repartir las cartas. Mira esta ronda.",
         whoLooked: "QUIÉN HA VISTO SU CARTA ({0} DE {1})",
@@ -1514,7 +1514,7 @@
         crewPlace: "Das ist der geheime Ort. Nicht alle hier kennen ihn.",
         crewWord: "Das ist das geheime Wort. Nicht alle hier kennen es.",
         nextOne: "Du bist in der nächsten Runde dabei",
-        nextOneBody: "Du kamst, nachdem die Karten verteilt waren. Schau diese Runde zu.",
+        nextOneBody: "Du bist dazugekommen, als schon verteilt war. Schau diese Runde zu.",
         whoLooked: "WER SCHON GESCHAUT HAT ({0} VON {1})",
         starts: "{0} fängt an. Gebt Hinweise, bis die meisten sich einig sind, wer es ist.",
         waitingReveal: "Wenn die meisten sich einig sind, löst {0} auf.",
@@ -2006,12 +2006,12 @@
         tapToHide: "Tik nog een keer op de kaart om hem te verbergen.",
         youAreImposter: "Jij BENT de bedrieger",
         youAreNotImposter: "Jij bent NIET de bedrieger",
-        imposterOne: "De rest kent het geheim. Val niet op en kom erachter.",
+        imposterOne: "De rest kent het geheim. Val niet op en kom erachter wat het is.",
         imposterTwo: "Jullie zijn met z’n tweeën. Val niet op en kom achter het geheim.",
         yourHint: "Jouw hint: {0}",
         crewPlace: "Dit is de geheime plek. Niet iedereen hier weet het.",
         crewWord: "Dit is het geheime woord. Niet iedereen hier kent het.",
-        nextOne: "Je doet mee in de volgende",
+        nextOne: "Je doet mee in de volgende ronde",
         nextOneBody: "Je kwam binnen na het delen. Kijk deze ronde mee.",
         whoLooked: "WIE HEEFT GEKEKEN ({0} VAN {1})",
         starts: "{0} begint. Blijf hints geven tot de meesten het eens zijn over wie het is.",
@@ -3868,6 +3868,8 @@
       if (cardOpen) api('seen', mine()).then(take);
     }
     $('secret').addEventListener('click', toggleCard);
+    // Turning the phone changes the width the card's big line was fitted to.
+    window.addEventListener('resize', function () { if (cardOpen && view && view.status === 'dealt') draw(); });
     // A keyboard or desktop screen reader opens the card too (L7).
     $('secret').addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); toggleCard(); }
